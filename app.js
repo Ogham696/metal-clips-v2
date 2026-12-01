@@ -8,6 +8,8 @@
   const state = {
     tab: "clips",
     data: { clips: { headers: [], rows: [] }, bands: { headers: [], rows: [] } },
+    dateFrom: "", dateTo: "", // filtre de dates (AAAA-MM-JJ) de l'onglet Clips
+    bandKey: "",            // groupe choisi depuis une fiche : n'affiche que ses clips
     bandIndex: new Map(),   // NOM -> ligne groupe
     clipsByBand: new Map(), // NOM -> [lignes clip]
     search: "", filters: {}, onlyFav: false,
@@ -184,7 +186,8 @@
     document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.tab)));
     let t; $("#search").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.search = e.target.value; state.page = 1; render(); }, 150); });
     $("#only-fav").addEventListener("change", (e) => { state.onlyFav = e.target.checked; state.page = 1; render(); });
-    $("#reset").addEventListener("click", () => { state.search = ""; state.filters = {}; state.onlyFav = false; state.sort = defaultSort(state.tab); $("#search").value = ""; $("#only-fav").checked = false; buildFilters(); state.page = 1; render(); });
+    $("#reset").addEventListener("click", () => { state.search = ""; state.filters = {}; state.onlyFav = false; state.sort = defaultSort(state.tab); $("#search").value = ""; $("#only-fav").checked = false; state.dateFrom = state.dateTo = ""; state.bandKey = ""; buildFilters(); state.page = 1; render(); });
+    bindDateBar();
     $("#modal-close").addEventListener("click", closeModal);
     $("#modal").addEventListener("click", (e) => { if (e.target.id === "modal") closeModal(); });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
@@ -209,6 +212,44 @@
     buildFilters(); render();
   }
 
+  // ouvre l'onglet Clips avec uniquement les clips d'un groupe (clé = ID du groupe)
+  function gotoClips(bandKey) {
+    closeModal();
+    switchTab("clips");
+    state.bandKey = bandKey || "";
+    buildFilters(); render();
+    window.scrollTo(0, 0);
+  }
+
+  // ---------- Filtre de dates ----------
+  const dayUTC = (d) => Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+  const isoOf = (ms) => new Date(ms).toISOString().slice(0, 10);
+  const isoToMs = (iso) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || ""); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) : null; };
+  function presetRange(btn) {
+    const t = dayUTC(new Date());
+    if (btn.dataset.year) return [isoOf(Date.UTC(new Date().getFullYear(), 0, 1)), isoOf(t)];
+    return [isoOf(t - 86400000 * +btn.dataset.days), isoOf(t)];
+  }
+  function syncDateBar() {
+    const bar = $("#datebar"), on = state.tab === "clips" && !!col(state.data.clips.headers, CONFIG.clips.dateCol);
+    bar.classList.toggle("hidden", !on);
+    $("#date-from").value = state.dateFrom; $("#date-to").value = state.dateTo;
+    bar.querySelectorAll("#date-quick button").forEach((b) => {
+      const [f, t] = presetRange(b);
+      b.classList.toggle("on", state.dateFrom === f && state.dateTo === t);
+    });
+  }
+  function bindDateBar() {
+    const apply = () => { state.page = 1; render(); };
+    $("#date-from").addEventListener("change", (e) => { state.dateFrom = e.target.value; apply(); });
+    $("#date-to").addEventListener("change", (e) => { state.dateTo = e.target.value; apply(); });
+    $("#date-clear").addEventListener("click", () => { state.dateFrom = state.dateTo = ""; apply(); });
+    $("#date-quick").addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      [state.dateFrom, state.dateTo] = presetRange(b); apply();
+    });
+  }
+
   function switchTab(tab) {
     // les autres pages peuvent couper ce qu'elles font (ex. le son du jeu « Quel morceau ? »)
     if (window.VIEWS) for (const [name, v] of Object.entries(window.VIEWS)) if (name !== tab && v.hide) v.hide();
@@ -224,6 +265,7 @@
       return;
     }
     state.tab = tab; state.search = ""; state.filters = {}; state.onlyFav = false; state.page = 1;
+    state.dateFrom = state.dateTo = ""; state.bandKey = "";
     state.sort = defaultSort(tab);
     $("#search").value = ""; $("#only-fav").checked = false;
     document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === tab));
@@ -235,6 +277,13 @@
   function buildFilters() {
     const cfg = CONFIG[state.tab], { headers, rows } = state.data[state.tab];
     const box = $("#filters"); box.innerHTML = "";
+    if (state.tab === "clips" && state.bandKey) {
+      const b = state.bandIndex.get(state.bandKey), chip = document.createElement("span");
+      chip.className = "bandchip";
+      chip.innerHTML = `Groupe : ${esc(b ? bandName(b) : state.bandKey)} <button title="Voir tous les groupes" aria-label="Retirer le filtre groupe">×</button>`;
+      chip.querySelector("button").onclick = () => { state.bandKey = ""; state.page = 1; buildFilters(); render(); };
+      box.appendChild(chip);
+    }
     for (const f of cfg.filters) {
       const h = col(headers, f.col); if (!h) continue;
       const set = new Set();
@@ -269,8 +318,15 @@
     const cfg = CONFIG[state.tab], { headers, rows } = state.data[state.tab];
     const q = norm(state.search);
     const favH = col(state.data.clips.headers, CONFIG.clips.favCol);
+    const dateH = state.tab === "clips" ? col(headers, CONFIG.clips.dateCol) : "";
+    const d1 = isoToMs(state.dateFrom), d2 = isoToMs(state.dateTo);
     let out = rows.filter((r) => {
       if (state.tab === "clips" && state.onlyFav && favH && !isFav(r)) return false;
+      if (state.tab === "clips" && state.bandKey && r.__k !== state.bandKey) return false;
+      if (dateH && (d1 !== null || d2 !== null)) {
+        const t = sortNum(clean(r[dateH]));
+        if (t === null || (d1 !== null && t < d1) || (d2 !== null && t > d2)) return false;
+      }
       for (const [h, v] of Object.entries(state.filters)) {
         if (!v) continue;
         const f = cfg.filters.find((x) => norm(x.col) === norm(h));
@@ -322,6 +378,7 @@
     state.page = Math.min(state.page, pages);
     const slice = rows.slice((state.page - 1) * size, state.page * size);
 
+    syncDateBar();
     $("#status").textContent = `${rows.length} résultat${rows.length > 1 ? "s" : ""}`;
     $("#table thead").innerHTML = "<tr>" + headers.map((h) =>
       `<th data-col="${esc(h)}" class="${state.sort.col === h ? "sorted" + (state.sort.desc ? " desc" : "") : ""}">${esc(h)}</th>`).join("") + "</tr>";
@@ -393,14 +450,17 @@
       if (b.__ma) info += `<p class="muted small">Infos issues de Metal Archives${typeof b.__ma === "string" ? " (relevé du " + esc(b.__ma) + ")" : ""}.</p>`;
     } else info += "<p>Groupe absent de la table des groupes.</p>";
     let html = `<h2>${esc(name)}</h2><div class="band-top"><div class="band-info">${info}</div>${logoHtml}</div>`;
-    html += `<h3>Clips (${clips.length})</h3><ul class="clip-list">` +
-      clips.map((r, i) => `<li><span>${esc(clean(r[col(ch, c.titleCol)]))}</span><span style="color:var(--muted)">${esc(clean(r[col(ch, "VIDEO'S TYPE")] || ""))}</span>${hasUrl(r) ? `<button class="play" data-i="${i}">▶</button>` : searchLink(r)}</li>`).join("") + "</ul>";
+    html += clips.length
+      ? `<div class="band-clips"><button class="btn-main" id="band-clips-btn">▶ Voir les ${clips.length} clip${clips.length > 1 ? "s" : ""}</button>` +
+        (clips.length === 1 && hasUrl(clips[0]) ? `<button class="ghost" id="band-play">Lancer directement</button>` : "") + `</div>`
+      : `<p class="muted">Aucun clip pour ce groupe.</p>`;
     openModal(html);
-    document.querySelectorAll(".clip-list .play").forEach((btn) => btn.onclick = () => openClip(clips[+btn.dataset.i]));
+    const gb = $("#band-clips-btn"); if (gb) gb.onclick = () => gotoClips(k);
+    const gp = $("#band-play"); if (gp) gp.onclick = () => openClip(clips[0]);
   }
 
   // petit "API" partagé avec views.js (accueil, carte, jeux)
-  window.APP = { state, clean, esc, col, norm, sortNum, hasUrl, searchLink, bandName, openClip, openBand, gotoBands, switchTab };
+  window.APP = { state, clean, esc, col, norm, sortNum, hasUrl, searchLink, bandName, openClip, openBand, gotoBands, gotoClips, switchTab };
 
   init();
 })();

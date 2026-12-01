@@ -50,6 +50,18 @@
       <label class="check"><input type="checkbox" id="only-fav"> Favoris</label>
       <button id="reset" class="ghost">Réinitialiser</button>
     </section>
+    <div id="datebar" class="datebar hidden">
+      <span class="muted">Date :</span>
+      <label>du <input type="date" id="date-from"></label>
+      <label>au <input type="date" id="date-to"></label>
+      <span class="quick" id="date-quick">
+        <button data-days="1">Hier et aujourd'hui</button>
+        <button data-days="7">7 jours</button>
+        <button data-days="30">30 jours</button>
+        <button data-year="1">Cette année</button>
+      </span>
+      <button id="date-clear" class="ghost">Toutes les dates</button>
+    </div>
 
     <div id="status"></div>
     <div class="table-wrap"><table id="table"><thead></thead><tbody></tbody></table></div>
