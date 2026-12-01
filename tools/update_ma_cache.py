@@ -257,6 +257,8 @@ def main():
     ap.add_argument("--limit", type=int, default=1500, help="nombre maximum de groupes interrogés (0 = sans limite)")
     ap.add_argument("--only", help="IDs à forcer, séparés par des virgules")
     ap.add_argument("--refresh-days", type=int, default=180, help="réinterroge les fiches plus vieilles que N jours (0 = jamais)")
+    ap.add_argument("--new-clip-days", type=int, default=30,
+                    help="relit la fiche d'un groupe dès qu'un clip plus récent que sa dernière lecture arrive, si celle-ci a plus de N jours (0 = désactivé)")
     ap.add_argument("--retry-days", type=int, default=30, help="réessaie les groupes introuvables après N jours")
     ap.add_argument("--delay", type=float, default=2.5, help="pause supplémentaire (secondes) entre deux groupes")
     ap.add_argument("--cookie", default="", help="en secours : cookies copiés de ton navigateur (ex. \"cf_clearance=...\")")
@@ -275,6 +277,14 @@ def main():
     print(f"{len(entries)} groupes distincts avec un ID Metal Archives.")
 
     cache = load_cache()
+    newest = {}                       # ID -> date du clip le plus récent (pour relire la fiche quand un nouveau clip arrive)
+    try:
+        import mc_common as _C
+        for r in _C.records():
+            if r["status"] == "ok" and r["ma_id"] and r["published"][:10] > newest.get(r["ma_id"], ""):
+                newest[r["ma_id"]] = r["published"][:10]
+    except Exception as e:  # noqa: BLE001
+        print(f"(dates des clips indisponibles : {e})")
     if args.only:
         todo = [i.strip() for i in args.only.split(",") if i.strip()]
     else:
@@ -290,6 +300,9 @@ def main():
                     todo.append(i)
             elif args.refresh_days and days_since(rec.get("checked")) >= args.refresh_days:
                 todo.append(i)
+            elif (args.new_clip_days and newest.get(i, "") > (rec.get("checked") or "")
+                  and days_since(rec.get("checked")) >= args.new_clip_days):
+                todo.append(i)  # nouveau clip : statut, logo, label… ont peut-être changé
         # d'abord les groupes jamais interrogés
         todo.sort(key=lambda i: i in cache)
     if args.limit and len(todo) > args.limit:

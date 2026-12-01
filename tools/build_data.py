@@ -60,18 +60,22 @@ def main():
         out.append(f"# {r['title']}   [{r['channel']}]")
         out.append(f"{r['id']} | {r['band']} | {r['song']} |")
     out += ["", ]
-    amb = {k: v for k, v in band_ids.items() if v.get("how") == "ambiguous"}
+    amb = {k: v for k, v in band_ids.items() if v.get("how") in ("ambiguous", "unconfirmed")}
+    amb.update({k: v for k, v in band_ids.items() if v.get("flag")})
     pending = [k for k, v in amb.items() if k not in parse_band_keys()]
-    out.append(f"## Groupes homonymes sur Metal Archives : choisis le bon ({len(pending)})  ->  groupe | NOM | ID")
+    out.append(f"## Groupes à choisir ou à confirmer (homonymes, ou morceau non retrouvé) : choisis le bon ({len(pending)})  ->  groupe | NOM | ID")
     for k in sorted(pending):
         v = amb[k]
         out.append(f"# {v['name']} :")
+        if v.get("note"):
+            out.append(f"#    ({v['note']})")
         for c in v.get("candidates", []):
             out.append(f"#    {c['id']}  {c['country']}  {c['genre']}  [{c.get('status', '?')}, {c.get('years') or c.get('formed') or '?'}]")
-        out.append(f"groupe | {v['name']} | ")
+        one = v.get("candidates", [])
+        out.append(f"groupe | {v['name']} | {one[0]['id'] if v.get('how') == 'unconfirmed' and len(one) == 1 else ''}")
     out.append("")
     smart = sorted((v["name"], v) for k, v in band_ids.items() if v.get("how") in ("song", "status") and k not in parse_band_keys())
-    out.append(f"## Homonymes tranchés automatiquement ({len(smart)}) : à vérifier si tu as un doute  ->  groupe | NOM | bon ID")
+    out.append(f"## Groupes confirmés automatiquement (morceau retrouvé) ({len(smart)}) : à vérifier si tu as un doute  ->  groupe | NOM | bon ID")
     for n, v in smart[:300]:
         out.append(f"# {n} -> ID {v['id']} ({v.get('country', '')}) : {v.get('note', '')}")
     out.append("")

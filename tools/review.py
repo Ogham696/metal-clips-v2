@@ -193,7 +193,7 @@ def state():
                 "n": len(by_band.get(k, [])), "manual": k in bc}
         if k not in by_band:
             continue
-        if v.get("how") in ("ambiguous", "none") and k not in bc:
+        if (v.get("how") in ("ambiguous", "none", "unconfirmed") or v.get("flag")) and k not in bc:
             out["undecided"].append(item)
         elif v.get("how") in ("song", "status") or k in bc:
             out["decided"].append(item)

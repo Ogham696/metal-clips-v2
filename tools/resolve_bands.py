@@ -34,6 +34,8 @@ RATE_WAITS = (20, 60, 120)
 MAX_FAILURES = 5
 EXIT_BLOCKED = 3
 RETRY_NONE_DAYS, RETRY_AMBIGUOUS_DAYS = 60, 30
+STRICT = True    # prudent : un groupe n'est pris tout seul que si un morceau du clip est retrouvé chez lui (--no-strict pour assouplir)
+ALGO = 3        # version de la méthode : les résultats d'une version plus ancienne sont revérifiés
 
 
 def days_since(iso):
@@ -82,7 +84,9 @@ def search(get, name):
         if not m:
             continue
         label = html.unescape(re.sub(r"<!--.*?-->|<[^>]+>", "", row[0])).strip()
-        out.append({"id": m.group(1), "name": label,
+        main, _, rest = label.partition("(a.k.a.")      # « Machine Head (a.k.a. MH) » : nom principal + autres noms
+        akas = [a.strip() for a in re.split(r"[,;]", rest.rstrip(") ")) if a.strip()] if rest else []
+        out.append({"id": m.group(1), "name": main.strip() or label, "akas": akas,
                     "genre": html.unescape(re.sub(r"<[^>]+>", "", row[1] if len(row) > 1 else "")).strip(),
                     "country": html.unescape(re.sub(r"<[^>]+>", "", row[2] if len(row) > 2 else "")).strip()})
     return out
@@ -121,24 +125,30 @@ def band_details(get, cand):
 
 
 def alive_in(c, year):
-    """True / False si le groupe existait cette année-là, None si on ne sait pas."""
-    ranges = [(int(a), 9999 if b.lower() == "present" else int(b))
-              for a, b in re.findall(r"(\d{4})\s*-\s*(\d{4}|present)", c.get("years", ""), re.I)]
-    if not ranges and c.get("formed") and re.match(r"active|on hold", c.get("status", ""), re.I):
-        ranges = [(int(c["formed"]), 9999)]
-    if not ranges:
+    """True / False si le groupe existait cette année-là, None si on ne sait pas (ex. « 1991-? »)."""
+    rng = re.findall(r"(\d{4})\s*-\s*(\d{4}|present|\?)", c.get("years", ""), re.I)
+    if not rng and c.get("formed") and re.match(r"active|on hold", c.get("status", ""), re.I):
+        rng = [(c["formed"], "present")]
+    if not rng:
         return None
-    return any(a - 1 <= year <= b + 1 for a, b in ranges)
+    unknown = False
+    for a, b in rng:
+        a = int(a)
+        if b == "?":
+            unknown = unknown or year >= a - 1
+        elif a - 1 <= year <= (9999 if b.lower() == "present" else int(b)) + 1:
+            return True
+    return None if unknown else False
 
 
 def pick_by_years(cands, years):
-    """Un seul candidat existait à la date de TOUTES les vidéos ?  -> lui.  Sinon None (le doute reste)."""
+    """Un seul candidat existait, de façon CERTAINE, à la date de TOUTES les vidéos ?  -> lui.  Sinon None."""
     if not years:
         return None
     chosen = None
     for y in years:
         alive = [c for c in cands if alive_in(c, y) is not False]      # « on ne sait pas » compte comme possible
-        if len(alive) != 1 or (chosen and alive[0]["id"] != chosen["id"]):
+        if len(alive) != 1 or alive_in(alive[0], y) is not True or (chosen and alive[0]["id"] != chosen["id"]):
             return None
         chosen = alive[0]
     return chosen
@@ -164,7 +174,8 @@ def song_search(get, band, song):
 
 
 def decide(band, cands):
-    exact = [c for c in cands if I.key(c["name"]) == I.key(band)]
+    # même nom, ou même « a.k.a. » (ex. « Machine Head (a.k.a. MH) » ou « Machinehead (a.k.a. Machine Head) »)
+    exact = [c for c in cands if I.key(band) in {I.key(c["name"])} | {I.key(a) for a in c.get("akas", [])}]
     if len(exact) == 1:
         c = exact[0]
         return {"id": c["id"], "how": "auto", "name": c["name"], "country": c["country"], "genre": c["genre"]}
@@ -199,9 +210,34 @@ def settle(get, res, songs, years):
                 "note": f"morceau trouvé chez ce groupe ({found[c['id']]}/{searched})"}
     c = pick_by_years(cands, years)
     if c:
+        if STRICT:        # prudent : les dates seules ne suffisent pas, on suggère mais c'est toi qui valides
+            c["suggest"] = True
+            return {**res, "note": f"suggestion : ID {c['id']} ({c['country']}), seul candidat actif aux dates des vidéos, mais aucun morceau confirmé"}
         return {**res, "id": c["id"], "how": "status", "country": c["country"], "genre": c["genre"],
                 "note": f"seul candidat actif aux dates des vidéos ({c.get('years') or c.get('status')})"}
     return res
+
+
+def confirm_unique(get, res, songs):
+    """Un seul groupe porte ce nom : on exige quand même qu'un des morceaux des clips soit retrouvé chez lui."""
+    cid, searched = res["id"], 0
+    for song in songs[:4]:
+        try:
+            hit = cid in song_search(get, res["name"], song)
+        except Blocked as e:
+            print(f"     (recherche du morceau « {song} » impossible : {e})")
+            continue
+        searched += 1
+        if hit:
+            return {**res, "how": "song", "note": f"morceau « {song} » confirmé chez ce groupe"}
+    cand = {"id": cid, "name": res["name"], "country": res.get("country", ""), "genre": res.get("genre", "")}
+    try:
+        band_details(get, cand)
+    except Blocked:
+        pass
+    why = "aucun morceau des clips retrouvé sur Metal Archives" if searched else "recherche par morceau impossible"
+    return {"id": "", "how": "unconfirmed", "name": res["name"], "candidates": [cand],
+            "note": f"un seul groupe de ce nom ({cand['country']}) mais {why} : à confirmer"}
 
 
 def main():
@@ -209,11 +245,24 @@ def main():
     ap.add_argument("--limit", type=int, default=300, help="nombre maximum de groupes recherchés (0 = sans limite)")
     ap.add_argument("--delay", type=float, default=2.5, help="pause entre deux recherches (secondes)")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--no-strict", action="store_true",
+                    help="moins prudent : un groupe au nom unique est pris sans vérifier un morceau, et les dates seules peuvent trancher")
     args = ap.parse_args()
+    global STRICT
+    STRICT = not args.no_strict
 
     band_ids = C.load_json(C.BAND_IDS_FILE)
     counts, names, songs, years = {}, {}, {}, {}
+    total, _bc = {}, C.parse_corrections()[1]
     for r in C.records():
+        if r["status"] == "ok" and r["band"] and not r["forced"]:
+            tk = I.key(r["band"])
+            total[tk] = total.get(tk, 0) + 1
+            names.setdefault(tk, r["band"])
+            if r["song"] and r["song"] not in songs.setdefault(tk, []):
+                songs[tk].append(r["song"])
+            if r["published"][:4].isdigit():
+                years.setdefault(tk, set()).add(int(r["published"][:4]))
         if r["status"] == "ok" and not r["ma_id"]:
             k = I.key(r["band"])
             counts[k] = counts.get(k, 0) + 1
@@ -223,16 +272,23 @@ def main():
             if r["published"][:4].isdigit():
                 years.setdefault(k, set()).add(int(r["published"][:4]))
     todo = []
-    for k in counts:
+    for k in total:
+        if k in _bc:
+            continue                                  # choix fait à la main : on n'y touche pas
         rec = band_ids.get(k)
-        if rec is None:
+        if rec is None or rec.get("v") != ALGO:
             todo.append(k)
         elif rec.get("how") == "none" and days_since(rec.get("checked")) >= RETRY_NONE_DAYS:
             todo.append(k)
-        elif rec.get("how") == "ambiguous" and days_since(rec.get("checked")) >= RETRY_AMBIGUOUS_DAYS:
+        elif rec.get("how") in ("ambiguous", "unconfirmed") and days_since(rec.get("checked")) >= RETRY_AMBIGUOUS_DAYS:
             todo.append(k)
+    # groupes tranchés par morceau/statut : un nouveau clip arrive -> on revérifie (sans rien changer en silence)
+    recheck = [k for k, rec in band_ids.items()
+               if k not in todo and rec.get("how") in ("song", "status") and k not in _bc and "n" in rec and total.get(k, 0) > rec["n"]]
+    todo += recheck
+    counts = dict(total)
     todo.sort(key=lambda k: -counts[k])             # les groupes les plus présents d'abord
-    print(f"{len(counts)} groupes sans ID dans les vidéos, {len(todo)} à chercher.")
+    print(f"{len(total)} groupes dans les vidéos, {len(todo)} à chercher ou à revérifier.")
     if args.limit and len(todo) > args.limit:
         print(f"Limité à {args.limit} pour cette fois.")
         todo = todo[: args.limit]
@@ -251,13 +307,32 @@ def main():
                 res = decide(name, search(get, name))
                 if res["how"] == "ambiguous":
                     res = settle(slow, res, songs.get(k, []), sorted(years.get(k, ())))
+                elif res["how"] == "auto" and STRICT:
+                    res = confirm_unique(slow, res, songs.get(k, []))
+                old = band_ids.get(k)
+                if k in recheck and old:
+                    if res.get("id") == old.get("id"):
+                        old.update({"n": total[k], "checked": C.today(), "v": ALGO})      # confirmé : rien ne change
+                        print(f"[{n}/{len(todo)}] {name} -> nouveau clip, choix confirmé (ID {old['id']})")
+                        time.sleep(max(0.0, args.delay))
+                        continue
+                    old.update({"flag": True, "n": total[k], "checked": C.today(), "v": ALGO, "candidates": res.get("candidates", old.get("candidates", [])),
+                                "note": f"⚠ nouveau clip : le résultat n'est plus le même ({res.get('how')}) ; garde ou change l'ID"})
+                    print(f"[{n}/{len(todo)}] {name} -> nouveau clip : à REVÉRIFIER (ID actuel {old['id']} conservé)")
+                    time.sleep(max(0.0, args.delay))
+                    continue
+                if res.get("id") and res["how"] in ("song", "status"):
+                    res["n"] = total.get(k, 0)
                 res["checked"] = C.today()
+                res["v"] = ALGO
                 band_ids[k] = res
                 ok, streak = ok + 1, 0
                 if res["how"] in ("auto", "song", "status"):
                     tag = f"-> {res.get('country', '')} (ID {res['id']}{'' if res['how'] == 'auto' else ', ' + res['note']})"
+                elif res["how"] == "unconfirmed":
+                    tag = f"-> À CONFIRMER ({res['note']})"
                 elif res["how"] == "ambiguous":
-                    tag = f"-> AMBIGU ({len(res['candidates'])} homonymes)"
+                    tag = f"-> AMBIGU ({len(res['candidates'])} homonymes){' — ' + res['note'] if res.get('note') else ''}"
                 else:
                     tag = "-> introuvable sur Metal Archives"
                 print(f"[{n}/{len(todo)}] {name} {tag}")
