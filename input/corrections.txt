@@ -1,0 +1,17 @@
+# Astuce : python tools/review.py ouvre une interface qui écrit ce fichier pour toi.
+# Corrections à la main. Le robot lit ce fichier à chaque mise à jour et ne l'écrase jamais.
+# Les lignes utiles à recopier se trouvent dans data/to_review.txt.
+#
+# 1) Corriger une vidéo (champs vides = on garde ce que le robot a trouvé) :
+#      IDENTIFIANT_VIDEO | Groupe | Titre | ID Metal Archives
+#      XXXXXXXXXXX | Gojira | Silvera | 
+#
+# 2) Ignorer une vidéo (interview, annonce…) :
+#      XXXXXXXXXXX | ignorer
+#
+# 3) Choisir le bon groupe parmi des homonymes, ou corriger l'ID d'un nom de groupe :
+#      groupe | Ghost | 2002
+#      groupe | Nom absent de Metal Archives | aucun
+#
+# Un groupe qui n'est PAS sur Metal Archives peut avoir sa propre fiche : donne-lui un ID commençant par X-
+# (ex. X-monbandlocal), puis décris-le dans input/extra_bands.csv.

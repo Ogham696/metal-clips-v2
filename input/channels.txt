@@ -1,1 +1,14 @@
-
+# Chaînes YouTube à surveiller : UNE par ligne (les lignes qui commencent par # sont ignorées).
+# On peut écrire  @nom,  l'adresse de la chaîne, ou son identifiant UC…
+#
+# Quand tu ajoutes une chaîne, le robot récupère TOUT son historique la première fois,
+# puis seulement les nouvelles vidéos les jours suivants.
+#
+# Chaîne d'un label ou d'un média (titres du genre « GROUPE - TITRE (Official Video) ») :
+#   @NuclearBlast
+#   https://www.youtube.com/@MetalBladeRecords
+#
+# Chaîne d'UN groupe (le titre de la vidéo ne contient que le nom de la chanson) :
+# on ajoute « | groupe » (le nom du groupe = le nom de la chaîne) ou « | groupe=Nom exact » :
+#   @Metallica | groupe
+#   @gojiraofficial | groupe=Gojira

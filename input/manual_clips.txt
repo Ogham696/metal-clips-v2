@@ -1,0 +1,5 @@
+# Clips à ajouter à la main : UN par ligne (adresse YouTube ou identifiant de la vidéo).
+# On peut forcer le groupe, le titre et l'ID Metal Archives, séparés par | (champs facultatifs) :
+#
+#   https://www.youtube.com/watch?v=XXXXXXXXXXX
+#   https://youtu.be/XXXXXXXXXXX | Nom du groupe | Titre de la chanson | 12345
