@@ -1,0 +1,5 @@
+# fichiers générés sur ton PC, qui ne vont pas sur GitHub
+export/
+*.bak
+__pycache__/
+tools/.youtube_key
