@@ -32,6 +32,13 @@ const CONFIG = {
     // colonnes manquantes (#N/A, vide) complétées depuis la table des groupes
     fillFromBands: { "COUNTRY": "Country of origin", "STYLE FROM SOURCES": "Genre" },
   },
+  // Shorts YouTube (fil vertical de l'accueil) ; facultatif : sans ce fichier, la section n'apparaît pas
+  shorts: {
+    file: "data/shorts.csv",
+    urlCol: "SHORT'S URL", titleCol: "TITLE", channelCol: "CHANNEL", bandCol: "BAND", maIdCol: "ID METAL ARCHIVES", dateCol: "DATE",
+    maxDays: 7,           // jamais de Short plus vieux que ça (le robot applique la même limite : SHORTS_DAYS dans tools/build_data.py)
+    railCount: 24,        // nombre de Shorts dans la bande de l'accueil (le fil complet en contient plus)
+  },
   bands: {
     // groupes saisis à la main (input/extra_bands.csv) ; les autres groupes viennent de Metal Archives. Peut être vide.
     file: "data/bands.csv",

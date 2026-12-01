@@ -150,6 +150,10 @@
       $("#status").textContent = "Impossible de charger les CSV : " + e;
       return;
     }
+    state.data.shorts = { headers: [], rows: [] };         // facultatif : un fichier absent ne bloque rien
+    if (CONFIG.shorts && CONFIG.shorts.file) {
+      try { state.data.shorts = await parseUrl(CONFIG.shorts.file, true); } catch (e) { console.info("Pas de Shorts :", e.message || e); }
+    }
     // ignore les lignes sans nom de groupe (ex. ligne vide remplie de #N/A)
     const bandH = col(state.data.clips.headers, CONFIG.clips.bandCol);
     state.data.clips.rows = state.data.clips.rows.filter((r) => clean(r[bandH]));
@@ -173,6 +177,10 @@
         const ch = col(state.data.clips.headers, cc), bh = col(state.data.bands.headers, bc);
         if (ch && bh && !clean(r[ch]) && clean(b[bh])) r[ch] = b[bh];
       }
+    }
+    if (CONFIG.shorts) {
+      const sh = state.data.shorts, idH = col(sh.headers, CONFIG.shorts.maIdCol);
+      for (const r of sh.rows) { const id = idH ? normId(r[idH]) : ""; r.__k = state.bandIndex.has(id) ? id : ""; }
     }
     $("#count-clips").textContent = state.data.clips.rows.length;
     $("#count-bands").textContent = state.data.bands.rows.length;
@@ -460,7 +468,7 @@
   }
 
   // petit "API" partagé avec views.js (accueil, carte, jeux)
-  window.APP = { state, clean, esc, col, norm, sortNum, hasUrl, searchLink, bandName, openClip, openBand, gotoBands, gotoClips, switchTab };
+  window.APP = { state, clean, esc, col, norm, sortNum, hasUrl, searchLink, bandName, ytId, openClip, openBand, gotoBands, gotoClips, switchTab };
 
   init();
 })();

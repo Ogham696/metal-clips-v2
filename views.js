@@ -76,12 +76,99 @@
   }
 
   // ================= ACCUEIL =================
+  // En-tête, fil de Shorts (façon YouTube : on fait défiler, on clique sur ▶), derniers clips, groupes à découvrir.
+  const ytThumb = (id, q = "mqdefault") => `https://i.ytimg.com/vi/${id}/${q}.jpg`;
+  const fmtN = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+
+  const SHORTS = {
+    items: [], idx: 0, autoplay: false, io: null,
+    list() {
+      const { state, clean, col, sortNum } = A(), S = CONFIG.shorts, sh = state.data.shorts;
+      if (!S || !sh || !sh.rows.length) return [];
+      const g = (r, n) => clean(r[col(sh.headers, S[n])] || "");
+      return sh.rows.map((r) => ({ url: g(r, "urlCol"), title: g(r, "titleCol"), channel: g(r, "channelCol"), band: g(r, "bandCol"),
+        date: g(r, "dateCol"), t: sortNum(g(r, "dateCol")) || 0, k: r.__k }))
+        .map((x) => ({ ...x, id: (x.url.match(/shorts\/([\w-]{11})/) || x.url.match(/v=([\w-]{11})/) || [])[1] }))
+        .filter((x) => x.id)
+        .filter((x) => { const d = new Date(); return !S.maxDays || x.t >= Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - S.maxDays * 86400000; })
+        .sort((a, b) => b.t - a.t);
+    },
+    open(i) {
+      const { esc } = A();
+      this.close();
+      this.idx = i; this.autoplay = false;
+      const el = document.createElement("div");
+      el.id = "shorts-viewer"; el.className = "sv";
+      el.innerHTML = `<button class="sv-x" aria-label="Fermer">×</button>
+        <div class="sv-nav"><button data-d="-1" aria-label="Précédent">▲</button><button data-d="1" aria-label="Suivant">▼</button></div>
+        <div class="sv-col" tabindex="0">${this.items.map((x, n) => `<section class="sv-slide" data-n="${n}">
+          <div class="sv-info"><div class="sv-title">${esc(x.title)}</div>
+            <div class="sv-meta">${x.k ? `<button class="link-btn" data-band="${esc(x.k)}">${esc(x.band)}</button>` : esc(x.band || x.channel)}
+            <span class="muted"> · ${esc(x.channel)} · ${esc(x.date)}</span></div></div>
+          <div class="sv-stage" data-id="${x.id}"><img loading="lazy" src="${ytThumb(x.id, "hqdefault")}" alt="" referrerpolicy="no-referrer">
+            <button class="sv-play" aria-label="Lire">▶</button></div></section>`).join("")}</div>`;
+      document.body.appendChild(el);
+      document.body.classList.add("noscroll");
+      this.el = el; this.col = el.querySelector(".sv-col");
+      el.onclick = (e) => {
+        const play = e.target.closest(".sv-play"), x = e.target.closest(".sv-x"), nav = e.target.closest("[data-d]"), band = e.target.closest("[data-band]");
+        if (x || e.target === el) this.close();
+        else if (nav) this.go(this.idx + +nav.dataset.d);
+        else if (play) { this.autoplay = true; this.play(this.idx); }
+        else if (band) { const k = band.dataset.band; this.close(); A().openBand(k); }
+      };
+      this.keys = (e) => {
+        if (e.key === "Escape") this.close();
+        else if (e.key === "ArrowDown" || e.key === "j") { e.preventDefault(); this.go(this.idx + 1); }
+        else if (e.key === "ArrowUp" || e.key === "k") { e.preventDefault(); this.go(this.idx - 1); }
+      };
+      document.addEventListener("keydown", this.keys);
+      // la vidéo active change quand on fait défiler : l'ancienne est coupée, la nouvelle est lancée si on a déjà appuyé sur ▶
+      this.io = new IntersectionObserver((entries) => {
+        for (const en of entries) if (en.isIntersecting && en.intersectionRatio > 0.6) {
+          const n = +en.target.dataset.n;
+          if (n !== this.idx || !this.started) { this.stopAll(); this.idx = n; this.started = true; if (this.autoplay) this.play(n); }
+        }
+      }, { root: this.col, threshold: [0.6] });
+      el.querySelectorAll(".sv-slide").forEach((s) => this.io.observe(s));
+      this.started = false;
+      requestAnimationFrame(() => { const t = el.querySelector(`.sv-slide[data-n="${i}"]`); if (t) t.scrollIntoView({ block: "start" }); this.col.focus({ preventScroll: true }); });
+    },
+    go(n) {
+      n = Math.max(0, Math.min(this.items.length - 1, n));
+      const t = this.el && this.el.querySelector(`.sv-slide[data-n="${n}"]`);
+      if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
+    },
+    play(n) {
+      const st = this.el && this.el.querySelector(`.sv-slide[data-n="${n}"] .sv-stage`);
+      if (!st || st.querySelector("iframe")) return;
+      const id = st.dataset.id;
+      st.insertAdjacentHTML("beforeend", `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0&loop=1&playlist=${id}"
+        allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`);
+      st.classList.add("playing");
+    },
+    stopAll() {
+      if (!this.el) return;
+      this.el.querySelectorAll(".sv-stage iframe").forEach((f) => f.remove());
+      this.el.querySelectorAll(".sv-stage.playing").forEach((s) => s.classList.remove("playing"));
+    },
+    close() {
+      if (!this.el) return;
+      if (this.io) this.io.disconnect();
+      document.removeEventListener("keydown", this.keys);
+      this.el.remove(); this.el = null;
+      document.body.classList.remove("noscroll");
+    },
+    hide() { this.close(); },
+  };
+
   const HOME = {
+    hide() { SHORTS.close(); },
     show() {
-      const { state, clean, esc, col, sortNum, hasUrl, searchLink } = A();
+      const { state, clean, esc, col, sortNum, hasUrl, searchLink, ytId } = A();
       const ch = state.data.clips.headers, c = CONFIG.clips;
       const H = (n) => col(ch, n);
-      const dH = H(c.dateCol), tH = H(c.titleCol), bH = H(c.bandCol);
+      const dH = H(c.dateCol), tH = H(c.titleCol), bH = H(c.bandCol), uH = H(c.urlCol);
       const all = bands();
       const byK = new Map(all.map((b) => [b.k, b]));
       const countries = new Set(all.map((b) => b.country).filter(validCountry));
@@ -93,39 +180,86 @@
         .sort((a, b) => b.t - a.t)
         .slice(0, CONFIG.homeCount || 20);
 
-      const cards = items.map(({ r }, i) => {
-        const band = clean(r[bH]), logo = (byK.get(r.__k) || {}).logo;
-        const meta = [clean(r[H("VIDEO'S TYPE")] || ""), clean(r[H("COUNTRY")] || ""), clean(r[H("STYLE FROM SOURCES")] || ""), clean(r[H("FEAT")] || "")]
-          .filter(Boolean).map(esc).join(" · ");
-        return `<article class="card">
-          ${isHttp(logo) ? `<div class="card-logo"><img src="${esc(logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>` : ""}
-          <div class="card-body">
-            <div class="card-date">${esc(clean(r[dH]))}</div>
-            <h3 class="card-song">${esc(clean(r[tH]))}</h3>
+      const clipCards = items.map(({ r }, i) => {
+        const url = uH ? clean(r[uH]) : "", id = ytId(url), band = clean(r[bH]);
+        const kind = clean(r[H("VIDEO'S TYPE")] || "");
+        return `<article class="vcard">
+          <button class="vthumb" ${hasUrl(r) ? `data-play="${i}"` : ""} aria-label="Lire">${id ? `<img loading="lazy" src="${ytThumb(id)}" alt="" referrerpolicy="no-referrer">` : ""}
+            <span class="vplay">▶</span>${kind ? `<span class="vkind">${esc(kind)}</span>` : ""}</button>
+          <div class="vbody"><h3 class="vsong">${esc(clean(r[tH]))}</h3>
             ${r.__k ? `<button class="link-btn card-band" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span class="card-band">${esc(band)}</span>`}
-            ${meta ? `<div class="card-meta">${meta}</div>` : ""}
-          </div>
-          <div class="card-actions">${hasUrl(r) ? `<button class="play" data-play="${i}" title="Lire le clip">▶</button>` : searchLink(r)}</div>
-        </article>`;
+            <div class="vdate">${esc(clean(r[dH]))}</div></div></article>`;
       }).join("");
+
+      // 3 vignettes inclinées à droite de l'en-tête (les clips les plus récents)
+      const heroThumbs = items.slice(0, 3).map(({ r }) => ytId(uH ? clean(r[uH]) : "")).filter(Boolean)
+        .map((id, n) => `<img class="ht ht${n}" src="${ytThumb(id)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">`).join("");
+
+      SHORTS.items = SHORTS.list();
+      const shortCards = SHORTS.items.slice(0, (CONFIG.shorts && CONFIG.shorts.railCount) || 24).map((x, i) => `<button class="scard" data-short="${i}" aria-label="Lire ${esc(x.title)}">
+          <img loading="lazy" src="${ytThumb(x.id, "hqdefault")}" alt="" referrerpolicy="no-referrer"><span class="splay">▶</span>
+          <span class="scap"><b>${esc(x.band || x.channel)}</b>${esc(x.title)}</span></button>`).join("");
 
       const el = $("#view-home");
       el.innerHTML = `
-        <div class="stats">
-          <div class="stat"><b>${state.data.clips.rows.length}</b>clips</div>
-          <div class="stat"><b>${state.data.bands.rows.length}</b>groupes</div>
-          <div class="stat"><b>${countries.size}</b>pays</div>
-        </div>
-        <h2 class="section-title">${items.length ? `Les ${items.length} derniers clips` : "Derniers clips"}</h2>
-        ${items.length ? `<div class="cards">${cards}</div>` : `<p class="muted">Aucun clip avec une date pour le moment.</p>`}
-        <p class="home-links">
-          <button class="ghost" data-go="clips">Tous les clips →</button>
-          <button class="ghost" data-go="map">Carte du monde →</button>
-          <button class="ghost" data-go="games">Jeux →</button>
-        </p>`;
+        <section class="hero">
+          <div class="hero-glow"></div>
+          ${heroThumbs ? `<div class="hero-visual" aria-hidden="true">${heroThumbs}</div>` : ""}
+          <h2 class="hero-title">Des clips <em>metal</em>, tous les jours.</h2>
+          <p class="hero-sub">Chaque matin, les nouveaux clips de tes labels et chaînes préférés, classés par groupe.</p>
+          <div class="hero-stats">
+            <span><b data-count="${state.data.clips.rows.length}">0</b> clips</span>
+            <span><b data-count="${state.data.bands.rows.length}">0</b> groupes</span>
+            <span><b data-count="${countries.size}">0</b> pays</span>
+            ${SHORTS.items.length ? `<span><b data-count="${SHORTS.items.length}">0</b> shorts</span>` : ""}
+          </div>
+          <div class="hero-actions">
+            <button class="btn-main" data-go="clips">▶ Explorer les clips</button>
+            <button class="btn-alt" data-go="games">🎮 Jouer</button>
+            <button class="btn-alt" data-go="map">🗺 Carte</button>
+          </div>
+        </section>
+
+        ${shortCards ? `<div class="rail-head"><h2 class="section-title">⚡ Shorts</h2><button class="ghost" data-short="0">Ouvrir le fil plein écran</button></div>
+          <div class="rail-wrap"><button class="rail-btn l" data-rail="-1" aria-label="Précédent">‹</button><div class="rail shorts-rail">${shortCards}</div><button class="rail-btn r" data-rail="1" aria-label="Suivant">›</button></div>` : ""}
+
+        <div class="rail-head"><h2 class="section-title">🔥 Derniers clips</h2><button class="ghost" data-go="clips">Tout voir →</button></div>
+        ${items.length ? `<div class="rail-wrap"><button class="rail-btn l" data-rail="-1" aria-label="Précédent">‹</button><div class="rail">${clipCards}</div><button class="rail-btn r" data-rail="1" aria-label="Suivant">›</button></div>`
+          : `<p class="muted">Aucun clip avec une date pour le moment.</p>`}
+
+        <div id="discover"></div>
+
+        <section class="gamebar">
+          <div><h2 class="section-title" style="margin:0">Tu connais ton metal ?</h2><span class="muted">Devine le groupe sur son logo, son pays ou un extrait de clip.</span></div>
+          <button class="btn-main" data-go="games">🎮 Lancer un jeu</button>
+        </section>`;
+
+      // groupes à découvrir (avec logo), tirés au hasard
+      const withLogo = all.filter((b) => isHttp(b.logo) && b.k);
+      const drawDiscover = () => {
+        const box = $("#discover"); if (!box) return;
+        if (withLogo.length < 4) { box.innerHTML = ""; return; }
+        box.innerHTML = `<div class="rail-head"><h2 class="section-title">🎲 À découvrir</h2><button class="ghost" data-shuffle>Autres groupes ↻</button></div>
+          <div class="tiles">${shuffle(withLogo).slice(0, 8).map((b) => `<button class="tile" data-band="${esc(b.k)}">
+            <span class="tile-logo"><img src="${esc(b.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>
+            <b>${esc(b.name)}</b><span class="muted">${esc([b.country, b.genre.split(/[\/,]/)[0]].filter(Boolean).join(" · "))}</span></button>`).join("")}</div>`;
+      };
+      drawDiscover();
+
+      // compteurs animés
+      el.querySelectorAll("[data-count]").forEach((n) => {
+        const to = +n.dataset.count, t0 = performance.now(), dur = 900;
+        const step = (t) => { const p = Math.min(1, (t - t0) / dur); n.textContent = fmtN(Math.round(to * (1 - Math.pow(1 - p, 3)))); if (p < 1 && n.isConnected) requestAnimationFrame(step); };
+        requestAnimationFrame(step);
+      });
+
       el.onclick = (e) => {
-        const p = e.target.closest("[data-play]"), b = e.target.closest("[data-band]"), g = e.target.closest("[data-go]");
+        const p = e.target.closest("[data-play]"), b = e.target.closest("[data-band]"), g = e.target.closest("[data-go]"),
+          s = e.target.closest("[data-short]"), r = e.target.closest("[data-rail]"), sh = e.target.closest("[data-shuffle]");
         if (p) A().openClip(items[+p.dataset.play].r);
+        else if (s) SHORTS.open(+s.dataset.short);
+        else if (r) { const rail = r.parentElement.querySelector(".rail"); rail.scrollBy({ left: +r.dataset.rail * rail.clientWidth * 0.85, behavior: "smooth" }); }
+        else if (sh) drawDiscover();
         else if (b) A().openBand(b.dataset.band);
         else if (g) A().switchTab(g.dataset.go);
       };
