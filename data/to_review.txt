@@ -603,7 +603,7 @@ Rb_uWmT2Wnw |  | GREG FRASER “O Canada” Guitar Instrumental from STORM FORCE
 # Take a look behind the curtain as Neill of @inheritedzlhc lays down his drum tracks in Leeds!   [Mascot Records]
 zTyEnkWBoGQ |  | Take a look behind the curtain as Neill of @inheritedzlhc lays down his drum tracks in Leeds! |
 
-## Groupes à choisir ou à confirmer (homonymes, ou morceau non retrouvé) : choisis le bon (261)  ->  groupe | NOM | ID
+## Groupes à choisir ou à confirmer (homonymes, ou morceau non retrouvé) : choisis le bon (305)  ->  groupe | NOM | ID
 # 3 :
 #    3540480710  France  Death Metal  [Active, 2020-present]
 #    7860  Italy  Industrial Black Metal  [On hold, 2000-2015]
@@ -649,6 +649,14 @@ groupe | Acceptance | 3540560852
 #    1323  Germany  Thrash Metal (early); Groove/Thrash Metal (later)  [Active, 1986-1996, 2001-2004, 2004-2008 (as Scartribe), 2008-present]
 #    3540498761  United States  Thrash Metal  [Split-up, N/A]
 groupe | Accuser | 
+# A.D.A :
+#    (un seul groupe de ce nom (Latvia) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540554055  Latvia  Progressive Metal/Djent  [Active, N/A]
+groupe | A.D.A | 3540554055
+# Adept :
+#    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540536549  United States  Death Metal/Deathcore  [Split-up, 2001-?]
+groupe | Adept | 3540536549
 # Ænimus :
 #    (un seul groupe de ce nom (Sweden) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540364480  Sweden  Heavy/Thrash Metal  [Active, 2009-present]
@@ -661,6 +669,10 @@ groupe | Aerith | 3540436578
 #    (un seul groupe de ce nom (Mexico) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540591362  Mexico  Deathcore/Hardcore (early); Brutal Deathcore (later)  [Active, 2012-present]
 groupe | All Misery | 3540591362
+# Allen / Olzon :
+#    (un seul groupe de ce nom (International) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540464514  International  Symphonic/Power Metal  [Active, 2019-present]
+groupe | Allen / Olzon | 3540464514
 # ALLOCER :
 #    3540527178  Australia  Melodic Death Metal/Deathcore  [Active, N/A]
 #    3540501995  Canada  Black Metal  [Active, 2020-present]
@@ -670,6 +682,10 @@ groupe | ALLOCER |
 #    (un seul groupe de ce nom (Indonesia) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540556674  Indonesia  Raw Black Metal  [Active, N/A]
 groupe | Amor | 3540556674
+# Animal Drive :
+#    (un seul groupe de ce nom (Croatia) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540437366  Croatia  Heavy Metal/Hard Rock  [Split-up, 2012-2015 (as Dino Jelusić Band), 2015-2016 (as Dino Jelusić & M.U.D.), 2016-2017 (as Dino & the Mad Dogs), 2017-2020]
+groupe | Animal Drive | 3540437366
 # Animosity :
 #    3540430076  Canada  Thrash/Groove Metal  [Split-up, N/A]
 #    3540431739  Canada  Death/Thrash Metal  [Active, 2012-present]
@@ -694,6 +710,14 @@ groupe | Anti-Mortem | 3540380224
 #    3540481923  Germany  Speed/Thrash Metal  [Split-up, N/A]
 #    3540564389  Germany  Thrash Metal  [Split-up, N/A]
 groupe | ANUBIS | 
+# Apogean :
+#    (un seul groupe de ce nom (Canada) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540489392  Canada  Technical Death Metal  [Active, 2019-present]
+groupe | Apogean | 3540489392
+# Apotheus :
+#    (un seul groupe de ce nom (Portugal) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540319401  Portugal  Progressive Metal  [Active, 2008-present]
+groupe | Apotheus | 3540319401
 # ARBITRATOR :
 #    45703  Australia  Black/Death Metal  [Split-up, 1998-?]
 #    3540335449  Canada  Progressive Death Metal  [Active, 2010-present]
@@ -745,6 +769,16 @@ groupe | Attila |
 #    (un seul groupe de ce nom (United Kingdom) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540427108  United Kingdom  Black Metal  [Active, N/A]
 groupe | Auri | 3540427108
+# AZAZEL :
+#    109341  Cuba  Heavy/Thrash Metal  [Changed name, 1991-1993, 1993 (as Limited), 1993-1997 (as Limite)]
+#    3209  Finland  Black Metal  [Active, 1992-present]
+#    4734  Israel  Melodic Black Metal (early); Death Metal (later)  [Active, 1995-present]
+#    61719  Luxembourg  Black Metal  [Split-up, 2004-?]
+#    25031  Mexico  Heavy Metal  [Split-up, 1999-?]
+#    38435  New Zealand  Black/Death Metal  [Changed name, 1990-1991 (as Gore Story), 1991-1993, 1993-1994 (as Enshrine)]
+#    3540593210  Peru  Melodic Doom/Black Metal  [Active, 2018-present]
+#    36685  Poland  Death/Doom Metal  [Split-up, 1992-?]
+groupe | AZAZEL | 
 # Batushka :
 #    3540454240  Poland  Black Metal  [Changed name, 2018-2024, 2024-present (as Патриархь)]
 #    3540458107  Unknown  Black Metal  [Active, 2019-present]
@@ -756,6 +790,16 @@ groupe | Batushka |
 #    (un seul groupe de ce nom (Poland) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540548125  Poland  Black Metal  [Active, N/A]
 groupe | Hrtkos | 3540548125
+# Behölder :
+#    3540593104  Brazil  Thrash/Heavy Metal  [Split-up, 1994-?]
+#    3540458047  Canada  Black/Thrash Metal (early); Black Metal (later)  [Active, 2016-present]
+#    3540418892  Colombia  Melodic Death/Groove Metal/Metalcore  [Active, 2010-present]
+#    3540574059  Finland  Heavy/Thrash Metal  [Split-up, N/A]
+#    1342  Italy  Melodic Heavy Metal  [Split-up, 1998-2005]
+#    24820  Italy  Power/Thrash Metal  [Split-up, 1995-?]
+#    3540300163  United Kingdom  Power/Thrash Metal (early); Progressive Thrash Metal (later)  [Split-up, ?-2017, 2021]
+#    3540280166  United States  Melodic Heavy Metal  [Split-up, N/A]
+groupe | Behölder | 
 # Birth :
 #    3540373935  United States  Goregrind/Gorenoise  [Unknown, 2003-?]
 #    3540420548  United States  Raw Black Metal  [Active, 2015-2024, 2024-present]
@@ -781,6 +825,10 @@ groupe | Black Swan |
 #    (un seul groupe de ce nom (Canada) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540579230  Canada  Heavy/Groove Metal/Punk  [Split-up, N/A]
 groupe | Black Void | 3540579230
+# Blightfeeder :
+#    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540548676  United States  Deathcore  [Active, 2023-present]
+groupe | Blightfeeder | 3540548676
 # Bloodclot :
 #    3540351156  Australia  Death Metal  [Split-up, 2009-2019]
 #    52590  United States  Brutal Death Metal/Grindcore  [Split-up, 1991-?]
@@ -854,6 +902,10 @@ groupe | CEREMONY |
 #    3540473826  Mexico  Thrash Metal  [Unknown, 1994-1999, 1994-?]
 #    3540504955  United Kingdom  Thrash Metal  [Split-up, N/A]
 groupe | Chapel | 
+# Cincinatti Bowtie :
+#    (un seul groupe de ce nom (United Kingdom) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540486795  United Kingdom  Deathcore  [Active, 2017-present]
+groupe | Cincinatti Bowtie | 3540486795
 # COLD :
 #    3540312262  Chile  Black Metal  [Active, 2006-present]
 #    3540322720  Germany  Black Metal/Ambient  [Split-up, ?-2011]
@@ -951,6 +1003,10 @@ groupe | Darkside |
 #    (un seul groupe de ce nom (Germany) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    63866  Germany  Power Metal  [Active, 2005-present]
 groupe | Dawn of Destiny | 63866
+# Dead World Reclamation :
+#    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540432860  United States  Technical Death Metal/Deathcore  [Active, 2017-present]
+groupe | Dead World Reclamation | 3540432860
 # Deadlights :
 #    (un seul groupe de ce nom (Greece) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540262392  Greece  Thrash/Death Metal  [Split-up, 1999-?]
@@ -959,6 +1015,10 @@ groupe | Deadlights | 3540262392
 #    (un seul groupe de ce nom (Germany) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540265733  Germany  Post-Black Metal  [Active, 2004-present]
 groupe | Deadwood | 3540265733
+# Deathawaits :
+#    (un seul groupe de ce nom (France) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    40272  France  Death/Thrash Metal/Deathcore  [Active, 2002-present]
+groupe | Deathawaits | 40272
 # Decayer :
 #    3540344509  Sweden  Black Metal  [Split-up, 2010-2013]
 #    55478  Ireland  Death/Doom Metal  [Split-up, 2001-2011]
@@ -1022,6 +1082,20 @@ groupe | Dream Child |
 #    3540576458  Russia  Depressive Black Metal  [Active, 2025-present]
 #    3540352475  Chile  Death Metal  [Active, 2010-present]
 groupe | DRILL | 
+# Dying Phoenix :
+#    (un seul groupe de ce nom (Germany) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540516892  Germany  Symphonic Metal  [Active, 2011-present]
+groupe | Dying Phoenix | 3540516892
+# DYSENTERY :
+#    3540441419  Bulgaria  Death Metal  [Split-up, 1994-1995]
+#    4568  Germany  Death Metal/Grindcore  [Split-up, 1990-2006]
+#    3540440847  Netherlands  Thrash Metal  [Split-up, N/A]
+#    3540277193  Philippines  Brutal Death Metal  [Unknown, 1998-?]
+#    3540277309  Slovakia  Progressive Death Metal  [Split-up, 2000-2010]
+#    36332  Sweden  Death Metal  [Split-up, 1989-1992]
+#    19021  United States  Slam/Brutal Death Metal  [Active, 2002-present]
+#    3540524105  United States  Groove/Thrash Metal  [Split-up, N/A]
+groupe | DYSENTERY | 
 # Dysmorphic Demiurge :
 #    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540466961  United States  Brutal Death Metal  [Active, 1995-1998 (as Labyrinth), 2020-present]
@@ -1078,6 +1152,11 @@ groupe | ENEMY INSIDE |
 #    (un seul groupe de ce nom (Spain) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    43656  Spain  Heavy Metal  [Split-up, 2002-2005]
 groupe | Engel | 43656
+# EREBOR :
+#    84001  Germany  Black Metal  [Unknown, 2006-?]
+#    3540437072  Poland  Raw Black Metal/Dark Ambient  [Active, 2015-present]
+#    3540405124  United Kingdom  Technical Progressive Death Metal  [Active, 2013-present]
+groupe | EREBOR | 
 # ESOPHAGUS :
 #    47687  Austria  Brutal Death Metal  [Split-up, 1999-?, 2002 (as The Legion)]
 #    3540280600  Chile  Slam/Brutal Death Metal  [Active, 2008-present]
@@ -1128,6 +1207,11 @@ groupe | Fäust |
 #    (un seul groupe de ce nom (China) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    61538  China  Groove/Thrash/Heavy Metal  [Unknown, 1999-?]
 groupe | Filter | 61538
+# FLESH PRISON :
+#    3540483430  United Kingdom  Death Metal/Grindcore (early); Black/Death/Doom Metal (later)  [Active, 2019-present]
+#    3540440066  United States  Black Metal/Punk  [Split-up, 2015-2017]
+#    3540554465  United States  Death Metal  [Active, N/A]
+groupe | FLESH PRISON | 
 # Fleshcrawl :
 #    (un seul groupe de ce nom (Germany) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    847  Germany  Death Metal  [Active, 1987-1990 (as Morgöth), 1990-1991 (as Suffocation), 1991-present]
@@ -1179,6 +1263,10 @@ groupe | Giant |
 #    (un seul groupe de ce nom (United Kingdom) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    4915  United Kingdom  Doom/Heavy Metal  [Active, 1996-2006, 2021-present]
 groupe | Iommi | 4915
+# Gloombringer :
+#    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540533461  United States  Slam/Brutal Death Metal  [Active, N/A]
+groupe | Gloombringer | 3540533461
 # Godsfarm :
 #    (un seul groupe de ce nom (Netherlands) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540444708  Netherlands  Brutal Death Metal/Deathcore  [Active, 2015-present]
@@ -1219,10 +1307,18 @@ groupe | Grigorian | 3540297075
 #    608  United States  Progressive Rock/Metal  [Split-up, 1996-?]
 #    3540262806  Greece  Progressive Metal  [Split-up, 1992-?]
 groupe | Greyhaven | 
+# Grieved :
+#    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540367619  United States  Black Metal  [Split-up, 2010-2013]
+groupe | Grieved | 3540367619
 # Gutrectomy :
 #    (un seul groupe de ce nom (Germany) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540378712  Germany  Slam/Brutal Death Metal (early); Brutal Deathcore (later)  [Active, 2011-present]
 groupe | Gutrectomy | 3540378712
+# Guttural Slug :
+#    (un seul groupe de ce nom (Denmark) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540357007  Denmark  Slam/Brutal Death Metal/Deathcore  [Active, 2012-present]
+groupe | Guttural Slug | 3540357007
 # HALLOWEEN :
 #    15214  Italy  Heavy Metal  [Split-up, 1981-1987]
 #    1441  United States  Heavy Metal  [Active, 1981-1983 (as Bitch), 1983-present]
@@ -1254,6 +1350,11 @@ groupe | HELL |
 #    3540422407  Canada  Thrash/Melodic Death Metal  [Active, 2008-present]
 #    3540371741  United Kingdom  Thrash Metal  [Changed name, 1990-1992, 1992-1996 (as Lesshelp), 1999-present (as Lesshelp)]
 groupe | Helpless | 
+# HEROD :
+#    (suggestion : ID 8353 (United States), seul candidat actif aux dates des vidéos, mais aucun morceau confirmé)
+#    8353  United States  Heavy/Thrash Metal  [Active, 2000-present]
+#    70503  Russia  Black Metal  [Split-up, 1999-2008]
+groupe | HEROD | 
 # Hierophant :
 #    121916  Canada  Grindcore  [Unknown, 2006-?]
 #    3540590375  Germany  Raw Black Metal/Noise  [Split-up, 2026]
@@ -1325,6 +1426,11 @@ groupe | INDICA |
 #    38243  Sweden  Death Metal  [Split-up, 1990]
 #    8784  United Kingdom  Death Metal  [Unknown, 1996-?]
 groupe | INFESTATION | 
+# INFILTRATION :
+#    3540506109  Norway  Thrash Metal  [Split-up, 1988-? (as Sorcers), ?-1989 (as Leprosy), 1989-?]
+#    3540437844  Russia  Death Metal  [Active, 2017-present]
+#    3540376280  Germany  Death/Thrash Metal  [Split-up, 2003-2007 (as Escape), 2007-2015]
+groupe | INFILTRATION | 
 # Inglorious :
 #    (un seul groupe de ce nom (Poland) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    120580  Poland  Black Metal  [Active, 2002-present]
@@ -1333,6 +1439,16 @@ groupe | Inglorious | 120580
 #    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540511425  United States  Slam/Brutal Death Metal  [Split-up, 2019-2022 (as Necrambulant), 2022-2025]
 groupe | Invirulant | 3540511425
+# ISCARIOT :
+#    6687  Netherlands  Melodic Black Metal  [Split-up, 1995-2003]
+#    3540516649  Philippines  Melodic Death Metal  [Active, N/A]
+#    103539  Poland  Death Metal  [Split-up, 2001-2011]
+#    31013  Russia  Black Metal  [Split-up, 1997-1998]
+#    3540333279  Sweden  Black Metal  [Split-up, 1997]
+#    3540281159  United States  Heavy/Power Metal  [Split-up, N/A]
+#    3540400475  United States  Deathcore  [Active, 2013-present]
+#    3540476616  United States  Progressive Metal  [Split-up, 1986-1987]
+groupe | ISCARIOT | 
 # Kadavar :
 #    (un seul groupe de ce nom (Italy) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    100171  Italy  Death Metal  [Split-up, 2004-2007 (as Bleeding Eyes), 2007-2009]
@@ -1376,6 +1492,10 @@ groupe | Lifelong | 3540464476
 #    3540304248  United States  Heavy Metal  [Split-up, N/A]
 #    30641  Norway  Progressive Power Metal  [Active, 2003-present]
 groupe | LIONHEART | 
+# Litterbox Massacre :
+#    (un seul groupe de ce nom (International) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540533476  International  Deathcore  [Active, 2019-present]
+groupe | Litterbox Massacre | 3540533476
 # LIZZARD :
 #    3540268261  Argentina  Heavy Metal  [Split-up, 1985-?]
 #    3540436574  Austria  Heavy Metal/Hard Rock  [Changed name, 1981-1985 (as Iron Breath), 1985-1990, 1990-1994 (as Dyers Eve)]
@@ -1410,6 +1530,16 @@ groupe | Magnum |
 #    (un seul groupe de ce nom (Canada) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540482959  Canada  Melodic Black/Death Metal  [Active, 2019-present]
 groupe | Malice Divine | 3540482959
+# MALPHAS :
+#    3540410557  Canada  Black Metal/Punk  [On hold, 2014-present]
+#    107031  France  Black Metal  [Split-up, 2007-?]
+#    3540519493  France  Black Metal/Hardcore  [Active, 2013-present]
+#    37256  France  Death/Thrash Metal  [Split-up, 1989-1992 (as Somberness), 1992-?]
+#    3540394851  Switzerland  Black Metal  [Active, 2014-present]
+#    3540431976  United Kingdom  Black/Death/Doom Metal  [Unknown, 2014-?]
+#    3540365275  United States  Symphonic/Melodic Death Metal  [Active, 2012-present]
+#    3540411109  United States  Melodic Black Metal  [Active, 2014-present]
+groupe | MALPHAS | 
 # Mara :
 #    3540485673  International  Symphonic Deathcore  [Active, N/A]
 #    123215  Korea, South  Groove Metal  [Active, 2002-present]
@@ -1452,6 +1582,11 @@ groupe | Messiah's Kiss | 2832
 #    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540397896  United States  Brutal Death Metal/Deathcore/Hardcore  [Active, 2014-present]
 groupe | Methwitch | 3540397896
+# MIRACLE :
+#    16986  Brazil  Power Metal  [Unknown, ? (as Active), 2001-2024, 2001-?]
+#    87748  Poland  Death/Thrash Metal (early); Progressive Metal (later)  [Split-up, 1991-?]
+#    36022  Germany  Stoner/Doom Metal  [Split-up, N/A]
+groupe | MIRACLE | 
 # Mission in Black :
 #    (un seul groupe de ce nom (Germany) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540345640  Germany  Melodic Power/Thrash Metal  [Active, 2010-present]
@@ -1470,6 +1605,11 @@ groupe | MOLOCH |
 #    (un seul groupe de ce nom (Netherlands) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540376876  Netherlands  Black/Doom Metal  [Changed name, 2012-2015, 2015-2019 (as Apotelesma), 2020-present (as Apotelesma)]
 groupe | Monuments | 3540376876
+# Morgul :
+#    3540580766  France  Raw Black Metal  [Active, 2025-present]
+#    3331  Norway  Black Metal  [Active, 1990-1991 (as Charmock and Hex), 1991-present]
+#    3540313741  United States  Death Metal  [Split-up, N/A]
+groupe | Morgul | 
 # MURDERED :
 #    3540444672  Argentina  Death Metal/Grindcore  [Active, 2014-present]
 #    3540439310  United States  Brutal Death Metal  [Active, 2014-present]
@@ -1479,6 +1619,10 @@ groupe | MURDERED |
 #    3540388936  Germany  Thrash Metal  [Split-up, ?-1988 (as Nasty Blutschande), 1988-?]
 #    3540351221  Russia  Black Metal  [Split-up, 2008-2012, 2015-2019]
 groupe | NASTY | 
+# Nauseating :
+#    (un seul groupe de ce nom (Russia) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540526801  Russia  Slam/Brutal Death Metal  [Active, 2023-present]
+groupe | Nauseating | 3540526801
 # NECRONOMICON :
 #    1410  Canada  Death Metal  [Active, 1988-present]
 #    928  Germany  Thrash Metal  [Active, 1984-present]
@@ -1505,6 +1649,10 @@ groupe | Nights of Malice | 3540547376
 #    (un seul groupe de ce nom (Sweden) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540511067  Sweden  Black Metal  [Active, N/A]
 groupe | Nitheful | 3540511067
+# No More Blood :
+#    (un seul groupe de ce nom (Venezuela) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540565949  Venezuela  Metalcore  [Active, 2007-present]
+groupe | No More Blood | 3540565949
 # Northward :
 #    (un seul groupe de ce nom (Netherlands) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540304670  Netherlands  Black Metal  [Split-up, ?-2013]
@@ -1523,6 +1671,11 @@ groupe | NOTHING |
 #    (un seul groupe de ce nom (Italy) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 groupe | Nothing More | 50638
+# OBSIDIOUS :
+#    (suggestion : ID 3540488598 (International), seul candidat actif aux dates des vidéos, mais aucun morceau confirmé)
+#    3540488598  International  Technical/Progressive Death Metal  [Active, 2020-present]
+#    3540380479  New Zealand  Death/Thrash Metal  [Split-up, 2013-2016]
+groupe | OBSIDIOUS | 
 # Oceana :
 #    (un seul groupe de ce nom (Italy) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    43288  Italy  Gothic/Doom/Death Metal  [On hold, 1994-present]
@@ -1592,10 +1745,24 @@ groupe | Palace |
 #    126954  United States  Thrash/Sludge Metal  [Active, N/A]
 #    3540392705  United States  Melodic Death Metal  [Split-up, 2009-2014]
 groupe | PÄNZER | 
+# Parasite Disciple :
+#    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540534286  United States  Brutal Death Metal  [Active, N/A]
+groupe | Parasite Disciple | 3540534286
 # Pestilectomy :
 #    (un seul groupe de ce nom (International) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540465103  International  Slam/Brutal Death Metal  [Split-up, 2013-2017 (as Pestilent), 2017-2025]
 groupe | Pestilectomy | 3540465103
+# PHANTOM :
+#    118447  Belgium  Heavy Metal  [Split-up, N/A]
+#    3540364051  Brazil  Heavy Metal  [Unknown, 2009-?]
+#    3540552859  Bulgaria  Melodic Death Metal  [Active, 2023-present]
+#    3540359600  Canada  Heavy Metal  [Active, 2012-present]
+#    3540445486  Chile  Death Metal  [Active, 2017-present]
+#    3540462205  Costa Rica  Black/Thrash Metal  [Split-up, 2016-2024]
+#    3540373865  Denmark  Black/Doom Metal  [Active, 2005-present]
+#    3540287299  Germany  Black Metal  [Unknown, 2006-?]
+groupe | PHANTOM | 
 # Pincer :
 #    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540567505  United States  Thrash Metal  [Active, 2025-present]
@@ -1614,6 +1781,16 @@ groupe | Polaris |
 #    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    2175  United States  Black/Death Metal  [Active, 1990-1992, 2001-present]
 groupe | Profanatica | 2175
+# PROPHECY :
+#    63373  Argentina  Progressive Metal with Black and Doom Metal influences  [Unknown, N/A]
+#    26682  Brazil  Thrash Metal  [Active, 1990-present]
+#    14939  Canada  Gothic Metal  [Split-up, 1996-?]
+#    22913  Canada  Thrash Metal  [Split-up, 1987-?]
+#    3540446611  Denmark  Thrash Metal  [Active, 2016-present]
+#    9705  Denmark  Heavy Metal  [Changed name, 1984-1987, 1987 (as Migaira), 1987-1990 (as Prophets of Doom), 1990-? (as Northern Empire)]
+#    25675  France  Death Metal (early); Black Metal (later)  [Split-up, 1988-?]
+#    3540348917  France  Progressive Metal  [Unknown, N/A]
+groupe | PROPHECY | 
 # Purson :
 #    (un seul groupe de ce nom (Mexico) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540417349  Mexico  Melodic Black/Thrash Metal  [Active, 2009-2012, 2016-present]
@@ -1647,6 +1824,10 @@ groupe | ReSolve | 3540381241
 #    32  Italy  Symphonic Power Metal  [Active, 1993-1995 (as Thundercross), 1995-2006 (as Rhapsody), 2006-present]
 #    3540455673  Italy  Symphonic Power Metal  [Active, 2016-2018 (as Rhapsody), 2018-2023, 2025-present (as Rhapsody)]
 groupe | RHAPSODY | 
+# Ruin Rising :
+#    (un seul groupe de ce nom (Austria) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540548414  Austria  Symphonic Deathcore  [Active, 2023-present]
+groupe | Ruin Rising | 3540548414
 # SAGA :
 #    79693  Mexico  Progressive Metal  [Active, 2006-present]
 #    58837  Romania  Gothic/Black Metal  [Split-up, 1996-1998 (as Emptiness), 1998-?]
@@ -1656,6 +1837,10 @@ groupe | SAGA |
 #    (un seul groupe de ce nom (Switzerland) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    76498  Switzerland  Heavy/Thrash Metal  [Split-up, 1996-1998]
 groupe | Sandness | 76498
+# Satanic Tea Co. :
+#    (un seul groupe de ce nom (Canada) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540531646  Canada  Brutal Death Metal  [Active, 2022-present]
+groupe | Satanic Tea Co. | 3540531646
 # Save Us :
 #    (un seul groupe de ce nom (Spain) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540263133  Spain  Melodic Heavy Metal  [Unknown, 2000-2008, 2009-?]
@@ -1718,6 +1903,11 @@ groupe | Sonata Arctica | 192
 #    (un seul groupe de ce nom (Germany) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540283260  Germany  Progressive Metal  [Active, 2006-present]
 groupe | Sons of Sounds | 3540283260
+# SPINAL FLUID :
+#    3540561497  United Kingdom  Slam/Brutal Deathcore  [Active, 2022-present]
+#    3540568369  United States  Slam/Brutal Death Metal  [Changed name, ?-2026, 2026-present (as Vindictive Punishment)]
+#    3540567560  Canada  Blackened Thrash Metal  [Active, N/A]
+groupe | SPINAL FLUID | 
 # Spire of Lazarus :
 #    (un seul groupe de ce nom (Austria) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540478987  Austria  Technical Deathcore  [Active, 2016-2020 (as Dayum), 2020-present]
@@ -1730,6 +1920,10 @@ groupe | Spiritual Deception | 3540436617
 #    3540348476  International  Black Metal/Punk  [Changed name, 2007-2019, 2019-present (as Τέλος)]
 #    3540366151  United States  Black Metal  [Active, 2010-present]
 groupe | Spite | 
+# State of Filth :
+#    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540522134  United States  Slam/Brutal Death Metal/Hardcore  [Active, 2019-present]
+groupe | State of Filth | 3540522134
 # Stepfather Fred :
 #    (un seul groupe de ce nom (Germany) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    124941  Germany  Heavy Metal  [Active, 2006-present]
@@ -1738,6 +1932,11 @@ groupe | Stepfather Fred | 124941
 #    3540430509  United States  Stoner/Doom Metal/Rock  [Changed name, 2016-2025, 2025-present (as Geohominid)]
 #    3540529127  United States  Crossover/Hardcore/Thrash Metal  [Active, N/A]
 groupe | STONEMAN | 
+# Strangers :
+#    3540279321  Germany  Heavy Metal, Hard Rock  [Changed name, 2004-2016, 2016-present (as Ironbite)]
+#    9352  United States  Heavy Metal/Hard Rock  [Unknown, 1994-?]
+#    3540505085  Ecuador  Heavy Metal  [Active, 2018-present]
+groupe | Strangers | 
 # STRIGOI :
 #    (⚠ nouveau clip : le résultat n'est plus le même (ambiguous) ; garde ou change l'ID)
 #    3540444861  Chile  Death/Thrash/Black Metal  [Active, 2017-present]
@@ -1749,6 +1948,14 @@ groupe | STONEMAN |
 #    3540448291  International  Black Metal  [Active, 2018-present]
 #    37435  France  Death Metal  [Split-up, N/A]
 groupe | STRIGOI | 
+# Ström :
+#    (un seul groupe de ce nom (Brazil) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540481319  Brazil  Black Metal  [Split-up, 2012-2013]
+groupe | Ström | 3540481319
+# Survivalist :
+#    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540501899  United States  Heavy/Thrash/Groove Metal  [Active, N/A]
+groupe | Survivalist | 3540501899
 # SVALBARD :
 #    91499  Canada  Black Metal  [Active, 2002-present]
 #    3540360878  El Salvador  Heavy Metal  [Split-up, 2009-?]
@@ -1845,6 +2052,10 @@ groupe | Tranzit | 3540457459
 #    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540499677  United States  Brutal Death Metal/Deathcore  [Active, 2021-present]
 groupe | Trash Panda | 3540499677
+# Traumatomy :
+#    (un seul groupe de ce nom (International) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540360709  International  Slam/Brutal Death Metal  [Active, 2012-present]
+groupe | Traumatomy | 3540360709
 # Trial :
 #    13238  Belgium  Heavy/Speed Metal  [Split-up, 1982-1987]
 #    3540494952  Greece  Heavy Metal  [Split-up, N/A]
@@ -1879,16 +2090,29 @@ groupe | TYRANT |
 #    (un seul groupe de ce nom (Germany) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540340579  Germany  Melodic Power Metal/Hard Rock  [Split-up, 2009-2017]
 groupe | Unisonic | 3540340579
+# Unleash Carnage :
+#    (un seul groupe de ce nom (Canada) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540520405  Canada  Death Metal/Deathcore  [Active, 2023-present]
+groupe | Unleash Carnage | 3540520405
 # Vaegon :
 #    (un seul groupe de ce nom (Canada) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540528056  Canada  Technical Death Metal/Deathcore  [Active, N/A]
 groupe | Vaegon | 3540528056
+# Vasculitis :
+#    (un seul groupe de ce nom (Australia) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540519110  Australia  Slam/Brutal Death Metal  [Active, 2017-present]
+groupe | Vasculitis | 3540519110
 # Vega :
 #    6041  Croatia  Heavy Metal  [Split-up, 1997-2008]
 #    3540471009  Italy  Gothic/Black Metal  [Unknown, 2016-?]
 #    3540388132  United States  Doom/Stoner Metal/Rock  [Split-up, 2012-2015]
 #    3540473519  United States  Black Metal  [Split-up, ?-2020]
 groupe | Vega | 
+# Veiled :
+#    3540439107  Germany  Black Metal  [Active, ?-2019 (as (The True) Veiled), 2019-present]
+#    3540401021  United States  Black Metal  [Split-up, 2013-2015 (as Gnosis of the Witch), 2015-2025]
+#    3540533979  United Kingdom  Avant-garde/Raw Black Metal  [Active, N/A]
+groupe | Veiled | 
 # VEXED :
 #    3540385438  Italy  Thrash Metal  [Split-up, 1992-?]
 #    726  Italy  Black/Death/Thrash Metal  [On hold, 1996-?]
@@ -1910,6 +2134,10 @@ groupe | Visionatica | 3540411926
 #    (un seul groupe de ce nom (United Kingdom) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
 #    3540389578  United Kingdom  Slam/Brutal Death Metal  [Active, 2013-present]
 groupe | Visions of Disfigurement | 3540389578
+# Vitalectomy :
+#    (un seul groupe de ce nom (United States) mais aucun morceau des clips retrouvé sur Metal Archives : à confirmer)
+#    3540557138  United States  Slam/Brutal Death Metal  [Active, N/A]
+groupe | Vitalectomy | 3540557138
 # Waste :
 #    3540407642  Chile  Brutal Death Metal  [Active, 2008-2015 (as Despilfarro), 2015-present]
 #    2629  Germany  Melodic Heavy Metal  [Split-up, 1985-?]
@@ -1984,7 +2212,7 @@ groupe | Zodiac |
 #    3540530454  Belarus  Thrash Metal  [Unknown, 1986-?]
 groupe | Зомби | 3540530454
 
-## Groupes confirmés automatiquement (morceau retrouvé) (1292) : à vérifier si tu as un doute  ->  groupe | NOM | bon ID
+## Groupes confirmés automatiquement (morceau retrouvé) (1439) : à vérifier si tu as un doute  ->  groupe | NOM | bon ID
 # (16) -> ID 33709 (United States) : morceau trouvé chez ce groupe (4/4)
 # ...and Oceans -> ID 231 (Finland) : morceau « As the After Becomes the Before » confirmé chez ce groupe
 # 1349 -> ID 5575 (Norway) : morceau trouvé chez ce groupe (3/4)
@@ -2007,6 +2235,7 @@ groupe | Зомби | 3540530454
 # Aborted -> ID 213 (Belgium) : morceau « The Pain, Will Be Exquisite » confirmé chez ce groupe
 # Aborym -> ID 1150 (Italy) : morceau « Between The Devil and The Deep Blue Sea » confirmé chez ce groupe
 # ABRAHAM -> ID 3540327602 (Switzerland) : morceau trouvé chez ce groupe (3/4)
+# ABSOLON -> ID 3540361734 (United States) : morceau trouvé chez ce groupe (4/4)
 # Abysmal Dawn -> ID 27821 (United States) : morceau « Cradle of Affliction » confirmé chez ce groupe
 # Accept -> ID 198 (Germany) : morceau « Zombie Apocalypse » confirmé chez ce groupe
 # Act of Defiance -> ID 3540400189 (United States) : morceau « The Talisman » confirmé chez ce groupe
@@ -2016,9 +2245,11 @@ groupe | Зомби | 3540530454
 # AETERNITAS -> ID 7195 (Germany) : morceau trouvé chez ce groupe (4/4)
 # After Forever -> ID 526 (Netherlands) : morceau « Energize Me » confirmé chez ce groupe
 # After the Burial -> ID 101594 (United States) : morceau « Hum From The Hollow » confirmé chez ce groupe
+# Agathodaimon -> ID 412 (Germany) : morceau « Mother Of All Gods » confirmé chez ce groupe
 # Age of Taurus -> ID 3540300320 (United Kingdom) : morceau « Embrace the Stone » confirmé chez ce groupe
 # Agressor -> ID 497 (France) : morceau trouvé chez ce groupe (3/4)
 # Agrypnie -> ID 32799 (Germany) : morceau « Unter Sand » confirmé chez ce groupe
+# Ahab -> ID 35791 (Germany) : morceau « Mobilis In Mobili » confirmé chez ce groupe
 # Alcest -> ID 19701 (France) : morceau « Améthyste » confirmé chez ce groupe
 # Alestorm -> ID 116989 (United Kingdom) : morceau « The Storm » confirmé chez ce groupe
 # Alkaloid -> ID 3540392807 (Germany) : morceau trouvé chez ce groupe (3/4)
@@ -2039,6 +2270,7 @@ groupe | Зомби | 3540530454
 # Anaal Nathrakh -> ID 1314 (United Kingdom) : morceau « The Age of Starlight Ends » confirmé chez ce groupe
 # Anata -> ID 2975 (Sweden) : morceau « Let The Heavens Hate » confirmé chez ce groupe
 # Ancient -> ID 772 (Norway) : morceau trouvé chez ce groupe (1/1)
+# Ancient Settlers -> ID 3540481649 (International) : morceau « Through The Ruins » confirmé chez ce groupe
 # Anciients -> ID 3540359168 (Canada) : morceau « Humanist » confirmé chez ce groupe
 # Anette Olzon -> ID 3540494724 (Sweden) : morceau « Hear My Song » confirmé chez ce groupe
 # Angel Witch -> ID 537 (United Kingdom) : morceau « Death From Andromeda » confirmé chez ce groupe
@@ -2055,7 +2287,9 @@ groupe | Зомби | 3540530454
 # Anthrax -> ID 169 (United States) : morceau « Madhouse » confirmé chez ce groupe
 # Antrisch -> ID 3540486271 (Germany) : morceau « Bittergrün » confirmé chez ce groupe
 # AntropomorphiA -> ID 3049 (Netherlands) : morceau trouvé chez ce groupe (3/4)
+# Apocalypse Orchestra -> ID 3540391591 (Sweden) : morceau « Saint Yersinia » confirmé chez ce groupe
 # Apophys -> ID 3540394658 (Netherlands) : morceau « Ego » confirmé chez ce groupe
+# APOSENTO -> ID 13537 (Spain) : morceau trouvé chez ce groupe (3/4)
 # ARCH ENEMY -> ID 10 (Sweden) : morceau trouvé chez ce groupe (2/4)
 # Archgoat -> ID 4357 (Finland) : morceau « The Dawn to Armageddon » confirmé chez ce groupe
 # Archon Angel -> ID 3540463680 (International) : morceau « Beyond The Grave » confirmé chez ce groupe
@@ -2071,6 +2305,7 @@ groupe | Зомби | 3540530454
 # Artillery -> ID 249 (Denmark) : morceau trouvé chez ce groupe (4/4)
 # AS I LAY DYING -> ID 20825 (United States) : morceau trouvé chez ce groupe (3/4)
 # As You Drown -> ID 3540285325 (Sweden) : morceau « You Should Be Paranoid » confirmé chez ce groupe
+# Asarhaddon -> ID 3540402675 (Germany) : morceau trouvé chez ce groupe (2/4)
 # Asenblut -> ID 124484 (Germany) : morceau « Barbaren und Legionen » confirmé chez ce groupe
 # Ashes of Ares -> ID 3540369518 (United States) : morceau « This Is My Hell » confirmé chez ce groupe
 # Asinhell -> ID 3540531636 (International) : morceau « Impii Hora » confirmé chez ce groupe
@@ -2103,6 +2338,7 @@ groupe | Зомби | 3540530454
 # Baest -> ID 3540418243 (Denmark) : morceau « In Loathe And Love » confirmé chez ce groupe
 # Baptism -> ID 4571 (Finland) : morceau trouvé chez ce groupe (4/4)
 # Barishi -> ID 3540377762 (United States) : morceau « The Silent Circle » confirmé chez ce groupe
+# BARK -> ID 3540399067 (Belgium) : morceau trouvé chez ce groupe (4/4)
 # Barn Burner -> ID 3540285286 (Canada) : morceau « Scum of the Earth » confirmé chez ce groupe
 # Bat -> ID 3540373219 (United States) : morceau « Horror Vision » confirmé chez ce groupe
 # Battle Beast -> ID 3540325827 (Finland) : morceau « Riders Of The Storm » confirmé chez ce groupe
@@ -2140,6 +2376,7 @@ groupe | Зомби | 3540530454
 # Black Sheep Wall -> ID 3540375952 (United States) : morceau « Liminality » confirmé chez ce groupe
 # Black Therapy -> ID 3540314916 (Italy) : morceau « Blindness » confirmé chez ce groupe
 # Black Tusk -> ID 97469 (United States) : morceau « Lab Rat » confirmé chez ce groupe
+# Blackbraid -> ID 3540511345 (United States) : morceau « Celestial Bloodlust » confirmé chez ce groupe
 # Blacklodge -> ID 13478 (France) : morceau trouvé chez ce groupe (3/4)
 # Blaze of Perdition -> ID 3540268475 (Poland) : morceau « Młot, miecz i bat » confirmé chez ce groupe
 # Bleed from Within -> ID 59352 (United Kingdom) : morceau « Zenith » confirmé chez ce groupe
@@ -2153,29 +2390,37 @@ groupe | Зомби | 3540530454
 # BLOOD EAGLE -> ID 3540378459 (Denmark) : morceau trouvé chez ce groupe (4/4)
 # Blood of Kingu -> ID 112092 (Ukraine) : morceau trouvé chez ce groupe (4/4)
 # Blood Red Throne -> ID 808 (Norway) : morceau « Transparent Existence » confirmé chez ce groupe
+# Bloodhunter -> ID 3540362880 (Spain) : morceau « Masters Of Deceive » confirmé chez ce groupe
+# Bloodorn -> ID 3540545219 (International) : morceau « Needled 24/7 [COB cover] » confirmé chez ce groupe
+# Bloodphemy -> ID 10901 (Netherlands) : morceau « Revelation » confirmé chez ce groupe
 # BLOODRED -> ID 3540386023 (Germany) : morceau trouvé chez ce groupe (4/4)
 # Bloodthorn -> ID 2370 (Norway) : morceau trouvé chez ce groupe (4/4)
 # Bloody Falls -> ID 3540440201 (Finland) : morceau « The Churn » confirmé chez ce groupe
 # Bloody Hammers -> ID 3540355453 (United States) : morceau « Not Of This Earth » confirmé chez ce groupe
 # Blut aus Nord -> ID 2371 (France) : morceau « The Ordeal » confirmé chez ce groupe
 # Body Count -> ID 3540554953 (United States) : morceau « Merciless » confirmé chez ce groupe
+# Body Void -> ID 3540416493 (United States) : morceau « ATROCITY MACHINE » confirmé chez ce groupe
 # Bodyfarm -> ID 3540310265 (Netherlands) : morceau « Unbroken » confirmé chez ce groupe
 # Bolt Thrower -> ID 234 (United Kingdom) : morceau « Mercenary » confirmé chez ce groupe
 # Bombus -> ID 3540362871 (Sweden) : morceau « Take You Down » confirmé chez ce groupe
 # Bong-Ra -> ID 3540482007 (Netherlands) : morceau « Duality Of One » confirmé chez ce groupe
 # Bonginator -> ID 3540499933 (United States) : morceau « Short Ass Bus » confirmé chez ce groupe
+# Boris -> ID 9387 (Japan) : morceau « Nosferatou » confirmé chez ce groupe
 # Borknagar -> ID 629 (Norway) : morceau « The Wild Lingers » confirmé chez ce groupe
 # Born From Pain -> ID 104518 (Netherlands) : morceau trouvé chez ce groupe (1/1)
 # Bornholm -> ID 19348 (Hungary) : morceau « My Evangelium » confirmé chez ce groupe
 # Brain Drill -> ID 66715 (United States) : morceau « Beyond Bludgeoned » confirmé chez ce groupe
+# BRAINSTORM -> ID 313 (Germany) : morceau trouvé chez ce groupe (4/4)
 # Briqueville -> ID 3540390770 (Belgium) : morceau « AKTE XVII » confirmé chez ce groupe
 # Broken by the Scream -> ID 3540580919 (Japan) : morceau « Parallel Universe » confirmé chez ce groupe
 # Broken Hope -> ID 3221 (United States) : morceau « Outback Incest Clan » confirmé chez ce groupe
 # Brujeria -> ID 1347 (United States) : morceau « Bruja Encabronada » confirmé chez ce groupe
+# Brutal Truth -> ID 606 (United States) : morceau « Control Room: Smoke Grind and Sleep Mix » confirmé chez ce groupe
 # Brutus -> ID 2065 (Netherlands) : morceau trouvé chez ce groupe (4/4)
 # Brymir -> ID 3540325883 (Finland) : morceau « How Much Is The Fish (Scooter Cover) » confirmé chez ce groupe
 # BULLDOZER -> ID 890 (Italy) : morceau trouvé chez ce groupe (3/4)
 # BULLET -> ID 7765 (Sweden) : morceau trouvé chez ce groupe (3/4)
+# BURIAL VAULT -> ID 3540268770 (Germany) : morceau trouvé chez ce groupe (4/4)
 # Burn Down Eden -> ID 3540404961 (Germany) : morceau « Suckbox » confirmé chez ce groupe
 # Burner -> ID 3540527870 (United Kingdom) : morceau trouvé chez ce groupe (3/4)
 # Burning Witches -> ID 3540420779 (Switzerland) : morceau « We Stand As One » confirmé chez ce groupe
@@ -2185,6 +2430,7 @@ groupe | Зомби | 3540530454
 # CALIBAN -> ID 9547 (Germany) : morceau trouvé chez ce groupe (4/4)
 # Caligula's Horse -> ID 3540339155 (Australia) : morceau « Undergrowth » confirmé chez ce groupe
 # Call of Charon -> ID 109616 (Germany) : morceau « Ocean Grave » confirmé chez ce groupe
+# Calligram -> ID 3540438274 (United Kingdom) : morceau « OSTRANENIE » confirmé chez ce groupe
 # Candiria -> ID 3540557973 (United States) : morceau « While They Were Sleeping » confirmé chez ce groupe
 # Candlemass -> ID 34 (Sweden) : morceau « Dark Reflections » confirmé chez ce groupe
 # Cannabis Corpse -> ID 84344 (United States) : morceau « From Enslavement to Hydrobliteration » confirmé chez ce groupe
@@ -2216,27 +2462,36 @@ groupe | Зомби | 3540530454
 # Chugger -> ID 3540373191 (Sweden) : morceau « Five Feet Down (Reborn) » confirmé chez ce groupe
 # Church of Misery -> ID 763 (Japan) : morceau trouvé chez ce groupe (2/2)
 # Cipher System -> ID 7730 (Sweden) : morceau « Communicate The Storms » confirmé chez ce groupe
+# CIRCLE OF SILENCE -> ID 86728 (Germany) : morceau trouvé chez ce groupe (4/4)
 # Cirith Ungol -> ID 561 (United States) : morceau « King of the Dead » confirmé chez ce groupe
 # Civil War -> ID 3540355146 (Sweden) : morceau « Oblivion » confirmé chez ce groupe
 # Cloak -> ID 3540399212 (United States) : morceau trouvé chez ce groupe (1/1)
+# Cobra Spell -> ID 3540473071 (Netherlands) : morceau « Love Crime » confirmé chez ce groupe
+# Cobra the Impaler -> ID 3540499114 (Belgium) : morceau « My Inferno » confirmé chez ce groupe
+# Coffins -> ID 18728 (Japan) : morceau « Things Infestation » confirmé chez ce groupe
 # Cognitive -> ID 3540349334 (United States) : morceau « People = Shit (Slipknot cover) » confirmé chez ce groupe
 # Cognizance -> ID 3540359394 (United Kingdom) : morceau « The Zone » confirmé chez ce groupe
 # Coldworker -> ID 80971 (Sweden) : morceau « The Phantom Carriage » confirmé chez ce groupe
 # Communic -> ID 24704 (Norway) : morceau « Facing Tomorrow » confirmé chez ce groupe
 # Complete Failure -> ID 125528 (United States) : morceau « A List With Names On It » confirmé chez ce groupe
 # CONAN -> ID 96731 (United Kingdom) : morceau trouvé chez ce groupe (4/4)
+# Concrete Block -> ID 3540431181 (Italy) : morceau « Die alone » confirmé chez ce groupe
 # Conducting from the Grave -> ID 38055 (United States) : morceau « What Monsters We Have Become Pt 2 » confirmé chez ce groupe
 # Confessor -> ID 4263 (United States) : morceau trouvé chez ce groupe (1/4)
 # CONJURER -> ID 3540413206 (United Kingdom) : morceau trouvé chez ce groupe (4/4)
 # Constellatia -> ID 3540561247 (South Africa) : morceau « In Vituperation » confirmé chez ce groupe
 # Construct of Lethe -> ID 3540390277 (United States) : morceau « Corpsegod » confirmé chez ce groupe
 # Contrarian -> ID 3540381503 (United States) : morceau « Escaping Depravity » confirmé chez ce groupe
+# Convocation -> ID 3540438509 (Finland) : morceau « Martyrise » confirmé chez ce groupe
 # Cordyceps -> ID 3540422080 (United States) : morceau trouvé chez ce groupe (4/4)
 # Coronatus -> ID 46375 (Germany) : morceau « Through The Brightest Blue » confirmé chez ce groupe
+# Corpus Christii -> ID 1138 (Portugal) : morceau « Behind the Shadow » confirmé chez ce groupe
 # Corrosion of Conformity -> ID 246 (United States) : morceau « Baad Man » confirmé chez ce groupe
 # Corrupt Moral Altar -> ID 3540360863 (United Kingdom) : morceau « Father Tongue » confirmé chez ce groupe
 # Council of the Fallen -> ID 3013 (United States) : morceau « No Vision of Prophecy » confirmé chez ce groupe
 # Cradle of Filth -> ID 24 (United Kingdom) : morceau « How Many Tears To Nurture A Rose? » confirmé chez ce groupe
+# Craft -> ID 1154 (Sweden) : morceau trouvé chez ce groupe (4/4)
+# CRAVING -> ID 81077 (Germany) : morceau trouvé chez ce groupe (4/4)
 # CREMATORY -> ID 563 (Germany) : morceau trouvé chez ce groupe (3/4)
 # CRESCENT -> ID 3540380343 (Egypt) : morceau trouvé chez ce groupe (4/4)
 # Crimfall -> ID 124058 (Finland) : morceau « Until Falls the Rain » confirmé chez ce groupe
@@ -2246,6 +2501,7 @@ groupe | Зомби | 3540530454
 # Crisix -> ID 3540336895 (Spain) : morceau « World in a World » confirmé chez ce groupe
 # Cro-Mags -> ID 15184 (United States) : morceau « It's The Limit » confirmé chez ce groupe
 # Cronian -> ID 60344 (Norway) : morceau « Blackwater Horizon » confirmé chez ce groupe
+# CROWN -> ID 3540344248 (France) : morceau trouvé chez ce groupe (4/4)
 # Crowne -> ID 3540486852 (Sweden) : morceau « Wonderland » confirmé chez ce groupe
 # Crownshift -> ID 3540539243 (Finland) : morceau « In The Dead Of Night » confirmé chez ce groupe
 # Cruachan -> ID 86 (Ireland) : morceau « Talamh » confirmé chez ce groupe
@@ -2255,38 +2511,10 @@ groupe | Зомби | 3540530454
 # Cryptopsy -> ID 17 (Canada) : morceau « Flayed The Swine » confirmé chez ce groupe
 # CRYPTOSIS -> ID 3540481505 (Netherlands) : morceau trouvé chez ce groupe (4/4)
 # Crystal Ball -> ID 768 (Switzerland) : morceau « Good to the Bone » confirmé chez ce groupe
+# Crystal Eyes -> ID 421 (Sweden) : morceau « Remembrance » confirmé chez ce groupe
 # CRYSTAL LAKE -> ID 3540350189 (Japan) : morceau trouvé chez ce groupe (4/4)
-# Cult of Luna -> ID 6139 (Sweden) : morceau « The Silent Man » confirmé chez ce groupe
-# Cultus Profano -> ID 3540420533 (United States) : morceau « Cursed in Sin, Op. 25 » confirmé chez ce groupe
-# Cut Up -> ID 3540398219 (Sweden) : morceau « Behead the Dead » confirmé chez ce groupe
-# Cyhra -> ID 3540431252 (Sweden) : morceau « Ashlight » confirmé chez ce groupe
-# D.R.I. -> ID 5928 (United States) : morceau « Suit and Tie Guy » confirmé chez ce groupe
-# Dagoba -> ID 26507 (France) : morceau « Sunfall » confirmé chez ce groupe
-# Damnation Defaced -> ID 3540272361 (Germany) : morceau « Ain't no Sympathy for the Lost » confirmé chez ce groupe
-# Danzig -> ID 286 (United States) : morceau « Last Ride » confirmé chez ce groupe
-# DARK FORTRESS -> ID 5388 (Germany) : morceau trouvé chez ce groupe (4/4)
-# Dark Funeral -> ID 669 (Sweden) : morceau « Nail Them To The Cross » confirmé chez ce groupe
-# Dark Sermon -> ID 3540356551 (United States) : morceau « Hounds » confirmé chez ce groupe
-# Dark Tranquillity -> ID 8 (Sweden) : morceau « Neuronal Fire » confirmé chez ce groupe
-# DARKANE -> ID 9 (Sweden) : morceau trouvé chez ce groupe (2/2)
-# Darkest Era -> ID 119823 (United Kingdom) : morceau « An Ancient Fire Burns » confirmé chez ce groupe
-# Dawn of Ashes -> ID 3540306799 (United States) : morceau « Farewell to the Flesh » confirmé chez ce groupe
-# Dawn of Demise -> ID 58576 (Denmark) : morceau « Break The World » confirmé chez ce groupe
-# Dawn of Disease -> ID 30571 (Germany) : morceau « In Death We Blast » confirmé chez ce groupe
-# Dawn of Ouroboros -> ID 3540465508 (United States) : morceau « Poseidon's Hymn » confirmé chez ce groupe
-# Dawn of Relic -> ID 5250 (Finland) : morceau « September & the One » confirmé chez ce groupe
-# Dawn Ray'd -> ID 3540400750 (United Kingdom) : morceau « GO AS FREE COMPANIONS » confirmé chez ce groupe
-# Dead Heat -> ID 3540440643 (United States) : morceau trouvé chez ce groupe (3/3)
-# Dead Shape Figure -> ID 39529 (Finland) : morceau « Lesser The Man » confirmé chez ce groupe
-# Deadguy -> ID 3540475795 (United States) : morceau « The Forever People » confirmé chez ce groupe
-# DEADLOCK -> ID 5413 (Germany) : morceau trouvé chez ce groupe (3/4)
-# Death & Legacy -> ID 3540377475 (Spain) : morceau « Bathory » confirmé chez ce groupe
-# Death Angel -> ID 179 (United States) : morceau « The Never Was » confirmé chez ce groupe
-# Death Ray Vision -> ID 3540334634 (United States) : morceau « Praise the War Machine » confirmé chez ce groupe
-# Deathbringer -> ID 68542 (Belarus) : morceau trouvé chez ce groupe (4/4)
-# Deathless Legacy -> ID 3540374794 (Italy) : morceau « Get On Your Knees » confirmé chez ce groupe
 
-## Groupes introuvables sur Metal Archives (1135) : absents, ou orthographe différente ?
+## Groupes introuvables sur Metal Archives (1240) : absents, ou orthographe différente ?
 # Si le groupe existe sous un autre nom :  groupe | NOM_DU_TITRE | ID     ;  s'il n'y est pas, rien à faire.
 # #FearlessSummer
 # 156/Silence
@@ -2305,6 +2533,7 @@ groupe | Зомби | 3540530454
 # AETHER REALM
 # AEXYLIUM
 # AFI
+# AGGRESSION (ca)
 # AGNOSTIC FRONT
 # ALAZKA
 # ALEX MOFA GANG
@@ -2314,6 +2543,7 @@ groupe | Зомби | 3540530454
 # ALLEVIATE
 # AMARANTHE
 # ANCHORS & HEARTS
+# ANNEKE VAN GIERSBERGEN
 # ANNISOKAY
 # ANY GIVEN DAY
 # ARCADEA
@@ -2331,6 +2561,7 @@ groupe | Зомби | 3540530454
 # Abbie Falls
 # Abiotic "Perceptive Impurity"
 # Abiotic "The Absence of Purity"
+# Aburden
 # Abyss Above
 # Acres
 # Across The Sun
@@ -2345,6 +2576,7 @@ groupe | Зомби | 3540530454
 # All Good Things
 # Alpha Wolf
 # Amaranthe 'MASSIVE ADDICTIVE' track by track
+# Amely
 # American Me
 # American Nightmare
 # American Sin
@@ -2353,6 +2585,7 @@ groupe | Зомби | 3540530454
 # Angels & Airwaves
 # Animals As Leaders
 # Antagonist A.D.
+# Ape On The Rocket
 # Arch / Matheos discuss
 # Archetypes Collide
 # Architects
@@ -2366,16 +2599,19 @@ groupe | Зомби | 3540530454
 # As I Lay Dying tour stories part 5
 # As It Is
 # Ashland
+# Asia
 # Asinis
 # Asking Alexandria
 # At The Drive In
 # Atlas : Empire
 # Attack Attack!
 # August Burns Red
+# Autarkh
 # Avkrvst
 # BANCO DEL MUTUO SOCCORSO
 # BASTIAN THUSGAARD [SOILWORK]
 # BATTLE JACKETS LONDON
+# BE THE WOLF
 # BECOME THE WATCHER
 # BEHEAD THE BETRAYER
 # BELVEBUTH
@@ -2390,6 +2626,7 @@ groupe | Зомби | 3540530454
 # BLACK STAR RIDERS
 # BLACKTOOTHED
 # BLEED THE SKY
+# BLESSINGS
 # BLINKY
 # BLOOD OF THE SUN
 # BLOODSTOCK 2014
@@ -2399,6 +2636,7 @@ groupe | Зомби | 3540530454
 # BONES UK
 # BONY MACARONI
 # BORDERS
+# BORGORE
 # BPMD
 # BRAND OF SACRIFICE
 # BREATHE ATLANTIS
@@ -2411,6 +2649,7 @@ groupe | Зомби | 3540530454
 # Bad Wolves
 # Balsamo Deighton
 # Bask
+# Bastions
 # Before Their Eyes
 # Behemoth Plays Behemoth
 # Betraying The Martyrs
@@ -2429,11 +2668,13 @@ groupe | Зомби | 3540530454
 # Blindwish
 # Blizzcon 2011
 # Blodet
+# Blood Red Saints
 # Bloodbather
 # Bloody Heels
 # Bloom
 # Blue Öyster Cult
 # Body Thief
+# Bolan
 # Bolan: Behind the Song
 # Born Of Osiris
 # Boston Manor
@@ -2447,6 +2688,7 @@ groupe | Зомби | 3540530454
 # Burden of a Day
 # Buried In Verona
 # Burn Eternal
+# Bush
 # CABAL & FABRÄK
 # CALLEJON
 # CAPSTAN
@@ -2464,6 +2706,8 @@ groupe | Зомби | 3540530454
 # CORELEONI
 # CROBOT
 # CURSE OF CAIN
+# CYBERCRIME
+# Calcine
 # Cancer Bats
 # Cane Hill
 # Capra
@@ -2472,6 +2716,7 @@ groupe | Зомби | 3540530454
 # Castiel
 # Cattle Decapitation Presents: The Unerasable Past
 # Celebrating Jon Lord
+# Chad Tepper
 # Chaosbay
 # Cheap Girls
 # Chelsea Grin
@@ -2518,6 +2763,7 @@ groupe | Зомби | 3540530454
 # DEAD/AWAKE
 # DEADTHRONE
 # DEADVECTORS
+# DEATH OF A DEITY
 # DEATHSTARS
 # DEEZ NUTS
 # DEFOCUS
@@ -2532,7 +2778,10 @@ groupe | Зомби | 3540530454
 # DOWNLOAD FESTIVAL
 # DREADWORM
 # DREGG
+# DROPOUT KINGS
 # Daan Klemann
+# Dan Byrne
+# Dan Reed Network
 # Dance Gavin Dance
 # Danny Elfman
 # Danny Worsnop
@@ -2569,11 +2818,13 @@ groupe | Зомби | 3540530454
 # Donna Cannone
 # Drag Me Out
 # Dream On, Dreamer
+# Drive, She Said
 # Drop Dead, Gorgeous
 # Dropkick Murphys
 # Drowning Pool
 # Dræmings
 # Dualesc
+# EINAR SOLBERG
 # ELECTRIC CALLBOY
 # ELUVEITIE + WINTERSUN
 # EMIL BULLS
@@ -2584,6 +2835,7 @@ groupe | Зомби | 3540530454
 # EQUILIBRIUM & Friends
 # ERDVE
 # ERRA
+# ERRORS OF HUMANITY
 # EXECUTIONER'S MASK
 # EXORCISED GODS
 # EYES SET TO KILL
@@ -2612,6 +2864,7 @@ groupe | Зомби | 3540530454
 # Every Bridge Burned
 # Every Time I Die
 # Everyday Victory
+# Excide
 # Exist Immortal
 # ExitWounds
 # Exotype
@@ -2627,6 +2880,7 @@ groupe | Зомби | 3540530454
 # FLOYA
 # FOR THE FALLEN DREAMS
 # FOREVER STILL
+# FOTOCRIME
 # FOUR STROKE BARON
 # FROM FALL TO SPRING
 # FUTURE PALACE
@@ -2635,6 +2889,7 @@ groupe | Зомби | 3540530454
 # False Memories
 # Fans Of The Dark
 # Farewell My Enemy
+# Fargo
 # Favorite Weapon
 # Fear Before the March of Flames
 # Fellsilent
@@ -2645,6 +2900,7 @@ groupe | Зомби | 3540530454
 # Find Me
 # Finger Eleven
 # Finish Ticket
+# Finnegan's Hell
 # Fire From The Gods
 # First Signal
 # Fit For A King
@@ -2659,35 +2915,7 @@ groupe | Зомби | 3540530454
 # From First To Last
 # Frontiers Music
 # Frontiers Records
-# Further Seems Forever
-# GARGOYL,
-# GENGHIS TRON
-# GENTLEMANS PISTOLS
-# GHOST IRIS
-# GHØSTKID
-# GOD ALONE
-# GOD IS AN ASTRONAUT
-# GODEATERTX
-# GOING OFF
-# GOTTHARD
-# GREENLEAF
-# GREYSTONE CANYON
-# GWAR BQ 2012
-# GWLT
-# Galactic Empire
-# Garrett Klahn
-# Get Scared
-# Get to know the Band
-# Giant Walker
-# Ginger Evil
-# Girish and the Chronicles
-# Go Radio
-# God Dethroned talks about
-# Goldfinger
-# Gone Is Gone
-# Good Tiger
-# Gost
-# Gradience
+# Frontiers Rock Festival
 
 ## Vidéos ignorées automatiquement (32178) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         HEATHEN - Goddess of the Light   [Napalm Records]  BxZZiHA3i80
