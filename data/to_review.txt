@@ -1,7 +1,607 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (0)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (585)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+# Burn Eternal joins the Metal Blade family! Howard Jones + Adam D?! STOKED!   [Metal Blade Records]
+_sNhPddMRjo |  | Burn Eternal joins the Metal Blade family! Howard Jones + Adam D?! STOKED! |
+# Burn Eternal signs to Metal Blade Records   [Metal Blade Records]
+6BMRydiysz8 |  | Burn Eternal signs to Metal Blade Records |
+# Master Boot Record drops their new single, "Plug and Play"! Check it out NOW!   [Metal Blade Records]
+QDVop6KDLPw |  | Master Boot Record drops their new single, "Plug and Play"! Check it out NOW! |
+# Fervence's very own Stevie B churns out another vocal one-take! This time for "Ascension"!   [Metal Blade Records]
+YdpevmOWh8I |  | Fervence's very own Stevie B churns out another vocal one-take! This time for "Ascension"! |
+# MADE TO RULE, NOT TO HIDE! Dead Heat's "Process of Elimination" dropped a year ago today!   [Metal Blade Records]
+g759nmRKuqk |  | MADE TO RULE, NOT TO HIDE! Dead Heat's "Process of Elimination" dropped a year ago today! |
+# WE'LL SING THIS SONG FOREVER OR UNTIL! The Black Dahlia Murder's "Nightbringers" turns 9th!   [Metal Blade Records]
+Pde9t3xjFX4 |  | WE'LL SING THIS SONG FOREVER OR UNTIL! The Black Dahlia Murder's "Nightbringers" turns 9th! |
+# Hippie Death Cult launch their new single/video for "Grit, Blood & Bone"! | WATCH NOW!   [Metal Blade Records]
+C_OdWxNYUOk |  | Hippie Death Cult launch their new single/video for "Grit, Blood & Bone"! |
+# Harms Way's "Common Suffering" celebrates its 3rd anniversary today!   [Metal Blade Records]
+Ytc31jsEFpo |  | Harms Way's "Common Suffering" celebrates its 3rd anniversary today! |
+# The Black Dahlia Murder celebrates TWO anniversaries TODAY! Nocturnal & Abysmal!   [Metal Blade Records]
+XEKxCksJISM |  | The Black Dahlia Murder celebrates TWO anniversaries TODAY! Nocturnal & Abysmal! |
+# The Black Dahlia Murder's "Deflorate" celebrates its 17th year today! REJOICE!   [Metal Blade Records]
+QzAwKwKOxog |  | The Black Dahlia Murder's "Deflorate" celebrates its 17th year today! REJOICE! |
+# Gradience's new album, "Anomaly" is officially OUT NOW! | Scope out the album opener, "Vermin"!   [Metal Blade Records]
+gx7OWZ1kaz4 |  | Gradience's new album, "Anomaly" is officially OUT NOW! |
+# Whitechapel throwback to "The Somatic Defilement" from back in '07!   [Metal Blade Records]
+9VCaiC7ce_s |  | Whitechapel throwback to "The Somatic Defilement" from back in '07! |
+# Fervence new singe | Zenith - OUT NOW! | New album, 'Constructs' drops Oct. 16th!   [Metal Blade Records]
+QA1M_w9i5sA |  | Fervence new singe |
+# The Zenith Passage's 'Datalysium' celebrates its third year TODAY!   [Metal Blade Records]
+uYbX0T_FqjI |  | The Zenith Passage's 'Datalysium' celebrates its third year TODAY! |
+# Exumer's Marc Bräutigam shreds through the solo of "Death Mask Messiah"!   [Metal Blade Records]
+D6-DPqKeCtY |  | Exumer's Marc Bräutigam shreds through the solo of "Death Mask Messiah"! |
+# Psycroptic's Dave Haley shreds through "No Blade Of Grass"!   [Metal Blade Records]
+N9NRriDiSmE |  | Psycroptic's Dave Haley shreds through "No Blade Of Grass"! |
+# Six Feet Under's Jack Owen answers the million dollar question. Who's the sicker lyricist?!   [Metal Blade Records]
+cPtEfMySaW8 |  | Six Feet Under's Jack Owen answers the million dollar question. Who's the sicker lyricist?! |
+# Psycroptic's Dave Haley RIPPING through "Gathering A Venomous Herd"!   [Metal Blade Records]
+wFKtv5nvgGk |  | Psycroptic's Dave Haley RIPPING through "Gathering A Venomous Herd"! |
+# Cattle Decapitation drops new vid for "Dead End Residents"!   [Metal Blade Records]
+cwmpakJEasQ |  | Cattle Decapitation drops new vid for "Dead End Residents"! |
+# 30 YEARS of Cannibal Corpse's VILE! 🤮🤮🤮   [Metal Blade Records]
+i_d3rRNlPCQ |  | 30 YEARS of Cannibal Corpse's VILE! 🤮🤮🤮 |
+# Gradience drops another new single! Check out "Deathwish" NOW!   [Metal Blade Records]
+-Zq3_Z5zqBU |  | Gradience drops another new single! Check out "Deathwish" NOW! |
+# Looks like we had a Dååthiversary yesterday; celebrating TWO years of Dååth's 'The Deceivers'!   [Metal Blade Records]
+30SdboaDqok |  | Looks like we had a Dååthiversary yesterday; celebrating TWO years of Dååth's 'The Deceivers'! |
+# ENCASED IN CONCRETE! Cannibal Corpse's 'Torture' celebrates its 14th-anniversary! #metal   [Metal Blade Records]
+dQUfFGX9L8k |  | ENCASED IN CONCRETE! Cannibal Corpse's 'Torture' celebrates its 14th-anniversary! #metal |
+# I WILL BE THE ONE YOU SEE WHEN YOU DIE | 3 years of Entheos' 'Time Will Take Us All'!   [Metal Blade Records]
+js0kG9DHwgg |  | I WILL BE THE ONE YOU SEE WHEN YOU DIE |
+# Derek Rydquist of The Zenith Passage SLAYING a vocal playthrough of "Fleshbound Reliquary"!   [Metal Blade Records]
+nndFNvym_H0 |  | Derek Rydquist of The Zenith Passage SLAYING a vocal playthrough of "Fleshbound Reliquary"! |
+# Job For A Cowboy's 'Moon Healer' dropped TWO years ago today! Let's dive back into some tunes!   [Metal Blade Records]
+y7PmCL2AJCw |  | Job For A Cowboy's 'Moon Healer' dropped TWO years ago today! Let's dive back into some tunes! |
+# Cannibal Corpse 'Evisceration Plague' birthday? Let the clebratory brutality commence! #metal   [Metal Blade Records]
+zT783_zJyE0 |  | Cannibal Corpse 'Evisceration Plague' birthday? Let the clebratory brutality commence! #metal |
+# A Z   Now I Walk Away   Leads Clip   9x16   [Metal Blade Records]
+Oai9kO-q1Sg |  | A Z Now I Walk Away Leads Clip 9x16 |
+# 'THE AMONKLOK CONQUEST' coming this April! Amon Amarth, Dethklok and special guest, Castle Rat!   [Metal Blade Records]
+qvA_UTR5ENw |  | 'THE AMONKLOK CONQUEST' coming this April! Amon Amarth, Dethklok and special guest, Castle Rat! |
+# The Zenith Passage unleashes "Fleshbound Reliquary" upon the world! #techdeath #deathmetal #metal   [Metal Blade Records]
+dscU_bZh2JU |  | The Zenith Passage unleashes "Fleshbound Reliquary" upon the world! #techdeath #deathmetal #metal |
+# Exumer takes you in the studio for a quick taste of new music! #thrashmetal #metal #metalblade   [Metal Blade Records]
+Q37CwoIFeNg |  | Exumer takes you in the studio for a quick taste of new music! #thrashmetal #metal #metalblade |
+# Now I giveth and taketh away... | Whitechapel • Prisoner 666   [Metal Blade Records]
+UF26HGeAbRY |  | Now I giveth and taketh away... |
+# I BEAR THE NUMBER...666! • Whitechapel's new video for "Prisoner 666" is now playing! #whitechapel   [Metal Blade Records]
+QyGXOj0h1_c |  | I BEAR THE NUMBER...666! • Whitechapel's new video for "Prisoner 666" is now playing! #whitechapel |
+# The Red Chord's 'Fed Through The Teeth Machine' dropped 16 years ago today! Let's throw it back!   [Metal Blade Records]
+6sP7xqqhAN8 |  | The Red Chord's 'Fed Through The Teeth Machine' dropped 16 years ago today! Let's throw it back! |
+# A Revocation breakdown just hits so perfectly. *chefs kiss* #revocation #deathmetal #metal   [Metal Blade Records]
+I2Oc0qMqfpU |  | A Revocation breakdown just hits so perfectly. *chefs kiss* #revocation #deathmetal #metal |
+# We bid this world farewell • Who's blasting the new Revocation?! #deathmetal #metal #metalblade   [Metal Blade Records]
+BIDfKBx54Yo |  | We bid this world farewell • Who's blasting the new Revocation?! #deathmetal #metal #metalblade |
+# The balance between light and dark. @IgorrrOfficial #igorrr #metal #metalblade   [Metal Blade Records]
+3N4e9NAlamM |  | The balance between light and dark. @IgorrrOfficial #igorrr #metal #metalblade |
+# Revocation's new album, 'New Gods, New Masters' is OUT NOW! #revocation #deathmetal #metal   [Metal Blade Records]
+m7qJYm_Eqro |  | Revocation's new album, 'New Gods, New Masters' is OUT NOW! #revocation #deathmetal #metal |
+# Igorrr unveils new video for "Daemoni"! #igorrr #metal #metalblade   [Metal Blade Records]
+kCXC4tee66c |  | Igorrr unveils new video for "Daemoni"! #igorrr #metal #metalblade |
+# Time to zen out...#igorrr #heavymetal #metal #metalblade   [Metal Blade Records]
+0Du0eHjWLOQ |  | Time to zen out...#igorrr #heavymetal #metal #metalblade |
+# Another round of Igorrr's "Headbutt" to get you through the week! #igorrr #metal #metalblade   [Metal Blade Records]
+UXh6yrXImlM |  | Another round of Igorrr's "Headbutt" to get you through the week! #igorrr #metal #metalblade |
+# A-Z's Mark Zonder drops a new playthrough for "Now I Walk Away"! #hardrock #fateswarning #metalblade   [Metal Blade Records]
+B3bswqJg7Dk |  | A-Z's Mark Zonder drops a new playthrough for "Now I Walk Away"! #hardrock #fateswarning #metalblade |
+# Igorrr's Martyn Clément recording Infestis with his Jackson Dinky Modern Ash! #metalblade #igorrr   [Metal Blade Records]
+fA2fnT5IVoI |  | Igorrr's Martyn Clément recording Infestis with his Jackson Dinky Modern Ash! #metalblade #igorrr |
+# 200 Stab Wounds' Steve Buhl on our latest installment of "Rig Rundown"! #200stabwounds #deathmetal   [Metal Blade Records]
+pPDFp7ekHG0 |  | 200 Stab Wounds' Steve Buhl on our latest installment of "Rig Rundown"! #200stabwounds #deathmetal |
+# 200 Stab Wounds | Steve Buhl | Rig Rundown   [Metal Blade Records]
+gHzJi5cQ_jY |  | 200 Stab Wounds |
+# Amon Amarth's new lyric video for "We Rule The Waves" is NOW PLAYING! #amonamarth #metalblade #metal   [Metal Blade Records]
+-MMLueH-ixM |  | Amon Amarth's new lyric video for "We Rule The Waves" is NOW PLAYING! #amonamarth #metalblade #metal |
+# Celebrating 18 years of The Red Chord's 'Prey For Eyes' today! Let's throw it back! #metal   [Metal Blade Records]
+wMwJPW6c_tk |  | Celebrating 18 years of The Red Chord's 'Prey For Eyes' today! Let's throw it back! #metal |
+# Revocation’s very own Alex Weber shreds through a playthrough of “Cronenberged”! #revocation #metal   [Metal Blade Records]
+Qa3ilEXrRTs |  | Revocation’s very own Alex Weber shreds through a playthrough of “Cronenberged”! #revocation #metal |
+# First of several glimpses into the recording of Igorrr's latest track, "Infestis"! #igorrr #metal   [Metal Blade Records]
+5fDNM64bePU |  | First of several glimpses into the recording of Igorrr's latest track, "Infestis"! #igorrr #metal |
+# Byzantine's Matt Bowles drops a playthrough of 'The Unobtainable Sleep"! #byzantine #drummer #metal   [Metal Blade Records]
+nolsMzFP5Yk |  | Byzantine's Matt Bowles drops a playthrough of 'The Unobtainable Sleep"! #byzantine #drummer #metal |
+# Igorrr's new track, "Infestis" is NOW PLAYING! #igorrr #metalblade #metal #deathmetal #heavymetal   [Metal Blade Records]
+QJFizOiarBk |  | Igorrr's new track, "Infestis" is NOW PLAYING! #igorrr #metalblade #metal #deathmetal #heavymetal |
+# A-Z’s Mark Zonder drops a new playthrough for “The Remedy”! #athruz #metal #metalblade #fateswarning   [Metal Blade Records]
+bmialMXd-Cw |  | A-Z’s Mark Zonder drops a new playthrough for “The Remedy”! #athruz #metal #metalblade #fateswarning |
+# Rivers Of Nihil’s Brody Uttley jams through “Dustman”! #riversofnihil #deathmetal #metalblade #metal   [Metal Blade Records]
+PbqG2DlDCvU |  | Rivers Of Nihil’s Brody Uttley jams through “Dustman”! #riversofnihil #deathmetal #metalblade #metal |
+# GOZU drops a new live performance of "Rambo 2" LIVE at the Stone Church! #gozu #stonermetal #metal   [Metal Blade Records]
+gLsSd68GIag |  | GOZU drops a new live performance of "Rambo 2" LIVE at the Stone Church! #gozu #stonermetal #metal |
+# A-Z's Mark Zonder with a new playthrough for "I Am Numb"! #metalblade #drummer #hardrock #metal   [Metal Blade Records]
+a3VbhAmve4w |  | A-Z's Mark Zonder with a new playthrough for "I Am Numb"! #metalblade #drummer #hardrock #metal |
+# Another round of Byzantine's "The Unobtainable Sleep"! New album just around the corner! #byzantine   [Metal Blade Records]
+XXXTDguKfdE |  | Another round of Byzantine's "The Unobtainable Sleep"! New album just around the corner! #byzantine |
+# Celestial Sanctuary "...Rotten Seed" drum shreddage! Let's go! #deathmetal #metalblade #heavymetal   [Metal Blade Records]
+IKkhKue0-_Q |  | Celestial Sanctuary "...Rotten Seed" drum shreddage! Let's go! #deathmetal #metalblade #heavymetal |
+# Byzantine's new track, "The Unobtainable Sleep" is now playing! #groovemetal #heavymetal #metal   [Metal Blade Records]
+ZTlj71tJxc4 |  | Byzantine's new track, "The Unobtainable Sleep" is now playing! #groovemetal #heavymetal #metal |
+# New Harm's Way! "Other World" spinning NOW. #harmsway #hardcore #metalcore #heavymetal #metal   [Metal Blade Records]
+7V544Fe_nF0 |  | New Harm's Way! "Other World" spinning NOW. #harmsway #hardcore #metalcore #heavymetal #metal |
+# LIK's Niklas Sandin shreds through "War Praise"! #deathmetal #heavymetal #metal #metalblade   [Metal Blade Records]
+czADp2hGB8Y |  | LIK's Niklas Sandin shreds through "War Praise"! #deathmetal #heavymetal #metal #metalblade |
+# GOZU shred through "Tom Cruise Control" LIVE at Stone Church! #gozu #stonermetal #postmetal #metal   [Metal Blade Records]
+NWQWJCEePNA |  | GOZU shred through "Tom Cruise Control" LIVE at Stone Church! #gozu #stonermetal #postmetal #metal |
+# The dudes in Allegaeon dropping a full band playthrough of "Driftwood"! #allegaeon #deathmetal   [Metal Blade Records]
+y5xmwvltQpc |  | The dudes in Allegaeon dropping a full band playthrough of "Driftwood"! #allegaeon #deathmetal |
+# Rivers Of Nihil • AMERICAN DEATH • 3.12 #riversofnihil #deathmetal #metalblade #metal   [Metal Blade Records]
+Lu7SzIr8uPE |  | Rivers Of Nihil • AMERICAN DEATH • 3.12 #riversofnihil #deathmetal #metalblade #metal |
+# Entheos' 'Time Will Take Us All' celebrates its 3rd year TODAY! Dive back into it! #entheos #metal   [Metal Blade Records]
+5Nf4XWJM-ZU |  | Entheos' 'Time Will Take Us All' celebrates its 3rd year TODAY! Dive back into it! #entheos #metal |
+# One more Revo/Cattle clip for the road! Time to SHRED. IT. UP! #revocation #cattledecapitation   [Metal Blade Records]
+y8IzYJd_Pvc |  | One more Revo/Cattle clip for the road! Time to SHRED. IT. UP! #revocation #cattledecapitation |
+# Dååth x Cynic's Paul Masvidal cover Air's "RUN"! #daath #cynic #air #progmetal #downtempo #metal   [Metal Blade Records]
+39HTa4mkSJ4 |  | Dååth x Cynic's Paul Masvidal cover Air's "RUN"! #daath #cynic #air #progmetal #downtempo #metal |
+# Ensiferum | Sami Hinkka Mini Doc   [Metal Blade Records]
+-IhZpaD1P58 |  | Ensiferum |
+# Light / Speak to me / Give me a sign • New Rivers jam is absolutely MASSIVE. #deathmetal #metalblade   [Metal Blade Records]
+hyNeXYG6wjA |  | Light / Speak to me / Give me a sign • New Rivers jam is absolutely MASSIVE. #deathmetal #metalblade |
+# New RIVERS OF NIHIL! "House Of Light" PLAYING NOW! #riversofnihil #deathmetal #heavymetal #metal   [Metal Blade Records]
+gvwI6MF9QPY |  | New RIVERS OF NIHIL! "House Of Light" PLAYING NOW! #riversofnihil #deathmetal #heavymetal #metal |
+# Rivers Of Nihil drops new tunes THURSDAY! "House Of Light" • February 6th   [Metal Blade Records]
+wlo9HDZvEcU |  | Rivers Of Nihil drops new tunes THURSDAY! "House Of Light" • February 6th |
+# A dive into the lyrical content on the upcoming Mantar record! #mantar #deathmetal #heavymetal   [Metal Blade Records]
+J9RetH2pZGw |  | A dive into the lyrical content on the upcoming Mantar record! #mantar #deathmetal #heavymetal |
+# The Zenith Passage's Brandon Griffin rips through a playthrough of "Lexicontagion"! #techdeath   [Metal Blade Records]
+cJl-oQaNqDE |  | The Zenith Passage's Brandon Griffin rips through a playthrough of "Lexicontagion"! #techdeath |
+# Kardashev laying Euroblast '24 to waste w/ "Between Sea And Sky"! #kardashev #deathmetal #metalblade   [Metal Blade Records]
+jztgx1T_2PU |  | Kardashev laying Euroblast '24 to waste w/ "Between Sea And Sky"! #kardashev #deathmetal #metalblade |
+# Let's keep the Kardashev x Euroblast '24 train running! #deathmetal #metalblade #metal #shoegaze   [Metal Blade Records]
+gyQiOp6jwRM |  | Let's keep the Kardashev x Euroblast '24 train running! #deathmetal #metalblade #metal #shoegaze |
+# Another Kardashev x EUROBLAST '24 throwback! "Cellar Of Ghosts"! #deathmetal #progmetal #metalblade   [Metal Blade Records]
+_-NkKG1X384 |  | Another Kardashev x EUROBLAST '24 throwback! "Cellar Of Ghosts"! #deathmetal #progmetal #metalblade |
+# DYNAZTY- Game of Faces (OFFICIAL MUSIC VIDEO)   [Nuclear Blast Records]
+f1UnL4OOsNY |  | DYNAZTY- Game of Faces |
+# Kardashev throwback to Euroblast '24! What a performance! #deathmetal #heavymetal #metal #metalblade   [Metal Blade Records]
+qzB38bCGj0U |  | Kardashev throwback to Euroblast '24! What a performance! #deathmetal #heavymetal #metal #metalblade |
+# Phil Bozeman. Whitechapel "A Visceral Retch". ONE TAKE. #whitechapel #vocalist #vocals #metal   [Metal Blade Records]
+qHevLXOTmGQ |  | Phil Bozeman. Whitechapel "A Visceral Retch". ONE TAKE. #whitechapel #vocalist #vocals #metal |
+# Goatwhore 'AHFTAOH' celebrates TWO years! Let's thrash it up! #metalblade #thrashmetal #metal #heavy   [Metal Blade Records]
+1eAf_12oBcw |  | Goatwhore 'AHFTAOH' celebrates TWO years! Let's thrash it up! #metalblade #thrashmetal #metal #heavy |
+# New Black Dahlia video for "Panic Hysteric" just dropped! #metal #theblackdahliamurder #deathmetal   [Metal Blade Records]
+fY4WLeqAsnU |  | New Black Dahlia video for "Panic Hysteric" just dropped! #metal #theblackdahliamurder #deathmetal |
+# Category 7's Jason Bittner shreds through "Exhausted"! #heavymetal #metalbladerecords #drummer   [Metal Blade Records]
+fgCRpYon18s |  | Category 7's Jason Bittner shreds through "Exhausted"! #heavymetal #metalbladerecords #drummer |
+# Who's up for some shred?! Dive into Demiser's playthrough of "Carbureted Speed"! #thrashmetal #metal   [Metal Blade Records]
+N6LV_Qh2arA |  | Who's up for some shred?! Dive into Demiser's playthrough of "Carbureted Speed"! #thrashmetal #metal |
+# Whitechapel takes deathcore to a WHOLE NEW level! Experience "A Visceral Retch".  #deathcore #metal   [Metal Blade Records]
+wd_z5uEjElk |  | Whitechapel takes deathcore to a WHOLE NEW level! Experience "A Visceral Retch". #deathcore #metal |
+# Entheos coming through with another banger! "A Thousand Days"  #metalbladerecords #metal #deathmetal   [Metal Blade Records]
+j9_GaHTTBBk |  | Entheos coming through with another banger! "A Thousand Days" #metalbladerecords #metal #deathmetal |
+# Kvaen | 5 Favorite Metal Blade Albums   [Metal Blade Records]
+ijtMjaGqvSQ |  | Kvaen |
+# Kvaen | Inspirational Records   [Metal Blade Records]
+tpC4nkF5ygA |  | Kvaen |
+# Harm's Way "PSTHMN" (EP)   [Metal Blade Records]
+kZj_RL8cPFg |  | Harm's Way "PSTHMN" (EP) |
+# Kvaen | Get To Know The Band   [Metal Blade Records]
+8L0RIK8_7xs |  | Kvaen |
+# Harms Way | Audiotree Far Out   [Metal Blade Records]
+304mWSr2ixo |  | Harms Way |
+# Phil Demmel / Guitar Rig Rundown   [Metal Blade Records]
+qpSrfmX6dc0 |  | Phil Demmel / Guitar Rig Rundown |
+# Metal Blade Records | 2023 Recap   [Metal Blade Records]
+0a8Ra2SqTFE |  | Metal Blade Records |
+# Asinhell | Favorite Death Metal Records   [Metal Blade Records]
+c3BKRB2tioE |  | Asinhell |
+# Asinhell | Michael Poulsen on Media and Death Metal   [Metal Blade Records]
+80Ny3gC1R7o |  | Asinhell |
+# Asinhell | Talking the Album   [Metal Blade Records]
+N57n2zu4otY |  | Asinhell |
+# Cannibal Corpse | SiriusXM Liquid Metal takeover w/ Paul Mazurkiewicz   [Metal Blade Records]
+iffX_EZv5vA |  | Cannibal Corpse |
+# Asinhell | Death Metal History   [Metal Blade Records]
+CuB_te-VVVs |  | Asinhell |
+# Asinhell | Making The Band   [Metal Blade Records]
+WD4zhYmwusI |  | Asinhell |
+# Wretched signs to Metal Blade Records   [Metal Blade Records]
+Vx_7PffqEC4 |  | Wretched signs to Metal Blade Records |
+# Asinhell | Behind the song w/ Michael Poulsen | Fall of the Loyal Warrior   [Metal Blade Records]
+XiWcyuivfHA |  | Asinhell |
+# The one and only KRIMH throwin’ it down on the new Dååth track! #daath #melodicdeathmetal #metal   [Metal Blade Records]
+byDMhcH64oI |  | The one and only KRIMH throwin’ it down on the new Dååth track! #daath #melodicdeathmetal #metal |
+# The Zenith Passage | May 15, 2023   [Metal Blade Records]
+P4gmKB40Ue0 |  | The Zenith Passage |
+# The Zenith Passage | May 15, 2023   [Metal Blade Records]
+rcuKEygRg-Y |  | The Zenith Passage |
+# Alan Cassidy | The Black Dahlia Murder | Simpsons Arcade Tutorial   [Metal Blade Records]
+47akIqDYhN8 |  | Alan Cassidy |
+# Whitechapel performing "The Valley" in full   [Metal Blade Records]
+iFioGh9H8C4 |  | Whitechapel performing "The Valley" in full |
+# Downfall Of Gaia drops their new single, “Bodies As Driftwood”! #metalblade #heavymetal #blackmetal   [Metal Blade Records]
+SYvQYqQoQLE |  | Downfall Of Gaia drops their new single, “Bodies As Driftwood”! #metalblade #heavymetal #blackmetal |
+# Metal Blade Records | Time Capsule Part 2   [Metal Blade Records]
+gKNC-LpVMk8 |  | Metal Blade Records |
+# Metal Blade Records | 2022 Recap   [Metal Blade Records]
+ldLuJgSBpgI |  | Metal Blade Records |
+# Armored Saint Rewind | Symbol of Salvation   [Metal Blade Records]
+cAtImvy0tl0 |  | Armored Saint Rewind |
+# Getting you through that mid-week slump with some W.E.B.! 🕸🤘🏼   [Metal Blade Records]
+BvgabEJY7lA |  | Getting you through that mid-week slump with some W.E.B.! 🕸🤘🏼 |
+# Metal Blade Records | Time Capsule Part 1   [Metal Blade Records]
+tVktScGkTnk |  | Metal Blade Records |
+# Lizzy Borden Rewind | The Murderess Metal Road Show   [Metal Blade Records]
+BUnMGjTsX88 |  | Lizzy Borden Rewind |
+# Mantar: Talking the new album   [Metal Blade Records]
+bfPLYE_p1pI |  | Mantar: Talking the new album |
+# Into IOTUNN's 2nd album   [Metal Blade Records]
+RY_JJLlK9Qw |  | Into IOTUNN's 2nd album |
+# Cognitive joins the Metal Blade roster!   [Metal Blade Records]
+2RbMcftL_vk |  | Cognitive joins the Metal Blade roster! |
+# Metal Blade live series w/ Alan Cassidy (The Black Dahlia Murder)   [Metal Blade Records]
+5aiwMboh5Vc |  | Metal Blade live series w/ Alan Cassidy (The Black Dahlia Murder) |
+# Sanhedrin / Jeremy Sosville / 5 Favorite Metal Blade Albums   [Metal Blade Records]
+HiJA8UWDu9k |  | Sanhedrin / Jeremy Sosville / 5 Favorite Metal Blade Albums |
+# Cannibal Corpse | Whitechapel | Revocation | Shadow of Intent | Tour 2022   [Metal Blade Records]
+fFNuuOYG__4 |  | Cannibal Corpse |
+# Existence is futile, surrender to the pumpkin! 🎃💀 #HappyHalloween #CradleOfFilth #Pumpkin #Shorts   [Nuclear Blast Records]
+G-btxqS7Nbs |  | Existence is futile, surrender to the pumpkin! 🎃💀 #HappyHalloween #CradleOfFilth #Pumpkin #Shorts |
+# Metal Blade Live Series w/ ATF Sinner of Hate   [Metal Blade Records]
+01nlhqTqFbs |  | Metal Blade Live Series w/ ATF Sinner of Hate |
+# Metal Blade Live Series w/ Anton Reisenegger of Criminal   [Metal Blade Records]
+MmLImo5cqx4 |  | Metal Blade Live Series w/ Anton Reisenegger of Criminal |
+# Metal Blade Live Series w/ Stevie Boiser (Inferi)   [Metal Blade Records]
+RxBPx3cEnnU |  | Metal Blade Live Series w/ Stevie Boiser (Inferi) |
+# Metal Blade Live Series w/ Sacha Dunable (Intronaut, Dunable Guitars)   [Metal Blade Records]
+k5eGUTP2xes |  | Metal Blade Live Series w/ Sacha Dunable (Intronaut, Dunable Guitars) |
+# Metal Blade Live Series w/ Sacha Dunable (Intronaut, Dunable Guitars)   [Metal Blade Records]
+e0BnEIxhV6Y |  | Metal Blade Live Series w/ Sacha Dunable (Intronaut, Dunable Guitars) |
+# Metal Blade Live Series w/ Fractal Universe!   [Metal Blade Records]
+mRNJgXqkGrg |  | Metal Blade Live Series w/ Fractal Universe! |
+# Metal Blade Live Series w/ Dan Dismal!   [Metal Blade Records]
+tXgkL50jqQo |  | Metal Blade Live Series w/ Dan Dismal! |
+# Space Chaser's favorite Sci-Fi Movies   [Metal Blade Records]
+UG5OoLnKrSQ |  | Space Chaser's favorite Sci-Fi Movies |
+# Metal Blade Live Series w/ Myk Rudnick of Manic Merch!   [Metal Blade Records]
+N6wjWTtOgSI |  | Metal Blade Live Series w/ Myk Rudnick of Manic Merch! |
+# Behind the Lyrics w/ Space Chaser   [Metal Blade Records]
+TyWJ9T-4Rvo |  | Behind the Lyrics w/ Space Chaser |
+# Metal Blade Live Series w/ Ben Umanov of Metal Sucks!   [Metal Blade Records]
+lc8quptvS08 |  | Metal Blade Live Series w/ Ben Umanov of Metal Sucks! |
+# Metal Blade Live Series w/ Ben Umanov of Metal Sucks!   [Metal Blade Records]
+7daoIVzuu9o |  | Metal Blade Live Series w/ Ben Umanov of Metal Sucks! |
+# Behind the Artwork w/ Space Chaser   [Metal Blade Records]
+P7XV18oeWZs |  | Behind the Artwork w/ Space Chaser |
+# Metal Blade Live Series w/ Bradley Zorgdrager!   [Metal Blade Records]
+ZxKL-_IYaLc |  | Metal Blade Live Series w/ Bradley Zorgdrager! |
+# City Of Metal: Hamburg (with Jury & Lenny from Endseeker)   [Metal Blade Records]
+0mbyar4p-PY |  | City Of Metal: Hamburg (with Jury & Lenny from Endseeker) |
+# Metal Blade Live Series w/ Dean Lamb of Archspire!   [Metal Blade Records]
+hAO9u4g1VAI |  | Metal Blade Live Series w/ Dean Lamb of Archspire! |
+# Metal Blade Live Series w/ Frank Godla of Metal Injection!   [Metal Blade Records]
+6T-m0LPQG1E |  | Metal Blade Live Series w/ Frank Godla of Metal Injection! |
+# Metal Vocalists Play D&D / Find it With Your Face! | S1E4   [Metal Blade Records]
+StBMbIUKi6c |  | Metal Vocalists Play D&D / Find it With Your Face! |
+# Metal Vocalists Play D&D / Have You Any Wyvern Blood? | S1E3   [Metal Blade Records]
+55bgP4G2U9w |  | Metal Vocalists Play D&D / Have You Any Wyvern Blood? |
+# Vulture highlight their favorite Metal Blade Records albums!   [Metal Blade Records]
+s3VEfIIrJqw |  | Vulture highlight their favorite Metal Blade Records albums! |
+# Metal Blade Live Series w/ Daniel DeFonce of Continental Touring & Devastation On The Nation Tour   [Metal Blade Records]
+dqBJHSigR74 |  | Metal Blade Live Series w/ Daniel DeFonce of Continental Touring & Devastation On The Nation Tour |
+# Metal Blade Live Series w/ Cammie & Dobber of Oceans Of Slumber!   [Metal Blade Records]
+WeUIY9-E8y4 |  | Metal Blade Live Series w/ Cammie & Dobber of Oceans Of Slumber! |
+# Metal Blade Live Series w/ Jens Nicolai Gräs of IOTUNN   [Metal Blade Records]
+95mOu0k_NsM |  | Metal Blade Live Series w/ Jens Nicolai Gräs of IOTUNN |
+# The Crown's 5 favorite Metal Blade Records releases!   [Metal Blade Records]
+Wp1eFW2RQ90 |  | The Crown's 5 favorite Metal Blade Records releases! |
+# Metal Blade Live Series w/ Markus Vanhala of Insomnium / Omnium Gatherum   [Metal Blade Records]
+na_lhqnHSyE |  | Metal Blade Live Series w/ Markus Vanhala of Insomnium / Omnium Gatherum |
+# Endseeker   5 Influential Records   [Metal Blade Records]
+vu4dyR1NaiE |  | Endseeker 5 Influential Records |
+# Metal Blade Live Series w/ Crow of Capra   [Metal Blade Records]
+9iw4rEB4hU0 |  | Metal Blade Live Series w/ Crow of Capra |
+# Metal Blade Live Series w/ Blake Richardson of BTBAM!   [Metal Blade Records]
+H5o2Ess9kkQ |  | Metal Blade Live Series w/ Blake Richardson of BTBAM! |
+# Metal Blade Live Series w/ Devin Townsend   [Metal Blade Records]
+3NUsnuO2Jtg |  | Metal Blade Live Series w/ Devin Townsend |
+# Metal Blade Live Series w/ Devin Townsend   [Metal Blade Records]
+TgPx8Jze66w |  | Metal Blade Live Series w/ Devin Townsend |
+# Metal Vocalists Play D&D / Putting the 'F U' in that Display of Kung FU | S1E2   [Metal Blade Records]
+Wv-Ul7naPtU |  | Metal Vocalists Play D&D / Putting the 'F U' in that Display of Kung FU |
+# Fuzzrocious Demon King Pedal Demo w/ Pablo Davila of IRIST   [Nuclear Blast Records]
+LvtQyS9ukeI |  | Fuzzrocious Demon King Pedal Demo w/ Pablo Davila of IRIST |
+# Metal Blade Live Series w/ George "Corpsegrinder" Fisher of Cannibal Corpse   [Metal Blade Records]
+a7KJQZNT4bE |  | Metal Blade Live Series w/ George "Corpsegrinder" Fisher of Cannibal Corpse |
+# Metal Blade Live Series w/ Marko Tervonen of The Crown   [Metal Blade Records]
+SErjmbj1BLs |  | Metal Blade Live Series w/ Marko Tervonen of The Crown |
+# Metal Vocalists Play D&D / A Smelly Little Halfling Wobbles Towards the Thicc Orc Mama | S1E1   [Metal Blade Records]
+wSKg9d7BFV8 |  | Metal Vocalists Play D&D / A Smelly Little Halfling Wobbles Towards the Thicc Orc Mama |
+# Metal Blade Live Series w/ Trevor Phipps of Unearth!   [Metal Blade Records]
+CY4IGuakbaY |  | Metal Blade Live Series w/ Trevor Phipps of Unearth! |
+# Metal Blade Live Series w/ Elliot Sloan   [Metal Blade Records]
+B0CokzvRVBE |  | Metal Blade Live Series w/ Elliot Sloan |
+# Metal Blade Live Series w/ Matt McGachy of Cryptopsy   [Metal Blade Records]
+xPQ8a2jVdGY |  | Metal Blade Live Series w/ Matt McGachy of Cryptopsy |
+# Metal Blade Live Series w/ Jeremy Wagner of Broken Hope   [Metal Blade Records]
+MEAluuC3nAE |  | Metal Blade Live Series w/ Jeremy Wagner of Broken Hope |
+# Metal Blade Live Series w/ Adam Zaars of Tribulation   [Metal Blade Records]
+2PM9cXgzISI |  | Metal Blade Live Series w/ Adam Zaars of Tribulation |
+# Overture: A Pangaea Holiday Special   [Metal Blade Records]
+Ig-NLBVyOfE |  | Overture: A Pangaea Holiday Special |
+# Throwback Thursday Top Videos of 2020 Stream   [Metal Blade Records]
+ZsndWds6ykI |  | Throwback Thursday Top Videos of 2020 Stream |
+# Metal Blade Live Series w/ Greg & Riley of Allegaeon!   [Metal Blade Records]
+4fiXD5FTbLU |  | Metal Blade Live Series w/ Greg & Riley of Allegaeon! |
+# Metal Blade Live Series w/ Trevor Strnad of The Black Dahlia Murder!   [Metal Blade Records]
+jzfxBnV7L7w |  | Metal Blade Live Series w/ Trevor Strnad of The Black Dahlia Murder! |
+# Metal Blade Live Series w/ Mario Infantes of Cult of Lilith   [Metal Blade Records]
+53F1aGY6DfQ |  | Metal Blade Live Series w/ Mario Infantes of Cult of Lilith |
+# Ensiferum #ThrowbackThursday Stream   [Metal Blade Records]
+PEHneG7GZHU |  | Ensiferum #ThrowbackThursday Stream |
+# Metal Blade Live Series featuring Petri Lindroos of Ensiferum   [Metal Blade Records]
+2j-0omF3sz0 |  | Metal Blade Live Series |
+# Metal Blade Live Series presents the Berserker Blöthar of GWAR!   [Metal Blade Records]
+XnAEDLLcX-0 |  | Metal Blade Live Series presents the Berserker Blöthar of GWAR! |
+# Throwback Thursday Halloween Edition hosted by Trevor Strnad   [Metal Blade Records]
+2KVb5ialAFo |  | Throwback Thursday Halloween Edition hosted by Trevor Strnad |
+# Metal Blade Live Series presents John Bush and Joey Vera of Armored Saint   [Metal Blade Records]
+6abLfTWBVxQ |  | Metal Blade Live Series presents John Bush and Joey Vera of Armored Saint |
+# Anaal Nathrakh Endarkenment LP stream   [Metal Blade Records]
+OcP3aOqP9hg |  | Anaal Nathrakh Endarkenment LP stream |
+# Metal Blade Live Series presents Jarvis Leatherby of Cirith Ungol and Night Demon   [Metal Blade Records]
+i_PzRc7qp7Y |  | Metal Blade Live Series presents Jarvis Leatherby of Cirith Ungol and Night Demon |
+# Metal Blade Live Series presents Nuclear Power Trio   [Metal Blade Records]
+yp_3Oec8tpY |  | Metal Blade Live Series presents Nuclear Power Trio |
+# Nuclear Power Trio | New single coming September 29th   [Metal Blade Records]
+_bDhIsYaCYA |  | Nuclear Power Trio |
+# 'Ophiacantha oceani' brittle star fossil named after The Ocean   [Metal Blade Records]
+q3WPFz1IoSI |  | 'Ophiacantha oceani' brittle star fossil named after The Ocean |
+# Whitechapel #ThrowbackThursday Music Video Marathon   [Metal Blade Records]
+bVP4Vypc10Y |  | Whitechapel #ThrowbackThursday Music Video Marathon |
+# City of Metal: Berlin (with Robin & Paul from The Ocean)   [Metal Blade Records]
+w36PhnwYn7Y |  | City of Metal: Berlin |
+# City of Metal: Stockholm (with Tomas from LIK)   [Metal Blade Records]
+JZuUgMNlPnM |  | City of Metal: Stockholm (with Tomas from LIK) |
+# Metal Blade Live Series presents Karim Peter of Nightshift Merch   [Metal Blade Records]
+eMjMyOKPCgw |  | Metal Blade Live Series presents Karim Peter of Nightshift Merch |
+# Metal Blade Series presents Adam D of Killswitch Engage   [Metal Blade Records]
+zBQ_jPCL3iw |  | Metal Blade Series presents Adam D of Killswitch Engage |
+# Metal Blade Live Series presents Brody Uttley of Rivers of Nihil   [Metal Blade Records]
+TDHA1KoO5Kk |  | Metal Blade Live Series presents Brody Uttley of Rivers of Nihil |
+# Metal Blade Live Series presents Herman Li of Dragonforce   [Metal Blade Records]
+mzWV8O6pi6E |  | Metal Blade Live Series presents Herman Li of Dragonforce |
+# Metal Blade Records Live Series presents Trevor Strnad of The Black Dahlia Murder   [Metal Blade Records]
+PGprWNicxfw |  | Metal Blade Records Live Series presents Trevor Strnad of The Black Dahlia Murder |
+# Metal Blade Records Live Series presents Jocke Wallgren of Amon Amarth   [Metal Blade Records]
+2h3dzRjlNwk |  | Metal Blade Records Live Series presents Jocke Wallgren of Amon Amarth |
+# Saturday Night Lockdown Ep #14: Francesco w/ Timo (INFINITE VISIONS), Brittney (UNLEASH THE ARCHERS)   [Nuclear Blast Records]
+NvjU_r39aW8 |  | Saturday Night Lockdown Ep #14: Francesco w/ Timo (INFINITE VISIONS), Brittney (UNLEASH THE ARCHERS) |
+# Saturday Night Lockdown Ep #13: Francesco Paoli w/ Phil (WHITECHAPEL), John (ORIGIN)   [Nuclear Blast Records]
+Vwao2XqTPyU |  | Saturday Night Lockdown Ep #13: Francesco Paoli w/ Phil (WHITECHAPEL), John (ORIGIN) |
+# Leak of Legends: Ensiferum   [Metal Blade Records]
+w1DnFb0nuV0 |  | Leak of Legends: Ensiferum |
+# Saturday Night Lockdown Ep #12: Francesco Paoli w/ Jayden Mason (AVERSIONS CROWN)   [Nuclear Blast Records]
+HjLsJr-3whc |  | Saturday Night Lockdown Ep #12: Francesco Paoli w/ Jayden Mason |
+# Saturday Night Lockdown Ep #11: Francesco Paoli w/ Sean Tibbetts (KAMELOT), Herman Li (DRAGONFORCE)   [Nuclear Blast Records]
+1ms_VYV4u7A |  | Saturday Night Lockdown Ep #11: Francesco Paoli w/ Sean Tibbetts (KAMELOT), Herman Li (DRAGONFORCE) |
+# Record Store Raid in Helsinki (with Petri from Ensiferum)   [Metal Blade Records]
+knvwTQFj970 |  | Record Store Raid in Helsinki (with Petri from Ensiferum) |
+# Saturday Night Lockdown Ep #10: Francesco Paoli w/ Karl Sanders (NILE), Tuomas Saukkonen (WOLFHEART)   [Nuclear Blast Records]
+MygStfQZ2EQ |  | Saturday Night Lockdown Ep #10: Francesco Paoli w/ Karl Sanders (NILE), Tuomas Saukkonen (WOLFHEART) |
+# Saturday Night Lockdown Ep #9: Francesco Paoli w/ Dino Cazares (FEAR FACTORY), Rafael (ANGRA)   [Nuclear Blast Records]
+1zs1JWeh-7U |  | Saturday Night Lockdown Ep #9: Francesco Paoli w/ Dino Cazares (FEAR FACTORY), Rafael (ANGRA) |
+# City of Metal: Helsinki (with Petri from Ensiferum)   [Metal Blade Records]
+-Pj2EvXZorA |  | City of Metal: Helsinki (with Petri from Ensiferum) |
+# Sorcerer "Lamenting of the Innocent" album release party   [Metal Blade Records]
+JiaroNPvLrA |  | Sorcerer "Lamenting of the Innocent" album release party |
+# Saturday Night Lockdown Ep #8: Francesco Paoli w/ Niilo (INSOMNIUM), Brian (THE BLACK DAHLIA MURDER)   [Nuclear Blast Records]
+vgD9ALavc1Y |  | Saturday Night Lockdown Ep #8: Francesco Paoli w/ Niilo (INSOMNIUM), Brian (THE BLACK DAHLIA MURDER) |
+# Studio tour with Ensiferum (2020)   [Metal Blade Records]
+lNmxTQtwRuQ |  | Studio tour with Ensiferum |
+# Saturday Night Lockdown Ep. #7: Francesco Paoli and guest Jonas (KATATONIA) + Merel (DEAR MOTHER)   [Nuclear Blast Records]
+6Bu0eGs_PVw |  | Saturday Night Lockdown Ep. #7: Francesco Paoli and guest Jonas (KATATONIA) + Merel (DEAR MOTHER) |
+# Saturday Night Lockdown Ep. #6: Francesco Paoli and guest Cristina (LACUNA COIL) + Mark (EPICA)   [Nuclear Blast Records]
+RUN9KSyxWpM |  | Saturday Night Lockdown Ep. #6: Francesco Paoli and guest Cristina (LACUNA COIL) + Mark (EPICA) |
+# Saturday Night Lockdown Ep. #5: Francesco Paoli and guest Vogg (DECAPITATED) + Tobi (ARCHSPIRE)   [Nuclear Blast Records]
+ibhT30zRl-A |  | Saturday Night Lockdown Ep. #5: Francesco Paoli and guest Vogg (DECAPITATED) + Tobi (ARCHSPIRE) |
+# Cirith Ungol "Forever Black" LP Stream   [Metal Blade Records]
+Cwtn4JY2BsE |  | Cirith Ungol "Forever Black" LP Stream |
+# Saturday Night Lockdown Ep. #4: Francesco Paoli and guest Adrian Erlandsson (AT THE GATES)   [Nuclear Blast Records]
+Q8E8AWY-Cz4 |  | Saturday Night Lockdown Ep. #4: Francesco Paoli and guest Adrian Erlandsson (AT THE GATES) |
+# The The Black Dahlia Murder  ‘Verminous’ LP Stream   [Metal Blade Records]
+YJOGHdpUwzA |  | The The Black Dahlia Murder ‘Verminous’ LP Stream |
+# Saturday Night Lockdown Ep. #3: Francesco Paoli and guests Simone Simons + Isaac Delahaye (EPICA)   [Nuclear Blast Records]
+Ossdz9BdPmo |  | Saturday Night Lockdown Ep. #3: Francesco Paoli and guests Simone Simons + Isaac Delahaye (EPICA) |
+# Motor Sister "Angel From Montgomery" (John Prine Tribute)   [Metal Blade Records]
+PKYzrNOfN4I |  | Motor Sister "Angel From Montgomery" (John Prine Tribute) |
+# King Diamond discusses 2020 re-issues   [Metal Blade Records]
+makpcqIorhU |  | King Diamond discusses 2020 re-issues |
+# IGORRR "Spirituality and Distortion" LP Stream   [Metal Blade Records]
+UOoW7rfuE8g |  | IGORRR "Spirituality and Distortion" LP Stream |
+# MASTER BOOT RECORD ‘FLOPPY DISK OVERDRIVE’ LP STREAM   [Metal Blade Records]
+p649pMGawzY |  | MASTER BOOT RECORD ‘FLOPPY DISK OVERDRIVE’ LP STREAM |
+# MASTER BOOT RECORD "Floppy Disk Overdrive" (MEDLEY)   [Metal Blade Records]
+C-I9q47FT2E |  | MASTER BOOT RECORD "Floppy Disk Overdrive" (MEDLEY) |
+# Fight the Fight "Triggerfinger" (Blacklight Media)   [Metal Blade Records]
+sh0GsZfNpic |  | Fight the Fight "Triggerfinger" (Blacklight Media) |
+# Leak of Legends: Exumer (Pt. 2)   [Metal Blade Records]
+QvoNDb7KVk4 |  | Leak of Legends: Exumer (Pt. 2) |
+# Leak of Legends: Exumer (Pt. 1)   [Metal Blade Records]
+JGsIxCvsv48 |  | Leak of Legends: Exumer (Pt. 1) |
+# God Dethroned "Illuminati" LP Stream   [Metal Blade Records]
+oqk5XiwHm6U |  | God Dethroned "Illuminati" LP Stream |
+# Midnight "Rebirth By Blasphemy" LP Stream   [Metal Blade Records]
+4Zxq0np5BkY |  | Midnight "Rebirth By Blasphemy" LP Stream |
+# Alex Rüdinger | Intronaut "Cubensis" (DRUM PLAYTHROUGH)   [Metal Blade Records]
+D4bO3EMMShU |  | Alex Rüdinger |
+# Metal Blade Records Top 10 Best Selling Albums on Bandcamp for 2019   [Metal Blade Records]
+kdZRNnrzGSo |  | Metal Blade Records Top 10 Best Selling Albums on Bandcamp for 2019 |
+# Cattle Decapitation "Death Atlas" out now   [Metal Blade Records]
+aSc_mN0ZFpE |  | Cattle Decapitation "Death Atlas" out now |
+# The Ocean "Firmament" live clip from Barcelona   [Metal Blade Records]
+SMPV4yL2QQo |  | The Ocean "Firmament" live clip from Barcelona |
+# Cattle Decapitation "Death Atlas" LP Stream   [Metal Blade Records]
+qOb8B21qNW4 |  | Cattle Decapitation "Death Atlas" LP Stream |
+# ONI "Rift" (Blacklight Media)   [Metal Blade Records]
+DuGodq6JKyE |  | ONI "Rift" (Blacklight Media) |
+# ONI "Dead Inside" (Blacklight Media)   [Metal Blade Records]
+yjJuOInQ9fg |  | ONI "Dead Inside" (Blacklight Media) |
+# ONI "Faceless Portrait" (Blacklight Media)   [Metal Blade Records]
+Qf1mQDGJ2Es |  | ONI "Faceless Portrait" (Blacklight Media) |
+# ONI "Breathe Again" (Blacklight Media)   [Metal Blade Records]
+yl5AeJFQXWw |  | ONI "Breathe Again" (Blacklight Media) |
+# Cult of Luna "A Dawn to Fear" (SHORT FILM)   [Metal Blade Records]
+3jD2EvFhxnQ |  | Cult of Luna "A Dawn to Fear" (SHORT FILM) |
+# Angel Witch "Angel of Light" LP Stream   [Metal Blade Records]
+dUnsd24nT18 |  | Angel Witch "Angel of Light" LP Stream |
+# Cirith Ungol "I'm Alive" LP Stream   [Metal Blade Records]
+FfHEuEPPRM8 |  | Cirith Ungol "I'm Alive" LP Stream |
+# LP The Black Dahlia Murder "Deflorate" Stream   [Metal Blade Records]
+Zjj2_KwSWgE |  | LP The Black Dahlia Murder "Deflorate" Stream |
+# LP Entrails "Rise Of The Reaper"Stream   [Metal Blade Records]
+Yu4ST_Aulak |  | LP Entrails "Rise Of The Reaper"Stream |
+# Syberia "Seeds of Change" LP Stream   [Metal Blade Records]
+CneTNkTw4JI |  | Syberia "Seeds of Change" LP Stream |
+# Dragonforce "Extreme Power Metal" LP Stream   [Metal Blade Records]
+nE_oTG4B-T0 |  | Dragonforce "Extreme Power Metal" LP Stream |
+# Cult of Luna  "A Dawn to Fear" LP Stream   [Metal Blade Records]
+1fkYQrMfB5Y |  | Cult of Luna "A Dawn to Fear" LP Stream |
+# Syberia "Seeds of Change" live studio performance (Blacklight Media)   [Metal Blade Records]
+IpAdcuFCKmk |  | Syberia "Seeds of Change" live studio performance (Blacklight Media) |
+# Syberia "Empire of Oppression" (Blacklight Media Records)   [Metal Blade Records]
+2fS5J5xyXmY |  | Syberia "Empire of Oppression" (Blacklight Media Records) |
+# Sacred Reich "Awakening" LP Stream   [Metal Blade Records]
+KIUTY3Y3MAI |  | Sacred Reich "Awakening" LP Stream |
+# Killswitch Engage "Atonement" LP Stream   [Metal Blade Records]
+GZZAostePtI |  | Killswitch Engage "Atonement" LP Stream |
+# Fractal Universe "Fundamental Dividing Principle" (Guitar Playtrough)   [Metal Blade Records]
+BNdGYb3JNQY |  | Fractal Universe "Fundamental Dividing Principle" (Guitar Playtrough) |
+# Job For a Cowboy "Doom" LP Stream   [Metal Blade Records]
+W7TrxyU7gII |  | Job For a Cowboy "Doom" LP Stream |
+# Batushka "Hospodi" LP Stream   [Metal Blade Records]
+ZhyAbv3XDgQ |  | Batushka "Hospodi" LP Stream |
+# Tanith "In Another Time" LP Stream   [Metal Blade Records]
+LCaQw4Uacik |  | Tanith "In Another Time" LP Stream |
+# Hate "Auric Gates of Veles" LP Stream   [Metal Blade Records]
+XUbWUdG-HdM |  | Hate "Auric Gates of Veles" LP Stream |
+# Abnormality "Sociopathic "Constructs" LP Stream   [Metal Blade Records]
+c0rCp61It0Q |  | Abnormality "Sociopathic "Constructs" LP Stream |
+# Exumer "Hostile Defiance" LP Stream   [Metal Blade Records]
+cDf6I5V6-yM |  | Exumer "Hostile Defiance" LP Stream |
+# Destrage "The Chosen One" LP Stream   [Metal Blade Records]
+xLApVRPX42A |  | Destrage "The Chosen One" LP Stream |
+# Arch / Matheos "Winter Ethereal" LP Stream   [Metal Blade Records]
+KBM4e6g-eiw |  | Arch / Matheos "Winter Ethereal" LP Stream |
+# Amon Amarth "Berserker" LP Stream   [Metal Blade Records]
+09NTXWGmTzE |  | Amon Amarth "Berserker" LP Stream |
+# Silence came crawling.   [Metal Blade Records]
+GqboXosWOr4 |  | Silence came crawling. |
+# Fractal Universe "Rhizomes of Insanity" LP Stream   [Metal Blade Records]
+aEaGjoLhua8 |  | Fractal Universe "Rhizomes of Insanity" LP Stream |
+# Allegaeon "Apoptosis" LP Stream   [Metal Blade Records]
+mU8k7xyg4sE |  | Allegaeon "Apoptosis" LP Stream |
+# Hamferð "Ódn" (EP)   [Metal Blade Records]
+B_YjZ8vjVvM |  | Hamferð "Ódn" (EP) |
+# GWAR "Carnival of Chaos" LP Stream   [Metal Blade Records]
+O4C4GB59BVA |  | GWAR "Carnival of Chaos" LP Stream |
+# Whitechapel "The Valley" LP Stream   [Metal Blade Records]
+X_sSzvASwqM |  | Whitechapel "The Valley" LP Stream |
+# Týr "Hel" LP Stream   [Metal Blade Records]
+rtGHfOpK5m4 |  | Týr "Hel" LP Stream |
+# Destrage "Horsepower" / new album title?   [Metal Blade Records]
+4iHXsA9yV8M |  | Destrage "Horsepower" / new album title? |
+# Destrage "Terrestrial Cut Off" / new album title?   [Metal Blade Records]
+Yabd2kXR-H0 |  | Destrage "Terrestrial Cut Off" / new album title? |
+# Destrage "2,756,143" / new album title?   [Metal Blade Records]
+4D3lleFjE5c |  | Destrage "2,756,143" / new album title? |
+# Cannibal Corpse "Gore Obsessed" and "Hammer Smashed Face" LP Stream   [Metal Blade Records]
+meqVjg3GztQ |  | Cannibal Corpse "Gore Obsessed" and "Hammer Smashed Face" LP Stream |
+# Good Tiger "Such a Kind Stranger (Redux)" (Blacklight Media)   [Metal Blade Records]
+zV83lQ-fkJE |  | Good Tiger "Such a Kind Stranger (Redux)" (Blacklight Media) |
+# Downfall of Gaia "Ethic of Radical Finitude" LP Stream   [Metal Blade Records]
+m6SLZDGdLW4 |  | Downfall of Gaia "Ethic of Radical Finitude" LP Stream |
+# The Crown "Crowned In Terror" LP Stream   [Metal Blade Records]
+GeNGf8cbS3A |  | The Crown "Crowned In Terror" LP Stream |
+# King Diamond "Songs for the Dead Live " LP Stream   [Metal Blade Records]
+iHfv1OKlE0I |  | King Diamond "Songs for the Dead Live " LP Stream |
+# Mother Feather "Man, I Wish You Were Here" (Blacklight Media)   [Metal Blade Records]
+BFGviWH2NKs |  | Mother Feather "Man, I Wish You Were Here" (Blacklight Media) |
+# GWAR "Ragnarök" LP Stream   [Metal Blade Records]
+taGSF_dg8MU |  | GWAR "Ragnarök" LP Stream |
+# Ensiferum "One Man Army (Limited Edition Double LP)" LP Stream   [Metal Blade Records]
+NccUEQ1rcwU |  | Ensiferum "One Man Army (Limited Edition Double LP)" LP Stream |
+# Goatwhore "A Haunting Curse" (Split Vinyl)  LP Stream   [Metal Blade Records]
+Iclm-Dm1rRs |  | Goatwhore "A Haunting Curse" (Split Vinyl) LP Stream |
+# Goatwhore "A Haunting Curse (Split Vinyl)" LP Stream   [Metal Blade Records]
+5tixk6xUJB0 |  | Goatwhore "A Haunting Curse (Split Vinyl)" LP Stream |
+# Beer tasting with Ensiferum at MetalDays 2018   [Metal Blade Records]
+SraxfJR4McQ |  | Beer tasting with Ensiferum at MetalDays 2018 |
+# Mercyful Fate "9"  LP Stream   [Metal Blade Records]
+RZ-aE4dljFY |  | Mercyful Fate "9" LP Stream |
+# King Diamond “No Presents For Christmas” LP Stream   [Metal Blade Records]
+utYHF-IjlZ0 |  | King Diamond “No Presents For Christmas” LP Stream |
+# Mother Feather "Red Hot Metal" (Blacklight Media)   [Metal Blade Records]
+zA4KcMCfUBU |  | Mother Feather "Red Hot Metal" (Blacklight Media) |
+# Cattle Decapitation "Medium Rarities"  LP Stream   [Metal Blade Records]
+aHIHn4fIJQc |  | Cattle Decapitation "Medium Rarities" LP Stream |
+# GOZU "They Probably Know Karate" (Blacklight Media)   [Metal Blade Records]
+kD5K_QZ1GdY |  | GOZU "They Probably Know Karate" (Blacklight Media) |
+# Cirith Ungol "Witch's Game" LP Stream   [Metal Blade Records]
+eQo3SyN4m7M |  | Cirith Ungol "Witch's Game" LP Stream |
+# Welcome To My Horror Collection   [Nuclear Blast Records]
+OPZLhndogA4 |  | Welcome To My Horror Collection |
+# Nothgard "Malady X" LP Stream   [Metal Blade Records]
+UMd-WHfBV1k |  | Nothgard "Malady X" LP Stream |
+# Nuclear Blast x musicMagpie 2 CDs for £10 sale!   [Nuclear Blast Records]
+PnFic-q-dIo |  | Nuclear Blast x musicMagpie 2 CDs for £10 sale! |
+# Anaal Nathrakh "A New Kind of Horror" LP Stream   [Metal Blade Records]
+pgBFRImLzSI |  | Anaal Nathrakh "A New Kind of Horror" LP Stream |
+# NOTHGARD "Malady X" (track by track) Part 2   [Metal Blade Records]
+PXpy8TOscMs |  | NOTHGARD "Malady X" (track by track) Part 2 |
+# NOTHGARD "Malady X" (track by track) Part 1   [Metal Blade Records]
+zpp7-a2N9ME |  | NOTHGARD "Malady X" (track by track) Part 1 |
+# Behemoth "I Loved You at Your Darkest" LP Stream   [Metal Blade Records]
+sNRlj0kzn2E |  | Behemoth "I Loved You at Your Darkest" LP Stream |
+# Revocation "The Outer Ones" LP Stream   [Metal Blade Records]
+_ZhSOiDYE6s |  | Revocation "The Outer Ones" LP Stream |
+# Monstrosity "The Passage of Existence" LP Stream   [Metal Blade Records]
+YJ2NXsCx9i0 |  | Monstrosity "The Passage of Existence" LP Stream |
+# Satan "Cruel Magic" LP Stream   [Metal Blade Records]
+B7K5y1XpjwU |  | Satan "Cruel Magic" LP Stream |
+# Mercyful Fate 'Don't Break the Oath' 3D Vinyl™ Special Ltd. Edition & King Diamond Rock Iconz™   [Metal Blade Records]
+NeJyUcBwHCU |  | Mercyful Fate 'Don't Break the Oath' 3D Vinyl™ Special Ltd. Edition & King Diamond Rock Iconz™ |
+# Rivers of Nihil "Monarchy" LP Stream   [Metal Blade Records]
+MRdBLnDjwy4 |  | Rivers of Nihil "Monarchy" LP Stream |
+# GWAR “This Toilet Earth” LP Stream   [Metal Blade Records]
+6OAbwEbUYeQ |  | GWAR “This Toilet Earth” LP Stream |
+# ALMANAC in Korea 2018 (OFFICIAL)   [Nuclear Blast Records]
+MJOd2F12AcU |  | ALMANAC in Korea 2018 |
+# Primordial "Storm Before Calm" LP Stream   [Metal Blade Records]
+0QJE0b4GCKE |  | Primordial "Storm Before Calm" LP Stream |
+# King Diamond "The Spider’s Lullabye" LP Stream   [Metal Blade Records]
+29CCtd_mMGo |  | King Diamond "The Spider’s Lullabye" LP Stream |
+# Redemption "Long Night's Journey into Day" LP Stream   [Metal Blade Records]
+eBwg52AXEIU |  | Redemption "Long Night's Journey into Day" LP Stream |
+# Lizzy Borden: Archives- Pleasures 1999   [Metal Blade Records]
+MNb1slvLN1g |  | Lizzy Borden: Archives- Pleasures 1999 |
+# Lizzy Borden: Archives- Scruffy O'shea 1999   [Metal Blade Records]
+1mz0mixxyR8 |  | Lizzy Borden: Archives- Scruffy O'shea 1999 |
+# Lizzy Borden: Archives Jaxx club 2007   [Metal Blade Records]
+xEwL_Pwq2NM |  | Lizzy Borden: Archives Jaxx club 2007 |
+# Lizzy Borden: Archives- Galaxy theater orange county CA 2006   [Metal Blade Records]
+MEi2d1JWMxI |  | Lizzy Borden: Archives- Galaxy theater orange county CA 2006 |
+# Lizzy Borden Archives Howard's club 2001   [Metal Blade Records]
+maAZvfR0UrQ |  | Lizzy Borden Archives Howard's club 2001 |
+# King Diamond "The Eye" (Picture Disc) LP Stream   [Metal Blade Records]
+claaU1geK6E |  | King Diamond "The Eye" (Picture Disc) LP Stream |
+# EPICA vs Attack On Titan songs (SPECIAL COVERS EP: OUT WORLDWIDE)   [Nuclear Blast Records]
+jX8ogz9Y8jI |  | EPICA vs Attack On Titan songs (SPECIAL COVERS EP: OUT WORLDWIDE) |
+# Lizzy Borden Archives- the Fox club 2003   [Metal Blade Records]
+epQoH1w7IWo |  | Lizzy Borden Archives- the Fox club 2003 |
+# Lizzy Borden: Archives-performing in Los Angeles CA On Friday the 13th 1985   [Metal Blade Records]
+eBvCXzSKK8Q |  | Lizzy Borden: Archives-performing in Los Angeles CA On Friday the 13th 1985 |
+# Lizzy Borden: Archives-Appointment with death tour 2007- Club Loaded NY   [Metal Blade Records]
+Zh3amWcOn9M |  | Lizzy Borden: Archives-Appointment with death tour 2007- Club Loaded NY |
+# Lizzy Borden: Archives- Deal with the devil tour-Five points music hall 2001   [Metal Blade Records]
+iFxX6RNV1Rg |  | Lizzy Borden: Archives- Deal with the devil tour-Five points music hall 2001 |
+# Lizzy Borden:Archives- Las Vegas NV Empire Ball Room 2006   [Metal Blade Records]
+KmrSdmqxJQ4 |  | Lizzy Borden:Archives- Las Vegas NV Empire Ball Room 2006 |
+# EPICA vs Attack On Titan songs (COMIC-CON SAN DIEGO 2018)   [Nuclear Blast Records]
+GpJTR084FzU |  | EPICA vs Attack On Titan songs |
+# Fates Warning "Perfect Symmetry" re-issue LP Stream   [Metal Blade Records]
+0QH1UWgWsSI |  | Fates Warning "Perfect Symmetry" re-issue LP Stream |
 
 ## Groupes homonymes sur Metal Archives : choisis le bon (0)  ->  groupe | NOM | ID
 
@@ -10,4 +610,304 @@
 ## Groupes introuvables sur Metal Archives (0) : absents, ou orthographe différente ?
 # Si le groupe existe sous un autre nom :  groupe | NOM_DU_TITRE | ID     ;  s'il n'y est pas, rien à faire.
 
-## Vidéos ignorées automatiquement (0) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (4751) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         Lifesick "No Bark, All Bite" | December 3rd   [Metal Blade Records]  4-Q1lpwEHwI
+# short         SUBHUMAN SCUUUUUUUM! Prep those stank-faces because this one's nasty. New Celestial Sanctuary!   [Metal Blade Records]  oNJoZNMTnC4
+# short         The new Tanith single "Convocations of Eagles" has been out for a week already!   [Metal Blade Records]  WaQ-Os0UdBc
+# short         Become all that you hate. Thus love all that you are. | Last round of Cloak's "Nigredo - Initium".   [Metal Blade Records]  XSBXvuPgPeQ
+# short         Celestial Sanctuary's new single "Subhuman Scum" is now playing!   [Metal Blade Records]  vOk6xJiLNKA
+# short         Chaosbay's new single/video "Good" is now playing! | New album out March 12th!   [Metal Blade Records]  gBXXw2OngK8
+# short         Tanith's new single, "Convocation of Eagles" now playing! | New album, out Feb. 19th!   [Metal Blade Records]  HdEtNhzJPoU
+# short         Chaosbay "GOOD" ft. Enemy Inside | Wednesday Nov. 18th   [Metal Blade Records]  KAYAEl-XMes
+# short         Tanith "Convocation of Eagles" | November 17th @ 9AM PT   [Metal Blade Records]  cjwNVNTMsF0
+# short         Next Celestial Sanctuary track is on the horizon! One last dive into "Lashed by Chain"!   [Metal Blade Records]  TvE2-Q66nT0
+# short         200 Stab Wounds' Metal Blade debut, "Masters of Morbidity" dropped four years ago TODAY!   [Metal Blade Records]  hftfNBhXrok
+# short         Heads up Europe! Our Winter Sale has officially kicked off! Up to 70% off! Ends Dec. 8th!   [Metal Blade Records]  XGMcG9_4iwk
+# short         The Tanith crew are cooking something up...🎸| Keep your eyes/ears peeled...   [Metal Blade Records]  lALJ62WGXVc
+# short         I AM THE REAPER. I AM THE END COMPLETE. | Burn Eternal "Wounds I've Made" now playing!   [Metal Blade Records]  aEaSyZ2pVCM
+# short         FAR BEYOND THE WAKING DAWN, I LAY BEFORE THE THERION. | Cloak "Nigredo - Initium" now playing.   [Metal Blade Records]  rd4p5iWC59Y
+# short         Midnight - Satanic Attack Live! / Out Now   [Metal Blade Records]  Tlpf09NCNDg
+# album complet Midnight - Satanic Attack Live! (FULL ALBUM)   [Metal Blade Records]  UTf8tuVa88s
+# short         Whitechapel drops new video for "Bedlam"! 20th-Anniversary US/CAN tour kicks off NEXT WEEK!   [Metal Blade Records]  uN3knFwaEm0
+# short         Burn Eternal's new single "Wounds I've Made" is now streaming! Debut record drops February 26th!   [Metal Blade Records]  ejKnGiLmOi8
+# annonce       Metal Blade Records is proud to announce the signing of New York City’s IMPERIAL TRIUMPHANT!   [Metal Blade Records]  RMTOniuafsA
+# short         TAKE YOUR LIFE? I'D LOVE TO F*CKING TRY | 200 Stab Wounds' "Sweet Suicide" now playing!   [Metal Blade Records]  QAsdfM0itGY
+# short         Burn Eternal "Wounds I've Made" | Thursday Nov. 5th   [Metal Blade Records]  MpX7PXz_VPI
+# short         Master Boot Record's new album, "Computer Metal" is out now!   [Metal Blade Records]  6otoWTfaOEU
+# album complet MASTER BOOT RECORD - COMPUTER METAL (FULL ALBUM)   [Metal Blade Records]  5QyY0Nwu-kg
+# short         Lost without a sense that I'm awake | How's everyone been digging the new Fervence record?!   [Metal Blade Records]  yEntrxLeA28
+# short         200 Stab Wounds' new single, "Sweet Suicide" is NOW PLAYING.   [Metal Blade Records]  O1N1Oe39DIU
+# short         Throwing it back to Spell's video for "Unquiet Graves"! Human-made ART from @caitcryptid!   [Metal Blade Records]  FQVSFMG2o4c
+# short         Entheos' new video for "Hell is a Part of Me" is now playing!   [Metal Blade Records]  S6jglnEIpQg
+# short         Yoth Iria drops new video for "Dare To Rebel"! EU tour coming in March with Thulcandra & Vorga!   [Metal Blade Records]  S4HIUPwqYcM
+# short         Entheos "Hell is a Part of Me" | New video Wednesday   [Metal Blade Records]  -e2SBIbtUys
+# short         Entheos' new record, "Empty on the Inside" is OUT NOW! Video for "Hell is a Part of Me" on Tuesday.   [Metal Blade Records]  GtZxZENAQEQ
+# short         King Diamond's picture disc reissue of "Halloween" is officially OUT NOW!   [Metal Blade Records]  Az6A8PuWl1A
+# album complet Entheos - Empty on the Inside (FULL ALBUM)   [Metal Blade Records]  ulI0-ib4lZg
+# short         Hardcore dancing for self-defense  🚚 @bigassmftruck 🚚   [Nuclear Blast Records]  bpGdVONgM9Y
+# short         Lifesick drops new single, "All Eyes On Me"! New album out January 22nd!   [Metal Blade Records]  pPwDhzXj4As
+# short         Broken By The Scream unleashes their new single, "Parallel Universe"! | Watch/listen NOW!   [Metal Blade Records]  p980WwRnEYs
+# short         Fervence's new video for "Oculum" is now playing! | New album out everywhere.   [Metal Blade Records]  tBUDlnIMLl4
+# short         Chaosbay signs to Metal Blade! New single, "Egosystem" now playing!   [Metal Blade Records]  DkN-ZiupQOk
+# short         Gradience drops new video for "Vermin"! Check it out NOW!   [Metal Blade Records]  HYZr-ZQGTRI
+# short         'TIL THE FINAL MAN FOR FATHERLAND! Ensiferum's "Winter Storm" celebrates its 2nd anniversary!   [Metal Blade Records]  oOGcjQlsWL8
+# short         THE SKY HAS GONE YET THE CLOUDS HAVE NEVER FADED! Wretched's "Decay" dropped a year ago today!   [Metal Blade Records]  cDunaba2ZEw
+# short         Fervence's new album, "Constructs" is OUT NOW!   [Metal Blade Records]  A82HEC6PKAg
+# short         DISSECTING MY DATA CORPSE...Coming at you full force with some shred! Revocation "Data Corpse"   [Metal Blade Records]  TXD3gkAOVGA
+# album complet Fervence - Constructs (FULL ALBUM)   [Metal Blade Records]  s_vt0-ubZZ4
+# short         Midnight gives you another taste of "Satanic Attack LIVE" with the sounds of "Violence On Violence"!   [Metal Blade Records]  5YalpvEfIMk
+# short         DEATH COMES FOR ALL, CAN'T YOU HEAR THEM SING? | Celestial Sanctuary "Lashed by Chain"   [Metal Blade Records]  UqSaJLBDP-s
+# short         RAM's drops new video for title track off their new album, "Against"!   [Metal Blade Records]  OZ4hojppMmQ
+# short         Two Monstrosity classics get their long-awaited vinyl reissues! "Millennium" / "In Dark Purity"   [Metal Blade Records]  Uj-6K-3r7Wk
+# short         RAM's new record, "Against" is officially OUT NOW! Heavy f*cking metal at its finest!   [Metal Blade Records]  PMDc5ueFbl0
+# short         Wolfbrigade's new album, "Howl From Underground" is OUT NOW!   [Metal Blade Records]  u-nUQyUzvAY
+# album complet RAM - Against (FULL ALBUM)   [Metal Blade Records]  fz329sFi06k
+# short         Celestial Sanctuary unleashes their new single, "Lashes by Chain"! New album out Jan. 22nd!   [Metal Blade Records]  KOqkQLlp2lg
+# short         Monstrosity - Millennium & In Dark Purity LP re-issues   [Metal Blade Records]  KD5W84UOEDk
+# short         Revocation Needs Sleep on Tour!   [Metal Blade Records]  YMPRcNBmHe4
+# short         One last round of Revocation's "Data Corpse"? YES. Let's do it.   [Metal Blade Records]  emZ35RuiLYk
+# short         Armored Saint drops new visualizer for "Not On Your Life"!   [Metal Blade Records]  51yjd6_hITQ
+# short         ALL FATES BE MINE! One last dive back into Fervence's "Ascension"!   [Metal Blade Records]  t-uvSApZHz0
+# short         King Diamond - Halloween / New Art & Picture Disc   [Metal Blade Records]  Xui2zl6k08A
+# short         Wolfbrigade unleashes their next single, "Doomrunner"!   [Metal Blade Records]  NgBN9rywy7k
+# short         COME WITH ME. SCREAM. BLEED. | 200 Stab Wounds "Pangs of Conscience" - now playing!   [Metal Blade Records]  E1rTzswmAc0
+# short         And after all of the manifestations of my realities ✨️ | Fervence "Ascension" • now playing   [Metal Blade Records]  x5ZwZgCpqXI
+# short         RAM's new single, "Abattoir" is now playing!   [Metal Blade Records]  J9GZ4dLsDFA
+# short         All-knowing, all-seeing • Lurking in darkness, breeding | Revocation "Data Corpse"   [Metal Blade Records]  UVdAaeNTs7g
+# short         RAM - "Abattoir" • TOMORROW!   [Metal Blade Records]  4sdws9uKy-Q
+# short         Fervence's new track, "Ascension" is now playing!   [Metal Blade Records]  2ibh2AEe-4M
+# short         Revocation's new video for "Data Corpse" is PLAYING NOW!   [Metal Blade Records]  jTQRNLQMizM
+# short         Midnight back at it AGAIN with their latest heater, "Satanic Attach LIVE"!   [Metal Blade Records]  wTPLa9qmpcg
+# short         200 Stab Wounds drops new single, "Pangs of Conscience"! New album drops Feb. 19th 2027!   [Metal Blade Records]  O1xQhM7srNI
+# short         TWO HEADED DOG • IN GLOOM AND DREAD | Wolfbrigade "Cold War Bootlicker" • NOW PLAYING   [Metal Blade Records]  r53QIYTIfZ0
+# short         Revocation "Data Corpse" | New video drops Sept. 12th!   [Metal Blade Records]  WzxUMuRFH_U
+# short         Master Boot Record drops new single "Dot Matrix"! New album, 'Computer Metal' coming October 30th!   [Metal Blade Records]  4dDD6p17yYQ
+# album complet Harlott - Exsequiis (FULL ALBUM)   [Metal Blade Records]  YnWtTMg7WNE
+# short         Gradience drops new video for "Agony"! New album, 'Anomaly' OUT NOW!   [Metal Blade Records]  LEUi1mscCYY
+# short         Wolfbrigade drops new single, "Cold War Bootlicker"! New album drops October 9th!   [Metal Blade Records]  YhAx_eJnN7c
+# short         Gavels down and the sentence chosen! Harlott's upcoming record, "Exsequiis" drops NEXT WEEK!   [Metal Blade Records]  hgdgf-l3bL4
+# short         BEHEMOTH - In League With Satan (feat. Shagrath of Dimmu Borgir)   [Nuclear Blast Records]  jpajFaQBOFg
+# album complet Gradience - Anomaly (FULL ALBUM)   [Metal Blade Records]  qxnQhZJsRsE
+# short         LET THE NIGHT BLADE FEED! RAM's new single "Night Blade" is now playing!   [Metal Blade Records]  AIhobVWom5A
+# short         RAM • "NIGHT BLADE" | TOMORROW   [Metal Blade Records]  e_AQDRs8lYU
+# short         Exumer drops new video for "Blinding Skies"! | New record, 'Death Mask Messiah' OUT NOW!   [Metal Blade Records]  uSlwB1dfKa8
+# short         The creeping death inside my veins. Spreading until I'm six feet deep | New Fervence track out now!   [Metal Blade Records]  b9k-xPY40hE
+# short         No better paradise than a THRASH paradise! New Exumer record, "Death Mask Messiah" OUT NOW!   [Metal Blade Records]  968L4WHpf4Q
+# short         Entheos' new single, "Undone" is now playing!   [Metal Blade Records]  -ALeGImcGTI
+# short         Exumer's new album, 'Death Mask Messiah' is OUT NOW!   [Metal Blade Records]  uqIJIw_h5JM
+# album complet Exumer - Death Mask Messiah (FULL ALBUM)   [Metal Blade Records]  uzFweSL9i0Y
+# short         The Night Eternal's new video for, "Eurydice (Don't Look Back)" is now playing!   [Metal Blade Records]  O2d6evIFojA
+# short         The Night Eternal's new album, 'Cold Velvet' is OUT NOW!   [Metal Blade Records]  2HBDr2m40yQ
+# short         Infiltrate houses corrupt and infect! 🤘🏼 | RAM's "Ghost Emperor" is now streaming!   [Metal Blade Records]  tYqFHxD_1Po
+# album complet The Night Eternal - Cold Velvet (FULL ALBUM)   [Metal Blade Records]  4hJQk2XnlCQ
+# short         Fervence - Zenith | TOMORROW   [Metal Blade Records]  I1-KWYqXXg4
+# unboxing      The Night Eternal - Cold Velvet (Unboxing)   [Metal Blade Records]  7dRlIMPA8a8
+# unboxing      Exumer - Death Mask Messiah | Unboxing w/ Mem V. Stein   [Metal Blade Records]  1eGaQaYFOnw
+# short         Harlott thrashing their way back with a new banger! "The Joyful Strain" is now streaming!   [Metal Blade Records]  RPi65j_7uYw
+# short         ...every heartbeat on your way leaves its mark ✨️ | Another round of The Night Eternal's latest!   [Metal Blade Records]  GHVpl-2tdQM
+# short         RAM launches new single! "Ghost Emperor" now streaming!   [Metal Blade Records]  8aKVnABhgP4
+# short         Time to unbox The Night Eternal's limited edition boxset of 'Cold Velvet'!   [Metal Blade Records]  kMxuCprCzC8
+# short         TOLMINATOR FESTIVAL - Metal x Unicorns (SHORTS)   [Nuclear Blast Records]  1WpAjKadzys
+# short         CABAL - Finishing your set at @Tolminator and jumping straight into an icy river (SHORTS)   [Nuclear Blast Records]  wKDpITO0KVM
+# short         Psycroptic's very own Joe Haley SHREDS through his playthrough of "Gathering A Venomous Herd"!   [Metal Blade Records]  gbeCiP4WV9o
+# short         Exumer's new track, "Allocated Savagery" is now playing!   [Metal Blade Records]  dWth554sEsk
+# short         TOLMINATOR FESTIVAL - Wearing a kilt to watch @bleedfromwithin 🤌   [Nuclear Blast Records]  R1ffOKrOuh8
+# short         The Night Eternal unleashes a new single! Experience "The Veins of Time"!   [Metal Blade Records]  a3b4c67_fnE
+# short         Your silence screams louder than words | North Sea Echoes' new record is now streaming!   [Metal Blade Records]  Fup3hdxY1Z0
+# short         I've worn you like a golden crown. | One last dive into Entheo's "Golden Crown"!   [Metal Blade Records]  C3Os-gVY8EE
+# short         ANNIHILATION UNFOLDS, THIS WORLD ABLAZE | Psycroptic's new record is streaming NOW!   [Metal Blade Records]  GBYpQvg1iqg
+# short         Broken By The Scream's "花鏑[HANAKABURA]" dropped last week! How's everyone digging the new track?!   [Metal Blade Records]  WMZ6l8FjXKM
+# short         North Sea Echoes' new video, "I'll Leave a Light On" is now playing! New album OUT NOW!   [Metal Blade Records]  KardSAOEfBk
+# short         THEY NEVER COME. Entheos' new single, "Golden Crown" | Now Playing   [Metal Blade Records]  eCm9Rpu8rzo
+# short         North Sea Echoes' new album, 'How To Cast A Shadow' is OUT NOW!   [Metal Blade Records]  z6vBfFdJBvA
+# short         Broken By The Scream unleashes their new track, 花鏑[HANAKABURA] unto the world!   [Metal Blade Records]  ruwTBGf7e1U
+# short         Lift the Gjallarhorn, drink and you’ll be wise. New Amon Amarth single now playing!   [Metal Blade Records]  5J2P8ivdjyE
+# short         Amon Amarth's new single, "Gjallarhorn" is now playing!   [Metal Blade Records]  MqZCMc6CSfY
+# short         Broken By The Scream - "Hanakabura" coming Friday!   [Metal Blade Records]  RzIAU6IGPBo
+# short         Ray Alder and Jim Matheos sit down for a performance of Fates Warning's "Under the Sun"   [Metal Blade Records]  EE86ZOv5dqk
+# short         Entheos unveils their new single, "Golden Crown" | New album, 'Empty on the Inside' out Oct. 23rd!   [Metal Blade Records]  q7Or5kptmTI
+# album complet Psycroptic - The Pulse of Annihilation (FULL ALBUM)   [Metal Blade Records]  D_QWx9KV6V0
+# short         Psycroptic drops new video for "Ashes Of A New Dawn" | New album drops TOMORROW!   [Metal Blade Records]  Y0SGwO0LKWY
+# album complet If These Trees Could Talk - The Hidden Hand (FULL ALBUM)   [Metal Blade Records]  _FXPGGCdREE
+# short         If These Trees Could Talk's new album 'The Hidden Hand' is OUT NOW!   [Metal Blade Records]  RfYL07fXXws
+# short         Exumer's new record, 'Death Mask Messiah' drops Aug. 28th! New video out now!   [Metal Blade Records]  geeLIwf6IQg
+# short         LIFESICK | At War With You | Now Streaming!   [Metal Blade Records]  FTYAsHWDROQ
+# short         THIS WORLD IS OURS! Whitechapel's 'This Is Exile' celebrates its 18th year TODAY! What a CLASSIC!   [Metal Blade Records]  bbxmJt8sMoI
+# short         Harlott launches new single, "Trial By Liar" | New album, 'Exsequiis' out Sept. 11!   [Metal Blade Records]  dA9Edm0MsOA
+# short         GREEN LUNG - Evil in this House (SHORTS)   [Nuclear Blast Records]  onzGTelCUtU
+# short         GREEN LUNG - A Motörhead meets Deep Purple homage to London’s Necropolis Railway (SHORTS)   [Nuclear Blast Records]  YFCKZOgmsFU
+# short         The Night Eternal's new single, "Caught In A Spell" is now playing!   [Metal Blade Records]  EeNPNZ4iI20
+# short         DOES HATE MEAN FREEDOM! Unearth's 'The Oncoming Storm' celebrates it's 22nd year today!   [Metal Blade Records]  pWA4KJbmSR4
+# annonce       Gradience announces new record, 'Anomaly' out Sept. 4th! New single, "White Noise" now playing!   [Metal Blade Records]  mtIIVrWiaAk
+# short         SPEAK MY NAME AND FEEL THE EARTH SHAKE! Whitechapel's 'Mark of the Blade' celebrates 10 YEARS TODAY!   [Metal Blade Records]  L3z0pJhAMYw
+# short         Psycroptic drops another HEATER! New single "No Blade Of Grass" | Now Playing!   [Metal Blade Records]  26o6yNOAXGM
+# short         Endseeker's new video for "True Survivor" ft. Lord of the Lost is NOW PLAYING!   [Metal Blade Records]  _sbtcCVI3nc
+# short         Endseeker x Lord of the Lost | TRUE SURVIVOR | TOMORROW   [Metal Blade Records]  hEKZv6EnoYM
+# album complet Endseeker - Coffin Born (FULL ALBUM)   [Metal Blade Records]  OEJbJHhnjBE
+# short         MY PENANCE WITH BLOOD BE REPAID!🩸 | The Black Dahlia Murder 'Unhallowed' celebrates its 23rd!   [Metal Blade Records]  cPiZgAVSkTA
+# short         North Sea Echoes drops new single "Enjoy The View"! New album out July 24th!   [Metal Blade Records]  Di6uizO-NT4
+# short         AND I WILL RISE, AND CARRY ON | The Night Eternal "Where This World Ends" | Now Playing   [Metal Blade Records]  NI7Dkbt6BQs
+# short         Rivers Of Nihil launches new video for "Hellbirds" LIVE in Helsinki!   [Metal Blade Records]  B3z0KCHzAOw
+# short         Collector's edition picture discs for SEVEN Midnight releases are OUT NOW!   [Metal Blade Records]  jKzfWh3QQWg
+# short         Allegaeon's new video for "Dark Matter Dynamics" now playing!   [Metal Blade Records]  -ccrfkQpBKE
+# short         Allegaeon | Dark Matter Dynamics | New video premieres Thursday 6.11.   [Metal Blade Records]  blnTIaf4GA4
+# short         Some more If These Trees Could Talk coming your way! New single, "Sea Of Glass" is now playing!   [Metal Blade Records]  mJPfzZgNgqI
+# short         Endseeker's final EP 'Coffin Born' unboxed!   [Metal Blade Records]  K1f_PXpK_R0
+# short         A Soilent Green classic has been given the reissue treatment! 🤘   [Metal Blade Records]  XBDncbT87YE
+# short         The Night Eternal drops new single! "Where This World Ends" now playing!   [Metal Blade Records]  88MotVGWI7w
+# short         Armored Saint's new video for "Every Man-Any Man" is now playing!   [Metal Blade Records]  sQmLmYNlV6E
+# short         Psycroptic's new video/single for "Gathering a Venomous Herd" is NOW PLAYING!   [Metal Blade Records]  efErLeIrT9w
+# album complet Armored Saint - Emotion Factory Reset (FULL ALBUM)   [Metal Blade Records]  -PdXr98ZRiA
+# short         The 40th-anniversary edition of Slayer's 'Hell Awaits' is STREAMING NOW!   [Metal Blade Records]  F9LPSg92bng
+# short         GOZU 'VI' is OUT NOW!   [Metal Blade Records]  Cl05Vavbif8
+# short         Slayer's 40th-Anniversary reissues of 'Hell Awaits' are OFFICIALLY OUT NOW!   [Metal Blade Records]  ArVDaTWoXgs
+# album complet Gozu - Gozu VI (FULL ALBUM)   [Metal Blade Records]  Qxwd4qra4Qc
+# interview     MADNESS ON WHEELS• The first of a 13-part interview series with the dudes in Endseeker!   [Metal Blade Records]  RetOCb92OFM
+# short         Mid-week vibe check with new tunes from If These Trees Could Talk! 🌳 “Blurry Creatures” now playing!   [Metal Blade Records]  F4VVGz9n_OI
+# short         WE BECOME THE SCOURGE! Cattle Decapitation unleashed 'Terrasite' unto the world THREE years ago!   [Metal Blade Records]  OAKsAq1ocgo
+# short         Yoth Iria's new video for "Harut Government Fallen" is now playing! New album OUT NOW!   [Metal Blade Records]  Tub4EOVdymA
+# short         Yoth Iria’s new record, ‘Gone With The Devil’ is OUT NOW!   [Metal Blade Records]  Z1V0uELsINA
+# album complet Yoth Iria - Gone with the Devil (FULL ALBUM)   [Metal Blade Records]  GxyKB4iZAV8
+# album complet Ingested - Denigration (FULL ALBUM)   [Metal Blade Records]  6KtmMYDefj4
+# short         Take another dive into Endseeker's "Enemies Of Peace"!   [Metal Blade Records]  yT6WrZBjiY0
+# short         If These Trees Could Talk unveil their new single "Blurry Creatures"! New album out July 10th!   [Metal Blade Records]  3Xk6yIYb1JI
+# short         Whitechapel vinyl reissues for Mark Of The Blade / Our Endless War hit the shops!   [Metal Blade Records]  imq2Zh-3WiE
+# short         Endseeker drops new single from their final EP. Check out "Enemies Of Peace" NOW! #metal   [Metal Blade Records]  V5f9W9HAkYs
+# unboxing      Whitechapel - Mark Of The Blade / Our Endless War (Unboxing)   [Metal Blade Records]  xEdziKxKkng
+# short         Time to take another shot! Dive back into Armored Saint's "Hit A Moonshot"!   [Metal Blade Records]  91SBs_LL6AQ
+# short         Six Feet Under's new video for "Mister Blood And Guts" is now playing!   [Metal Blade Records]  AhkrjC2Wjoc
+# unboxing      Goo Goo Dolls - Hold Me Up / Jed (Unboxing)   [Metal Blade Records]  hDB6Udc3oIk
+# short         Two Goo Goo Dolls classics are getting the reissue treatment on wax!   [Metal Blade Records]  VmAXvsoKlrE
+# short         Six Feet Under's new record, 'Next To Die' is officially out NOW! New video dropping Tuesday!   [Metal Blade Records]  O6X0exzQuaQ
+# album complet Six Feet Under - Next to Die (FULL ALBUM)   [Metal Blade Records]  6ZWbgy4HERw
+# short         Armored Saint's new single/video for "Hit A Moonshot" is now playing!   [Metal Blade Records]  dRJ0udTB4tQ
+# unboxing      The Last Ten Seconds Of Life - The Dead Ones (Unboxing)   [Metal Blade Records]  fnHpza0mzUI
+# short         Time to unbox The Last Ten Seconds Of Life's 'The Dead Ones'! #metal   [Metal Blade Records]  clXN10N5g0E
+# short         DIMMU BORGIR - Lobo has a new soundtrack (SHORTS)   [Nuclear Blast Records]  5BcNdaPgxf4
+# short         The Last Ten Seconds of Life’s new album, ‘The Dead Ones’ is OUT NOW! New video for "Rat Trap" live!   [Metal Blade Records]  IcaeXHX_vu8
+# short         Vomitory's 'In Death Throes' has been out for entire WEEK! Let's unbox some of that sweet wax!   [Metal Blade Records]  jHfxICMiIlc
+# unboxing      Vomitory - In Death Throes (Unboxing)   [Metal Blade Records]  NDDctGePigU
+# album complet The Last Ten Seconds of Life - The Dead Ones (FULL ALBUM)   [Metal Blade Records]  Uml-B_n6_AM
+# short         GOZU treating you this fine Thursday to another new track! "Corinthian Leatherface" is now playing!   [Metal Blade Records]  xld2I2-_f2Q
+# short         Cannibal Corpse ‘Violence Unimagined’s 5th anniversary TODAY! Unrelenting brutality from the best!   [Metal Blade Records]  vjBYIs_c4IA
+# short         Another round of Six Feet Under's "Mutilated Corpse in the Woods" to get you through the week!   [Metal Blade Records]  DmjWTXyACCk
+# unboxing      Slayer - Hell Awaits 40th Anniversary Box Set (Unboxing)   [Metal Blade Records]  zH20eI2BniE
+# short         SLAYER! Let's unbox the 'Hell Awaits' 40th anniversary boxset! Picked yours up yet?! Out May 15th!   [Metal Blade Records]  fY7LsWnyc4U
+# short         Blessed be he who enters, the end is the new beginning. Another dive into Yoth Iria's latest single!   [Metal Blade Records]  6n2_lrCSwC4
+# short         Vomitory's new record, 'In Death Throes' is officially OUT NOW! #metal #deathmetal   [Metal Blade Records]  gNs7FS7sFIk
+# album complet Vomitory - In Death Throes (FULL ALBUM)   [Metal Blade Records]  8GU252sXFjw
+# unboxing      SEPULTURA - The Cloud of Unknowing unboxing (SHORTS)   [Nuclear Blast Records]  zfhhRceOugo
+# short         Tuesday The Sky's Dennis Leeflang drops a drum sesh for "Set Fire to the Stars"!   [Metal Blade Records]  6Ye4Kz4Lxm8
+# short         Yoth Iria keeps the heavy coming! New single, "Blessed Be He Who Enters" now playing! #metal   [Metal Blade Records]  FzZJdFujv9I
+# short         New Six Feet Under track just dropped! Stream "Mutilated Corpse In The Woods" NOW! #deathmetal   [Metal Blade Records]  KZ2fvn_kMgU
+# short         Allegaeon's 'The Ossuary Lens' celebrated its first year over the weekend! Let's take a dive back!   [Metal Blade Records]  6N2k95enxqI
+# short         NUCLEAR BLAST RECORDS - Riffs & Realms: When the GM hasn't thought things through... (SHORTS)   [Nuclear Blast Records]  dEv2FRJbIOE
+# short         Let's run it back to Vomitory's "Wrath Unbound"! #deathmetal #metal   [Metal Blade Records]  cjBKboDvbh4
+# short         Ingested launches a new track! "Watch You Fold" ft. Dying Fetus' John Gallagher is NOW STREAMING!   [Metal Blade Records]  yXN9q92rm08
+# short         ICYMI: Spell launched their new single "Take My Life" last week! Another masterful track! #metal   [Metal Blade Records]  XBcpkdRfnN8
+# short         The mighty Armored Saint back at it again! Let's dive back into "Close to the Bone"! #metal   [Metal Blade Records]  PiW1ynG_L6E
+# short         NUCLEAR BLAST RECORDS - Riffs & Realms: Getting rid of goblins... (SHORTS)   [Nuclear Blast Records]  xXAhP29k3VQ
+# short         DIMMU BORGIR - Ulvgjeld & Blodsodel (SHORTS)   [Nuclear Blast Records]  kXvNrs3uAcM
+# short         SLAM IT UP! The Last Ten Seconds Of Life • Make It To Heaven | NOW PLAYING #metal #slammetal   [Metal Blade Records]  MnFzlS0E5Z8
+# short         Vomitory coming in hot with another new banger! "Wrath Unbound" is NOW PLAYING! #metal #thrashmetal   [Metal Blade Records]  6UQwuXTvYdw
+# short         SEPULTURA - The Place out now (SHORTS)   [Nuclear Blast Records]  v9XxCAxz8nc
+# short         Time to unleash the groove with another dive into GOZU's "Banacek"! #stonerrock #metal #stonermetal   [Metal Blade Records]  HONvHS9WqGI
+# short         New Armored Saint is upon us! "Close To The Bone" is now playing! New album out this May! #metal   [Metal Blade Records]  vhVwC9rOuGs
+# short         Armored Saint • Close To The Bone • TOMORROW   [Metal Blade Records]  flqA9eedTdA
+# short         Monstrosity's "Screams Over Europe" tour is coming up QUICK! #metal #deathmetal   [Metal Blade Records]  RcNFAZD-Lk0
+# short         NUCLEAR BLAST RECORDS - Riffs & Realms: Critical hit! (SHORTS)   [Nuclear Blast Records]  wf-5phwogxQ
+# short         Another round of Six Feet Under's "Unmistakable Smell Of Death"...let's GO! 👊🔥 #metal #deathmetal   [Metal Blade Records]  EeF7L3tHeic
+# short         Gradience drops their Metal Blade debut with the track "Master To The Slave"! Listen NOW!   [Metal Blade Records]  xkZMwJom-FU
+# short         GOZU unveils new track/video! "Banacek" is now playing! New album out May 15th!   [Metal Blade Records]  kLauS_nNsDc
+# short         New 15th anniversary variants for Midnight's 'Satanic Royalty' are available NOW!   [Metal Blade Records]  lngwM6tIAK0
+# short         Monstrosity treats you this fine Monday morning with a new video for "Banished To The Skies"!   [Metal Blade Records]  btBaFgQyemU
+# short         IN FLAMES - Meet Your Maker (SHORTS)   [Nuclear Blast Records]  M9FvvX1H4vs
+# short         CORROSION OF CONFORMITY - You Or Me (SHORTS)   [Nuclear Blast Records]  lVBJaF7hq80
+# short         NUCLEAR BLAST RECORDS - Attending the SaskMusic Metal Summit in Saskatoon (SHORTS)   [Nuclear Blast Records]  SSSAIZ_04ls
+# short         Slayer's 40th Anniversary of the legendary 'Hell Awaits' drops in TWO MONTHS! PRE-ORDER NOW!   [Metal Blade Records]  _z6IUFAOgAw
+# album complet Monstrosity - Screams from Beneath the Surface (FULL ALBUM)   [Metal Blade Records]  73wELS7JayY
+# short         Allegaeon drops new lyric video for "Imperial"! Let the shred ensue!   [Metal Blade Records]  DXS_AY76KcU
+# short         BOUND BY GOD'S OWN BREATH • Another round of Yoth Iria's "The Blind Eye Of Antichrist"! #metal   [Metal Blade Records]  -a_O77SiKAM
+# short         Six Feet Under drops NEW single, "Unmistakable Smell Of Death"! New album out April 24th! #metal   [Metal Blade Records]  8hEsiIxHQ6s
+# short         Nine Treasures | On tour with Fear Factory & Mushroomhead   [Metal Blade Records]  8dudhEhWVc4
+# short         I’LL NEVER MAKE IT TO HEAVEN! Another round of The Last Ten Seconds Of Life's “Make It To Heaven”.   [Metal Blade Records]  GObyJEPB-1I
+# short         Whitechapel drops new video for "Nothing Is Coming For Any Of Us"! Turn those speakers up!   [Metal Blade Records]  N3fxApjuYJY
+# short         Let's take another dive into Vomitory's "For Gore And Country" to get the blood pumpin'! #deathmetal   [Metal Blade Records]  hfwx4U62lnw
+# album complet Necrofier - Transcend into Oblivion (FULL ALBUM)   [Metal Blade Records]  UBgAlTOsQXE
+# short         New The Last Ten Seconds Of Life single, "Make It To Heaven" ft. Signs Of The Swarm!   [Metal Blade Records]  vn-N1xt0Zn8
+# unboxing      A quick unboxing of Monstrosity's 'Screams From Beneath The Surface' EU vinyl! #unboxing #metal   [Metal Blade Records]  l1pH97G4KFY
+# unboxing      Monstrosity - Screams from Beneath the Surface | Unboxing   [Metal Blade Records]  NkEZzZ0ucdQ
+# album complet Cryptic Shift - Overspace & Supertime (FULL ALBUM)   [Metal Blade Records]  jXT_VsLlvVw
+# short         Yoth Iria's Metal Blade debut "The Blind Eye Of Antichrist” is NOW PLAYING!   [Metal Blade Records]  M7mBZdOm8IY
+# short         • ALL THINGS HAVE DIED | Another round of Monstrosity's "The Atrophied"!   [Metal Blade Records]  oa-bGfpRzAM
+# unboxing      Cryptic Shift - Overspace & Supertime | Unboxing   [Metal Blade Records]  z6ERxv48wiM
+# unboxing      Cryptic Shift - Overspace & Supertime | Unboxing   [Metal Blade Records]  uQ9BO48oFRE
+# short         Necrofier drops a new video for "Fires Of The Apocalypse I" | New album OUT NOW!   [Metal Blade Records]  2675nItrxdg
+# short         YOU WORM YOUR WAY IN. INSUFFERABLE SCUM. | Celestial Sanctuary   [Metal Blade Records]  k_0QtQ9skB0
+# short         Necrofier's new album, 'Transcend Into Oblivion' is OUT NOW! #blackmetal #metal #metalblade   [Metal Blade Records]  fgJ2ZdgsRtk
+# short         Psycroptic pulls out a rock CLASSIC with a monster cover of The Little River Band's "Falling"!   [Metal Blade Records]  r6yMi7XWzDE
+# short         Cryptic Shift's new album, 'Overspace & Supertime' is OUT NOW! #metalblade #thrashmetal #deathmetal   [Metal Blade Records]  MmczKv4DXtE
+# short         Vomitory unleashes their new single, "For Gore And Country" - dive into the shred! #deathmetal   [Metal Blade Records]  73Z6krYDv7o
+# short         NUCLEAR BLAST RECORDS - Riffs & Realms: What does a goblin sound like? (SHORTS)   [Nuclear Blast Records]  EbetgAq9MZ8
+# short         Monstrosity amps up your Wednesday with their newest single, "The Atrophied"! #deathmetal #metal   [Metal Blade Records]  Ou4Q72yk6j8
+# short         NUCLEAR BLAST RECORDS - Riffs & Realms: Getting eaten by a bear (SHORTS)   [Nuclear Blast Records]  KWTE3pdKYco
+# short         Celestial Sanctuary unleashes new track, "They Worm Their Way In"! #deathmetal #metal #metalblade   [Metal Blade Records]  QK_GX5Jhu98
+# short         W.E.B.'s new live album 'Darkness Alive' is OUT NOW! #symphonicmetal #metal #metalblade   [Metal Blade Records]  8Ea5Lgxsq2M
+# short         Cryptic Shift's Alexander Bradley shreds through "Cryogenically Frozen"! #metal #guitarsolo #guitar   [Metal Blade Records]  UuUdmJMzC_s
+# short         W.E.B. drops new video for "Into Hell Fire We Burn" LIVE; 'Darkness Alive' drops Friday! #metal   [Metal Blade Records]  l6m2ca2KdRg
+# short         Necrofier's new record drops next week! Here's one last round of "Fires Of The Apocalypse..."   [Metal Blade Records]  xWqAAq8ZOzU
+# short         Ingested "Merciless Reflection" ft. Damonteal Harris of Peeling Flesh | NOW PLAYING   [Metal Blade Records]  rEUTHFWgEnQ
+# short         The dead shall speak through me. • The Last Ten Seconds Of Life - The Dead Ones 🎵   [Metal Blade Records]  8zUrv0TfwRY
+# short         Void | Sign to Metal Blade Records   [Metal Blade Records]  lvIW23w2fnk
+# short         One last round of Monstrosity's "The Colossal Rage"? YES.   [Metal Blade Records]  vJa57OoeOi4
+# short         Cryptic Shift takes you on a cosmic journey with their newest single, "Cryogenically Frozen".   [Metal Blade Records]  Fnv27LICu1A
+# short         SYLOSIS - Lacerations out now! (SHORTS)   [Nuclear Blast Records]  sv63t5AdAFg
+# short         Calling all black metal fans! Necrofier's latest track "Fires Of The Apocalypse..." is now playing!   [Metal Blade Records]  DrYfgnMlnBw
+# short         Dead Heat - "Light Me Up" (Decibel Flexi Series EXCLUSIVE)   [Metal Blade Records]  LgjPuuLRS34
+# short         NUCLEAR BLAST RECORDS - Riffs & Realms out now (SHORTS)   [Nuclear Blast Records]  E9PGzTSZf10
+# short         Behold! Necrofier unveils "Fires Of The Apocalypse, Light my Path III"! #blackmetal #metal   [Metal Blade Records]  7whVxOwfkqM
+# short         ICYMI: Monstrosity released the ultimate shreddage last week! "The Colossal Rage" - NOW PLAYING   [Metal Blade Records]  v1pu2rkoME4
+# short         W.E.B. drops a new video for "Dragona" LIVE! #metal #metalblade #deathmetal #symphonicmetal   [Metal Blade Records]  lmgc0P_XWK4
+# short         After seven long years, Monstrosity returns! New track, "The Colossal Rage" is now playing! #metal   [Metal Blade Records]  kr8V2H0ESzs
+# short         Ingested smashing faces LIVE at the Arch Recording Studio! #ingested #metal   [Metal Blade Records]  5WCUqDAyvtE
+# short         ICYMI: Cryptic Shift hit the ground running with their new single, "Hexagonal Eyes" last week!   [Metal Blade Records]  S3V1kAc-ixw
+# short         RIFFS & REALMS - Meet ARVANT, Gutterborn Scum (SHORTS)   [Nuclear Blast Records]  bxAApGJxAdQ
+# short         The Last Ten Seconds Of Life unleashes new single, "The Dead Ones"! #metal #metalblade #deathcore   [Metal Blade Records]  BsrRqDmK2OE
+# short         SYLOSIS - New single Erased out now (SHORTS)   [Nuclear Blast Records]  kd456Ed9bNE
+# short         Cryptic Shift launches their new single, "Hexagonal Eyes"! Prepare for absolute SHRED! #metal   [Metal Blade Records]  rGOZ0fj0OVA
+# short         IOTUNN's 'Waves Over Copenhell' is OUT NOW! #iotunn #metal #metalblade #progmetal   [Metal Blade Records]  DkfZu_ZKqNY
+# short         IOTUNN unleashes live performance of "Access All Worlds" from Copenhell! #iotunn #progmetal #metal   [Metal Blade Records]  ZhxqlvSaSCY
+# short         Shining the spotlight on some killer '25 MB release! Let's kick it off with some Killswitch!   [Metal Blade Records]  3gA2g5H5MHs
+# short         W.E.B. unleashes the first taste of their live album with "Dark Web"! #deathmetal #metal #metalblade   [Metal Blade Records]  o7EIBHMFh8E
+# short         Another dive into the latest Necrofier jam! #blackmetal #metal   [Metal Blade Records]  5ebgVrHYYpU
+# unboxing      Iotunn - Waves Over Copenhell (Unboxing)   [Metal Blade Records]  DSyEhbBsQqg
+# unboxing      Iotunn - Waves Over Copenhell (Unboxing)   [Metal Blade Records]  DRADjDlmXM4
+# short         It's the holidays! Which means we're giving away some goods! Sweet vinyl package + accessories!   [Metal Blade Records]  1524ZQEJzhc
+# short         LIK drops new video for "They"; taken from their latest record, 'Necro'!   [Metal Blade Records]  aE-OVA00RAo
+# short         NUCLEAR BLAST RECORDS - Beyond The Black x Jolie Beauty (SHORTS)   [Nuclear Blast Records]  0uhIwZtWgd0
+# short         Nine Treasures - Seeking the Absolute   [Metal Blade Records]  GYeOtg9IMeM
+# short         Necrofier signs to Metal Blade! New music out now! #blackmetal #metal #metalblade   [Metal Blade Records]  ma1RiLhEEJg
+# coulisses     HOKKA - In The Darkness  - OFFICIAL BEHIND THE SCENES (SHORTS)   [Nuclear Blast Records]  vNeCCS0p7qo
+# podcast       Entheos sits down for a chat on the Garza Podcast! #entheos #metal #heavymetal #suicidesilence   [Metal Blade Records]  68zZBtpj5H4
+# short         SVALBARD - If We Could Still Be Saved (SHORTS)   [Nuclear Blast Records]  BRGcY3sjUYA
+# album complet The Crown - Crowned in Terror (Full Album)   [Metal Blade Records]  Ml1obTSKO90
+# short         Slayer "Hell Awaits' 40th Anniversary Reissue | PRE-ORDER NOW! #slayer #thrashmetal #thrash #metal   [Metal Blade Records]  OliS7eiyvxE
+# short         200 Stab Wounds' "Masters of Morbidity" dropped 3 years ago today! Break that neck one more time!   [Metal Blade Records]  BymsP7egKsI
+# short         Our EU Metal Blade holiday sale is under way! #metal #heavymetal #metalblade   [Metal Blade Records]  ZTyNGkqYsuE
+# short         The mighty Ensiferum throwing it down at Summer Breeze 2025 with "Fatherland"! #ensiferum #folkmetal   [Metal Blade Records]  orF5oODnij0
+# short         Whitechapel • Prisoner 666 • New Video Wednesday #whitechapel #deathcore #metal #metalblade   [Metal Blade Records]  NtAaM3cwOlE
+# short         Ingested dropped another heater last week? NO SURPRISE THERE. "Nefarious Tongues" now playing.   [Metal Blade Records]  7msLFbtrqhU
+# short         New Ingested • "Nefarious Tongues" - turn that volume UP! #ingested #metal #deathmetal #slammetal   [Metal Blade Records]  DAl7JmqpIuc
+# short         Tuesday The Sky's new album, 'Indoor Enthusiast' is out now! #progmetal #instrumental #fateswarning   [Metal Blade Records]  S0rGWvTJ6LM
+# short         Nine Treasures' new album, 'Seeking The Absolute' is OUT NOW! #ninetreasures #metal #innermongolia   [Metal Blade Records]  vVYr3Fm_0Lo
+# album complet Tuesday The Sky - Indoor Enthusiast (FULL ALBUM)   [Metal Blade Records]  cqol-jxZYsE
+# short         Jim Matheos launches new Tuesday The Sky record THIS Friday! New track, "TNEMBBY" now playing!   [Metal Blade Records]  eX3RyQJOhj8
+# short         New Dead Heat's been popping off the last week. How's everyone digging it?! #hardcore #thrash #metal   [Metal Blade Records]  XRktTw70wew
+# short         A-Z drops new video for "This Chaotic Symphony"! #fateswarning #progmetal #rockmusic #metal   [Metal Blade Records]  4_WSj335t7I
+# short         TRIBAL GAZE - Inveighing Brilliance out today (SHORTS)   [Nuclear Blast Records]  RnF3H2fmT5Q
+# short         Groove, melo-death, heavy - checking ALL the boxes. New Wretched record, 'Decay' OUT NOW. #metal   [Metal Blade Records]  Ud-Dvu_AkBg
+# short         Cognitive covered "People=Sh*t"? Hell yes they did. #deathmetal #slipknot #metal   [Metal Blade Records]  gvEBgdOP5B4
+# album complet Wretched - Decay (FULL ALBUM)   [Metal Blade Records]  POawLe0h2wM
+# short         Entheos - Empty On The Inside | Now playing   [Metal Blade Records]  84q9PC2sLSc
+# short         Even now, even now • Human, animal, beast, I.   [Metal Blade Records]  CDpIIQ8ycV8
+# short         Dead Heat's new album, 'Process Of Elimination' is OUT NOW! #deadheat #hardcore #metal #thrashmetal   [Metal Blade Records]  jBBbkEndR64
