@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Metal Clips – revue</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#14110f;--card:#1f1a17;--line:#3a312b;--fg:#eee6dd;--mut:#a99d91;--acc:#d9822b;--ok:#4caf7a;--bad:#d9534f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.4 system-ui,sans-serif}
+header{position:sticky;top:0;background:#0d0b0a;border-bottom:1px solid var(--line);padding:10px 16px;z-index:5}
+h1{font-size:18px;margin:0 0 8px}nav{display:flex;gap:6px;flex-wrap:wrap}
+nav button{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;cursor:pointer}
+nav button.on{background:var(--acc);color:#000;border-color:var(--acc)}
+main{padding:16px;max-width:1000px;margin:auto}.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;margin:0 0 12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}.vid{display:flex;gap:10px;margin:4px 0;font-size:13px;color:var(--mut)}
+.vid img{width:96px;height:54px;object-fit:cover;border-radius:4px;flex:none}a{color:var(--acc)}
+input,select{background:#0d0b0a;color:var(--fg);border:1px solid var(--line);border-radius:5px;padding:6px 8px;font:inherit;min-width:0}
+button.b{background:var(--acc);color:#000;border:0;border-radius:6px;padding:6px 12px;cursor:pointer;font:inherit}
+button.g{background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer;font:inherit}
+.cand{border:1px solid var(--line);border-radius:6px;padding:8px;margin:6px 0;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.cand.sel{border-color:var(--ok)}.mut{color:var(--mut);font-size:13px}.tag{font-size:12px;border-radius:4px;padding:1px 6px;background:#3a312b}
+.tag.ok{background:var(--ok);color:#000}.tag.bad{background:var(--bad)}
+.form{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}.form label{display:flex;flex-direction:column;font-size:12px;color:var(--mut);gap:2px}
+#toast{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:#000;border:1px solid var(--line);padding:8px 14px;border-radius:8px;display:none}
+</style></head><body>
+<header><h1>🤘 Metal Clips – revue</h1><nav id="nav"></nav></header>
+<main id="main">Chargement…</main><div id="toast"></div>
+<script>
+const $=(s,e=document)=>e.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let S=null,tab="undecided",editing=null;
+const TABS=[["undecided","Groupes à choisir"],["titles","Titres illisibles"],["decided","Groupes décidés"],["extra","Hors Metal Archives"],["ignored","Vidéos ignorées"]];
+function toast(t,bad){const e=$("#toast");e.textContent=t;e.style.display="block";e.style.borderColor=bad?"var(--bad)":"var(--ok)";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",bad?5000:1800)}
+async function post(url,data){const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json","X-MC":"1"},body:JSON.stringify(data)});const j=await r.json();if(!j.ok){toast(j.error||"Erreur",true);throw new Error(j.error)}return j.result}
+async function load(){S=await (await fetch("/api/state")).json();render()}
+const thumb=id=>`<a href="https://www.youtube.com/watch?v=${id}" target="_blank"><img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" loading="lazy"></a>`;
+const maLink=id=>/^\d+$/.test(id)?`<a href="https://www.metal-archives.com/bands/_/${id}" target="_blank">fiche ↗</a>`:"";
+function vids(list){return list.map(v=>`<div class="vid">${thumb(v.id)}<span>${esc(v.title)}</span></div>`).join("")}
+function render(){
+  $("#nav").innerHTML=TABS.map(([k,l])=>`<button class="${k==tab?"on":""}" onclick="tab='${k}';editing=null;render()">${l} (${S[k].length})</button>`).join("")+
+   `<button class="g" onclick="doRebuild()">Mettre à jour to_review.txt</button>`;
+  const m=$("#main");
+  if(tab=="undecided")m.innerHTML=S.undecided.length?S.undecided.map(bandCard).join(""):"<p>Rien à choisir 🎉</p>";
+  else if(tab=="decided")m.innerHTML=`<p class="mut">Groupes tranchés automatiquement (morceau, statut/années) ou par toi. Change si besoin.</p>`+S.decided.map(bandCard).join("");
+  else if(tab=="titles")m.innerHTML=S.titles.length?S.titles.map(titleCard).join(""):"<p>Tous les titres sont lisibles 🎉</p>";
+  else if(tab=="ignored")m.innerHTML=`<p class="mut">Ignorées automatiquement (trailer, interview, Short…). « Garder » remet la vidéo en jeu.</p>`+S.ignored.map(ignCard).join("");
+  else m.innerHTML=extraView();
+}
+function bandCard(b,i){
+  const arr=tab=="decided"?S.decided:S.undecided,idx=arr.indexOf(b);
+  const cs=(b.candidates||[]).map(c=>`<div class="cand ${c.id==b.id?"sel":""}"><div><b>${esc(c.name)}</b> <span class="mut">${esc(c.country)} · ${esc(c.genre)}</span><br>
+   <span class="mut">${c.status?`<span class="tag ${/^active/i.test(c.status)?"ok":""}">${esc(c.status)}</span> `:""}formé ${esc(c.formed||"?")} · actif ${esc(c.years||"?")}</span> ${maLink(c.id)}</div>
+   <button class="b" onclick="pick(${idx},'${c.id}')">Choisir</button></div>`).join("");
+  const cur=b.id?`<span class="tag ok">ID ${esc(b.id)}</span> ${b.note?`<span class="mut">${esc(b.note)}</span>`:""} ${maLink(b.id)}`:`<span class="tag bad">aucun ID</span>`;
+  return `<div class="card" id="b${idx}"><div class="row"><div style="flex:1"><h3 style="margin:0 0 4px">${esc(b.name)} <span class="mut">(${b.n} clip${b.n>1?"s":""})</span></h3>${cur}</div></div>
+   ${vids(b.videos)}${cs}
+   <div class="row" style="margin-top:8px"><input id="q${idx}" placeholder="Autre nom à chercher, ID ou adresse Metal Archives" style="flex:1" value="">
+    <button class="g" onclick="search(${idx})">Chercher</button><button class="g" onclick="setId(${idx})">Utiliser cet ID</button>
+    <button class="g" onclick="pick(${idx},'aucun')">Pas sur Metal Archives</button>
+    <button class="g" onclick="newExtraFor(${idx})">Créer une fiche à la main…</button>
+    ${b.manual?`<button class="g" onclick="unpick(${idx})">Annuler mon choix</button>`:""}</div><div id="r${idx}"></div></div>`;
+}
+async function pick(i,id){const b=(tab=="decided"?S.decided:S.undecided)[i];await post("/api/band",{name:b.name,id});toast("Enregistré");load()}
+async function unpick(i){const b=S.decided[i];await post("/api/band",{name:b.name,remove:true});toast("Choix annulé");load()}
+async function setId(i){const b=(tab=="decided"?S.decided:S.undecided)[i],v=$("#q"+i).value.trim();if(!v)return;await post("/api/band",{name:b.name,id:v});toast("Enregistré");load()}
+async function search(i){const q=$("#q"+i).value.trim()||(tab=="decided"?S.decided:S.undecided)[i].name,r=$("#r"+i);r.innerHTML="<p class='mut'>Recherche sur Metal Archives…</p>";
+  try{const c=await post("/api/search",{query:q});r.innerHTML=c.length?c.map(x=>`<div class="cand"><div><b>${esc(x.name)}</b> <span class="mut">${esc(x.country)} · ${esc(x.genre)}</span><br><span class="mut">${esc(x.status||"")} · formé ${esc(x.formed||"?")} · actif ${esc(x.years||"?")}</span> ${maLink(x.id)}</div><button class="b" onclick="pick(${i},'${x.id}')">Choisir</button></div>`).join(""):"<p class='mut'>Aucun résultat.</p>"}catch(e){r.innerHTML=""}}
+function titleCard(v,i){return `<div class="card"><div class="vid">${thumb(v.id)}<span><b>${esc(v.title)}</b><br>${esc(v.channel)}</span></div>
+  <div class="row"><input id="tb${i}" placeholder="Groupe" value="${esc(v.band)}" list="names"><input id="ts${i}" placeholder="Titre" value="${esc(v.song)}">
+  <input id="ti${i}" placeholder="ID Metal Archives (facultatif)" style="width:200px"><button class="b" onclick="saveTitle(${i})">Enregistrer</button><button class="g" onclick="ignoreV('${v.id}')">Ignorer</button></div></div>`}
+async function saveTitle(i){const v=S.titles[i];await post("/api/video",{id:v.id,band:$("#tb"+i).value,song:$("#ts"+i).value,ma_id:$("#ti"+i).value});toast("Enregistré");load()}
+async function ignoreV(id){await post("/api/video",{id,ignore:true});toast("Ignorée");load()}
+function ignCard(v,i){return `<div class="card"><div class="vid">${thumb(v.id)}<span><b>${esc(v.title)}</b><br>${esc(v.channel)} <span class="tag">${esc(v.reason)}</span></span></div>
+  <div class="row"><input id="ib${i}" placeholder="Groupe" list="names"><input id="is${i}" placeholder="Titre"><button class="b" onclick="keepV(${i})">Garder</button></div></div>`}
+async function keepV(i){const v=S.ignored[i];await post("/api/video",{id:v.id,band:$("#ib"+i).value,song:$("#is"+i).value});toast("Remise en jeu");load()}
+const EX=["Band","Country of origin","Location","Formed in","Genre","Themes","Status","Years active","Label","URL Logo"];
+const EXL={"Band":"Nom du groupe","Country of origin":"Pays (en anglais, ex. Belgium)","Location":"Ville (ex. Liège)","Formed in":"Année de formation","Genre":"Genre","Themes":"Thèmes","Status":"Statut (Active, Split-up…)","Years active":"Années d'activité","Label":"Label","URL Logo":"Adresse de l'image du logo"};
+function newExtraFor(i){newExtra((tab=="decided"?S.decided:S.undecided)[i].name)}
+function newExtra(name){tab="extra";editing={"ID metal-archives":"","Band":name||"",link_name:name||""};render();scrollTo(0,0)}
+function extraView(){
+  let h=`<p class="mut">Groupes absents de Metal Archives : ils ont leur fiche, leur place sur la carte et leurs jeux, comme les autres. Un identifiant « X-… » est créé automatiquement.</p><button class="b" onclick="newExtra('')">+ Nouveau groupe</button>`;
+  if(editing)h+=`<div class="card" style="margin-top:12px"><h3 style="margin-top:0">${editing["ID metal-archives"]?"Modifier "+esc(editing["ID metal-archives"]):"Nouvelle fiche"}</h3><div class="form">`+EX.map((c,j)=>`<label>${EXL[c]}<input id="e${j}" value="${esc(editing[c]||"")}"></label>`).join("")+`</div>
+   <div class="row" style="margin-top:10px"><button class="b" onclick="saveExtra()">Enregistrer</button><button class="g" onclick="editing=null;render()">Annuler</button></div></div>`;
+  h+=S.extra.map((r,i)=>`<div class="card"><div class="row"><div style="flex:1"><b>${esc(r.Band)}</b> <span class="tag">${esc(r["ID metal-archives"])}</span><br><span class="mut">${esc(r["Country of origin"])} ${esc(r.Location)} · ${esc(r.Genre)} · ${esc(r["Formed in"])}</span></div>
+   <button class="g" onclick="editing=S.extra[${i}];render();scrollTo(0,0)">Modifier</button><button class="g" onclick="delExtra(${i})">Supprimer</button></div></div>`).join("");
+  return h}
+async function saveExtra(){const d={"ID metal-archives":editing["ID metal-archives"],link_name:editing.link_name};EX.forEach((c,j)=>d[c]=$("#e"+j).value);const id=await post("/api/extra",d);toast("Fiche enregistrée ("+id+")");editing=null;load()}
+async function delExtra(i){if(!confirm("Supprimer cette fiche ?"))return;await post("/api/extra_delete",{id:S.extra[i]["ID metal-archives"]});load()}
+async function doRebuild(){await post("/api/rebuild",{});toast("data/to_review.txt et clips.csv mis à jour");load()}
+load();
+</script>
+<datalist id="names"></datalist>
+<script>fetch("/api/state").then(r=>r.json()).then(s=>{$("#names").innerHTML=s.names.map(n=>`<option value="${esc(n)}">`).join("")})</script>
+</body></html>

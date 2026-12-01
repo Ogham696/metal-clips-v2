@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Tout mettre à jour d'une commande, sur ton PC :
+
+    1. récupère les nouvelles vidéos des chaînes YouTube (fetch_channels.py)
+    2. cherche les groupes sur Metal Archives (resolve_bands.py)
+    3. fabrique les fichiers du site (build_data.py)
+    4. relève les infos des groupes sur Metal Archives (update_ma_cache.py)
+    5. refabrique les fichiers du site avec ces infos, puis le fichier de questions Lumia (make_lumia_quiz.py)
+    6. avec --push : envoie le tout sur GitHub (commit + push)
+
+    python tools/update_all.py
+    python tools/update_all.py --push
+    python tools/update_all.py --push --limit 100      # au plus 100 groupes cherchés / relevés (test)
+    python tools/update_all.py --full                  # re-parcourt tout l'historique des chaînes
+
+--push demande que le dossier soit un dépôt Git (cloné avec GitHub Desktop, par exemple).
+"""
+import glob
+import os
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+# fichiers envoyés sur GitHub (ni le dossier export/, ni la clé d'API)
+PUSH_PATHS = ["data/videos.json", "data/channels.json", "data/band_ids.json", "data/ma_cache.json",
+              "data/clips.csv", "data/bands.csv", "data/to_review.txt", "input"]
+
+
+def find_git():
+    """git du PATH, sinon celui livré avec GitHub Desktop (Windows)."""
+    g = shutil.which("git")
+    if g:
+        return g
+    base = os.environ.get("LOCALAPPDATA", "")
+    for pattern in (rf"{base}\GitHubDesktop\app-*\resources\app\git\cmd\git.exe",
+                    r"C:\Program Files\Git\cmd\git.exe", r"C:\Program Files (x86)\Git\cmd\git.exe"):
+        found = sorted(glob.glob(pattern))
+        if found:
+            return found[-1]
+    return None
+
+
+def git(g, *args, check=True):
+    r = subprocess.run([g, "-C", str(ROOT), *args], capture_output=True, text=True)
+    if check and r.returncode != 0:
+        raise RuntimeError(f"git {' '.join(args)} : {(r.stderr or r.stdout).strip()}")
+    return r
+
+
+def is_repo(g):
+    return bool(g) and git(g, "rev-parse", "--is-inside-work-tree", check=False).stdout.strip() == "true"
+
+
+def pull():
+    """Récupère d'abord ce que le robot GitHub a ajouté (vidéos du jour) pour éviter les conflits."""
+    g = find_git()
+    if not is_repo(g):
+        return
+    print("===== Récupération des dernières données GitHub =====", flush=True)
+    r = git(g, "pull", "--rebase", "--autostash", check=False)
+    print((r.stdout or r.stderr).strip() or "À jour.")
+
+
+def push():
+    print("\n===== Envoi sur GitHub =====", flush=True)
+    g = find_git()
+    if not g:
+        print("Git est introuvable. Installe Git (git-scm.com) ou envoie les fichiers avec GitHub Desktop.", file=sys.stderr)
+        return 1
+    try:
+        if not is_repo(g):
+            print("Ce dossier n'est pas un dépôt Git. Clone ton dépôt avec GitHub Desktop et lance le script depuis ce dossier.", file=sys.stderr)
+            return 1
+        existing = [p for p in PUSH_PATHS if (ROOT / p).exists()]
+        git(g, "add", "--", *existing)
+        if git(g, "diff", "--cached", "--quiet", check=False).returncode == 0:
+            print("Rien de nouveau à envoyer.")
+            return 0
+        git(g, "commit", "-m", "Mise à jour des vidéos, groupes et infos Metal Archives", "--", *existing)
+        pull_r = git(g, "pull", "--rebase", "--autostash", check=False)
+        if pull_r.returncode != 0:
+            print("git pull a échoué (envoi tenté quand même) :", (pull_r.stderr or pull_r.stdout).strip(), file=sys.stderr)
+        git(g, "push")
+        print("Envoyé : le site se met à jour dans une ou deux minutes.")
+        return 0
+    except RuntimeError as e:
+        print(f"Échec de l'envoi : {e}", file=sys.stderr)
+        print("Tu peux envoyer les fichiers à la main avec GitHub Desktop (Commit puis Push origin).", file=sys.stderr)
+        return 1
+
+
+def run(script, *args):
+    print(f"\n===== {script} =====", flush=True)
+    return subprocess.call([sys.executable, str(HERE / script), *args])
+
+
+def main():
+    argv = sys.argv[1:]
+    do_push = "--push" in argv
+    full = "--full" in argv
+    limit = []
+    if "--limit" in argv:
+        i = argv.index("--limit")
+        limit = ["--limit", argv[i + 1]] if i + 1 < len(argv) else []
+    codes = []
+    if do_push:
+        pull()
+    codes.append(run("fetch_channels.py", *(["--full"] if full else [])))
+    codes.append(run("resolve_bands.py", *limit))
+    codes.append(run("build_data.py"))
+    codes.append(run("update_ma_cache.py", *limit))
+    codes.append(run("build_data.py"))
+    codes.append(run("make_lumia_quiz.py"))
+    if do_push:
+        codes.append(push())
+    else:
+        print("\nTerminé. Relance avec --push pour envoyer les fichiers sur GitHub.")
+    return max(codes)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
