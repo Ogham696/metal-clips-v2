@@ -178,11 +178,14 @@ def rss_videos(channel_id):
     return out
 
 
-def to_record(d, source, added):
+def to_record(d, source, added, short=False):
     rec = {"id": d["id"], "title": d["title"], "channel_id": d["channel_id"], "channel": d["channel"],
            "published": d["published"], "duration": d["duration"], "embeddable": d["embeddable"],
            "source": source, "added": added}
-    if d.get("duration") is not None and 0 < d["duration"] < SHORT_SECONDS:
+    if short:
+        rec["short"] = True                      # vraie vidéo « Short » (liste officielle des Shorts de la chaîne)
+        rec["ignore"] = "short"
+    elif d.get("duration") is not None and 0 < d["duration"] < SHORT_SECONDS:
         rec["ignore"] = "short"
     return rec
 
@@ -244,6 +247,26 @@ def main():
             first_time = args.full or not ch.get("full_done")
             new = []
             if api:
+                # Shorts : liste officielle « UUSH… » de la chaîne (une page de 50 par jour suffit après la première fois)
+                short_ids = set()
+                first_shorts = first_time or not ch.get("shorts_done")
+                try:
+                    token, pages = "", 0
+                    while True:
+                        page_ids, token = api.playlist_page("UUSH" + ch["id"][2:], token)
+                        pages += 1
+                        short_ids.update(page_ids)
+                        unknown = [i for i in page_ids if not (videos.get(i) or {}).get("short")]
+                        if not token or (not first_shorts and (not unknown or pages >= MAX_PAGES_UPDATE)):
+                            break
+                    ch["shorts_done"] = True
+                except ApiError as err:
+                    if err.code not in (400, 404):         # 404 : chaîne sans Shorts
+                        print(f"[{e['raw']}] Shorts indisponibles ({err})", file=sys.stderr)
+                for sid in short_ids:
+                    v = videos.get(sid)
+                    if v and v.get("source") != "manual" and not v.get("short"):
+                        v["short"], v["ignore"] = True, "short"
                 playlist = ch.get("uploads") or "UU" + ch["id"][2:]
                 token, pages, ids = "", 0, []
                 while True:
@@ -257,7 +280,7 @@ def main():
                 for d in api.details(todo).values():
                     if d["live"] in ("upcoming", "live") or d["privacy"] == "private":
                         continue                          # première / direct pas encore terminé : repris au prochain passage
-                    new.append(to_record(d, "channel", C.today()))
+                    new.append(to_record(d, "channel", C.today(), short=d["id"] in short_ids))
             else:
                 if first_time:
                     print(f"[{e['raw']}] sans clé d'API : seulement les 15 dernières vidéos.")

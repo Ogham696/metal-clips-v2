@@ -26,7 +26,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 # fichiers envoyés sur GitHub (ni le dossier export/, ni la clé d'API)
 PUSH_PATHS = ["data/videos.json", "data/channels.json", "data/band_ids.json", "data/ma_cache.json",
-              "data/clips.csv", "data/bands.csv", "data/to_review.txt", "input"]
+              "data/clips.csv", "data/shorts.csv", "data/bands.csv", "data/to_review.txt", "input"]
 
 
 def find_git():

@@ -3,12 +3,15 @@
 Fabrique les fichiers lus par le site à partir de la base de vidéos :
 
     data/clips.csv      les clips (groupe, titre, lien, type, date, durée, ID Metal Archives…)
+    data/shorts.csv     les Shorts YouTube des chaînes (fil vertical de l'accueil)
     data/bands.csv      les groupes saisis à la main (input/extra_bands.csv) ; les autres viennent de Metal Archives
     data/to_review.txt  ce qui demande ton coup d'œil (titres illisibles, homonymes, vidéos ignorées…)
 
 Rapide et sans réseau : peut être relancé n'importe quand (après une correction dans input/corrections.txt, par exemple).
 """
 import csv
+import datetime as dt
+import re
 import sys
 
 import mc_common as C
@@ -16,6 +19,9 @@ import mc_identify as I
 
 CLIP_COLUMNS = ["BAND", "SONG", "FEAT", "EXTRA INFO", "CLIP'S URL", "VIDEO'S TYPE", "CHANNEL",
                 "ID METAL ARCHIVES", "STYLE FROM SOURCES", "COUNTRY", "DATE", "DURATION"]
+SHORT_COLUMNS = ["SHORT'S URL", "TITLE", "CHANNEL", "BAND", "ID METAL ARCHIVES", "DATE", "DURATION"]
+MAX_SHORTS = 500
+SHORTS_DAYS = 7        # on ne propose que les Shorts des 7 derniers jours, jamais plus
 BAND_COLUMNS = ["ID metal-archives", "Band", "Country of origin", "Location", "Formed in", "Genre", "Themes",
                 "Status", "Years active", "Label", "URL Logo"]
 
@@ -37,6 +43,23 @@ def main():
             band = (ma or {}).get("name") if ma and not ma.get("error") and ma.get("name") else r["band"]
             w.writerow([band, r["song"], r["feat"], "", f"https://www.youtube.com/watch?v={r['id']}", r["kind"], r["channel"],
                         r["ma_id"], "", "", C.fmt_date_fr(r["published"]), C.fmt_duration(r["duration"])])
+
+    # ---- shorts.csv : les Shorts (liste officielle YouTube), pour le fil vertical de l'accueil
+    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=SHORTS_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    hashtags = re.compile(r"\s*#\w+")
+    with open(C.DATA / "shorts.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(SHORT_COLUMNS)
+        n_short = 0
+        for r in recs:
+            if not r["short"] or r["forced"] or not r["embeddable"] or n_short >= MAX_SHORTS or (r["published"] or "") < cutoff:
+                continue
+            title = hashtags.sub("", r["title"]).strip(" -|") or r["title"]
+            ma = ma_cache.get(r["ma_id"]) if r["ma_id"] else None
+            band = (ma or {}).get("name") if ma and not ma.get("error") and ma.get("name") else r["band"]
+            w.writerow([f"https://www.youtube.com/shorts/{r['id']}", title, r["channel"], band, r["ma_id"],
+                        C.fmt_date_fr(r["published"]), C.fmt_duration(r["duration"])])
+            n_short += 1
 
     # ---- bands.csv : seulement les groupes saisis à la main (absents de Metal Archives)
     extra = C.INPUT / "extra_bands.csv"

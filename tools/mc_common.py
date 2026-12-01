@@ -140,7 +140,7 @@ def records():
         a = ident.analyze(v.get("title", ""), v.get("channel", ""), bool(ch.get("band_channel")), ch.get("band_name", ""))
         rec = {"id": vid, "title": v.get("title", ""), "channel": v.get("channel", ""), "published": v.get("published", ""),
                "duration": v.get("duration"), "embeddable": v.get("embeddable", True), "source": v.get("source", "channel"),
-               "band": a["band"], "song": a["song"], "feat": a["feat"], "kind": a["kind"], "ignore": a["ignore"], "ma_id": "",
+               "short": bool(v.get("short")), "band": a["band"], "song": a["song"], "feat": a["feat"], "kind": a["kind"], "ignore": a["ignore"], "ma_id": "",
                "forced": False}
         if v.get("ignore") and not rec["ignore"]:
             rec["ignore"] = v["ignore"]          # ex. « short » décidé au moment de la récupération
