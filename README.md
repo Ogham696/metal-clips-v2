@@ -1,4 +1,4 @@
-# Metal Clips V2
+# Metal Clips
 
 Site statique (GitHub Pages) : il lit `data/clips.csv` et `data/bands.csv`, fabriqués automatiquement à partir des chaînes YouTube que tu surveilles. Pas de base de données.
 
@@ -61,7 +61,13 @@ S'ouvre dans le navigateur (sur ton PC uniquement) :
 
 Tout est écrit dans `input/corrections.txt` et `input/extra_bands.csv` (tu peux aussi les éditer à la main). Ensuite : `python tools/update_all.py --push`.
 
-**Homonymes : comment le robot tranche seul.** (1) Il cherche le titre du clip dans les morceaux de chaque candidat (recherche par morceau de Metal Archives) ; si un seul candidat l'a, c'est lui. (2) Sinon, si un seul candidat existait (statut, formation, années d'activité) aux dates de toutes les vidéos du nom, c'est lui. Dans le doute, il te laisse choisir. Ses choix automatiques sont listés dans « Groupes décidés » et dans `data/to_review.txt`.
+**Méthode prudente : groupe + morceau.** Un groupe n'est pris tout seul que si un des morceaux de tes clips est retrouvé chez lui sur Metal Archives (recherche par morceau). Les noms alternatifs « (a.k.a. …) » sont pris en compte pour trouver les candidats.
+- Un seul groupe porte le nom mais aucun morceau n'est retrouvé (single récent pas encore sur Metal Archives, reprise…) : le groupe est **« à confirmer »**, sans ID, avec la ligne prête à valider dans l'interface.
+- Plusieurs homonymes : le morceau doit désigner un seul candidat. Sinon, tu choisis ; si un seul candidat existait de façon certaine aux dates des vidéos, il est simplement **suggéré** (mention « suggéré »).
+- Les cas à confirmer sont réessayés tous les 30 jours (le morceau finit parfois par apparaître sur Metal Archives).
+- Moins prudent : `python tools/resolve_bands.py --no-strict` (nom unique accepté sans morceau, les dates seules peuvent trancher).
+
+**Quand un nouveau clip arrive pour un groupe déjà connu :** si le groupe avait été tranché par morceau ou par statut, le robot refait la vérification avec le nouveau clip. Même résultat : rien ne change. Résultat différent : l'ID actuel est conservé mais le groupe est signalé « ⚠ à revérifier » (interface et `to_review.txt`) pour que tu décides. Les infos Metal Archives du groupe (statut, logo, label…) sont aussi relues dès qu'un clip plus récent que la dernière lecture arrive, au plus une fois par mois (`--new-clip-days`), et de toute façon tous les 180 jours. Ses choix automatiques sont listés dans « Groupes décidés » et dans `data/to_review.txt`.
 
 ## Au quotidien
 
