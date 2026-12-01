@@ -74,7 +74,8 @@ def main():
         one = v.get("candidates", [])
         out.append(f"groupe | {v['name']} | {one[0]['id'] if v.get('how') == 'unconfirmed' and len(one) == 1 else ''}")
     out.append("")
-    smart = sorted((v["name"], v) for k, v in band_ids.items() if v.get("how") in ("song", "status") and k not in parse_band_keys())
+    smart = sorted(((v["name"], v) for k, v in band_ids.items() if v.get("how") in ("song", "status") and k not in parse_band_keys()),
+                   key=lambda t: t[0].lower())
     out.append(f"## Groupes confirmés automatiquement (morceau retrouvé) ({len(smart)}) : à vérifier si tu as un doute  ->  groupe | NOM | bon ID")
     for n, v in smart[:300]:
         out.append(f"# {n} -> ID {v['id']} ({v.get('country', '')}) : {v.get('note', '')}")
