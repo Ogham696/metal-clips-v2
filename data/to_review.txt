@@ -1,0 +1,13 @@
+# À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
+# (les lignes commençant par # sont des informations)
+
+## Titres que je n'ai pas su lire (0)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+
+## Groupes homonymes sur Metal Archives : choisis le bon (0)  ->  groupe | NOM | ID
+
+## Homonymes tranchés automatiquement (0) : à vérifier si tu as un doute  ->  groupe | NOM | bon ID
+
+## Groupes introuvables sur Metal Archives (0) : absents, ou orthographe différente ?
+# Si le groupe existe sous un autre nom :  groupe | NOM_DU_TITRE | ID     ;  s'il n'y est pas, rien à faire.
+
+## Vidéos ignorées automatiquement (0) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
