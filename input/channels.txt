@@ -12,3 +12,5 @@
 # on ajoute « | groupe » (le nom du groupe = le nom de la chaîne) ou « | groupe=Nom exact » :
 #   @Metallica | groupe
 #   @gojiraofficial | groupe=Gojira
+https://www.youtube.com/@MetalBladeRecords
+https://www.youtube.com/NuclearBlastRecords
