@@ -1,315 +1,71 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (5094)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
-# Highlights from the JOSEPHINE premiere. See it nationwide December 4 🤍   [SUMERIAN]
-sYEmqIWug2I |  | Highlights from the JOSEPHINE premiere. See it nationwide December 4 🤍 |
-# BLOOD INCANTATION | STARSPAWN (10TH ANNIVERSARY EDITION)   [Century Media Records]
-UoKMXmK2CCU |  | BLOOD INCANTATION |
-# GOLIAS "DEATHLIFT" OUT NOW!   [SLAM WORLDWIDE]
-Sa6ofzmv2jg |  | GOLIAS "DEATHLIFT" OUT NOW! |
-# LACHRYMAE "KARMAVORE" OUT NOW!   [SLAM WORLDWIDE]
-QL5OAEZYizo |  | LACHRYMAE "KARMAVORE" OUT NOW! |
+## Titres que je n'ai pas su lire (4036)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Episode 9: Ronnie Romero: A Life at Full Volume   [Frontiers Music srl]
 fVuaRi-xEIk |  | Episode 9: Ronnie Romero: A Life at Full Volume |
-# SLAMINEM "THE SLAM SHADY LP" OUT NOW!   [SLAM WORLDWIDE]
-YPqcZha1_JU |  | SLAMINEM "THE SLAM SHADY LP" OUT NOW! |
-# Today, we're celebrating Trey's birthday! #DeathRattle #GrooveMetal #Metalcore   [M-Theory Audio]
-wji1FS3Kz7Y |  | Today, we're celebrating Trey's birthday! #DeathRattle #GrooveMetal #Metalcore |
-# CHIRONEX "LINDWYRM" OUT NOW!   [SLAM WORLDWIDE]
-6lukFXepZIk |  | CHIRONEX "LINDWYRM" OUT NOW! |
 # 🧡 @carliehanson is back and better than ever 🪾 listen to “Root” on all platforms 🧡   [Fearless Records]
 cZdrhZTsZfw |  | 🧡 @carliehanson is back and better than ever 🪾 listen to “Root” on all platforms 🧡 |
 # Covanje- Nameless One (Lyric Video)   [WormHoleDeathLabel]
 4q21NSFk7Gc |  | Covanje- Nameless One |
 # WARWOLF | Deep Level Shelter | Official Music Video   [Metalapolis Records]
 Dp2dLZ7ty-0 |  | WARWOLF |
-# The guys in STORM FORCE talk about the song YOU’RE NEVER ALONE from the new album TRUTH.   [BraveWords Records]
-d2ckNM-cADk |  | The guys in STORM FORCE talk about the song YOU’RE NEVER ALONE from the new album TRUTH. |
-# Happy birthday to Devin Reiche of Anubis! #PowerMetal #HeavyMetal   [M-Theory Audio]
-F6oCN9JCz-8 |  | Happy birthday to Devin Reiche of Anubis! #PowerMetal #HeavyMetal |
-# ABISMO ÓNIX "MOTHER MAR" (FEAT. MAYA POBST OF VULVODYNIA) OUT NOW!   [SLAM WORLDWIDE]
-thcGevE4sFY |  | ABISMO ÓNIX "MOTHER MAR" OUT NOW! |
 # VOIDSPIRE 'Swallowed By The Jaws Of The Abyss' (Track Premiere from the album 'The Endless Loss')   [Everlasting Spew Records]
 Lhh-fFTpqVA |  | VOIDSPIRE 'Swallowed By The Jaws Of The Abyss' |
 # MACERATION live at Obscene Extreme Fest 2026   [Emanzipation Productions]
 TkH5R4DzM3U |  | MACERATION live at Obscene Extreme Fest 2026 |
-# Lacabra are supporting Fear Factory, etc. #ProgressiveDeathMetal #MelodicDeathMetal #SeattleMetal   [M-Theory Audio]
-nIWsbr89MiQ |  | Lacabra are supporting Fear Factory, etc. #ProgressiveDeathMetal #MelodicDeathMetal #SeattleMetal |
-# Which colour do you prefer!?! #metal #hardcore #metalcore #vinylrecords #vinylrecords #vinyl   [Greyscale Records]
-rbSZHp86CEA |  | Which colour do you prefer!?! #metal #hardcore #metalcore #vinylrecords #vinylrecords #vinyl |
-# @Melting.music. on wax #metal #metalcore #hardcore #vinylrecords #vinylcollection   [Greyscale Records]
-1gCoA-P9Izo |  | @Melting.music. on wax #metal #metalcore #hardcore #vinylrecords #vinylcollection |
-# ᛝ POLAND TOUR ᛝ #Varmia #PaganMetal #BlackMetal #PolandMetal   [M-Theory Audio]
-7H-XJc-3oY0 |  | ᛝ POLAND TOUR ᛝ #Varmia #PaganMetal #BlackMetal #PolandMetal |
 # Heaven's Edge LIVE: The Band Talks 'Philadelphia' | Signed   [Frontiers Music srl]
 xqAp9t6vpg0 |  | Heaven's Edge LIVE: The Band Talks 'Philadelphia' |
 # Throat: Balance (Official Video)   [The Svart Records Channel]
 rBfYvozA3xA |  | Throat: Balance |
-# Their first single in nearly two decades... #DivineRegale #ProgMetal #ProgressiveMetal See less   [M-Theory Audio]
-f8XBXWkveNg |  | Their first single in nearly two decades... #DivineRegale #ProgMetal #ProgressiveMetal See less |
 # Lord Vicar: Open (Official Video)   [The Svart Records Channel]
 -bDfxWgvp3M |  | Lord Vicar: Open |
-# CHOSEN HELL IS OUT NOW 🔥@comebackkidtv #sharptonerecords   [SharpTone Records]
-jJzdHQaNNBk |  | CHOSEN HELL IS OUT NOW 🔥@comebackkidtv #sharptonerecords |
-# SHEDDING SEASON IS HERE @comebackkidtv (feat.#courtneylaplante)   [SharpTone Records]
-7pfbfARbTe0 |  | SHEDDING SEASON IS HERE @comebackkidtv (feat.#courtneylaplante) |
-# "JOSEPHINE refuses to leave your heart and mind." Only in theaters Nov. 20 | Nationwide Dec. 4   [SUMERIAN]
-WaLjmRHnbUo |  | "JOSEPHINE refuses to leave your heart and mind." Only in theaters Nov. 20 |
-# Two Years of 'Permanent Dawn' #Earthburner #Deathgrind #Grindcore   [M-Theory Audio]
-XuOk0XDeISI |  | Two Years of 'Permanent Dawn' #Earthburner #Deathgrind #Grindcore |
-# ORBITAL GATE "ENGINEERING HIS PLANETARY DOMINION" OUT NOW!   [SLAM WORLDWIDE]
-NNEbGckifMw |  | ORBITAL GATE "ENGINEERING HIS PLANETARY DOMINION" OUT NOW! |
 # Onsetcold -The Gates of Hell Are In Heaven   [WormHoleDeathLabel]
 7675mwJi6Ws |  | Onsetcold -The Gates of Hell Are In Heaven |
-# STORM FORCE sit down and talk about the song ON WITH THE SHOW from their new album TRUTH.   [BraveWords Records]
-wMR6eu4oXNA |  | STORM FORCE sit down and talk about the song ON WITH THE SHOW from their new album TRUTH. |
-# 𖤓 AZTEC METAL LIVE 𖤓 #Cemican #MexicoMetal #AztecMetal #FolkMetal   [M-Theory Audio]
-6Bj6pbe8EFg |  | 𖤓 AZTEC METAL LIVE 𖤓 #Cemican #MexicoMetal #AztecMetal #FolkMetal |
 # Spiritus Mortis: Thuggee (Official Video)   [The Svart Records Channel]
 yQLLGCEuwFU |  | Spiritus Mortis: Thuggee |
-# FEDERAL DEATH ALLIANCE "NOTHING SACRED SURVIVES" OUT NOW!   [SLAM WORLDWIDE]
-gAWi2zqXxl4 |  | FEDERAL DEATH ALLIANCE "NOTHING SACRED SURVIVES" OUT NOW! |
-# Your month, your @conquerdividemusic anthem! 🎧💥 Part 2!   [Mascot Records]
-2h6vFp2DEnQ |  | Your month, your @conquerdividemusic anthem! 🎧💥 Part 2! |
 # Hatebreed | Fatal Paradox | Signed Vinyl & CDs   [BLKIIBLK]
 SF9_DHXYOAw |  | Hatebreed |
-# Your month, your @conquerdividemusic anthem! 🎧💥(Part 1)   [Mascot Records]
-isOineKa7Aw |  | Your month, your @conquerdividemusic anthem! 🎧💥(Part 1) |
 # CHANTS 'Veritas' (Official Lyric Video from the album 'Echoes')   [Everlasting Spew Records]
 6KAf_u3QB24 |  | CHANTS 'Veritas' |
-# Who likes their Halloween a little heavier? Whatever your plans are, we've got the playlist for you.   [Better Noise Music]
-sdN8a7oxMDs |  | Who likes their Halloween a little heavier? Whatever your plans are, we've got the playlist for you. |
 # PHIL SOUSSAN “THE MORE YOU TAKE” the Second Single from Cosmo Fighter Part One, BraveWords Records   [BraveWords Records]
 XEE8F1Lohnk |  | PHIL SOUSSAN “THE MORE YOU TAKE” the Second Single from Cosmo Fighter Part One, BraveWords Records |
-# Happy anniversary to U k'u'uk'ankil Mayakaaj by Cemican! #Cemican #AztecMetal #FolkMetal   [M-Theory Audio]
-yMCOoDVZej4 |  | Happy anniversary to U k'u'uk'ankil Mayakaaj by Cemican! #Cemican #AztecMetal #FolkMetal |
-# Voices of Ruin are supporting Fear Factory, Darkest Hour, and Pathology! #MelodicDeathMetal   [M-Theory Audio]
-toDoztt0ivo |  | Voices of Ruin are supporting Fear Factory, Darkest Hour, and Pathology! #MelodicDeathMetal |
 # HAPPY 75TH BIRTHDAY TO K.K. DOWNING   [Napalm Records]
 38UJ7uZ0UF4 |  | HAPPY 75TH BIRTHDAY TO K.K. DOWNING |
-# GAME MISCONDVCT "FULL SPEED ZAMBONI MASSACRE" OUT NOW!   [SLAM WORLDWIDE]
-FkLOBODoxTI |  | GAME MISCONDVCT "FULL SPEED ZAMBONI MASSACRE" OUT NOW! |
-# Halloween: Rock + Metal Hits for your party 🎃   [Steamhammer]
-Pysue8Szads |  | Halloween: Rock + Metal Hits for your party 🎃 |
-# 'The Pain That Shapes Us', the long-awaited third album from @afterlifefl arrives NEXT WEEK! 🤘   [Mascot Records]
-Yroh_t_9Fvc |  | 'The Pain That Shapes Us', the long-awaited third album from @afterlifefl arrives NEXT WEEK! 🤘 |
-# Get yours before someone else does! @HanoiRocksOfficial @MichaelMonroeOfficial   [The Svart Records Channel]
-UmuOR7Tp88U |  | Get yours before someone else does! @HanoiRocksOfficial @MichaelMonroeOfficial |
-# 3 Years of Uniting & Conquering... #ImmortalGuardian #PowerMetal #ProgressiveMetal #PowerProg   [M-Theory Audio]
-k7cnw_pDcGc |  | 3 Years of Uniting & Conquering... #ImmortalGuardian #PowerMetal #ProgressiveMetal #PowerProg |
 # ASIA | Indigo | Signed   [Frontiers Music srl]
 Mfk9Dawf1Qo |  | ASIA |
-# Halloween Killer Rock is here 💀🩸 Which song do you have on repeat this week?   [Better Noise Music]
-HnKLCwfTXN0 |  | Halloween Killer Rock is here 💀🩸 Which song do you have on repeat this week? |
-# Free Metal Compilation! ft. Ellimist, Scarecr0w, Asylum Purgatory + more 🤘   [The Circle Pit]
-RW_jz8oA-dQ |  | Free Metal Compilation! |
-# TUMORFLESH REJECTION "BENEATH THE MOOR, THE ANCIENT DWELLS" OUT NOW!   [SLAM WORLDWIDE]
-JMUst2PIyyM |  | TUMORFLESH REJECTION "BENEATH THE MOOR, THE ANCIENT DWELLS" OUT NOW! |
-# Eight Years of 'The Sirens' #IntoEternity #ProgressiveMetal #ProgressiveDeathMetal   [M-Theory Audio]
-q3NmhZCt5uw |  | Eight Years of 'The Sirens' #IntoEternity #ProgressiveMetal #ProgressiveDeathMetal |
-# are you a metalhead? check this free compilation with MAGEFA, Noir Sire, Ave Inanis, Ancestral Sin   [The Circle Pit]
-gWQYsZEwZUs |  | are you a metalhead? check this free compilation with MAGEFA, Noir Sire, Ave Inanis, Ancestral Sin |
-# SHUSH "VOW OF SILENCE" OUT NOW!   [SLAM WORLDWIDE]
-WJSJ0CqAp2Y |  | SHUSH "VOW OF SILENCE" OUT NOW! |
-# Seven Years of 'Legions of the Undead' #Exmortus #NeoclassicalMetal #DeathThrash #EvilDead   [M-Theory Audio]
-Hd6H-Wu-Tgs |  | Seven Years of 'Legions of the Undead' #Exmortus #NeoclassicalMetal #DeathThrash #EvilDead |
-# Free Metal Compilation 🤘 ft. Augurium, For All To Behold, Legions of Malphas, Eternios, Cytonic   [The Circle Pit]
-3GyFrCtLFxM |  | Free Metal Compilation 🤘 |
-# The new @Windwakerofficial  album, 'smile, you're on camera.' is out everywhere today 📸   [Fearless Records]
-UhZEL9HV_a0 |  | The new @Windwakerofficial album, 'smile, you're on camera.' is out everywhere today 📸 |
-# Free Metal?! 🤘 Compilation ft. Nervous, Emerald Woods, Khabal, Archonic, Mourning Veil   [The Circle Pit]
-lkLdyn1T-K8 |  | Free Metal?! 🤘 Compilation |
-# ESOPHAGUS "KAAIL" OUT NOW!   [SLAM WORLDWIDE]
-wV8-JxWvK0Q |  | ESOPHAGUS "KAAIL" OUT NOW! |
-# Brazilian Progressive Death Metal 🇧🇷 #BrazilMetal #ProgressiveDeathMetal #ProgressiveMetal   [M-Theory Audio]
-JVOe7hDfTYo |  | Brazilian Progressive Death Metal 🇧🇷 #BrazilMetal #ProgressiveDeathMetal #ProgressiveMetal |
-# WOLVES IN THE THRONE ROOM | ESTUARY | OUT NOW   [Century Media Records]
-iETCAOmLCVM |  | WOLVES IN THE THRONE ROOM |
-# ONE WEEK until @KingdomCollapse unleash their debut album 'Survivor'! 🔥   [Mascot Records]
-TNs0gTo9IXM |  | ONE WEEK until @KingdomCollapse unleash their debut album 'Survivor'! 🔥 |
 # WARWOLF | CEASEFIRE | The First Single from THE DARK THRONE   [Metalapolis Records]
 VKavi-moR-4 |  | WARWOLF |
-# Free Metal Compilation with Demonstealer, Ophidian Memory, Exist In Ruin, Sun of Erebus, Brain Stem   [The Circle Pit]
-kkm_lxPRZAk |  | Free Metal Compilation with Demonstealer, Ophidian Memory, Exist In Ruin, Sun of Erebus, Brain Stem |
-# SCAPEGOAT "PRETTY DISGUISE" OUT NOW!   [SLAM WORLDWIDE]
-o6pf-z1EZaA |  | SCAPEGOAT "PRETTY DISGUISE" OUT NOW! |
-# Burn Eternal joins the Metal Blade family! Howard Jones + Adam D?! STOKED!   [Metal Blade Records]
-_sNhPddMRjo |  | Burn Eternal joins the Metal Blade family! Howard Jones + Adam D?! STOKED! |
 # Burn Eternal signs to Metal Blade Records   [Metal Blade Records]
 6BMRydiysz8 |  | Burn Eternal signs to Metal Blade Records |
-# 4 Years of 'Earthbound' #BlackRoyal #SludgeMetal #BlackenedDeathMetal #FinlandMetal   [M-Theory Audio]
-LFj2zCP4ILY |  | 4 Years of 'Earthbound' #BlackRoyal #SludgeMetal #BlackenedDeathMetal #FinlandMetal |
-# Free Metal Compilation! ft. Tendrils, Tide7, AOTB, Gloom Season + many more!   [The Circle Pit]
-bPntrWOQz6k |  | Free Metal Compilation! |
-# Listen to Imminence's full conversation with Travis Mills now on Apple Music🔥   [SUMERIAN]
-paWEUxaKC7k |  | Listen to Imminence's full conversation with Travis Mills now on Apple Music🔥 |
-# INSOMNIUM | NETHERWORLDS | OUT NOW   [Century Media Records]
-M-UgsVOLsTw |  | INSOMNIUM |
-# are you a metalhead? check this free compilation   [The Circle Pit]
-OqwT8pvVc0Q |  | are you a metalhead? check this free compilation |
-# Free Metal Compilation 🤘 ft. Cincinatti Bowtie, Isadore, Renatus, WHITEMOTH, Our Last Crusade   [The Circle Pit]
-qMXuuAz5Gg0 |  | Free Metal Compilation 🤘 |
-# ORBITAL GATE "NEUROTIC BIOMECHANICAL ABOMINATION" OUT NOW!   [SLAM WORLDWIDE]
-mai9tZFzbwg |  | ORBITAL GATE "NEUROTIC BIOMECHANICAL ABOMINATION" OUT NOW! |
 # SERGEANT STEEL | Hold Your Fire | Official Music Video 4K   [Metalapolis Records]
 R1MqGNg-hI4 |  | SERGEANT STEEL |
 # Terveet Kädet: Nylkijä (Official Video)   [The Svart Records Channel]
 bluEhTsjdC0 |  | Terveet Kädet: Nylkijä |
-# Free Metal?! 🤘 Compilation ft. Ape On The Rocket, Spacecorpse, Seth, Ground of Chaos, Ruin Rising   [The Circle Pit]
-b4ab-NKIIYc |  | Free Metal?! 🤘 Compilation |
 # CHANTS 'Chants' (Official Lyric Video from the album 'Echoes')   [Everlasting Spew Records]
 XUZBqMm-igk |  | CHANTS 'Chants' |
-# Master Boot Record drops their new single, "Plug and Play"! Check it out NOW!   [Metal Blade Records]
-QDVop6KDLPw |  | Master Boot Record drops their new single, "Plug and Play"! Check it out NOW! |
-# Free Metal Compilation with Heteromorphic Zoo, Bertah, Mastic Scum, Molagarh, Sinizter + many more!   [The Circle Pit]
-auHm43eWX_4 |  | Free Metal Compilation with Heteromorphic Zoo, Bertah, Mastic Scum, Molagarh, Sinizter + many more! |
-# XDANIELLARSONX "COLARES" OUT NOW!   [SLAM WORLDWIDE]
-7af3oSMWJig |  | XDANIELLARSONX "COLARES" OUT NOW! |
-# Candyland or Glitter Grape? 🍭🍇 #thebeautifulmonument #vinyl #vinylrecords #metal #emo   [Greyscale Records]
-chHHpOc3Pp4 |  | Candyland or Glitter Grape? 🍭🍇 #thebeautifulmonument #vinyl #vinylrecords #metal #emo |
-# Free Metal Compilation! ft. Konvolted, Lower 13, Eternal Remembrance, Stash, Lugubre Cénacle   [The Circle Pit]
-iOfDmvgqqwE |  | Free Metal Compilation! |
-# SWALLOWER "SELF TITLED EP" OUT NOW!   [SLAM WORLDWIDE]
-82OJeWLRhNo |  | SWALLOWER "SELF TITLED EP" OUT NOW! |
-# are you a metalhead? check this free compilation with The Last King, James Lem, Dead Tears, Aermst   [The Circle Pit]
-GytTcTCEDJY |  | are you a metalhead? check this free compilation with The Last King, James Lem, Dead Tears, Aermst |
-# Fervence's very own Stevie B churns out another vocal one-take! This time for "Ascension"!   [Metal Blade Records]
-YdpevmOWh8I |  | Fervence's very own Stevie B churns out another vocal one-take! This time for "Ascension"! |
-# Free Metal Compilation 🤘 ft. Emberspire, Porcelæn, The Ragnarok Prophecy, MiseryFields, MeinKraft   [The Circle Pit]
-2leOdJcuN54 |  | Free Metal Compilation 🤘 |
-# TWO YEARS OF GOTHENBURG GRUNGE #SmashAtoms #Grunge #SwedenRock   [M-Theory Audio]
-PKE92-YQk7o |  | TWO YEARS OF GOTHENBURG GRUNGE #SmashAtoms #Grunge #SwedenRock |
-# MADE TO RULE, NOT TO HIDE! Dead Heat's "Process of Elimination" dropped a year ago today!   [Metal Blade Records]
-g759nmRKuqk |  | MADE TO RULE, NOT TO HIDE! Dead Heat's "Process of Elimination" dropped a year ago today! |
-# Free Metal?! Compilation ft. Amuse To Death, Entropist, Zoanthys, Sight of Theia, MK Carter + more!   [The Circle Pit]
-gwYrmIOzO_s |  | Free Metal?! Compilation |
-# Listen… CHIP Z’NUFF talking about PHIL SOUSSAN on MONSTERS OF ROCK RADIO!   [BraveWords Records]
-LvFoNAUjBco |  | Listen… CHIP Z’NUFF talking about PHIL SOUSSAN on MONSTERS OF ROCK RADIO! |
-# unpeople new album we are unpeople out now #sharptonerecords #unpeople #alternativemetal #rockmusic   [SharpTone Records]
-okTjOg_lQZ4 |  | unpeople new album we are unpeople out now #sharptonerecords #unpeople #alternativemetal #rockmusic |
 # Pekka Laine: Willow Tree (feat. Nightbird) (Official Video)   [The Svart Records Channel]
 ut9VFo73MjM |  | Pekka Laine: Willow Tree |
-# Between The Buried And Me x Abstracted #ProgressiveDeathMetal #SaoPaulo   [M-Theory Audio]
-_i7dJFDDSvE |  | Between The Buried And Me x Abstracted #ProgressiveDeathMetal #SaoPaulo |
-# STORM FORCE shares the story behind the song BETWEEN THE LINES from the new album TRUTH.   [BraveWords Records]
-0oloxlge6eU |  | STORM FORCE shares the story behind the song BETWEEN THE LINES from the new album TRUTH. |
-# MENTAL CRUELTY | RIDE OF THE VALKYRIES | OUT NOW   [Century Media Records]
-M6gZn9pqAGk |  | MENTAL CRUELTY |
-# ¡Cemican vive en mexico! #MexicoMetal #AztecMetal #FolkMetal   [M-Theory Audio]
-Xs3qhKqGSoI |  | ¡Cemican vive en mexico! #MexicoMetal #AztecMetal #FolkMetal |
-# ⁠@Parkwaydriveofficial “Prey” live at the Sydney Opera House out now   [Epitaph Records]
-v7UamfKqM1g |  | ⁠@Parkwaydriveofficial “Prey” live at the Sydney Opera House out now |
-# Free Metal Compilation with Aerith, Ruinforge, Druparia, Halysis, Phaeton + many more!   [The Circle Pit]
-sUH2jaCzEBE |  | Free Metal Compilation with Aerith, Ruinforge, Druparia, Halysis, Phaeton + many more! |
-# WHISPERS FROM BEHIND "DAMNATION" OUT NOW!   [SLAM WORLDWIDE]
-iN0B1tCDBi0 |  | WHISPERS FROM BEHIND "DAMNATION" OUT NOW! |
-# I Am Mook are swinging axes out here!  #metal #deathcore  #heavymetalsongs   [Seek & Strike]
-GFpvdAofabg |  | I Am Mook are swinging axes out here! #metal #deathcore #heavymetalsongs |
-# WE'LL SING THIS SONG FOREVER OR UNTIL! The Black Dahlia Murder's "Nightbringers" turns 9th!   [Metal Blade Records]
-Pde9t3xjFX4 |  | WE'LL SING THIS SONG FOREVER OR UNTIL! The Black Dahlia Murder's "Nightbringers" turns 9th! |
-# Hippie Death Cult launch their new single/video for "Grit, Blood & Bone"! | WATCH NOW!   [Metal Blade Records]
-C_OdWxNYUOk |  | Hippie Death Cult launch their new single/video for "Grit, Blood & Bone"! |
-# are you a metalhead? check this free compilation with Angelic Desolation, Radiant Black + many more!   [The Circle Pit]
-hIjME8DCLJo |  | are you a metalhead? check this free compilation with Angelic Desolation, Radiant Black + many more! |
-# Free Metal Compilation! ft. Philippe Drouin Obvurt, Adam Zuccaro, Galactic Mechanics + more!   [The Circle Pit]
-ik-3CfOYVXo |  | Free Metal Compilation! |
-# Free Metal Compilation 🤘 ft. Hatred Reigns, Conflux, Diminish The Gods, Null Existence, Illucinus   [The Circle Pit]
-HKUh9g76puM |  | Free Metal Compilation 🤘 |
-# TEN PINTS OF SACRIFICE "CYNICAL INTENTIONS" OUT NOW!   [SLAM WORLDWIDE]
-9-x2QKTYMeQ |  | TEN PINTS OF SACRIFICE "CYNICAL INTENTIONS" OUT NOW! |
 # DEFENDER | Titans Of Fire | Official Music Video 4K   [Metalapolis Records]
 qweIq1x8UAQ |  | DEFENDER |
 # SERGEANT STEEL | Catch The Train | Official Music Video 4K   [Metalapolis Records]
 S35GDlW0e90 |  | SERGEANT STEEL |
-# RITE TO DAMNATION "SELF-TITLED EP" OUT NOW!   [SLAM WORLDWIDE]
-WMh7_OLqwLc |  | RITE TO DAMNATION "SELF-TITLED EP" OUT NOW! |
 # GRAVE DIGGER -The Number (Official Lyric Video)   [Reaper Entertainment]
 Mt1F-BS_Xng |  | GRAVE DIGGER -The Number |
-# BLIND CHANNEL FEAT. AARON PAULEY OF OF MICE & MEN | INTO THE VOID | OUT NOW   [Century Media Records]
-h8w3EE5JQlc |  | BLIND CHANNEL |
-# Greg and Patrick from STORM FORCE share the story of the song SILVER LINING from the new album TRUTH   [BraveWords Records]
-HavJHTLyjtA |  | Greg and Patrick from STORM FORCE share the story of the song SILVER LINING from the new album TRUTH |
-# Free Metal?! 🤘 Compilation ft. GODEATERTX, Gn0sis, Vivid Dark, Watson Conspiracy, Astral Emptiness   [The Circle Pit]
-IXSxrdwH6S4 |  | Free Metal?! 🤘 Compilation |
-# September was another busy month for the Mascot Records family! 🔥   [Mascot Records]
-dH4rDif3r6Y |  | September was another busy month for the Mascot Records family! 🔥 |
-# Free Metal Compilation with Spire of Lazarus, Art of Attrition, Mortem Obscuram, Hate Within + more!   [The Circle Pit]
-Z9JLiYaZZ-Q |  | Free Metal Compilation with Spire of Lazarus, Art of Attrition, Mortem Obscuram, Hate Within + more! |
-# WOLVES IN THE THRONE ROOM | ESTUARY | OUT NOW   [Century Media Records]
-HhlwuBAwkWo |  | WOLVES IN THE THRONE ROOM |
-# JIMMY WALDO Talks About Working with Yngwie to Write Kree Nakoorie.   [BraveWords Records]
-PCGn-D_bkQ0 |  | JIMMY WALDO Talks About Working with Yngwie to Write Kree Nakoorie. |
-# Harms Way's "Common Suffering" celebrates its 3rd anniversary today!   [Metal Blade Records]
-Ytc31jsEFpo |  | Harms Way's "Common Suffering" celebrates its 3rd anniversary today! |
-# Three Years of Poisoning the Young #Karras #FrenchMetal #Deathgrind #Grindcore #DeathMetal   [M-Theory Audio]
-6ALvhZFTK7w |  | Three Years of Poisoning the Young #Karras #FrenchMetal #Deathgrind #Grindcore #DeathMetal |
-# From Ashes To New’s ballad catalog speaks for itself. Now joined by their new song “Love Me” 🖤   [Better Noise Music]
-FBWLPnhRGsg |  | From Ashes To New’s ballad catalog speaks for itself. Now joined by their new song “Love Me” 🖤 |
-# SHIKAKA "CHAPTER I: THE QUIET COLLAPSE" OUT NOW!   [SLAM WORLDWIDE]
-lTv2zB2c6LQ |  | SHIKAKA "CHAPTER I: THE QUIET COLLAPSE" OUT NOW! |
-# NXXSES "BLXSPHEMIZED." (FEAT. BETWIXT LUNGS) OUT NOW!   [SLAM WORLDWIDE]
-rQXPww7A8O8 |  | NXXSES "BLXSPHEMIZED." OUT NOW! |
-# CHANTS 'Echoes' SINGLE OUT NOW!   [Everlasting Spew Records]
-ih6Eenn_zU4 |  | CHANTS 'Echoes' SINGLE OUT NOW! |
-# Orbit Culture Limited Edition Vinyl  #heavymetalsongs #metal #orbitculture   [Seek & Strike]
-pP2w5-l4eU0 |  | Orbit Culture Limited Edition Vinyl #heavymetalsongs #metal #orbitculture |
-# DUTCH CLASSIC ROCK SUPERGROUP #7MilesToPittsburgh #ClassicRock #HardRock #ProgRock #SleezeBeez   [M-Theory Audio]
-D7S2mVDzUx0 |  | DUTCH CLASSIC ROCK SUPERGROUP #7MilesToPittsburgh #ClassicRock #HardRock #ProgRock #SleezeBeez |
 # INTERCORPSE 'Intercorpse' (Full EP Stream)   [Everlasting Spew Records]
 8IvNnzDHhlA |  | INTERCORPSE 'Intercorpse' |
-# ORBITAL GATE "LIQUEFYING ORGANIC MATTER" (FT. ENTERPRISE EARTH) OUT NOW!   [SLAM WORLDWIDE]
-ObedCyr3hz4 |  | ORBITAL GATE "LIQUEFYING ORGANIC MATTER" OUT NOW! |
-# “WITH EYES TO SEE” by @P@Polyphiais out now!   [riserecords]
-c97hVU7HLHU |  | “WITH EYES TO SEE” by @P@Polyphiais out now! |
 # CHANTS 'Echoes' (Official Lyric Video from the album 'Echoes')   [Everlasting Spew Records]
 Zc-LyG3Y-sk |  | CHANTS 'Echoes' |
 # JATAO: Skeleton (Official Video)   [The Svart Records Channel]
 Cu4w8vNm7DM |  | JATAO: Skeleton |
-# Back and better than ever. 🔥 @DefectsOfficial #Defects #WhereDidIGoWrong #ArtificialIcons #Metal   [Mascot Records]
-4yJR_5nsDWc |  | Back and better than ever. 🔥 @DefectsOfficial #Defects #WhereDidIGoWrong #ArtificialIcons #Metal |
 # DAVID REECE & ROB ROBBINS “Restless Breed” Audio Track from REMEMBERING RHETT FORRESTER   [BraveWords Records]
 T1zIDc-66pQ |  | DAVID REECE & ROB ROBBINS “Restless Breed” Audio Track from REMEMBERING RHETT FORRESTER |
 # DAVID REECE & ROB ROBBINS “Assume The Position” Audio Track from REMEMBERING RHETT FORRESTER   [BraveWords Records]
 ECieoSx3WsA |  | DAVID REECE & ROB ROBBINS “Assume The Position” Audio Track from REMEMBERING RHETT FORRESTER |
-# SKYFIRE, Jimmy and Joe talking about the re-recording of the track for the album PRIOR CONVICTIONS.   [BraveWords Records]
-iJ66jIVo0yc |  | SKYFIRE, Jimmy and Joe talking about the re-recording of the track for the album PRIOR CONVICTIONS. |
-# ICYMI: delusional darling (ft. @ellared ) is out now from @lolopopgurl  🖤🎀🕷️💘   [Fearless Records]
-XJrODXuK4qQ |  | ICYMI: delusional darling is out now from @lolopopgurl 🖤🎀🕷️💘 |
-# DREADMELD "CISTUS" (2026 REMASTER) OUT NOW!   [SLAM WORLDWIDE]
-BUJu3k-JfOo |  | DREADMELD "CISTUS" OUT NOW! |
-# TWO YEARS OF GRIEVANCES #DeathDoom #DoomMetal #AtmopshericMetal #ChicagoMetal #Avernus   [M-Theory Audio]
-oicEBKhpY4A |  | TWO YEARS OF GRIEVANCES #DeathDoom #DoomMetal #AtmopshericMetal #ChicagoMetal #Avernus |
-# Louder Than Life weekend is already in full swing. Who’s ready for Saturday + Sunday?!!   [Better Noise Music]
-QzNkPEFOD-A |  | Louder Than Life weekend is already in full swing. Who’s ready for Saturday + Sunday?!! |
 # Episode 7: Inside the Music: A Conversation with Harry Hess of Harem Scarem   [Frontiers Music srl]
 L6xTRzL_EbY |  | Episode 7: Inside the Music: A Conversation with Harry Hess of Harem Scarem |
-# The Black Dahlia Murder celebrates TWO anniversaries TODAY! Nocturnal & Abysmal!   [Metal Blade Records]
-XEKxCksJISM |  | The Black Dahlia Murder celebrates TWO anniversaries TODAY! Nocturnal & Abysmal! |
-# REPEAT THE CYCLE. 𝔍𝔬𝔰𝔢𝔭𝔥 out now. @FallingInReverse   [Epitaph Records]
-IiLEDJi7jas |  | REPEAT THE CYCLE. 𝔍𝔬𝔰𝔢𝔭𝔥 out now. @FallingInReverse |
-# Axis Mundi, the Imminence film on a cinema near you. Playing in select cities worldwide. ⚔️   [SUMERIAN]
-I6B0t64E6mY |  | Axis Mundi, the Imminence film on a cinema near you. Playing in select cities worldwide. ⚔️ |
 # Sisar: Liekki (Official Video)   [The Svart Records Channel]
 -eurtvMbWvU |  | Sisar: Liekki |
-# Louder Than Life 🤝 Better Noise Music. We’ve got a stacked weekend ahead. Let’s get LOUD 🤘   [Better Noise Music]
-O1DG0P1rYl4 |  | Louder Than Life 🤝 Better Noise Music. We’ve got a stacked weekend ahead. Let’s get LOUD 🤘 |
-# 10 years ago today, we saw the re-release of 'Inmazes', the debut album from @volaband   [Mascot Records]
-V0EcNA1kWQg |  | 10 years ago today, we saw the re-release of 'Inmazes', the debut album from @volaband |
-# Bolan about At War With Myself   [earMUSIC]
-aIQzxT-h7Gg |  | Bolan about At War With Myself |
-# ICYMI: watch @augustburnsred crush their performance of "The Nameless," live from Philadelphia   [Fearless Records]
-BerZX0twHRs |  | ICYMI: watch @augustburnsred crush their performance of "The Nameless," live from Philadelphia |
-# The Black Dahlia Murder's "Deflorate" celebrates its 17th year today! REJOICE!   [Metal Blade Records]
-QzAwKwKOxog |  | The Black Dahlia Murder's "Deflorate" celebrates its 17th year today! REJOICE! |
-# JIMMY and JOE talk about the song God Blessed Video from PRIOR CONVICTIONS.   [BraveWords Records]
-WcX-oYtn3U4 |  | JIMMY and JOE talk about the song God Blessed Video from PRIOR CONVICTIONS. |
-# STORM FORCE share the story of their new single ANTI SOCIAL MEDIA.   [BraveWords Records]
-j-CaRezSjgo |  | STORM FORCE share the story of their new single ANTI SOCIAL MEDIA. |
-# BENEATH THE BLEEDING SEA "SELF-TITLED EP" OUT NOW!   [SLAM WORLDWIDE]
-fFb1spZrZg8 |  | BENEATH THE BLEEDING SEA "SELF-TITLED EP" OUT NOW! |
-# Poppy, Amy Lee, & Courtney LaPlante all shared the stage to perform ‘End of You’ in London!🔥🔥   [SUMERIAN]
-PPBr97VnEMo |  | Poppy, Amy Lee, & Courtney LaPlante all shared the stage to perform ‘End of You’ in London!🔥🔥 |
 # The Screams That Come (Official Visualiser)   [Spinefarm]
 qn2HOSDqBTg |  | The Screams That Come |
 # BÖLLVERK | Life Keeps Moving | Official Music Video   [Metalapolis Records]
@@ -318,290 +74,534 @@ qn2HOSDqBTg |  | The Screams That Come |
 QHqemXdetW4 |  | Op:l Bastards: Everyday Love |
 # BLIND ILLUSION Performing New Song Sunbreaker at LAGUNITAS BREWING BATTLE of the METAL BANDS   [BraveWords Records]
 8R4JeqP90mg |  | BLIND ILLUSION Performing New Song Sunbreaker at LAGUNITAS BREWING BATTLE of the METAL BANDS |
-# What is JOE STUMP’s favorite track from PRIOR CONVICTIONS? Click play and find out.   [BraveWords Records]
-jxSPigvxaTw |  | What is JOE STUMP’s favorite track from PRIOR CONVICTIONS? Click play and find out. |
-# Three Years of 'Slow Burn'🔥@conquerdividemusic   [Mascot Records]
-VbXWk1vsNaQ |  | Three Years of 'Slow Burn'🔥@conquerdividemusic |
 # Ville Leinonen feat. Harju: Minä, minä teidät noudan (Official Video)   [The Svart Records Channel]
 OLdXC9fVOUg |  | Ville Leinonen |
 # Vulvodynia -Twin Tyrants (Official Video)   [Unique Leader Records]
 Ih1eV02h6zo |  | Vulvodynia -Twin Tyrants |
-# Claustrofobia joined Testament for the thrash classic Disciples of the Watch? #BrazilMetal #Thrash   [M-Theory Audio]
-y0fK9jw-E9s |  | Claustrofobia joined Testament for the thrash classic Disciples of the Watch? #BrazilMetal #Thrash |
-# PRE-ORDER LEGACY VINYL, CD, & CASSETTE | COMING 9.18 | STREAMING EVERYWHERE NOW   [Better Noise Music]
-NLIm3HkzdVY |  | PRE-ORDER LEGACY VINYL, CD, & CASSETTE |
-# XDOGSHITXBALLLICKERX "THUGGISH RUGGISH GORE" OUT NOW!   [SLAM WORLDWIDE]
-QobbokKmwcI |  | XDOGSHITXBALLLICKERX "THUGGISH RUGGISH GORE" OUT NOW! |
-# guitar solo tag-team match   [The Circle Pit]
-jnn7fB2IqhA |  | guitar solo tag-team match |
-# Gradience's new album, "Anomaly" is officially OUT NOW! | Scope out the album opener, "Vermin"!   [Metal Blade Records]
-gx7OWZ1kaz4 |  | Gradience's new album, "Anomaly" is officially OUT NOW! |
 # KICKHUNTER feat. Markus Großkopf | Don't Stop My Rhythm | Official Music Video   [Metalapolis Records]
 4qbnOX7f8vc |  | KICKHUNTER |
 # Spiritus Mortis: The Hairy Tree (Official Video)   [The Svart Records Channel]
 YrG0rUkI8bY |  | Spiritus Mortis: The Hairy Tree |
 # SERGEANT STEEL | Wireless | Official Music Video 4K   [Metalapolis Records]
 zJhTwaLeQCY |  | SERGEANT STEEL |
-# praise the sun metal 🤘   [The Circle Pit]
-KenikGfTndg |  | praise the sun metal 🤘 |
-# Whitechapel throwback to "The Somatic Defilement" from back in '07!   [Metal Blade Records]
-9VCaiC7ce_s |  | Whitechapel throwback to "The Somatic Defilement" from back in '07! |
-# UNLEASH CARNAGE "HYSTERICAL EUPHORIA" OUT NOW!   [SLAM WORLDWIDE]
-ThSE-XSxdh8 |  | UNLEASH CARNAGE "HYSTERICAL EUPHORIA" OUT NOW! |
 # Pekka Laine: The Last Daredevil (Official Video)   [The Svart Records Channel]
 FU4ougWhzZg |  | Pekka Laine: The Last Daredevil |
-# LEGACY | STREAM NOW   [Better Noise Music]
-19_9r9waffA |  | LEGACY |
-# How did you discover @THEPLOTINYOU ?   [Fearless Records]
-pguPIkxNcZ8 |  | How did you discover @THEPLOTINYOU ? |
-# If Not Now, When? @imminenceswe   [SUMERIAN]
-mkoI1p8hoWo |  | If Not Now, When? @imminenceswe |
 # Frontiers Music Releases for August 2026!   [Frontiers Music srl]
 zQ7YkhkAPFs |  | Frontiers Music Releases for August 2026! |
-# CHALDEA "BETWEEN HEAVEN AND EARTH" OUT NOW!   [SLAM WORLDWIDE]
-nQQc5bJRESM |  | CHALDEA "BETWEEN HEAVEN AND EARTH" OUT NOW! |
-# JIMMY and JOE from ALCATRAZZ talk about the song GENERAL HOSPITAL from the album PRIOR CONVICTIONS   [BraveWords Records]
-GUAMcx9lf24 |  | JIMMY and JOE from ALCATRAZZ talk about the song GENERAL HOSPITAL from the album PRIOR CONVICTIONS |
 # INTERCORPSE 'Intercorpse' (Track Premiere from the self-titled EP 'Intercorpse')   [Everlasting Spew Records]
 dJZYcvCByZ0 |  | INTERCORPSE 'Intercorpse' |
 # Stråle -"Out Of The Loop" - Official Music Video   [Frontiers Music srl]
 PUcNaRUzlX8 |  | Stråle -"Out Of The Loop" |
-# mentally i’m in the @joycemanorofficial   pit for Heart Tattoo 🙂‍↔️   [Epitaph Records]
-LO567J6mLe4 |  | mentally i’m in the @joycemanorofficial pit for Heart Tattoo 🙂‍↔️ |
-# The bridge on “I Want To Believe” deserves its own Moment 🖤   [Better Noise Music]
-SkhpRjkZWQI |  | The bridge on “I Want To Believe” deserves its own Moment 🖤 |
 # DEFENDER | Don't Play With Evil | Official Music Video   [Metalapolis Records]
 Fh-9f36rQ8Q |  | DEFENDER |
-# EYESAWGOD "GENOCIDE GOSPEL" OUT NOW!   [SLAM WORLDWIDE]
-CUBbZRtb9Kg |  | EYESAWGOD "GENOCIDE GOSPEL" OUT NOW! |
-# FIVE YEARS OF NIGHTMARE ECLIPSE #ToxicRuin #DeathThrash #MidwestMetal   [M-Theory Audio]
-CkUGEQqCjrs |  | FIVE YEARS OF NIGHTMARE ECLIPSE #ToxicRuin #DeathThrash #MidwestMetal |
 # IMPACT / EU'S ARSE | Split 12"   [F.O.A.D. Records]
 W9cUk8NcHts |  | IMPACT / EU'S ARSE |
 # Caroline Breitler feat. Mark Fox (Shakra) & Ivan Keller (Jelusick)- If Nobody Loves You (2026)   [El Puerto Records]
 bSVwoYVcxgU |  | Caroline Breitler & Ivan Keller (Jelusick)- If Nobody Loves You |
-# JIMMY and JOE from ALCATRAZZ talk about the song ISLAND IN THE SUN.   [BraveWords Records]
-50tGm7sxx4s |  | JIMMY and JOE from ALCATRAZZ talk about the song ISLAND IN THE SUN. |
 # PHIL SOUSSAN “FADING OUT” Official Music Video, BraveWords Records   [BraveWords Records]
 2rEoB0y8Fco |  | PHIL SOUSSAN “FADING OUT” Official Music Video, BraveWords Records |
-# YOU NEED TO RUN THIS ALBUM BACK #gravemind #deathcore #metalcore #throwback   [Greyscale Records]
-a9-oS3h0g5s |  | YOU NEED TO RUN THIS ALBUM BACK #gravemind #deathcore #metalcore #throwback |
-# THREE YEARS OF EVOLVEMENT #Tegmentum #ProgressiveDeathMetal #Progcore #Djent   [M-Theory Audio]
-tPC5lE7uKH4 |  | THREE YEARS OF EVOLVEMENT #Tegmentum #ProgressiveDeathMetal #Progcore #Djent |
-# NITHEFUL "MORAL NIL" (FEAT. SCVRECRVW & TO THE GRAVE) OUT NOW!   [SLAM WORLDWIDE]
-uSgzFKHloUI |  | NITHEFUL "MORAL NIL" OUT NOW! |
-# 80s satanic panic hit different 👌   [The Circle Pit]
-MsLditHSiRw |  | 80s satanic panic hit different 👌 |
 # CARTILAGE 'S.C.D. (Sudden Cardiac Death)' (Official Videoclip from the album 'Operating Altar')   [Everlasting Spew Records]
 Wli7jBKDabM |  | CARTILAGE 'S.C.D. (Sudden Cardiac Death)' |
-# KNIFELIGHTER/ROTTEN RESURRECTION "LAKECOUNTYBLUES & ANTHROPOPHAGY" OUT NOW!   [SLAM WORLDWIDE]
-sT4WJ-DEbWU |  | KNIFELIGHTER/ROTTEN RESURRECTION "LAKECOUNTYBLUES & ANTHROPOPHAGY" OUT NOW! |
-# rate this metal from 1 to 10?   [The Circle Pit]
-LUucE-FxTdg |  | rate this metal from 1 to 10? |
-# "Isn't It Strange (ft. @musicbyknox)  | @TaylorAcorn | Listen now 💛   [Fearless Records]
-JMPQRmUh2bs |  | "Isn't It Strange |
-# WORM | LIVE AT KEXP | VIDEO OUT NOW   [Century Media Records]
-HTIHAwlSMXg |  | WORM |
-# Say "Happy Birthday, Jorma." in the comments! #Vintersea #ProgressiveMetal #MelodicDeathMetal   [M-Theory Audio]
-g-RkgXdjWQo |  | Say "Happy Birthday, Jorma." in the comments! #Vintersea #ProgressiveMetal #MelodicDeathMetal |
 # ROCKIN' WITH ROXX AREA 312 AFTERWINTER CD REVIEW   [Roxx Records]
 Km6I_dk-C24 |  | ROCKIN' WITH ROXX AREA 312 AFTERWINTER CD REVIEW |
 # BANGALORE CHOIR “Prisoner” from the New Album RAPID FIRE SUCCESSION On Target Part II   [BraveWords Records]
 PpR7kmwJv0U |  | BANGALORE CHOIR “Prisoner” from the New Album RAPID FIRE SUCCESSION On Target Part II |
-# ANIMA MORTALIS "RELICS OF INHUMANITY" OUT NOW!   [SLAM WORLDWIDE]
-es6MWTQL_8Y |  | ANIMA MORTALIS "RELICS OF INHUMANITY" OUT NOW! |
-# LACABRA: PNW & FRANCE MMXXVI #MelodicDeathMetal #ProgressiveDeathMetal #SeattleMetal   [M-Theory Audio]
-Ix9XIwhMLcM |  | LACABRA: PNW & FRANCE MMXXVI #MelodicDeathMetal #ProgressiveDeathMetal #SeattleMetal |
-# BIG CHEF "{MR.} BEAST MODE" OUT NOW!   [SLAM WORLDWIDE]
-SObjKWKL5g4 |  | BIG CHEF "{MR.} BEAST MODE" OUT NOW! |
-# JIMMY and JOE from ALCATRAZZ talk about the song JET TO JET!   [BraveWords Records]
-BHsDMBdUOLc |  | JIMMY and JOE from ALCATRAZZ talk about the song JET TO JET! |
-# Fervence new singe | Zenith - OUT NOW! | New album, 'Constructs' drops Oct. 16th!   [Metal Blade Records]
-QA1M_w9i5sA |  | Fervence new singe |
 # BANGALORE CHOIR “DRIVER’S SEAT” Live Mörlenbach, Germany 2025   [BraveWords Records]
 PBTQDSgXpCg |  | BANGALORE CHOIR “DRIVER’S SEAT” Live Mörlenbach, Germany 2025 |
-# BIG CHEF "I C E M A N" OUT NOW!   [SLAM WORLDWIDE]
-y3Yh5GAH2FM |  | BIG CHEF "I C E M A N" OUT NOW! |
-# UTILIZE THE REMAINS "MEANINGLESS EXISTENCE" OUT NOW!   [SLAM WORLDWIDE]
-r3xIOjO_4Hs |  | UTILIZE THE REMAINS "MEANINGLESS EXISTENCE" OUT NOW! |
-# Happy birthday to Pavel Shkodiak! #UkraineMetal #ProgMetal #ProgressiveMetal #FolkMetal   [M-Theory Audio]
-Z3L1Cgdxk20 |  | Happy birthday to Pavel Shkodiak! #UkraineMetal #ProgMetal #ProgressiveMetal #FolkMetal |
-# How many guitars is enough? Frozen Crown: YES.   [Napalm Records]
-7u6eZ_7qdpk |  | How many guitars is enough? Frozen Crown: YES. |
-# KILLBOY breaks down the Paint It Red music video   [Better Noise Music]
-ylF377tKpCs |  | KILLBOY breaks down the Paint It Red |
-# New Bad Wolves frontwoman KILLBOY has a message for the fans @revolver   [Better Noise Music]
-Lf98ELerF18 |  | New Bad Wolves frontwoman KILLBOY has a message for the fans @revolver |
-# ENGULF THE MOON & BLUDGEON NJ "SPLIT IN HALF" OUT NOW!   [SLAM WORLDWIDE]
-GT0yde3kTqM |  | ENGULF THE MOON & BLUDGEON NJ "SPLIT IN HALF" OUT NOW! |
-# Listen to Live By The Sword, the new song off the upcoming @MovementsOfficialCA album Happier Now   [Fearless Records]
-Nfb8zvhxPMg |  | Listen to Live By The Sword, the new song off the upcoming @MovementsOfficialCA album Happier Now |
 # Episode 6: Greywind: When the World Finally Catches Up to Your Vision   [Frontiers Music srl]
 Gzge3A7RCek |  | Episode 6: Greywind: When the World Finally Catches Up to Your Vision |
 # Mary Ann Hawkins: Lucky Bubble (Official Video)   [The Svart Records Channel]
 YWxXG4ItG5c |  | Mary Ann Hawkins: Lucky Bubble |
-# You can get early access to 'Evolution' on vinyl now at Exciter Records 🤘🔥 Check the description!   [Exciter Records ]
-X-vlDfZ3nj4 |  | You can get early access to 'Evolution' on vinyl now at Exciter Records 🤘🔥 Check the description! |
-# Reminitions Hellraiser Out Now #metal #deathcore #breakdown   [Seek & Strike]
-mCk0LfvmqzQ |  | Reminitions Hellraiser Out Now #metal #deathcore #breakdown |
-# It's been a week since @AnyGivenSin announced their second full-length album "Until We Disappear"!   [Mascot Records]
-YBdbG8H7Kyo |  | It's been a week since @AnyGivenSin announced their second full-length album "Until We Disappear"! |
-# CHALDEA "VERMINWORLD" OUT NOW!   [SLAM WORLDWIDE]
-LR8tMJK3A5A |  | CHALDEA "VERMINWORLD" OUT NOW! |
-# ⛦ Nine Years of 'Chaosborne' by Empyrean Throne ⛦ #EmpyreanThrone #SymphonicBlackMetal   [M-Theory Audio]
-dVrPjQs51UM |  | ⛦ Nine Years of 'Chaosborne' by Empyrean Throne ⛦ #EmpyreanThrone #SymphonicBlackMetal |
-# JIMMY and JOE talk about the song TOO YOUNG TO DIE, TOO DRUNK TO LIVE from PRIOR CONVICTIONS.   [BraveWords Records]
-PPSAJngHV1U |  | JIMMY and JOE talk about the song TOO YOUNG TO DIE, TOO DRUNK TO LIVE from PRIOR CONVICTIONS. |
-# CASKETSNACK "GREASED AND DECEASED" OUT NOW!   [SLAM WORLDWIDE]
-CCI3Rgo3w94 |  | CASKETSNACK "GREASED AND DECEASED" OUT NOW! |
-# GREG and PATRICK talk about the second single SAVIOUR from the upcoming STORM FORCE album TRUTH.   [BraveWords Records]
-ZVkWqeJXLfs |  | GREG and PATRICK talk about the second single SAVIOUR from the upcoming STORM FORCE album TRUTH. |
-# SUFFER UK "SOUL FROM FLESH" OUT NOW!   [SLAM WORLDWIDE]
-bTxBVBS7DVk |  | SUFFER UK "SOUL FROM FLESH" OUT NOW! |
 # SERGEANT STEEL | Back On The Track | Official Music Video 4K   [Metalapolis Records]
 z9pyzeCP39k |  | SERGEANT STEEL |
 # Jess By The Lake: Sister (Official Video)   [The Svart Records Channel]
 _hFizLokEh0 |  | Jess By The Lake: Sister |
-# GREG and PATRICK from STORM FORCE sit down to talk about the first single TRUTH.   [BraveWords Records]
-RfhdE5QkRoA |  | GREG and PATRICK from STORM FORCE sit down to talk about the first single TRUTH. |
-# LACABRA: PNW & FRANCE MMXXVI #MelodicDeathMetal #ProgressiveDeathMetal #SeattleMetal   [M-Theory Audio]
-GPkvqgbswLk |  | LACABRA: PNW & FRANCE MMXXVI #MelodicDeathMetal #ProgressiveDeathMetal #SeattleMetal |
-# FROZEN SOUL | NO PLACE OF WARMTH (FEAT. GERARD WAY) | LIVE   [Century Media Records]
-8ciR4RwV1H0 |  | FROZEN SOUL |
-# The Carving Knife 🔪  #ausmusic #metal #bellehaven #throwback #posthardcore   [Greyscale Records]
-bglNtTYAex8 |  | The Carving Knife 🔪 #ausmusic #metal #bellehaven #throwback #posthardcore |
-# What was your first @IceNineKills song and what is your favorite of their deep cuts?   [Fearless Records]
-mbixJwCt75Y |  | What was your first @IceNineKills song and what is your favorite of their deep cuts? |
 # Frontiers Music Releases: July, 2026   [Frontiers Music srl]
 EdnKm1iQxRQ |  | Frontiers Music Releases: July, 2026 |
-# A Wall of ✨Love✨, courtesy of @TheHara 🖤 #LiveMusic #WallOfDeath #Moshpit #Metal   [Mascot Records]
-5kdbjLgL9X4 |  | A Wall of ✨Love✨, courtesy of @TheHara 🖤 #LiveMusic #WallOfDeath #Moshpit #Metal |
-# JIMMY and JOE from ALCATRAZZ talk about the new track TRANSYLVANIA REQUIEM   [BraveWords Records]
-6IEWzba6dMc |  | JIMMY and JOE from ALCATRAZZ talk about the new track TRANSYLVANIA REQUIEM |
 # CARTILAGE 'The Sanguine Fiend' (Track Premiere from the album 'Operating Altar')   [Everlasting Spew Records]
 f6KDeEl_5-0 |  | CARTILAGE 'The Sanguine Fiend' |
-# Some @KingdomCollapse #MondayMotivation to help you 'survive' the new week! 🤘   [Mascot Records]
-M6IReWiuE8Q |  | Some @KingdomCollapse #MondayMotivation to help you 'survive' the new week! 🤘 |
 # Chez Kane -"Bad Girl" - Official Music Video   [Frontiers Music srl]
 9YcNYGpsQKU |  | Chez Kane -"Bad Girl" |
-# 10 Years of Doing It Our Way ❤️‍🔥🤘  #metal #ausmusic #vinyl #greyscalerecords   [Greyscale Records]
-p94G6iLxo3Y |  | 10 Years of Doing It Our Way ❤️‍🔥🤘 #metal #ausmusic #vinyl #greyscalerecords |
 # ➤ CONGEALED FLESH -☠(Full Demo 2026)☠   [ExtremeundergrounD SongS PremierE]
 4n_3z9IXlWM |  | ➤ CONGEALED FLESH -☠ ☠ |
-# DISGRACEFUL LIFE "UPON THE END" OUT NOW!   [SLAM WORLDWIDE]
-543qHFrx2Ys |  | DISGRACEFUL LIFE "UPON THE END" OUT NOW! |
-# SPLIT THE F*CK OPEN "NECROMORPHIC HUNGER" OUT NOW!   [SLAM WORLDWIDE]
-8BcqHTdsUnc |  | SPLIT THE F*CK OPEN "NECROMORPHIC HUNGER" OUT NOW! |
-# Luckily @conquerdividemusic is always on top of things when it comes to content requests 😉   [Mascot Records]
-3roDo5iPEF8 |  | Luckily @conquerdividemusic is always on top of things when it comes to content requests 😉 |
 # RUYNOR | Metal Punk Commando | Official Music Video 4K   [Metalapolis Records]
 FbXUe-37dBc |  | RUYNOR |
 # BÖLLVERK | In Chaos We Fall | Official Music Video   [Metalapolis Records]
 rxgZzd5-lyE |  | BÖLLVERK |
-# SEWN "APRIL 20 1914" OUT NOW!   [SLAM WORLDWIDE]
-vVmR6l6XYqU |  | SEWN "APRIL 20 1914" OUT NOW! |
 # Royal Sorrow "Survival Complex" One-Take Drum Playthrough   [InsideOutMusicTV]
 h2T27zwtazY |  | Royal Sorrow "Survival Complex" One-Take Drum Playthrough |
-# JIMMY and JOE from ALCATRAZZ talk about the song Hiroshima Mon Amour (2025) from PRIOR CONVICTIONS.   [BraveWords Records]
-CQYgdcioCoo |  | JIMMY and JOE from ALCATRAZZ talk about the song Hiroshima Mon Amour from PRIOR CONVICTIONS. |
-# This song sounds like pure adrenaline. Stream Horsemen at the link in bio. @HunnuRock   [Better Noise Music]
-zWkiQqUcQAw |  | This song sounds like pure adrenaline. Stream Horsemen at the link in bio. @HunnuRock |
-# Hecate Enthroned is headed to Belgium for Night Fest Metal #SymphonicBlackMetal #BlackenedDeathMetal   [M-Theory Audio]
-y2HtkZkPj6A |  | Hecate Enthroned is headed to Belgium for Night Fest Metal #SymphonicBlackMetal #BlackenedDeathMetal |
-# NEUROLOGIC PATHOLOGY "BORN OF PATHOLOGY" OUT NOW!   [SLAM WORLDWIDE]
-x_Da3tuwg1Y |  | NEUROLOGIC PATHOLOGY "BORN OF PATHOLOGY" OUT NOW! |
-# Today, we're celebrating the second anniversary of 'Dreadful Company' by Verni #Overkill #Verni   [M-Theory Audio]
-DJ9rsk8eZi0 |  | Today, we're celebrating the second anniversary of 'Dreadful Company' by Verni #Overkill #Verni |
-# POTATO "HUNGRY" OUT NOW!   [SLAM WORLDWIDE]
-DEm02-AnFtA |  | POTATO "HUNGRY" OUT NOW! |
-# Salem Trials Live #metal #breakdown #deathcore   [Seek & Strike]
-tOOOQ3AY1Sg |  | Salem Trials Live #metal #breakdown #deathcore |
 # DEFENDER | Follow the Flame | Official Music Video 4K   [Metalapolis Records]
 q0XBAq0Xp3Q |  | DEFENDER |
-# Happy fifth anniversary to The Dark Parade by Mordred! #Thrash #CrossoverThrash #FunkMetal   [M-Theory Audio]
-eqIf92YBx3s |  | Happy fifth anniversary to The Dark Parade by Mordred! #Thrash #CrossoverThrash #FunkMetal |
-# get me in the pit for Bye Bye Bye 😤 @sleeptheoryofficial   [Epitaph Records]
-D9JLkd5kzBo |  | get me in the pit for Bye Bye Bye 😤 @sleeptheoryofficial |
 # DARK SKY | Gone With The Wind | Official Music Video 4K   [Metalapolis Records]
 Pg8SL6y1hIY |  | DARK SKY |
-# JIMMY and JOE from ALCATRAZZ talk about the new song STAND AND WAIT YOUR TURN   [BraveWords Records]
-bO3madzv8_U |  | JIMMY and JOE from ALCATRAZZ talk about the new song STAND AND WAIT YOUR TURN |
-# The Zenith Passage's 'Datalysium' celebrates its third year TODAY!   [Metal Blade Records]
-uYbX0T_FqjI |  | The Zenith Passage's 'Datalysium' celebrates its third year TODAY! |
-# 'False Light' by @imminenceswe is out now everywhere. ⚔️   [SUMERIAN]
-BCxtu6IF5j4 |  | 'False Light' by @imminenceswe is out now everywhere. ⚔️ |
-# 4 Melodic Death Metal bands to watch out for   [The Circle Pit]
-YyXv5vWS_CY |  | 4 Melodic Death Metal bands to watch out for |
-# NAPALM DEATH | TINY DESK CONCERT   [Century Media Records]
-B7MZUs0SAUM |  | NAPALM DEATH |
-# Loathe new album A Stranger To You OUT NOW! #sharptonerecords #loathe #metalcore #albumrelease #new   [SharpTone Records]
-rkXI5zgGoOA |  | Loathe new album A Stranger To You OUT NOW! #sharptonerecords #loathe #metalcore #albumrelease #new |
-# PULSATE "PRESTIGIOUS THANATOCRACY" OUT NOW!   [SLAM WORLDWIDE]
-O36SOkhxclU |  | PULSATE "PRESTIGIOUS THANATOCRACY" OUT NOW! |
 # ➤ MIDIR -☠(MIDIR FULL EP 𝟮𝟬𝟮𝟲)☠ @MIDIRnoise   [ExtremeundergrounD SongS PremierE]
 hxbEuEy-ouQ |  | ➤ MIDIR -☠ ☠ @MIDIRnoise |
 # Infected Disarray -Promulgation of Infected Innards-Twitch of the Death Nerve cover(Official Stream)   [Unique Leader Records]
 dlF7Dgb33aI |  | Infected Disarray -Promulgation of Infected Innards-Twitch of the Death Nerve cover |
-# 4 YEARS OF THE UNCERTAIN HOUR #SymphonicMetal #HeavyMetal #Graveshadow   [M-Theory Audio]
-YxM_E1WIiMQ |  | 4 YEARS OF THE UNCERTAIN HOUR #SymphonicMetal #HeavyMetal #Graveshadow |
-# POV: You tear me down again just to hold me closer @HollowPactX   [SUMERIAN]
-ysAwd0Y8yVI |  | POV: You tear me down again just to hold me closer @HollowPactX |
-# Exumer's Marc Bräutigam shreds through the solo of "Death Mask Messiah"!   [Metal Blade Records]
-D6-DPqKeCtY |  | Exumer's Marc Bräutigam shreds through the solo of "Death Mask Messiah"! |
-# Venezuela needs our support! @CalvaLouise   [Mascot Records]
-Q0PT793zK9g |  | Venezuela needs our support! @CalvaLouise |
-# GILES LAVERY from ALCATRAZZ talks about the song Too Young To Die, Too Drunk To Live   [BraveWords Records]
-QZtnnWzZHi8 |  | GILES LAVERY from ALCATRAZZ talks about the song Too Young To Die, Too Drunk To Live |
-# The kind of mood we hope you can all enter the new week with! 🤘 @KingdomCollapse   [Mascot Records]
-uPtewhLf09I |  | The kind of mood we hope you can all enter the new week with! 🤘 @KingdomCollapse |
-# DIDACTIC "IV: PLANETARY MALIGNANCY" (FEAT. HEIR OF FIRE) OUT NOW!   [SLAM WORLDWIDE]
-PVsqgp1dqes |  | DIDACTIC "IV: PLANETARY MALIGNANCY" OUT NOW! |
-# Happy 7 years of 'Beautiful Is Boring' by @bonesbandbones !!!   [SUMERIAN]
-BdBZFbxFfYE |  | Happy 7 years of 'Beautiful Is Boring' by @bonesbandbones !!! |
-# ​@CalvaLouise released "Edge of the Abyss" ONE YEAR AGO TODAY!   [Mascot Records]
-ccYjyzjuEbk |  | ​@CalvaLouise released "Edge of the Abyss" ONE YEAR AGO TODAY! |
-# GILES LAVERY shares the story of the song SKYFIRE from ALCATRAZZ’s album PRIOR CONVICTIONS.   [BraveWords Records]
-hAi2PcXYn3U |  | GILES LAVERY shares the story of the song SKYFIRE from ALCATRAZZ’s album PRIOR CONVICTIONS. |
 # CARTILAGE 'The Operating Altar' (Track Premiere from the album 'Operating Altar')   [Everlasting Spew Records]
 TDUZLOoBSx4 |  | CARTILAGE 'The Operating Altar' |
-# Psycroptic's Dave Haley shreds through "No Blade Of Grass"!   [Metal Blade Records]
-N9NRriDiSmE |  | Psycroptic's Dave Haley shreds through "No Blade Of Grass"! |
-# When the live vocals sound even better than the master 🔥   [Better Noise Music]
-_xoazLuKnng |  | When the live vocals sound even better than the master 🔥 |
 # NOTHINGNESS 'Vanquishing Providence' (Track Premiere from the album 'Godslaughter')   [Everlasting Spew Records]
 pPFQ4rDMZsQ |  | NOTHINGNESS 'Vanquishing Providence' |
-# @DefectsOfficial just dropped their blistering new track "Signs", featuring THE @matthewkheafy!   [Mascot Records]
-y8YVAGm6RQ0 |  | @DefectsOfficial just dropped their blistering new track "Signs", |
-# Cruel Summer (@sleeptheoryofficial’s Version) out now   [Epitaph Records]
-FM1mVvCgOnI |  | Cruel Summer out now |
-# Steve Hackett & Steve Rothery discuss how they met and the time to complete The Roaring Waves.   [InsideOutMusicTV]
-Teg7REbr3Eg |  | Steve Hackett & Steve Rothery discuss how they met and the time to complete The Roaring Waves. |
 # ➤ PSYCHOTIC BEATING- Murder Is the Final Language-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟮𝟬𝟮𝟲)☠ @PsychoticBeating   [ExtremeundergrounD SongS PremierE]
 rb4hNPx3bm8 |  | ➤ PSYCHOTIC BEATING- Murder Is the Final Language-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟮𝟬𝟮𝟲)☠ @PsychoticBeating |
-# CHRISTORMENT "BORN ANEW" OUT NOW!   [SLAM WORLDWIDE]
-85rVgrSiLIU |  | CHRISTORMENT "BORN ANEW" OUT NOW! |
-# THROATSLIT "MURDER" OUT NOW!   [SLAM WORLDWIDE]
-eAZJsCiQ37k |  | THROATSLIT "MURDER" OUT NOW! |
-# New Euro-Rock Supergroup? #HardRock #ClassicRock #EuroRock #ProgRock   [M-Theory Audio]
-ndrkcEftlh0 |  | New Euro-Rock Supergroup? #HardRock #ClassicRock #EuroRock #ProgRock |
-# HATE TRACK "SYSTEMATIC MISFORTUNE" OUT NOW!   [SLAM WORLDWIDE]
-MpIJLLyOgbU |  | HATE TRACK "SYSTEMATIC MISFORTUNE" OUT NOW! |
-# SHOCK SITE "SELF-TITLED EP" OUT NOW!   [SLAM WORLDWIDE]
-q1SV9bVe6Vg |  | SHOCK SITE "SELF-TITLED EP" OUT NOW! |
-# @sleeptheoryofficial takes on Paramore’s “My Heart”, out now   [Epitaph Records]
-929a6cOTS6w |  | @sleeptheoryofficial takes on Paramore’s “My Heart”, out now |
-# Hard Rock from Europe to Pittsburgh... #HardRock #ClassicRock #ProgRock   [M-Theory Audio]
-nFSZcS4ROmM |  | Hard Rock from Europe to Pittsburgh... #HardRock #ClassicRock #ProgRock |
-# SEDITIOUS DECEIT "LIVE @ THE ALABAMA MUSIC BOX" OUT NOW!   [SLAM WORLDWIDE]
-TJ0Zj02c5Dg |  | SEDITIOUS DECEIT "LIVE @ THE ALABAMA MUSIC BOX" OUT NOW! |
-# June gave us new songs from @afterlifefl, @inheritedzlhc, @AnyGivenSin and @KingdomCollapse!   [Mascot Records]
-oC1LkC0ZjvM |  | June gave us new songs from @afterlifefl, @inheritedzlhc, @AnyGivenSin and @KingdomCollapse! |
 # KICKHUNTER | ON A WIRE | Official Music Video   [Metalapolis Records]
 dAbP9aPdTEs |  | KICKHUNTER |
 # GREG FRASER “O Canada” Guitar Instrumental from STORM FORCE & BRIGHTON ROCK   [BraveWords Records]
 Rb_uWmT2Wnw |  | GREG FRASER “O Canada” Guitar Instrumental from STORM FORCE & BRIGHTON ROCK |
-# Take a look behind the curtain as Neill of @inheritedzlhc lays down his drum tracks in Leeds!   [Mascot Records]
-zTyEnkWBoGQ |  | Take a look behind the curtain as Neill of @inheritedzlhc lays down his drum tracks in Leeds! |
+# MAVERICK | We Can Rise | Official Music Video 4K   [Metalapolis Records]
+RZ80Ssg3v3U |  | MAVERICK |
+# RUYNOR | 10 Years | Official Music Video   [Metalapolis Records]
+RCvyTbAP6IU |  | RUYNOR |
+# NOTHINGNESS 'Trenchant Glunch' (Track Premiere from the album 'Godslaughter')   [Everlasting Spew Records]
+9i0vG4ZBx_U |  | NOTHINGNESS 'Trenchant Glunch' |
+# DEEP PURPLE talk about their new album SPLAT!   [earMUSIC]
+nkrk9LdKYL8 |  | DEEP PURPLE talk about their new album SPLAT! |
+# SICK SINUS SYNDROME / EAT THE DECAY | Split LP   [F.O.A.D. Records]
+HHeaLNn2w1A |  | SICK SINUS SYNDROME / EAT THE DECAY |
+# Harju: Ananael Neeriel (Official Video)   [The Svart Records Channel]
+1kifKtrhYbI |  | Harju: Ananael Neeriel |
+# Frontiers Music: May 2026 Releases   [Frontiers Music srl]
+OW_PPeMsanA |  | Frontiers Music: May 2026 Releases |
+# Warning’s Rituals of Shame: A film by Geert Braekers   [RelapseRecords]
+Vzvp4gim4MM |  | Warning’s Rituals of Shame: A film by Geert Braekers |
+# Jess By The Lake: Jaleihou (Official Video)   [The Svart Records Channel]
+vvKt02qqAY8 |  | Jess By The Lake: Jaleihou |
+# MODUS BLACK | From the Basement | Official Music Video 4K   [Metalapolis Records]
+S0Exg4OliQQ |  | MODUS BLACK |
+# NOTHINGNESS 'Skull Evulsion' (Official Videoclip from the album 'Godslaughter')   [Everlasting Spew Records]
+HaRdF9mVBeo |  | NOTHINGNESS 'Skull Evulsion' |
+# SCORDATURA 'Begging To Die' (Track Premiere from the album 'Led Into Oblivion')   [Everlasting Spew Records]
+_cTMNXU_X7s |  | SCORDATURA 'Begging To Die' |
+# Sisar: Nälkä (Official Visualiser)   [The Svart Records Channel]
+dYpd-lAxBzQ |  | Sisar: Nälkä |
+# Royal Sorrow "Release Your Shadow" One-Take Drum Playthrough   [InsideOutMusicTV]
+3EFuLQbZP44 |  | Royal Sorrow "Release Your Shadow" One-Take Drum Playthrough |
+# SUN DONT SHINE 'ALL YOU WASTED"   [Corpse Paint Records]
+5-FTaBAAInc |  | SUN DONT SHINE 'ALL YOU WASTED" |
+# Episode 4: Keeping Hard Rock Alive with Hannes Kett from the band Shiraz Lane   [Frontiers Music srl]
+_q1XRIBYlEw |  | Episode 4: Keeping Hard Rock Alive with Hannes Kett from the band Shiraz Lane |
+# SCORDATURA 'When The Red Moon Hangs Low' (Official Videoclip from the album 'Led Into Oblivion')   [Everlasting Spew Records]
+clPg-ar6ZOY |  | SCORDATURA 'When The Red Moon Hangs Low' |
+# D'OR | Disarming Elegance | Official Music Video 4K   [Metalapolis Records]
+YLXb_aiOzow |  | D'OR |
+# Split Chain -"Scatterbrain"   [Epitaph Records]
+EOexnzWDq5U |  | Split Chain -"Scatterbrain" |
+# I Can't Make This Alone | WHITE SKIES | Official Video   [Metalapolis Records]
+sV1xVTKzvp0 |  | I Can't Make This Alone |
+# Pre-Save "7 Seas"🌊   [Better Noise Music]
+IyLNbt9kKtQ |  | Pre-Save "7 Seas"🌊 |
+# "Grew up by the ocean"🌊   [Better Noise Music]
+EraMuwaywGg |  | "Grew up by the ocean"🌊 |
+# Kätyrlauma: Sika-Kyösti (Official Video)   [The Svart Records Channel]
+eRuDs5fJmO8 |  | Kätyrlauma: Sika-Kyösti |
+# SCORDATURA 'Led Into Oblivion' (Official Videoclip from the album 'Led Into Oblivion')   [Everlasting Spew Records]
+VSmFRtu9TlA |  | SCORDATURA 'Led Into Oblivion' |
+# GALVANIZER / MORBIFIC 'Split' (Full EP Stream)   [Everlasting Spew Records]
+z3gN0NYw-A0 |  | GALVANIZER / MORBIFIC 'Split' |
+# LAGO 'In A House Of Ill Repute' (Track Premiere from the album 'Vigil')   [Everlasting Spew Records]
+fR_MiW35LmE |  | LAGO 'In A House Of Ill Repute' |
+# Episode 3: All Things Music with Phil X   [Frontiers Music srl]
+XYuuQH49pE8 |  | Episode 3: All Things Music with Phil X |
+# Serafino Perugino's speech from the Frontiers Music 30th Anniversary Event   [Frontiers Music srl]
+6T61Rw0aIKE |  | Serafino Perugino's speech from the Frontiers Music 30th Anniversary Event |
+# Mile End Karaoke | Mile End Kicks (Only In Theaters April 17th) (Barbie Ferreira, Devon Bostick)   [SUMERIAN]
+pPBspVYI_50 |  | Mile End Karaoke |
+# Magyar Posse: Intercontinental Hustle (Official Visualiser)   [The Svart Records Channel]
+aDcz2xf_zTo |  | Magyar Posse: Intercontinental Hustle |
+# Kid Bookie's 30th Anniversary Message   [Frontiers Music srl]
+7UIAWRvUoCs |  | Kid Bookie's 30th Anniversary Message |
+# LAGO 'Initiation Rite' (Track Premiere from the album 'Vigil')   [Everlasting Spew Records]
+tPTZLuu3MpM |  | LAGO 'Initiation Rite' |
+# Another Time | DARK SKY Official Music Video   [Metalapolis Records]
+XL2ai1WhpKs |  | Another Time |
+# David Reece’s BANGALORE CHOIR “I Never Meant To” Official Music Video on BraveWords Records   [BraveWords Records]
+9SC5R9xd0ws |  | David Reece’s BANGALORE CHOIR “I Never Meant To” Official Music Video on BraveWords Records |
+# Doodswens: The Black Flame (Official Video) [UNCENSORED VERSION]   [The Svart Records Channel]
+ph_YfC3LmCI |  | Doodswens: The Black Flame |
+# Episode 2: In Conversation With Michael Sweet of Stryper   [Frontiers Music srl]
+7ff7BBKJuRk |  | Episode 2: In Conversation With Michael Sweet of Stryper |
+# Key highlights from our Frontiers Music 30th Anniversary Celebration   [Frontiers Music srl]
+F_8aXVcC-uo |  | Key highlights from our Frontiers Music 30th Anniversary Celebration |
+# Doodswens: The Black Flame (Official Video) [CENSORED VERSION]   [The Svart Records Channel]
+JIcXH4QPfL0 |  | Doodswens: The Black Flame |
+# Kaleidobolt:  Rock Alley Live   [The Svart Records Channel]
+CTOu-WiDmyo |  | Kaleidobolt: Rock Alley Live |
+# LAGO 'Fodder' (Track Premiere from the album 'Vigil')   [Everlasting Spew Records]
+qX_9-Ai0wqk |  | LAGO 'Fodder' |
+# Malevich 'Under a Gilded Sun' Release Show August 23 2025 @ The Earl in Atlanta   [Church Road Records]
+-NGcdAtucKE |  | Malevich 'Under a Gilded Sun' Release Show August 23 2025 @ The Earl in Atlanta |
+# Kuolemankello: Olkipukki (Official Video)   [The Svart Records Channel]
+mQLdc6KOyUY |  | Kuolemankello: Olkipukki |
+# FOETOREM 'Rebirth In Morbid Disgust' (Track Premiere from 'Incongruous Forms Of Evergrowing Rot')   [Everlasting Spew Records]
+WAAjzafzZWo |  | FOETOREM 'Rebirth In Morbid Disgust' |
+# Frontiers Music February 2026 Releases   [Frontiers Music srl]
+eLDjSQtuuk8 |  | Frontiers Music February 2026 Releases |
+# Serafino's Speech from Frontiers Music's 30th Anniversary Celebration   [Frontiers Music srl]
+_KIrCEEQ_DQ |  | Serafino's Speech from Frontiers Music's 30th Anniversary Celebration |
+# Kätyrlauma: Matka Tuonelaan (Official Video)   [The Svart Records Channel]
+-_6mJAyo2Jo |  | Kätyrlauma: Matka Tuonelaan |
+# Meet The Ghoulstars   [Season of Mist]
+OYoAJ9LTVyw |  | Meet The Ghoulstars |
+# Sweatmaster: Scream Out Loud For Love (Live)   [The Svart Records Channel]
+1o_4kxP-4Pw |  | Sweatmaster: Scream Out Loud For Love |
+# HOLLYWOOD VAMPIRES | School's Out (Live in Rio)   [earMUSIC]
+oEvE_MRJ89U |  | HOLLYWOOD VAMPIRES |
+# Unearthly Rites: Ignis Fatuus (Official Visualiser)   [The Svart Records Channel]
+FUNYMVHfv9c |  | Unearthly Rites: Ignis Fatuus |
+# Naturmacht Compilation 2025   [NATURMACHT]
+3RVc2zHucy0 |  | Naturmacht Compilation 2025 |
+# Krypta: Viikate (Official visualiser)   [The Svart Records Channel]
+-CS4MBHehPY |  | Krypta: Viikate |
+# Sörnäinen: En pelkää että kuolen (Official Visualiser)   [The Svart Records Channel]
+ruz20uillLY |  | Sörnäinen: En pelkää että kuolen |
+# PREDATORY VOID - (Live At Jetson Studio / Full Session)   [Pelagic Records]
+-cTCxtueVfc |  | PREDATORY VOID |
+# Kissa: I Hate Music (Official Video)   [The Svart Records Channel]
+aN3RFhgpNDo |  | Kissa: I Hate Music |
+# FOETOREM 'Mors Viaturis-The Death Traveler' (Premiere from 'Incongruous Forms Of Evergrowing Rot')   [Everlasting Spew Records]
+MEYk6Jx7JFs |  | FOETOREM 'Mors Viaturis-The Death Traveler' |
+# GANGRENECTOMY/DECOMPOSITION OF ENTRAILS/DEPRECATION/EMBRYONIC DEFILEMENT [SPLIT STREAM](2026)SW EXCL   [SLAM WORLDWIDE]
+RPgYLercLZw |  | GANGRENECTOMY/DECOMPOSITION OF ENTRAILS/DEPRECATION/EMBRYONIC DEFILEMENT SW EXCL |
+# Doodswens: Driven by Death (Official Video)   [The Svart Records Channel]
+V_kUkQijHxU |  | Doodswens: Driven by Death |
+# Kaleidobolt: Astro Boy / Ochanomizu (Official Visualiser)   [The Svart Records Channel]
+1idv_m0_mUA |  | Kaleidobolt: Astro Boy / Ochanomizu |
+# Nick D'Virgilio shows off the formats for the new Big Big Train album 'Woodcut'.   [InsideOutMusicTV]
+0aDzLDmpa_c |  | Nick D'Virgilio shows off the formats for the new Big Big Train album 'Woodcut'. |
+# FOSSILIZATION 'Servo' (Track Premiere fromthe album  'Advent Of Wounds')   [Everlasting Spew Records]
+rF2HNFXop8M |  | FOSSILIZATION 'Servo' |
+# Unearthly Rites: Solstice (Official Visualiser)   [The Svart Records Channel]
+hCQq44JZnno |  | Unearthly Rites: Solstice |
+# FOETOREM 'Escalating Rot' (Track Premiere from the album 'Incongruous Forms Of Evergrowing Rot')   [Everlasting Spew Records]
+ftHQfu1XAS8 |  | FOETOREM 'Escalating Rot' |
+# BANGALORE CHOIR “BULLET TRAIN” Live Mörlenbach, Germany 2025   [BraveWords Records]
+k4JwgrJpMNw |  | BANGALORE CHOIR “BULLET TRAIN” Live Mörlenbach, Germany 2025 |
+# Läjä Äijälä & Albert Witchfinder: Suburbian Sex Biennale (Official Video)   [The Svart Records Channel]
+5PmNPIUV570 |  | Läjä Äijälä & Albert Witchfinder: Suburbian Sex Biennale |
+# Kissa: Yö laskeutuu (Official Video)   [The Svart Records Channel]
+8qcZKjYMWWo |  | Kissa: Yö laskeutuu |
+# Sumerian Records | 2025 Official Encore   [SUMERIAN]
+KGC52d9gb7k |  | Sumerian Records |
+# FOSSILIZATION 'Disentombed And Reassembled By The Ages' (Track Premiere from 'Advent Of Wounds')   [Everlasting Spew Records]
+Hjv6JfSLqAs |  | FOSSILIZATION 'Disentombed And Reassembled By The Ages' |
+# KISSIN' BLACK 🎼 Remain (Official Music Video)   [Metalapolis Records]
+Nq9zVfVVlTk |  | KISSIN' BLACK 🎼 Remain |
+# THE WOLF, THE FOX & THE LEOPARD (2026) | Lost in the Wild (Full Scene)   [SUMERIAN]
+ejaD205u6NA |  | THE WOLF, THE FOX & THE LEOPARD |
+# DEATHRAISER- Primitive Medicine (Official Video-Clip) [2026]   [XtreemMusic]
+prM8sI8i1Jw |  | DEATHRAISER- Primitive Medicine |
+# Conductor of Lightning: Majestic Symphony (Official Video)   [The Svart Records Channel]
+rx18iRcPxd8 |  | Conductor of Lightning: Majestic Symphony |
+# ECTOVOID 'In Unreality's Coffin' (Track Premiere from the album 'In Unreality's Coffin')   [Everlasting Spew Records]
+AfZmZNQc55I |  | ECTOVOID 'In Unreality's Coffin' |
+# THE NOISE Presents | The Best Of 2025 Edition   [Better Noise Music]
+oLqMpo4Qbzk |  | THE NOISE Presents |
+# Sörnäinen: Lumi peittää polun (Official Video)   [The Svart Records Channel]
+MNZoKaly_Zk |  | Sörnäinen: Lumi peittää polun |
+# BANGALORE CHOIR with GILES LAVERY Singing ACCEPT’s “HELLHAMMER” Live Mörlenbach, Germany 2025   [BraveWords Records]
+i7BJRd_YyyM |  | BANGALORE CHOIR with GILES LAVERY Singing ACCEPT’s “HELLHAMMER” Live Mörlenbach, Germany 2025 |
+# BANGALORE CHOIR “ANGEL IN BLACK” Live Mörlenbach, Germany 2025   [BraveWords Records]
+T2x8nGgOvGk |  | BANGALORE CHOIR “ANGEL IN BLACK” Live Mörlenbach, Germany 2025 |
+# "Escape from the Asylum (rehearsal live)   [WormHoleDeathLabel]
+Kh-WHvmQA60 |  | "Escape from the Asylum |
+# Krypta: Muuttuva labyrintti (Official Video)   [The Svart Records Channel]
+84XkljGSVk4 |  | Krypta: Muuttuva labyrintti |
+# Inside Howard Benson’s Favorite Records #behindthemix #shorts #hardrock   [Judge & Jury]
+7058uXjMVM0 |  | Inside Howard Benson’s Favorite Records #behindthemix #shorts #hardrock |
+# FOSSILIZATION 'Cremation Of A Seraph' (Track Premiere from the album 'Advent Of Wounds')   [Everlasting Spew Records]
+4-QzMU8tiQs |  | FOSSILIZATION 'Cremation Of A Seraph' |
+# ECTOVOID 'Irradiated Self' (Track Premiere from the album 'In Unreality's Coffin')   [Everlasting Spew Records]
+dkXJ8DQ6I4M |  | ECTOVOID 'Irradiated Self' |
+# Kaleidobolt: Coping (Official Visualiser)   [The Svart Records Channel]
+_0S967bSScA |  | Kaleidobolt: Coping |
+# THE NOISE Presents | December 2025 Edition   [Better Noise Music]
+nfNCI9Ln1CY |  | THE NOISE Presents |
+# Kissa: Pilvet putoo (Official Visualiser)   [The Svart Records Channel]
+j6z8Up6eHEE |  | Kissa: Pilvet putoo |
+# Dome Runner: Android Hybrids Immortal (Official Video)   [The Svart Records Channel]
+9Jhj5EZ1S-E |  | Dome Runner: Android Hybrids Immortal |
+# FIREBORN- Point Of No Return (2025) // official Clip // El-Puerto-Records   [El Puerto Records]
+kdIXINnSuKE |  | FIREBORN- Point Of No Return // official Clip // El-Puerto-Records |
+# The Epitaph Story, a short film about our early days as a label, is up now 🤘   [Epitaph Records]
+tqUAUX0oISU |  | The Epitaph Story, a short film about our early days as a label, is up now 🤘 |
+# The Epitaph Story (Punk O Rama DVD, 2003)   [Epitaph Records]
+b7ayxcTPScs |  | The Epitaph Story |
+# PRINCIPLED KIDZ   THE SARCOPHAGUS OFFICIAL VISUALIZER 2025 SW EXCLUSIVE   [SLAM WORLDWIDE]
+DoGj6thWymA |  | PRINCIPLED KIDZ THE SARCOPHAGUS OFFICIAL VISUALIZER 2025 SW EXCLUSIVE |
+# ECTOVOID 'Collapsing Spiritual Nebula' (Track Premiere from the album 'In Unreality's Coffin')   [Everlasting Spew Records]
+ZR_YDrHnSsw |  | ECTOVOID 'Collapsing Spiritual Nebula' |
+# Pekka Laine: Landola (Official Video)   [The Svart Records Channel]
+5T7JpiAz_zg |  | Pekka Laine: Landola |
+# Sweatmaster: More! (Official Video)   [The Svart Records Channel]
+pN9TdoF8fw8 |  | Sweatmaster: More! |
+# THE NOISE Presents | Finger Eleven  - Last Night On Earth Feature Album   [Better Noise Music]
+f4zY2T1-FNY |  | THE NOISE Presents |
+# Rust (Pre-Production Demo 2025)   [InsideOutMusicTV]
+iAnJYMadK6Q |  | Rust |
+# Turntail (Pre-Production Demo 2025)   [InsideOutMusicTV]
+YanTE1oqoNs |  | Turntail |
+# ALCATRAZZ “STAND AND WAIT YOUR TURN” from the Album PRIOR CONVICTIONS on BraveWords Records   [BraveWords Records]
+x1mJnQwPvw0 |  | ALCATRAZZ “STAND AND WAIT YOUR TURN” from the Album PRIOR CONVICTIONS on BraveWords Records |
+# Deconstructing Sequence -Tenebris Cosmicis Tempora Official album  Stream) | Black Lion Records   [Black Lion Records TV]
+xd4FFqU7wE0 |  | Deconstructing Sequence -Tenebris Cosmicis Tempora Official album Stream) |
+# Joni Ekman: Ostoksilla (Official Video)   [The Svart Records Channel]
+jxpI58U3x6o |  | Joni Ekman: Ostoksilla |
+# Kuolemankello: Paarmojen herra (Official Video)   [The Svart Records Channel]
+zBvPElo4y4k |  | Kuolemankello: Paarmojen herra |
+# THE NOISE Presents | November 2025 Edition   [Better Noise Music]
+ZsWYwY2zSGs |  | THE NOISE Presents |
+# THE NOISE Presents | Solence - Angels Calling Feature Album   [Better Noise Music]
+6Pohu0iqWJY |  | THE NOISE Presents |
+# THE NOISE presents | The Red Jumpsuit Apparatus  - X's For Eyes Feature Album   [Better Noise Music]
+fbut0Bw54OI |  | THE NOISE presents |
+# Coming Soon...   [InsideOutMusicTV]
+2RiSMDvKqHs |  | Coming Soon... |
+# Insidius -The Perfect Slave (Official Music Video) 2025 | Black Lion Records   [Black Lion Records TV]
+E6FQQGkguf8 |  | Insidius -The Perfect Slave 2025 |
+# LUNA / LA STRADA | LP+7"   [F.O.A.D. Records]
+LFVc2A1BPMY |  | LUNA / LA STRADA |
+# PARHELYON FEAT. MICHELLE DARKNESS | Luminus | The Battle Between Light and Dark   [Metalapolis Records]
+FIf2tVsxka4 |  | PARHELYON |
+# BEHÖLDER  -Tower Of The Broken God  (Official Single Stream) | Black Lion Records   [Black Lion Records TV]
+jYJH_HWtSRU |  | BEHÖLDER -Tower Of The Broken God |
+# Dome Runner: Salvation Access (Official Visualiser)   [The Svart Records Channel]
+mveOZ1_0Ho0 |  | Dome Runner: Salvation Access |
+# THE NOISE presents | Five Finger Death Punch - Best Of Vol 1 & Vol 2 Feature Album   [Better Noise Music]
+Ms-yAthV0o4 |  | THE NOISE presents |
+# SHORES OF NULL 'An Easy Way' (Track Premiere from the Split w/ CONVOCATION 'Latitudes Of Sorrow')   [Everlasting Spew Records]
+uGf-jUJwZDE |  | SHORES OF NULL 'An Easy Way' |
+# FERAL FORMS 'Under The Banner Of Hell' (Live at Frantic Fest '25)   [Everlasting Spew Records]
+r89MfVpTpng |  | FERAL FORMS 'Under The Banner Of Hell' |
+# THE NOISE presents | SABATON - LEGENDS Feature Album   [Better Noise Music]
+stzKxWIZbko |  | THE NOISE presents |
+# Devangelic "Sirius Draconis Capricornus" live @ Frantic Fest 2025   [Willowtip Records]
+LAd7fB2rwQU |  | Devangelic "Sirius Draconis Capricornus" live @ Frantic Fest 2025 |
+# The highly anticipated LEGENDS Boxset is almost here. Glory awaits! ⚔️  #Sabaton #LEGENDS   [Better Noise Music]
+934Lst969RE |  | The highly anticipated LEGENDS Boxset is almost here. Glory awaits! ⚔️ #Sabaton #LEGENDS |
+# Kaleidobolt: Tinkerbell (Official Video)   [The Svart Records Channel]
+QrzhHMwa3B8 |  | Kaleidobolt: Tinkerbell |
+# THE NOISE presents | Yellowcard - Better Days Feature Album   [Better Noise Music]
+-FKFgGRgo5c |  | THE NOISE presents |
+# Kissa: Rock Alley Live   [The Svart Records Channel]
+kjPLqAZhIK4 |  | Kissa: Rock Alley Live |
+# MICHAEL SCHENKER: DON'T SELL YOUR SOUL   [earMUSIC]
+gBK5__aDUTs |  | MICHAEL SCHENKER: DON'T SELL YOUR SOUL |
+# The Snake: Sometimes (Official Video)   [The Svart Records Channel]
+dC7qyKvhEWo |  | The Snake: Sometimes |
+# THE NOISE presents | Cory Marks - Sorry For Nothing Vol.2 Feature Album   [Better Noise Music]
+Sg9IXXytTBc |  | THE NOISE presents |
+# Louder Than Life 2025 | Sumerian Records Recap   [SUMERIAN]
+wD8fRb-HuuI |  | Louder Than Life 2025 |
+# Rokets: Rock Alley Live   [The Svart Records Channel]
+qlrdwA4VBgc |  | Rokets: Rock Alley Live |
+# CONVOCATION 'Empty Room' (Track Premiere from the Split w/ SHORES OF NULL 'Latitudes Of Sorrow')   [Everlasting Spew Records]
+TTWpB0_I1Ds |  | CONVOCATION 'Empty Room' |
+# THE NOISE Presents | October 2025 Edition   [Better Noise Music]
+4uyfrHEUybo |  | THE NOISE Presents |
+# ORPHAN PLAYGROUND SNIPER-138 PETABYTES OF P*RN(BIG DATA FOR BIG D*CKS)[OFFICIAL VIDEO](2025)SW EXCL   [SLAM WORLDWIDE]
+Dsfbq3DQIfM |  | ORPHAN PLAYGROUND SNIPER-138 PETABYTES OF P*RN(BIG DATA FOR BIG D*CKS) SW EXCL |
+# David Reece’s BANGALORE CHOIR “Driver’s Seat” Official Music Video on BraveWords Records   [BraveWords Records]
+Fs5sRRYuWSg |  | David Reece’s BANGALORE CHOIR “Driver’s Seat” Official Music Video on BraveWords Records |
+# Bygone: Take Me Home (Official Visualiser)   [The Svart Records Channel]
+E2CG7QN4LMA |  | Bygone: Take Me Home |
+# Joni Ekman & Koira: Rock Alley Live   [The Svart Records Channel]
+EBAfzM5edL8 |  | Joni Ekman & Koira: Rock Alley Live |
+# The Lunar Effect: Settle Down (Official Video)   [The Svart Records Channel]
+I_EqeI-nVSE |  | The Lunar Effect: Settle Down |
+# THE NOISE presents | Bad Wolves -Die About It (Deluxe) Feature Album   [Better Noise Music]
+8rA-PQI4Nn0 |  | THE NOISE presents |
+# Sweatmaster: Destroyer (Official Video)   [The Svart Records Channel]
+pjQyKAt5tmU |  | Sweatmaster: Destroyer |
+# ALCATRAZZ “HIROSHIMA MON AMOUR (2025)” from the Album PRIOR CONVICTIONS on BraveWords Records   [BraveWords Records]
+rG8EgGfCeXs |  | ALCATRAZZ “HIROSHIMA MON AMOUR ” from the Album PRIOR CONVICTIONS on BraveWords Records |
+# OCCULSED 'Haze Of Morbid Slicing' (Track Premiere from the album 'Antegnosis')   [Everlasting Spew Records]
+13jTcrejeLo |  | OCCULSED 'Haze Of Morbid Slicing' |
+# ➤ CHEWED TO STUBS -☠(FULL DEMO 𝟐𝟎𝟐𝟓)☠   [ExtremeundergrounD SongS PremierE]
+lWxJ_aHq-XY |  | ➤ CHEWED TO STUBS -☠ ☠ |
+# Maestitium -Throne of Shadows ((Official single) 2025 Black Lion Records   [Black Lion Records TV]
+4xk6TbyNHeA |  | Maestitium -Throne of Shadows ( 2025 Black Lion Records |
+# The Noise presents | The Rasmus - WEIRDO Feature Album   [Better Noise Music]
+ZsJOUtqWBfE |  | The Noise presents |
+# NARAKA- Blazing Sun (Official Music Video)   [Art Gates Records]
+tnDoAw3dajA |  | NARAKA- Blazing Sun |
+# Check out our August, 2025 releases!   [Frontiers Music srl]
+LbQjr7GcdMI |  | Check out our August, 2025 releases! |
+# Kuolemankello: Haaskalintu (Official Video)   [The Svart Records Channel]
+2eeucoTQPtI |  | Kuolemankello: Haaskalintu |
+# BLISS OF FLESH -The Awakening Official Music Video) | 2025  Black Lion Records   [Black Lion Records TV]
+yacIiYsnHZ8 |  | BLISS OF FLESH -The Awakening Official Music Video) |
+# FATAL PORTRAIT  -Winter And My Cries (Official Lyric Video) 2025 | Black Lion Records   [Black Lion Records TV]
+Qf4dQ6nXIBo |  | FATAL PORTRAIT -Winter And My Cries 2025 |
+# THE NOISE Presents | September 2025 Edition   [Better Noise Music]
+vODTjo1W0WQ |  | THE NOISE Presents |
+# SOLE SYNDICATE -The Way That You Are (2025) // official Clip // El-Puerto-Records   [El Puerto Records]
+FhK3FvRnN94 |  | SOLE SYNDICATE -The Way That You Are // official Clip // El-Puerto-Records |
+# GENOCIDE NIPPON "Black Sanctuary" LP and "The Ritual Days 1983-1984" LP   [F.O.A.D. Records]
+fI8t1kT9eYg |  | GENOCIDE NIPPON "Black Sanctuary" LP and "The Ritual Days 1983-1984" LP |
+# 200 Stab Wounds | Steve Buhl | Rig Rundown   [Metal Blade Records]
+gHzJi5cQ_jY |  | 200 Stab Wounds |
+# Avkrvst reveal details behind "The Trauma" song and video #reactionvideo   [InsideOutMusicTV]
+eQ-v8ahhtyc |  | Avkrvst reveal details behind "The Trauma" song and video #reaction |
+# Sunniva: Valovaltimo (Official Video)   [The Svart Records Channel]
+643woiuR0sM |  | Sunniva: Valovaltimo |
+# Abhorrence: Old Age, Sickness and Death Metal (Official Video)   [The Svart Records Channel]
+0jYqv809TbU |  | Abhorrence: Old Age, Sickness and Death Metal |
+# Gearing up for Summer Breeze 2025   [Reaper Entertainment]
+qh0o4PrNzE0 |  | Gearing up for Summer Breeze 2025 |
+# JACK STARR On How He Gets His Sound on OUT OF THE DARKNESS PART II on BraveWords Records   [BraveWords Records]
+-EoT8Wsb4eU |  | JACK STARR On How He Gets His Sound on OUT OF THE DARKNESS PART II on BraveWords Records |
+# From Post-Rock Staples to a Custom Baritone Jazzmaster: Diving into Hiroe Guitarist Brian's Gear   [Pelagic Records]
+_Mxipd44IuU |  | From Post-Rock Staples to a Custom Baritone Jazzmaster: Diving into Hiroe Guitarist Brian's Gear |
+# Check out our releases from July!   [Frontiers Music srl]
+bjExWnFDAj4 |  | Check out our releases from July! |
+# David Reece’s BANGALORE CHOIR “Bullet Train” Official Music Video on BraveWords Records   [BraveWords Records]
+jM4emhtgwUY |  | David Reece’s BANGALORE CHOIR “Bullet Train” Official Music Video on BraveWords Records |
+# The Lunar Effect: Feed the Hand (Official Video)   [The Svart Records Channel]
+MdZGUEpFsFw |  | The Lunar Effect: Feed the Hand |
+# ➤  DIFUNTOR- Come the Curse Upon Him-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟐𝟎𝟐𝟓)☠   [ExtremeundergrounD SongS PremierE]
+Vy5MWjIAzNA |  | ➤ DIFUNTOR- Come the Curse Upon Him-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟐𝟎𝟐𝟓)☠ |
+# IMPERISHABLE 'Spewing Retribution' (Track from 'Revelation In Purity')   [Everlasting Spew Records]
+b5YlVf26H0E |  | IMPERISHABLE 'Spewing Retribution' (Track from 'Revelation In Purity') |
+# ALCATRAZZ “JET TO JET” from the Album PRIOR CONVICTIONS on BraveWords Records   [BraveWords Records]
+ZTnVAeOCKXM |  | ALCATRAZZ “JET TO JET” from the Album PRIOR CONVICTIONS on BraveWords Records |
+# Avkrvst reveal details behind "The Malevolent" song and video #reactionvideo   [InsideOutMusicTV]
+zhvdqRz2PO0 |  | Avkrvst reveal details behind "The Malevolent" song and video #reaction |
+# THE NOISE Presents | August 2025 Edition   [Better Noise Music]
+ERQCkdQ-YSE |  | THE NOISE Presents |
+# XDOGSHITXBALLLICKERX"CAUGHT YOU STARING AT MY LIPSTICK…AND NOW YOU SCOOBY DOODONE FCKED UP" OUT NOW!   [SLAM WORLDWIDE]
+FLIPqV-5vuY |  | XDOGSHITXBALLLICKERX"CAUGHT YOU STARING AT MY LIPSTICK…AND NOW YOU SCOOBY DOODONE FCKED UP" OUT NOW! |
+# OCCULSED 'Heinous Pulse' (Track Premiere from 'Antegnosis')   [Everlasting Spew Records]
+c5mHeNfoDbA |  | OCCULSED 'Heinous Pulse' |
+# BANGALORE CHOIR “BULLET TRAIN” from the Album RAPID FIRE SUCCESSION: On Target Part II   [BraveWords Records]
+5AzC2vwz1Qo |  | BANGALORE CHOIR “BULLET TRAIN” from the Album RAPID FIRE SUCCESSION: On Target Part II |
+# Experience The Revenge of Alice Cooper | Live Event   [earMUSIC]
+E67MRVHR-aI |  | Experience The Revenge of Alice Cooper |
+# PROFANCER / PROFANATION Split | LP+CD   [F.O.A.D. Records]
+s45oov0FlDs |  | PROFANCER / PROFANATION Split |
+# AVKRVST talking about the title track" from 'Waving at the Sky'   [InsideOutMusicTV]
+9Yq71LMntlQ |  | AVKRVST talking about the title track" from 'Waving at the Sky' |
+# AVKRVST talking about "Ghosts of Yesteryear" from 'Waving at the Sky'   [InsideOutMusicTV]
+ISM_zUNg48Y |  | AVKRVST talking about "Ghosts of Yesteryear" from 'Waving at the Sky' |
+# @poolkidsband breaks down the drums in the pre-chorus on the track ‘Easier Said Than Done’ #shorts   [Epitaph Records]
+Bqnpk0ZjvnE |  | @poolkidsband breaks down the drums in the pre-chorus on the track ‘Easier Said Than Done’ #shorts |
+# IMPERISHABLE 'Revelation In Purity' (Official Lyric Video from 'Revelation In Purity')   [Everlasting Spew Records]
+tLvIf3d40bE |  | IMPERISHABLE 'Revelation In Purity' |
+# F.O.A.D. Attacks Yokohama Vol.2   [F.O.A.D. Records]
+0iPHKqmt1EI |  | F.O.A.D. Attacks Yokohama Vol.2 |
+# dead7 Album Release Party   [SharpTone Records]
+Pua65NJaRq8 |  | dead7 Album Release Party |
+# AVKRVST talking about "The Malevolent" from 'Waving at the Sky'   [InsideOutMusicTV]
+tb_D89A6T3w |  | AVKRVST talking about "The Malevolent" from 'Waving at the Sky' |
+# SERGEANT STEEL Celebrating 10 Years with Happy Time   [Metalapolis Records]
+maeQ2AaWxwA |  | SERGEANT STEEL Celebrating 10 Years with Happy Time |
+# AVKRVST talking about "Conflating Memories" from 'Waving at the Sky'   [InsideOutMusicTV]
+dDshu0KgV7I |  | AVKRVST talking about "Conflating Memories" from 'Waving at the Sky' |
+# AVKRVST talking about  "Families Are Forever" from 'Waving at the Sky'   [InsideOutMusicTV]
+au59chtET1w |  | AVKRVST talking about "Families Are Forever" from 'Waving at the Sky' |
+# AVKRVST talking about "The Trauma" from 'Waving at the Sky'   [InsideOutMusicTV]
+Izpo18kneMU |  | AVKRVST talking about "The Trauma" from 'Waving at the Sky' |
+# AVKRVST talking about  "Preceding" from 'Waving at the Sky'   [InsideOutMusicTV]
+jWQW19_BHPU |  | AVKRVST talking about "Preceding" from 'Waving at the Sky' |
+# IMPERISHABLE 'Oath Of Disgust' (Official Lyric Video from 'Revelation In Purity')   [Everlasting Spew Records]
+Qz8fWGq1Bhw |  | IMPERISHABLE 'Oath Of Disgust' |
+# THE NOISE Presents | JULY 2025 Edition   [Better Noise Music]
+NMrg2KaAYjY |  | THE NOISE Presents |
+# Tom Angelripper / Sodom on the sound and recording of "The Arsonist" #sodom #thrashmetal #metal   [Steamhammer]
+0Ia4vYhADTk |  | Tom Angelripper / Sodom on the sound and recording of "The Arsonist" #sodom #thrashmetal #metal |
+# DISEMBODIMENT 'Infected To Rot' (Track Premiere from 'Spiral Crypts')   [Everlasting Spew Records]
+pzTtCdwe-ZM |  | DISEMBODIMENT 'Infected To Rot' |
+# THE NOISE presents | The Funeral Portrait - Greetings From Suffocate City Deluxe Feature Album   [Better Noise Music]
+x46RljoxpWQ |  | THE NOISE presents |
+# BraveWords Records Radio Special Brought to You By Doc Rock of Metal Shop 101   [BraveWords Records]
+hjjOm5eWc8k |  | BraveWords Records Radio Special Brought to You By Doc Rock of Metal Shop 101 |
+# Nad Sylvan on the meaning of 'Monumentata', the title track from the new solo album   [InsideOutMusicTV]
+m-mQPvhwpJo |  | Nad Sylvan on the meaning of 'Monumentata', the title track from the new solo album |
+# Tom Angelripper on "Witchhunter" by Sodom🔥#thrashmetal #metal #newmusic #sodom   [Steamhammer]
+yZN01mAHmgI |  | Tom Angelripper on "Witchhunter" by Sodom🔥#thrashmetal #metal #newmusic #sodom |
+# ALCATRAZZ Island In The Sun (Reopened 2025) BraveWords Records   [BraveWords Records]
+l2vuoTr3uU4 |  | ALCATRAZZ Island In The Sun BraveWords Records |
+# THE NOISE Presents | June 2025 Edition   [Better Noise Music]
+6T8_Z448rJ8 |  | THE NOISE Presents |
+# Album Releases For May, 2025!   [Frontiers Music srl]
+D4Lz0tUFzCM |  | Album Releases For May, 2025! |
+# DISEMBODIMENT 'Spiral Crypts' (Track Premiere from 'Spiral Crypts')   [Everlasting Spew Records]
+QhZ_fcdQaXE |  | DISEMBODIMENT 'Spiral Crypts' |
+# Inside HIROE's Post Rock Pedalboard & Aluminum Baritone Guitar Setup (Eric Kusanagi)   [Pelagic Records]
+_Rn8J9oqfjI |  | Inside HIROE's Post Rock Pedalboard & Aluminum Baritone Guitar Setup (Eric Kusanagi) |
+# FERAL FORMS 'Sadistic Inner Hate' (Official Videoclip from 'Through Demonic Spell')   [Everlasting Spew Records]
+BSxV2b5yqFs |  | FERAL FORMS 'Sadistic Inner Hate' |
+# Pekko Käppi & K:H:H:L: Oi dai, dai! (Official Video)   [The Svart Records Channel]
+c3DSedoAUrI |  | Pekko Käppi & K:H:H:L: Oi dai, dai! |
+# Spock’s Beard celebrate 20 years of ‘Octane’ with its first ever vinyl release!   [InsideOutMusicTV]
+ns4XuGQTXPc |  | Spock’s Beard celebrate 20 years of ‘Octane’ with its first ever vinyl release! |
+# Sunniva: Mercurial Bloodstreams (Official Video)   [The Svart Records Channel]
+CdO6rFl0IXM |  | Sunniva: Mercurial Bloodstreams |
+# GOLEM OF GORE 'Regurgitated Entrails With Intense Mortification' (Track Premiere)   [Everlasting Spew Records]
+K_f6FXuMuKw |  | GOLEM OF GORE 'Regurgitated Entrails With Intense Mortification' |
+# Astral Experience   El Rincón del Miedo (Vídeo Oficial)   [Art Gates Records]
+YtnCqbn9QDs |  | Astral Experience El Rincón del Miedo (Vídeo Oficial) |
+# ➤ DELIRIOUS COMPULSION -☠(Promo 𝟐𝟎𝟐𝟓)☠   [ExtremeundergrounD SongS PremierE]
+TIkwYJIIgik |  | ➤ DELIRIOUS COMPULSION -☠(Promo 𝟐𝟎𝟐𝟓)☠ |
+# DISEMBODIMENT 'Stygian Overture' (Track Premiere from 'Spiral Crypts')   [Everlasting Spew Records]
+dkCZ03jfPQo |  | DISEMBODIMENT 'Stygian Overture' |
+# Jack Starr giving his new album Out Of The Darkness Part II the car stereo test.   [BraveWords Records]
+RkQRJlpyWyQ |  | Jack Starr giving his new album Out Of The Darkness Part II the car stereo test. |
+# CRYSTAL VIPER "The Cult" live (OFFICIAL VIDEO)   [LISTENABLE RECORDS]
+oFJTehNsj_s |  | CRYSTAL VIPER "The Cult" live |
+# NHLFAN90 "MFD (FT. PAXTON GRIZZLE) | XVAPORX (FT. DONOVAN PARCHMENT)" OUT NOW!   [SLAM WORLDWIDE]
+h61wchQC5Hc |  | NHLFAN90 "MFD |
+# April 2025 Releases!   [Frontiers Music srl]
+NLaIulcxQ_E |  | April 2025 Releases! |
+# THE NOISE Presents | May 2025 Edition   [Better Noise Music]
+8MNhH0C5uVE |  | THE NOISE Presents |
+# WEDNESDAY 13 Chats Mid Death Crisis, Taime Downe Collab, and Scaring Parents | Napalm Records   [Napalm Records]
+cBkYuGGA0Yg |  | WEDNESDAY 13 Chats Mid Death Crisis, Taime Downe Collab, and Scaring Parents |
+# Spiritus Mortis: Great Live out now!   [The Svart Records Channel]
+6o77iudLCb4 |  | Spiritus Mortis: Great Live out now! |
+# Krypta: Lasipalatsi (Official Video)   [The Svart Records Channel]
+Q454bLT7zd0 |  | Krypta: Lasipalatsi |
+# ESCARNIUM 'Cancerous Abyss' (Track Premiere from 'Inexorable Entropy')   [Everlasting Spew Records]
+Y_xCbK8stqk |  | ESCARNIUM 'Cancerous Abyss' |
+# THUS SPOKE ZARATHUSTRA -SANTOSHA FEAT CAMERON ARGON (OFFICIAL VISUALIZER)   [Prosthetic Records]
+WQgEglAvUT8 |  | THUS SPOKE ZARATHUSTRA -SANTOSHA |
+# Rokets: Overload (Official Video)   [The Svart Records Channel]
+U__JotLbgXM |  | Rokets: Overload |
+# March 2025 Releases!   [Frontiers Music srl]
+7IbcrpbMmXE |  | March 2025 Releases! |
+# GOLEM OF GORE 'Chronic Obstructive Caustic Vomit' w/ Tom/Haggus (Track Premiere)   [Everlasting Spew Records]
+XuiIQSedokg |  | GOLEM OF GORE 'Chronic Obstructive Caustic Vomit' w/ Tom/Haggus |
+# Cleaning Women: 1984 (Official Video)   [The Svart Records Channel]
+GPI19m61q-4 |  | Cleaning Women: 1984 |
+# ➤ UNWILLING MEDICAL PROCEDURE- Pipe of Perdition (I'd Rather Be Dead)-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟐𝟎𝟐𝟓)☠   [ExtremeundergrounD SongS PremierE]
+3up44iUyrUI |  | ➤ UNWILLING MEDICAL PROCEDURE- Pipe of Perdition (I'd Rather Be Dead)-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟐𝟎𝟐𝟓)☠ |
+# ESCARNIUM 'Revulsion Of Carbon' (Track Premiere from 'Inexorable Entropy')   [Everlasting Spew Records]
+5ZPhO8dtnJI |  | ESCARNIUM 'Revulsion Of Carbon' |
+# Veljessurma: Debut album “Haltioissaan” is coming in May!   [NATURMACHT]
+baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
+# THE NOISE Presents | April 2025 Edition   [Better Noise Music]
+7iu77h5VD80 |  | THE NOISE Presents |
+# THE NOISE Presents | NOTHING MORE  -  CARNAL Deluxe Feature Album   [Better Noise Music]
+etIIrFsYGgQ |  | THE NOISE Presents |
+# ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s Everybody’s Live with John Mulaney 🤩   [Epitaph Records]
+Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s Everybody’s Live with John Mulaney 🤩 |
+# SHIZUOKA HARDCORE | Book   [F.O.A.D. Records]
+epyLKK4U4_M |  | SHIZUOKA HARDCORE |
+# Refused are F*cking Dead   [Epitaph Records]
+TD_MKcoCMkk |  | Refused are F*cking Dead |
+# FOETOREM 'Demo 2025' (Full EP Stream)   [Everlasting Spew Records]
+eIvs__ToPH4 |  | FOETOREM 'Demo 2025' |
+# February 2025 Releases!   [Frontiers Music srl]
+ldQEhKF6HE0 |  | February 2025 Releases! |
+# CARTILAGE 'Tales From The Entrails: A Necrology' (Full EP Stream)   [Everlasting Spew Records]
+JqrRCDL5wog |  | CARTILAGE 'Tales From The Entrails: A Necrology' |
+# Jack Starr “Rise Up” Official Music Video from Out Of The Darkness Part II on BraveWords Records   [BraveWords Records]
+rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The Darkness Part II on BraveWords Records |
+# ESCARNIUM 'Relentless Katabasis' (Track Premiere from 'Inexorable Entropy')   [Everlasting Spew Records]
+DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
+# Kovaa Rasvaa: Nokkakolari (Official Visualiser)   [The Svart Records Channel]
+es8xmIYRvmM |  | Kovaa Rasvaa: Nokkakolari |
+# Opening Scene | Queen of the Ring | In Theaters Now   [SUMERIAN]
+DxMWxr1PpHY |  | Opening Scene |
 
 ## Groupes à choisir ou à confirmer (homonymes, ou morceau non retrouvé) : choisis le bon (355)  ->  groupe | NOM | ID
 # 3 :
@@ -3147,9 +3147,22 @@ groupe | Зомби | 3540530454
 # Fear Before the March of Flames
 # Fearless Family Gathering
 
-## Vidéos ignorées automatiquement (32178) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (33855) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         final brain cell trying to process how heavy this is 🥴   [The Circle Pit]  fYawOCksckI
+# short         METATRONE - Il Mio Dolore #powermetal #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  2TowHx6WuKE
+# short         ARCTORA – The Hour of Storms ⚡ | Melodic Death Metal #shorts   [Art Gates Records]  fxf916lrly4
+# short         MACERATION - Mercy to the Miserable | Rave Reviews! #DeathMetal #Shorts #ExtremeMetal #DanishMetal   [Emanzipation Productions]  vCuIZl3rd0Y
+# short         CASUAL CRUELTY "REGICIDE" OUT NOW!   [SLAM WORLDWIDE]  7lRg66ncZlY
+# short         StonedJesus - Psuedo Silk Kimono (Marillion Cover) #prog #marillion #metal #stoner #doom #doomgaze   [Season of Mist]  bHh9SaGt4Ns
+# album complet Necronautical - The Second Death (Full Album Premiere)   [Black Metal Promotion]  _Ig8UDi5qqY
+# short         From hell into the dark! #outnow #metalmusic   [Scarlet Records]  O7bX5zL2R6s
+# short         Gargoyl signs to Metal Blade! | First single/rendition of Nirvana's "Heart-Shaped Box" now playing!   [Metal Blade Records]  dGuNN-24TII
+# short         Say "Happy Birthday!" to Caio D'Angelo #Claustrofobia #DeathThrash #GrooveMetal #BrazilMetal   [M-Theory Audio]  v4cepJLwXt0
+# short         Velvet Rush - "Black Storm" (YT Shorts)   [Frontiers Music srl]  zIbO2lTenWo
+# album complet Carro del Sole - Sonnambulismo Solare (Full Album Premiere)   [Black Metal Promotion]  EJfyAhfXYGE
 # short         HEATHEN - Goddess of the Light   [Napalm Records]  BxZZiHA3i80
 # short         Oddland - "Soar" Acoustic (YT Shorts)   [Frontiers Music srl]  ks_JfZvkYHg
+# short         Highlights from the JOSEPHINE premiere. See it nationwide December 4 🤍   [SUMERIAN]  sYEmqIWug2I
 # album complet The Promise Ring - "Between Pacific Coasts" (Full Album Stream)   [Epitaph Records]  _zOKYE-WiAU
 # album complet The Promise Ring - "Anne You Will Sing" (Full Album Stream)   [Epitaph Records]  wp7_dEns_v8
 # album complet The Promise Ring - "A Picture Postcard" (Full Album Stream)   [Epitaph Records]  ADnbkKYqpQY
@@ -3166,6 +3179,8 @@ groupe | Зомби | 3540530454
 # album complet The Promise Ring - "We Don't Like Romance" (Full Album Stream)   [Epitaph Records]  q_x5rkuCO_4
 # album complet Sarnath Eternal - Hymns of the Darker Paths (Full Album Premiere)   [Black Metal Promotion]  PFyu6k2rIUI
 # short         PYROCLAST - Prisoner Game #powermetal #youtubeshorts #shorts   [ROCKSHOTS Records]  sXFbnRGewzY
+# short         BLOOD INCANTATION | STARSPAWN (10TH ANNIVERSARY EDITION)   [Century Media Records]  UoKMXmK2CCU
+# short         GOLIAS "DEATHLIFT" OUT NOW!   [SLAM WORLDWIDE]  Sa6ofzmv2jg
 # short         StormWarning - "Shine and Shade" (YT Shorts)   [Frontiers Music srl]  qRlxx9bgWJw
 # short         Available now.@thrownband black/black edition limited run.EU shop only.   [Arising Empire]  _9H_O5qeZI0
 # short         Lifesick "No Bark, All Bite" | December 3rd   [Metal Blade Records]  4-Q1lpwEHwI
@@ -3181,6 +3196,7 @@ groupe | Зомби | 3540530454
 # short         I heard you want that Death Metal   [The Circle Pit]  FaeBQRV2KZU
 # short         'Crestfallen' - Imminence for the GRAMMYs #GlobalSpin Editorial Series⚔️🔥   [SUMERIAN]  vJIXJjCZ-qg
 # short         TERRORDACTYL "INDOMINUS" OUT NOW!   [SLAM WORLDWIDE]  VO00xmd9wEk
+# short         Entombed inside a forgotten moment. 'Death will follow me' - Boundaries   [SUMERIAN]  X-N_JKWrJI8
 # short         PHIL SOUSSAN COSMO FIGHTER PART ONE is OUT NOW on all digital services!   [BraveWords Records]  jsPK2BooZIQ
 # short         $5 CASSETTES! (sale now through Cyber Monday) #BlackFriday #CyberMonday #Thrash #DeathMetal   [M-Theory Audio]  oWfaBbA3MHk
 # short         you can't dance to metal music   [The Circle Pit]  CpDNcqZw6S8
@@ -3197,6 +3213,7 @@ groupe | Зомби | 3540530454
 # short         VIONANT "MOTHER EARTH" (FEAT. STEN GOVERS OF SUN EATER) OUT NOW!   [SLAM WORLDWIDE]  CKypPrrOpW4
 # album complet ROSETTA - Temporal Lapse (Full Album Stream)   [Pelagic Records]  sIAJ1QF_8nM
 # short         DISSOCIATED "A THOUSAND VOICES" OUT NOW!   [SLAM WORLDWIDE]  LdGQQ2Pfjk0
+# short         LACHRYMAE "KARMAVORE" OUT NOW!   [SLAM WORLDWIDE]  QL5OAEZYizo
 # short         KINGCROWN - Back To The 80's #powermetal  #heavymetal #youtubeshorts #shorts   [ROCKSHOTS Records]  G5AsbRno8nU
 # album complet Withered Land - Piesni Vietru (Full Album Stream)   [Immortal Frost Productions]  A6L2BfeynIw
 # short         I came here to pet cats and listen to Death Metal   [The Circle Pit]  Rw2guQ4Lv2o
@@ -3222,6 +3239,7 @@ groupe | Зомби | 3540530454
 # album complet Astral Lore - Astral Lore II (Full Album)   [Black Metal Promotion]  xzAjM08Htyw
 # short         Say Grace - Dead End ❌ // OUT NOW!   [Art Gates Records]  i-dN4im0yd8
 # short         SUICIDE SILENCE | GRACELESS | OUT NOW   [Century Media Records]  UJED3Esi6OQ
+# short         SLAMINEM "THE SLAM SHADY LP" OUT NOW!   [SLAM WORLDWIDE]  YPqcZha1_JU
 # album complet SLAMINEM - THE SLAM SHADY LP [OFFICIAL ALBUM STREAM] (2026) SW EXCLUSIVE   [SLAM WORLDWIDE]  TjwKCLSJm-o
 # short         The 69 Eyes - "Wasting the Dawn" (YT Shorts)   [BLKIIBLK]  mI6WDHRaRWs
 # short         Still under the spell of In This Moment's WITCH🔮 Stream the album everywhere.   [Better Noise Music]  ZUGTbSAwhZc
@@ -3239,6 +3257,7 @@ groupe | Зомби | 3540530454
 # short         The new Tanith single "Convocations of Eagles" has been out for a week already!   [Metal Blade Records]  WaQ-Os0UdBc
 # interview     Neal Morse & The Resonance - River of Light (Band Interview Pt.3)   [InsideOutMusicTV]  0m0T5g1xZdI
 # short         Harem Scarem - "Rise From the Wreckage" (YT Shorts)   [Frontiers Music srl]  YkLtjcM0RjI
+# short         Today, we're celebrating Trey's birthday! #DeathRattle #GrooveMetal #Metalcore   [M-Theory Audio]  wji1FS3Kz7Y
 # short         MANNTRA x IN EXTREMO - Name The Liar   [Napalm Records]  QVXLPqIILE0
 # short         @TheHara - "Every Part Of Me" is OUT NOW! 🔥   [Mascot Records]  cb03ZNYCJLk
 # short         'The Hell I Overcame' - Bad Omens was released on this day 8 years ago! 🖤   [SUMERIAN]  DYTgZFwrRv8
@@ -3247,6 +3266,7 @@ groupe | Зомби | 3540530454
 # short         how Tech Death do you like your riffs? 🤔   [The Circle Pit]  m05V6i6hxjc
 # album complet Kalt Vindur - The Void of Time (Full Album Premiere)   [Black Metal Promotion]  nh2Y2Qdiy1A
 # short         BERIEDIR - Diva #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  YK9wsdvij7M
+# short         CHIRONEX "LINDWYRM" OUT NOW!   [SLAM WORLDWIDE]  6lukFXepZIk
 # short         Vertigo - "Straight To Your Heart" (YT Shorts)   [Frontiers Music srl]  S-E_ftgLV1g
 # short         Seventh Wonder - "Silver Lining" (YT Shorts)   [Frontiers Music srl]  Njg2_Hjhj50
 # short         Void Sector Zero - Ammutseba   [Season of Mist]  xNAMU9edXs8
@@ -3296,6 +3316,7 @@ groupe | Зомби | 3540530454
 # short         Crossbone Skully - Condemned to Rock 'N Roll   [earMUSIC]  FW9wm4sV4Jk
 # short         MACERATION - "Mercy to the Miserable" | OUT NOW! 🇩🇰 #DeathMetal #OldSchoolDeathMetal #DanishMetal   [Emanzipation Productions]  1gFbh3RYUdQ
 # album complet Grey Sky Bleed - Only Dust You Are (Full Album)   [Art Gates Records]  Ebu971xejXs
+# short         The guys in STORM FORCE talk about the song YOU’RE NEVER ALONE from the new album TRUTH.   [BraveWords Records]  d2ckNM-cADk
 # short         ICYMI: @fftlvideos dropped "They Said Your Ghost Was A Promise (Acoustic)"🐦‍⬛   [Fearless Records]  i-eTMmkltQw
 # album complet MACERATION - Mercy to the Miserable (full album)   [Emanzipation Productions]  yUr2bgMslXc
 # short         “With Me (First Dance Version)” from @Sum41 is out now   [riserecords]  3cn4J2QYBrI
@@ -3304,6 +3325,8 @@ groupe | Зомби | 3540530454
 # short         90's Prog Band Reunites #DivineRegale #ProgMetal #ProgressiveMetal #ProgRock #ProgressiveRock   [M-Theory Audio]  kdleH_g7b2k
 # short         OBSERVER "KILL YOUR GHOST" OUT NOW!   [SLAM WORLDWIDE]  e-AjGCjwEIo
 # short         'Confidant' - Palaye Royale is out tomorrow! Pre-order the 7" vinyl to hear an exclusive b-side!   [SUMERIAN]  yonzgTtcmEo
+# short         METATRONE - Il Mio Dolore #powermetal #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  89i5ntd4xVA
+# short         MAVIS - Tracing Shadows out now! #arisingempire #metalore #emo #newsingle   [Arising Empire]  bNKtHq14uX4
 # album complet Egata - Nightwail (Full Album Premiere)   [Black Metal Promotion]  B6XjhsQgMLs
 # short         We'll burn before we catch the sun, the end has just begun ⚔️‘Crestfallen' - Imminence   [SUMERIAN]  StuHwVpB4og
 # short         FLOYA - IDWK out now! #arisingempire #metalcore #newmusic #rock   [Arising Empire]  LJH18fznGzE
@@ -3330,6 +3353,7 @@ groupe | Зомби | 3540530454
 # short         why were you late for work?   [The Circle Pit]  2M-1nbANzK4
 # short         JOSEPHINE Original Motion Picture Score available Nov. 20. Score composed by Miles Ross.   [SUMERIAN]  BbivFpK7ciE
 # short         24/7, still feeding your ego. 'ego' - sace6   [SUMERIAN]  wP7iGo53scY
+# short         Cloak drops guitar playthrough for "Nigredo - Initium"!   [Metal Blade Records]  FA_ynTtZcN0
 # short         PLACIDUSAX "COGNITIVE PUTREFACTION" (FEAT. PEELINGFLESH) OUT NOW!   [SLAM WORLDWIDE]  2xEwQisOAfg
 # short         TALES AND LEGENDS - The Covenant #PowerMetal #SymphonicMetal #youtubeshorts #shorts   [ROCKSHOTS Records]  foQJJFTaJkQ
 # album complet Bonjour Tristesse - Disaster Triumphant (Full Album)   [AOP Records]  AC6gz32WTiY
@@ -3337,6 +3361,8 @@ groupe | Зомби | 3540530454
 # album complet Grist - Der einsame Pfad (Full Album)   [Black Metal Promotion]  mfhgSbQZY7s
 # short         MACERATION - Mercy to the Miserable | Out This Friday! #DeathMetal #Vinyl #DeathMetalVinyl   [Emanzipation Productions]  RT-gBFcV5fU
 # short         Tanith's new single, "Convocation of Eagles" now playing! | New album, out Feb. 19th!   [Metal Blade Records]  HdEtNhzJPoU
+# short         Happy birthday to Devin Reiche of Anubis! #PowerMetal #HeavyMetal   [M-Theory Audio]  F6oCN9JCz-8
+# short         ABISMO ÓNIX "MOTHER MAR" (FEAT. MAYA POBST OF VULVODYNIA) OUT NOW!   [SLAM WORLDWIDE]  thcGevE4sFY
 # short         Grief Ritual new single 🔥   [Church Road Records]  9wWs-diVLwI
 # short         CHRIS HARMS - U† I†   [Napalm Records]  _rDdl5hxpEA
 # short         BODY PRISON EP OUT THIS WEEK 🩸 #deathcore #metal #hardcore #bodyprison #vinyl   [Greyscale Records]  Wqv-1JWVgc8
@@ -3373,8 +3399,10 @@ groupe | Зомби | 3540530454
 # short         SECRET RULE - LIVE CONCERT#modernmetal #live #youtubeshorts #shorts   [ROCKSHOTS Records]  Cz0qp67nPkI
 # short         when your metal is too heavy   [The Circle Pit]  t2syqoOvJ8o
 # short         GRIMSCRIBE "THE CULT" OUT NOW!   [SLAM WORLDWIDE]  EAvbbSn-K1o
+# short         Lacabra are supporting Fear Factory, etc. #ProgressiveDeathMetal #MelodicDeathMetal #SeattleMetal   [M-Theory Audio]  nIWsbr89MiQ
 # album complet Insanir - Deus Belli (Full Album)   [Black Metal Promotion]  U9NXAt_5V7g
 # album complet Weedeater - Goliathan (Official Album Stream)   [Season of Mist]  -IYB4zvp1LM
+# short         Which colour do you prefer!?! #metal #hardcore #metalcore #vinylrecords #vinylrecords #vinyl   [Greyscale Records]  rbSZHp86CEA
 # short         BEEN GUTTED "EAT YOUR FINGERS" OUT NOW!   [SLAM WORLDWIDE]  gzHfKZmeka8
 # short         v 0 y a g e r | @starsetonline | out now   [Fearless Records]  geYNElqVVo8
 # short         From Ashes To New are taking egos down a notch 💀 Watch the official music video for “After Death”   [Better Noise Music]  fZt0sWFUydM
@@ -3384,6 +3412,7 @@ groupe | Зомби | 3540530454
 # short         DREG HEAP "BOUND BY THE WORD" OUT NOW!   [SLAM WORLDWIDE]  0danY97hSFU
 # short         Reclus.E’s ‘The World Can’t Take Much More’ is out now   [riserecords]  h4aXL4C1RZE
 # short         Iron Savior - "Deathbringer" (YT Shorts)   [Frontiers Music srl]  cVR_Ii-tDIQ
+# short         'Scarlet Cross' - Black Veil Brides was released 6 years ago today!🔥   [SUMERIAN]  Glp3-V-fon0
 # short         JUPITER CYCLOPS – Who Are They Foolin’? #heavymetal #nwobhm #youtubeshorts #shorts   [ROCKSHOTS Records]  7wJ8ftuAsEk
 # short         Heavens Edge - "LFG" (YT Shorts)   [Frontiers Music srl]  _dKd73m6FQs
 # short         🐈‍⬛️🤘   [The Circle Pit]  bEnTBIfcYc4
@@ -3406,6 +3435,7 @@ groupe | Зомби | 3540530454
 # album complet CARTILAGE 'Operating Altar' (Full Album Stream)   [Everlasting Spew Records]  3NlcweYIoq8
 # short         SLAMINEM "GUILTY CONTAGION" (FEAT. WIGGAVISCERATION & COUCH CUSHIN) OUT NOW!   [SLAM WORLDWIDE]  XekyuXMxqJ8
 # album complet NIGHT IN GALES - Bitter Harvest (FULL ALBUM)   [Apostasy Records]  W6edVljmlLw
+# short         @Melting.music. on wax #metal #metalcore #hardcore #vinylrecords #vinylcollection   [Greyscale Records]  1gCoA-P9Izo
 # short         BIG YOGURT "PUDDING POP PARADISE" OUT NOW!   [SLAM WORLDWIDE]  fFuGNoNGVIg
 # album complet Crucivore - Desecration [Full Album Player]   [Testimony Records]  AUu84Ur_bbo
 # album complet Vinteraske - Nocturne (Full Album - Post Black Metal)   [NATURMACHT]  YQseFYdVPYw
@@ -3418,33 +3448,3 @@ groupe | Зомби | 3540530454
 # short         “The Promise of Garnet eyes” OUT NOW #foreignhands Listen on all streaming platforms!   [SharpTone Records]  -p5aojen9Y0
 # short         ACCVSED DROPS NEW SINGLE 1981! #arisingempire #newmusic #metalcore   [Arising Empire]  mFiJ8CS2bdU
 # short         MISSED SUICIDE "GE-210-GL" OUT NOW!   [SLAM WORLDWIDE]  rt0TTbTuVgE
-# short         ZanCody - "Fuckin' Malibu" (YT Shorts)   [Frontiers Music srl]  pizG7xllqtI
-# short         HORSEGIRLS won Best Feature at the DARCY awards. Buy or rent now. 🐴💖   [SUMERIAN]  AYrudK6ppBc
-# album complet Parius "Alchestronomy" (Official Album Stream)   [Willowtip Records]  hvZsdlCFN94
-# short         @DraggedUnder are BACK with another track, teaming up with @pinkishnoise for "Beautiful World"!   [Mascot Records]  41S-xrisHlQ
-# album complet Theodor Bastard - ▽ (Official Album Stream)   [Season of Mist]  dBHC4qOK3R8
-# short         The Erinyes - "Hide And Seek" (YT Shorts)   [Frontiers Music srl]  OBpmenkScRU
-# album complet The Mosaic Window - Answered Prayers (Full Album Premiere)   [Black Metal Promotion]  -dEfA4iPAYc
-# short         Next Celestial Sanctuary track is on the horizon! One last dive into "Lashed by Chain"!   [Metal Blade Records]  TvE2-Q66nT0
-# short         GOT YOU IN THE PALM OF MY HAND!! #shorts #3Dmusicvideo #cannibal #stitchedupheart #butcherbabies   [Judge & Jury]  PotKtidcnO8
-# short         Ironwill - Angel 👼// OUT NOW!   [Art Gates Records]  zgJRtnW679I
-# short         SABLE HILLS NEW BANGER HIGANBANA! #arisingempire #metalcore #breakdown #newsingle   [Arising Empire]  nnkoYQVbiyg
-# album complet ARTIFICIAL BRAIN - Antillia (full album stream)   [Profound Lore Records]  vx1W78p7WJA
-# short         just people living in the moment 👀   [The Circle Pit]  6uqMGDn2osw
-# album complet CHEWINGGLASS - HATERS OF THE SCENE [OFFICIAL ALBUM STREAM] (2026) SW EXCLUSIVE   [SLAM WORLDWIDE]  XWAle4CKfmE
-# short         CHEWINGGLASS "HATERS OF THE SCENE" OUT NOW!   [SLAM WORLDWIDE]  u-h1_1tmQtA
-# short         B L A C K  S H E E P @makethemsufferau OUT NOW   [SharpTone Records]  kbzvzdWpkhs
-# short         THEIGNS & THRALLS – Anotherdrinkingsong (Acoustic Version) #folkmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  BK2b-MH44r0
-# short         AWAKE CONSCIOUSNESS – Break the Ego 🔥 Get Kusali Chöd #shorts   [Art Gates Records]  jD3W3ag8wxc
-# short         GIVE US THIS DAY "BIG MISTAKE" OUT NOW!   [SLAM WORLDWIDE]  1wdKDir1lp0
-# short         'HITS LIKE HOME' - BONESUK is out NOW! 🔥 Official Music Video Premiere today at 9AM PT / 5PM GMT   [SUMERIAN]  n4wgQ66vXLI
-# short         Nelson - "Easy Money" (YT Shorts)   [Frontiers Music srl]  yVCCaY-PXJ0
-# short         Alfonzetti - "Set Me Free" (YT Shorts)   [Frontiers Music srl]  GHuN2QfzQ74
-# short         200 Stab Wounds' Metal Blade debut, "Masters of Morbidity" dropped four years ago TODAY!   [Metal Blade Records]  hftfNBhXrok
-# short         Happy birthday to Gabriel Guardiola of Immortal Guardian! #ImmortalGuardian #PowerProg   [M-Theory Audio]  BYiHYcbAwSg
-# short         Heads up Europe! Our Winter Sale has officially kicked off! Up to 70% off! Ends Dec. 8th!   [Metal Blade Records]  XGMcG9_4iwk
-# short         ALL IS BEAUTIFUL...BECAUSE WE’RE DOOMED: CIRCULARITY - out now. @WeCameAsRomans1   [SharpTone Records]  3afZlRvolRs
-# short         SABATON's new track “Berserker” has arrived alongside Legends (Deluxe) ⚔️🤘   [Better Noise Music]  qbBZh2BcpLw
-# short         ‘Nowhere To Go’ - Bad Omens is officially a RIAA Certified GOLD single!🔥💿   [SUMERIAN]  u9YJXxhqfGM
-# short         NEW JUSTICE FOR THE DAMNED 🗡️ #hardcore #metalcore #justiceforthedamned #metal @JFTDofficial   [Greyscale Records]  p538O_ANSBI
-# short         12 GAUGE WOUND "EP 2026" OUT NOW!   [SLAM WORLDWIDE]  RbrwIJNO5NA
