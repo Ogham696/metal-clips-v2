@@ -6,14 +6,16 @@
     3. fabrique les fichiers du site (build_data.py)
     4. relève les infos des groupes sur Metal Archives (update_ma_cache.py)
     5. refabrique les fichiers du site avec ces infos, puis le fichier de questions Lumia (make_lumia_quiz.py)
-    6. avec --push : envoie le tout sur GitHub (commit + push)
+    6. envoie le tout sur GitHub (commit + push), toujours, même si une étape s'est arrêtée en route
+       (la progression est gardée) ; --no-push pour tout faire sans envoyer
 
     python tools/update_all.py
-    python tools/update_all.py --push
-    python tools/update_all.py --push --limit 100      # au plus 100 groupes cherchés / relevés (test)
+    python tools/update_all.py --no-push               # sans envoyer sur GitHub
+    python tools/update_all.py --limit 100      # au plus 100 groupes cherchés / relevés (test)
     python tools/update_all.py --full                  # re-parcourt tout l'historique des chaînes
 
---push demande que le dossier soit un dépôt Git (cloné avec GitHub Desktop, par exemple).
+L'envoi demande que le dossier soit un dépôt Git (cloné avec GitHub Desktop, par exemple).
+(--push est toujours accepté : c'est maintenant le comportement par défaut.)
 """
 import glob
 import os
@@ -99,7 +101,7 @@ def run(script, *args):
 
 def main():
     argv = sys.argv[1:]
-    do_push = "--push" in argv
+    do_push = "--no-push" not in argv
     full = "--full" in argv
     limit = []
     if "--limit" in argv:
@@ -117,7 +119,7 @@ def main():
     if do_push:
         codes.append(push())
     else:
-        print("\nTerminé. Relance avec --push pour envoyer les fichiers sur GitHub.")
+        print("\nTerminé (sans envoi, comme demandé avec --no-push). Relance sans cette option pour envoyer sur GitHub.")
     return max(codes)
 
 
