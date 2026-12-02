@@ -37,9 +37,12 @@ jobs:
         continue-on-error: true
 
       - name: Fabriquer les fichiers du site
+        id: build
         run: python tools/build_data.py
+        continue-on-error: true
 
       - name: Enregistrer dans le dépôt
+        if: always()          # même si une étape a échoué, la progression est gardée (sinon tout serait refait au prochain passage)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -53,5 +56,5 @@ jobs:
           fi
 
       - name: Signaler un problème
-        if: steps.fetch.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' || steps.build.outcome == 'failure'
         run: echo "::warning::La récupération s'est arrêtée avant la fin (quota de l'API, chaîne introuvable ou réseau). Voir les lignes du journal ci-dessus."
