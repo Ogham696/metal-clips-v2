@@ -13,6 +13,19 @@ TRAIL = re.compile(r"[\s\-–—:|]*(?:official\s+)?(?:music\s+|lyric\s+|animate
 DASH = re.compile(r"\s+[-–—―]\s+")
 QUOTED = re.compile(r"^(.+?)\s+[“\"‘«„](.+?)[”\"’»“]\s*$")
 
+# flèches / triangles « play » / émojis décoratifs de certains titres (ex. « ▶ Groupe ➤ Titre ») : pas de la ponctuation de nom de groupe
+ARROWS = re.compile("[\u2190-\u21ff\u2794-\u27bf\u27f0-\u27ff\u2900-\u297f\u2b00-\u2bff\u25b6-\u25b8\u25ba\u25c0\u25c2\u25c4\u23e9-\u23ed\u23f5]+")
+EMOJI = re.compile("[\U0001F300-\U0001FAFF\uFE0E\uFE0F\u200d]")
+
+
+def strip_symbols(t):
+    t = EMOJI.sub("", t)
+    if ARROWS.search(t):
+        t = ARROWS.sub(" - ", t)                       # « Groupe ➤ Titre » -> « Groupe - Titre »
+        t = re.sub(r"(?:\s+[-–—]\s+){2,}", " - ", t).strip(" -–—\t")
+    return re.sub(r"\s{2,}", " ", t).strip()
+
+
 IGNORE = [
     ("trailer", r"\btrailers?\b"), ("teaser", r"\bteasers?\b"), ("interview", r"\binterviews?\b"),
     ("podcast", r"\bpodcasts?\b"), ("réaction", r"\breactions?\b|\breacts? to\b"), ("unboxing", r"unboxing"),
@@ -67,7 +80,7 @@ def key(s):
 
 def analyze(title, channel="", band_channel=False, band_name=""):
     """-> dict(band, song, feat, kind, ignore, status)  ;  status : ok | review | ignored"""
-    raw = html.unescape(title or "")
+    raw = strip_symbols(html.unescape(title or ""))
     low = raw.lower()
     kind, ignore = detect_kind(low), detect_ignore(low)
     t = raw
@@ -83,6 +96,10 @@ def analyze(title, channel="", band_channel=False, band_name=""):
     if parts:
         t = parts[0]
     t = squash(TRAIL.sub("", squash(t)))
+    # « PREMIERE - Groupe - Titre » : une étiquette de chaîne en tête de titre est retirée
+    segs = DASH.split(t)
+    if len(segs) >= 3 and re.fullmatch(r"(?:\W*(?:world |extreme |metal |exclusive |official |video )*(?:premiere|premiere!?|exclusive|stream|new song|new video)\W*)", segs[0].strip(), re.I):
+        t = " - ".join(segs[1:])
 
     band = song = ""
     if band_channel:
