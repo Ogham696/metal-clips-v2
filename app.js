@@ -371,7 +371,7 @@
     if (state.tab === "clips" && norm(h) === norm(cfg.urlCol) && !/^https?:/i.test(v)) return searchLink(row);
     if (!v) return "";
     if (state.tab === "clips") {
-      if (norm(h) === norm(cfg.urlCol) && /^https?:/i.test(v)) return `<button class="play" data-clip="${esc(v)}">▶</button>`;
+      if (norm(h) === norm(cfg.urlCol) && /^https?:/i.test(v)) return `<button class="play" data-clip="${esc(v)}" title="Lire">▶</button><button class="qbtn" data-q="1" title="Ajouter à la file d'attente">+</button>`;
       if (norm(h) === norm(cfg.bandCol)) return row.__k ? `<button class="link-btn" data-band="${esc(row.__k)}">${esc(v)}</button>` : esc(v);
       if (norm(h) === norm(cfg.favCol)) return isFav(row) ? '<span class="star">★</span>' : "";
     }
@@ -402,8 +402,9 @@
       render();
     };
     $("#table tbody").onclick = (e) => {
-      const play = e.target.closest("[data-clip]"), band = e.target.closest("[data-band]");
-      if (play) { const tr = play.closest("tr"); openClip(rows[+tr.dataset.i]); }
+      const play = e.target.closest("[data-clip]"), band = e.target.closest("[data-band]"), q = e.target.closest("[data-q]");
+      if (q) { const tr = q.closest("tr"); if (window.PLAYER) window.PLAYER.add(rows[+tr.dataset.i]); }
+      else if (play) { const tr = play.closest("tr"); openClip(rows[+tr.dataset.i]); }
       else if (band) openBand(band.dataset.band);
     };
     $("#pager").onclick = (e) => {
@@ -428,6 +429,9 @@
   function closeModal() { $("#modal").classList.add("hidden"); $("#modal-content").innerHTML = ""; }
 
   function openClip(row) {
+    if (window.PLAYER && window.PLAYER.ok) window.PLAYER.open(row); else openClipModal(row);
+  }
+  function openClipModal(row) {
     const c = CONFIG.clips, h = state.data.clips.headers;
     const url = clean(row[col(h, c.urlCol)]);
     const id = ytId(url);
@@ -468,7 +472,7 @@
   }
 
   // petit "API" partagé avec views.js (accueil, carte, jeux)
-  window.APP = { state, clean, esc, col, norm, sortNum, hasUrl, searchLink, bandName, ytId, openClip, openBand, gotoBands, gotoClips, switchTab };
+  window.APP = { dl, state, clean, esc, col, norm, sortNum, hasUrl, searchLink, bandName, ytId, openClip, openBand, gotoBands, gotoClips, switchTab };
 
   init();
 })();

@@ -148,6 +148,7 @@
       const st = this.el && this.el.querySelector(`.sv-slide[data-n="${n}"] .sv-stage`);
       if (!st || st.querySelector("iframe")) return;
       const id = st.dataset.id;
+      if (window.PLAYER_PAUSE) window.PLAYER_PAUSE();
       st.insertAdjacentHTML("beforeend", `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0&loop=1&playlist=${id}"
         allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`);
       st.classList.add("playing");
@@ -195,7 +196,7 @@
             <span class="vplay">▶</span>${kind ? `<span class="vkind">${esc(kind)}</span>` : ""}${dur ? `<span class="vdur">${esc(dur.replace(/^00:/, ""))}</span>` : ""}</button>
           <div class="vbody"><h3 class="vsong">${esc(clean(r[tH]))}</h3>
             ${r.__k ? `<button class="link-btn card-band" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span class="card-band">${esc(band)}</span>`}
-            <div class="vdate">${esc(clean(r[dH]))}</div></div></article>`;
+            <div class="vdate">${esc(clean(r[dH]))}${hasUrl(r) ? `<button class="vq" data-qadd="${i}" title="Ajouter à la file d'attente">+ file</button>` : ""}</div></div></article>`;
       }).join("");
 
       // 3 vignettes inclinées à droite de l'en-tête (les clips les plus récents)
@@ -262,6 +263,8 @@
       });
 
       el.onclick = (e) => {
+        const qa = e.target.closest("[data-qadd]");
+        if (qa) { if (window.PLAYER) window.PLAYER.add(items[+qa.dataset.qadd].r); return; }
         const p = e.target.closest("[data-play]"), b = e.target.closest("[data-band]"), g = e.target.closest("[data-go]"),
           s = e.target.closest("[data-short]"), r = e.target.closest("[data-rail]"), sh = e.target.closest("[data-shuffle]"), mo = e.target.closest("[data-more]");
         if (p) A().openClip(items[+p.dataset.play].r);
