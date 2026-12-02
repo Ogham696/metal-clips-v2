@@ -45,7 +45,7 @@
     const h = state.data.clips.headers, c = CONFIG.clips;
     const q = [clean(row[col(h, c.bandCol)]), clean(row[col(h, c.titleCol)])].filter(Boolean).join(" ");
     const url = "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
-    return `<a class="nosearch" href="${esc(url)}" target="_blank" rel="noopener" title="Ce clip n'est pas encore en base. Ce lien ouvre une recherche YouTube qui devrait donner le bon résultat.">🔍 Pas encore en base</a>`;
+    return `<a class="nosearch" href="${esc(url)}" target="_blank" rel="noopener" title="Cette vidéo n'est pas encore en base. Ce lien ouvre une recherche YouTube qui devrait donner le bon résultat.">🔍 Pas encore en base</a>`;
   };
 
   function parseUrl(url, allowEmpty) {
@@ -206,6 +206,7 @@
     return dh ? { col: dh, desc: !!ds.desc } : { col: null, desc: false };
   }
 
+  const lab = (h) => { const L = CONFIG.labels || {}, k = Object.keys(L).find((x) => norm(x) === norm(h)); return k ? L[k] : h; };
   const TABS = ["home", "clips", "bands", "map", "games"];
   const isTable = (tab) => tab === "clips" || tab === "bands";
 
@@ -300,7 +301,7 @@
         (f.split ? v.split(f.split) : [v]).forEach((x) => { x = x.trim(); if (x) set.add(x); });
       }
       const sel = document.createElement("select");
-      sel.innerHTML = `<option value="">${esc(h)} : tous</option>` +
+      sel.innerHTML = `<option value="">${esc(lab(h))} : tous</option>` +
         [...set].sort((a, b) => a.localeCompare(b)).map((v) => `<option>${esc(v)}</option>`).join("");
       sel.value = state.filters[h] || "";
       sel.addEventListener("change", () => { state.filters[h] = sel.value; state.page = 1; render(); });
@@ -371,7 +372,7 @@
     if (state.tab === "clips" && norm(h) === norm(cfg.urlCol) && !/^https?:/i.test(v)) return searchLink(row);
     if (!v) return "";
     if (state.tab === "clips") {
-      if (norm(h) === norm(cfg.urlCol) && /^https?:/i.test(v)) return `<button class="play" data-clip="${esc(v)}" title="Lire">▶</button><button class="qbtn" data-q="1" title="Ajouter à la file d'attente">+</button>`;
+      if (norm(h) === norm(cfg.urlCol) && /^https?:/i.test(v)) return `<button class="play" data-clip="${esc(v)}" title="Lire">▶</button><button class="qbtn" data-q="1" title="Ajouter à la playlist">+</button>`;
       if (norm(h) === norm(cfg.bandCol)) return row.__k ? `<button class="link-btn" data-band="${esc(row.__k)}">${esc(v)}</button>` : esc(v);
       if (norm(h) === norm(cfg.favCol)) return isFav(row) ? '<span class="star">★</span>' : "";
     }
@@ -380,7 +381,53 @@
     return v.split("\n").map((x) => `<span class="multi">${esc(x)}</span>`).join("");
   }
 
+  // ---------- Clips : cartes (miniature + infos sur 2 lignes) ----------
+  const SORTS = ["DATE", "BAND", "SONG", "COUNTRY", "VIDEO'S TYPE", "CHANNEL", "DURATION"];
+  function syncSortBar() {
+    const box = $("#sortbox"); if (!box) return;
+    box.style.display = state.tab === "clips" ? "" : "none";
+    if (state.tab !== "clips") return;
+    const sel = $("#sort-sel"), hs = state.data.clips.headers;
+    if (!sel.options.length) {
+      for (const n of SORTS) { const h = col(hs, n); if (h) sel.add(new Option(n === "BAND" ? "Groupe" : n === "SONG" ? "Titre" : n === "DATE" ? "Date" : n === "COUNTRY" ? "Pays" : n === "VIDEO'S TYPE" ? "Type" : n === "CHANNEL" ? "Chaîne" : "Durée", h)); }
+      sel.onchange = () => { state.sort = { col: sel.value, desc: state.sort.desc }; state.page = 1; render(); };
+      $("#sort-dir").onclick = () => { state.sort = { col: state.sort.col, desc: !state.sort.desc }; render(); };
+    }
+    if (state.sort.col) sel.value = state.sort.col;
+    $("#sort-dir").textContent = state.sort.desc ? "↓ décroissant" : "↑ croissant";
+  }
+
+  function kindClass(t) {
+    t = t.toLowerCase();
+    return /official|clip/.test(t) ? "k-off" : /lyric/.test(t) ? "k-lyr" : /live|concert|session/.test(t) ? "k-live" : /visual|playthrough|video/.test(t) ? "k-vid" : "k-oth";
+  }
+  function clipCard(r, i) {
+    const c = CONFIG.clips, h = state.data.clips.headers, g = (n) => { const k = col(h, n); return k ? clean(r[k]) : ""; };
+    const url = g(c.urlCol), id = ytId(url), band = g(c.bandCol), feat = g("FEAT"), dur = g("DURATION").replace(/^00:/, "");
+    const used = new Set([c.urlCol, c.bandCol, c.titleCol, "FEAT", "DURATION", c.favCol, "VIDEO'S TYPE", "CHANNEL", "COUNTRY", "STYLE FROM SOURCES", c.dateCol, "EXTRA INFO", ...c.hide].map(norm));
+    const chip = (cls, v, pre = "") => v ? `<span class="cc ${cls}">${pre}${esc(v)}</span>` : "";
+    const style = g("STYLE FROM SOURCES").split(/[\n,]+/).map((x) => x.trim()).filter(Boolean).join(" · ");
+    const extra = h.filter((x) => !used.has(norm(x)) && !/^column \d+$/i.test(x) && clean(r[x])).map((x) => chip("", `${lab(x)} : ${clean(r[x])}`)).join("");
+    const type = g("VIDEO'S TYPE"), country = g("COUNTRY");
+    const play = /^https?:/i.test(url);
+    return `<article class="cclip" data-i="${i}">
+      <div class="cthumb ${play ? "" : "nolink"}" ${play ? `data-clip="1" role="button" tabindex="0" aria-label="Lire"` : ""}>${id ? window.__thumbHTML(id) : ""}${play ? '<span class="vplay">▶</span>' : ""}${dur ? `<span class="vdur">${esc(dur)}</span>` : ""}
+        ${play ? `<button class="cadd" data-q="1" title="Ajouter à la playlist" aria-label="Ajouter à la playlist">＋</button>` : ""}</div>
+      <div class="cbody">
+        <div class="cl1"><b class="csong">${esc(g(c.titleCol))}</b>${feat ? ` <span class="cfeat">ft. ${esc(feat)}</span>` : ""}
+          <span class="csep">—</span>${r.__k ? `<button class="link-btn" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span>${esc(band)}</span>`}
+          ${isFav(r) ? '<span class="star">★</span>' : ""}${play ? "" : " " + searchLink(r)}</div>
+        <div class="cl2">${chip("ctype " + kindClass(type), type)}${country ? `<span class="cc ccountry">${typeof flagImg === "function" ? flagImg(country) : ""}${esc(country)}</span>` : ""}${chip("cstyle", style, "🎸 ")}${chip("cchan", g("CHANNEL"), "🏷 ")}${chip("cdate", g(c.dateCol), "📅 ")}${extra}</div>
+        ${g("EXTRA INFO") ? `<div class="cl3">${esc(g("EXTRA INFO"))}</div>` : ""}
+      </div></article>`;
+  }
+
   function render() {
+    const asCards = state.tab === "clips";
+    $(".table-wrap").classList.toggle("hidden", asCards);
+    $("#clist").classList.toggle("hidden", !asCards);
+    syncSortBar();
+    if (asCards) return renderCards();
     const rows = filtered(), headers = visibleHeaders();
     const size = CONFIG.pageSize, pages = Math.max(1, Math.ceil(rows.length / size));
     state.page = Math.min(state.page, pages);
@@ -389,7 +436,7 @@
     syncDateBar();
     $("#status").textContent = `${rows.length} résultat${rows.length > 1 ? "s" : ""}`;
     $("#table thead").innerHTML = "<tr>" + headers.map((h) =>
-      `<th data-col="${esc(h)}" class="${state.sort.col === h ? "sorted" + (state.sort.desc ? " desc" : "") : ""}">${esc(h)}</th>`).join("") + "</tr>";
+      `<th data-col="${esc(h)}" class="${state.sort.col === h ? "sorted" + (state.sort.desc ? " desc" : "") : ""}">${esc(lab(h))}</th>`).join("") + "</tr>";
     $("#table tbody").innerHTML = slice.map((r, i) =>
       `<tr data-i="${rows.indexOf(r)}">` + headers.map((h) => `<td>${cellHTML(h, r)}</td>`).join("") + "</tr>").join("");
 
@@ -413,6 +460,28 @@
     };
   }
 
+  function renderCards() {
+    const rows = filtered();
+    const size = CONFIG.pageSize, pages = Math.max(1, Math.ceil(rows.length / size));
+    state.page = Math.min(state.page, pages);
+    const slice = rows.slice((state.page - 1) * size, state.page * size);
+    syncDateBar();
+    $("#status").textContent = `${rows.length} résultat${rows.length > 1 ? "s" : ""}`;
+    $("#clist").innerHTML = slice.length ? slice.map((r) => clipCard(r, rows.indexOf(r))).join("") : `<p class="muted">Aucun clip.</p>`;
+    $("#pager").innerHTML = `<button ${state.page <= 1 ? "disabled" : ""} data-p="-1">←</button><span>Page ${state.page} / ${pages}</span><button ${state.page >= pages ? "disabled" : ""} data-p="1">→</button>`;
+    $("#clist").onclick = (e) => {
+      const card = e.target.closest(".cclip"); if (!card) return; const row = rows[+card.dataset.i];
+      const q = e.target.closest("[data-q]"), band = e.target.closest("[data-band]"), play = e.target.closest("[data-clip]");
+      if (q) { if (window.PLAYER) window.PLAYER.add(row); }
+      else if (band) openBand(band.dataset.band);
+      else if (play) openClip(row);
+    };
+    $("#pager").onclick = (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      state.page += +b.dataset.p; render(); window.scrollTo(0, 0);
+    };
+  }
+
   // ---------- Fiches détail ----------
   function dl(headers, row, skip = []) {
     const s = new Set(skip.map(norm));
@@ -420,7 +489,7 @@
       .map((h) => {
         const v = clean(row[h]);
         const val = /^https?:/i.test(v) ? `<a href="${esc(v)}" target="_blank" rel="noopener">${esc(v)}</a>` : esc(v).replace(/\n/g, "<br>");
-        return `<dt>${esc(h)}</dt><dd>${val}</dd>`;
+        return `<dt>${esc(lab(h))}</dt><dd>${val}</dd>`;
       });
     return `<dl>${items.join("")}</dl>`;
   }
@@ -437,10 +506,10 @@
     const id = ytId(url);
     const player = id
       ? `<iframe class="video" src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`
-      : `<p><a href="${esc(url)}" target="_blank" rel="noopener">Ouvrir le clip ↗</a></p>`;
+      : `<p><a href="${esc(url)}" target="_blank" rel="noopener">Ouvrir la vidéo ↗</a></p>`;
     const band = clean(row[col(h, c.bandCol)]);
     openModal(`<h2>${esc(band)} — ${esc(clean(row[col(h, c.titleCol)]))}</h2>${player}` +
-      dl(h, row, [c.urlCol, "Colonne 1", "ACTION", "Column 1"]) +
+      dl(h, row, [c.urlCol, "Colonne 1", "ACTION", "Column 1", "ID METAL ARCHIVES"]) +
       (row.__k ? `<button class="ghost" id="to-band">Voir la fiche du groupe</button>` : ""));
     const tb = $("#to-band"); if (tb) tb.onclick = () => openBand(row.__k);
   }
@@ -463,9 +532,9 @@
     } else info += "<p>Groupe absent de la table des groupes.</p>";
     let html = `<h2>${esc(name)}</h2><div class="band-top"><div class="band-info">${info}</div>${logoHtml}</div>`;
     html += clips.length
-      ? `<div class="band-clips"><button class="btn-main" id="band-clips-btn">▶ Voir les ${clips.length} clip${clips.length > 1 ? "s" : ""}</button>` +
+      ? `<div class="band-clips"><button class="btn-main" id="band-clips-btn">▶ Voir les ${clips.length} vidéo${clips.length > 1 ? "s" : ""}</button>` +
         (clips.length === 1 && hasUrl(clips[0]) ? `<button class="ghost" id="band-play">Lancer directement</button>` : "") + `</div>`
-      : `<p class="muted">Aucun clip pour ce groupe.</p>`;
+      : `<p class="muted">Aucune vidéo pour ce groupe.</p>`;
     openModal(html);
     const gb = $("#band-clips-btn"); if (gb) gb.onclick = () => gotoClips(k);
     const gp = $("#band-play"); if (gp) gp.onclick = () => openClip(clips[0]);

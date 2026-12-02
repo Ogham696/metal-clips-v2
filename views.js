@@ -83,6 +83,7 @@
   window.__thumbNext = (img) => { const n = +img.dataset.q + 1; if (n < THUMB_Q.length) { img.dataset.q = n; img.src = ytThumb(img.dataset.id, THUMB_Q[n]); } };
   window.__thumbLoad = (img) => { if (img.naturalWidth && img.naturalWidth <= 120) window.__thumbNext(img); };
   const thumbImg = (id, cls = "") => `<img class="${cls}" loading="lazy" data-id="${id}" data-q="0" src="${ytThumb(id, THUMB_Q[0])}" alt="" referrerpolicy="no-referrer" onload="__thumbLoad(this)" onerror="__thumbNext(this)">`;
+  window.__thumbHTML = (id, cls = "") => thumbImg(id, cls);
   const fmtN = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 
   const SHORTS = {
@@ -196,7 +197,7 @@
             <span class="vplay">▶</span>${kind ? `<span class="vkind">${esc(kind)}</span>` : ""}${dur ? `<span class="vdur">${esc(dur.replace(/^00:/, ""))}</span>` : ""}</button>
           <div class="vbody"><h3 class="vsong">${esc(clean(r[tH]))}</h3>
             ${r.__k ? `<button class="link-btn card-band" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span class="card-band">${esc(band)}</span>`}
-            <div class="vdate">${esc(clean(r[dH]))}${hasUrl(r) ? `<button class="vq" data-qadd="${i}" title="Ajouter à la file d'attente">+ file</button>` : ""}</div></div></article>`;
+            <div class="vdate">${esc(clean(r[dH]))}${hasUrl(r) ? `<button class="vq" data-qadd="${i}" title="Ajouter à la playlist">＋ Playlist</button>` : ""}</div></div></article>`;
       }).join("");
 
       // 3 vignettes inclinées à droite de l'en-tête (les clips les plus récents)
@@ -213,16 +214,15 @@
         <section class="hero">
           <div class="hero-glow"></div>
           ${heroThumbs ? `<div class="hero-visual" aria-hidden="true">${heroThumbs}</div>` : ""}
-          <h2 class="hero-title">Des clips <em>metal</em>, tous les jours.</h2>
-          <p class="hero-sub">Chaque matin, les nouveaux clips de tes labels et chaînes préférés, classés par groupe.</p>
+          <h2 class="hero-title">Des vidéos <em>metal</em>, tous les jours.</h2>
+          <p class="hero-sub">Chaque matin, les nouvelles vidéos de tes labels et chaînes préférés, classés par groupe.</p>
           <div class="hero-stats">
-            <span><b data-count="${state.data.clips.rows.length}">0</b> clips</span>
+            <span><b data-count="${state.data.clips.rows.length}">0</b> vidéos</span>
             <span><b data-count="${state.data.bands.rows.length}">0</b> groupes</span>
             <span><b data-count="${countries.size}">0</b> pays</span>
-            ${SHORTS.items.length ? `<span><b data-count="${SHORTS.items.length}">0</b> shorts</span>` : ""}
           </div>
           <div class="hero-actions">
-            <button class="btn-main" data-go="clips">▶ Explorer les clips</button>
+            <button class="btn-main" data-go="clips">▶ Explorer les vidéos</button>
             <button class="btn-alt" data-go="games">🎮 Jouer</button>
             <button class="btn-alt" data-go="map">🗺 Carte</button>
           </div>
@@ -231,15 +231,15 @@
         ${shortCards ? `<div class="rail-head"><h2 class="section-title">⚡ Shorts</h2><button class="ghost" data-short="0">Ouvrir le fil plein écran</button></div>
           <div class="rail-wrap"><button class="rail-btn l" data-rail="-1" aria-label="Précédent">‹</button><div class="rail shorts-rail">${shortCards}</div><button class="rail-btn r" data-rail="1" aria-label="Suivant">›</button></div>` : ""}
 
-        <div class="rail-head"><h2 class="section-title">🔥 Derniers clips</h2><button class="ghost" data-go="clips">Tout voir →</button></div>
+        <div class="rail-head"><h2 class="section-title">🔥 Dernières vidéos</h2><button class="ghost" data-go="clips">Tout voir →</button></div>
         ${items.length ? `<div class="vgrid" id="vgrid">${clipCards}</div>
           ${items.length > shownAtStart ? `<div class="vmore-row"><button class="btn-alt" data-more>Voir plus</button></div>` : ""}`
-          : `<p class="muted">Aucun clip avec une date pour le moment.</p>`}
+          : `<p class="muted">Aucune vidéo avec une date pour le moment.</p>`}
 
         <div id="discover"></div>
 
         <section class="gamebar">
-          <div><h2 class="section-title" style="margin:0">Tu connais ton metal ?</h2><span class="muted">Devine le groupe sur son logo, son pays ou un extrait de clip.</span></div>
+          <div><h2 class="section-title" style="margin:0">Tu connais ton metal ?</h2><span class="muted">Devine le groupe sur son logo, son pays ou un extrait de vidéo.</span></div>
           <button class="btn-main" data-go="games">🎮 Lancer un jeu</button>
         </section>`;
 

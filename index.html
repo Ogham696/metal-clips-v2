@@ -13,7 +13,7 @@
   <h1>🤘 Metal Clips</h1>
   <nav>
     <button class="tab active" data-tab="home">Accueil</button>
-    <button class="tab" data-tab="clips">Clips <span id="count-clips" class="badge"></span></button>
+    <button class="tab" data-tab="clips">Vidéos <span id="count-clips" class="badge"></span></button>
     <button class="tab" data-tab="bands">Groupes <span id="count-bands" class="badge"></span></button>
     <button class="tab" data-tab="map">Carte</button>
     <button class="tab" data-tab="games">Jeux</button>
@@ -48,6 +48,7 @@
       <input id="search" type="search" placeholder="Rechercher…" autocomplete="off">
       <div id="filters"></div>
       <label class="check"><input type="checkbox" id="only-fav"> Favoris</label>
+      <span id="sortbox" class="sortbox">Trier par <select id="sort-sel"></select> <button id="sort-dir" class="ghost"></button></span>
       <button id="reset" class="ghost">Réinitialiser</button>
     </section>
     <div id="datebar" class="datebar hidden">
@@ -64,6 +65,7 @@
     </div>
 
     <div id="status"></div>
+    <div id="clist" class="clist hidden"></div>
     <div class="table-wrap"><table id="table"><thead></thead><tbody></tbody></table></div>
     <div id="pager"></div>
   </section>
@@ -81,6 +83,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
 <script src="config.js"></script>
 <script src="countries.js"></script>
+<script src="flags.js"></script>
 <script src="app.js"></script>
 <script src="views.js"></script>
 <script src="player.js"></script>

@@ -15,7 +15,7 @@
     // ---------- éléments ----------
     build() {
       document.body.insertAdjacentHTML("beforeend", `
-        <aside id="pl" class="pl hidden" aria-label="Lecteur">
+        <aside id="pl" class="pl hidden" aria-label="Lecteur"><div class="pl-grip" id="pl-grip" title="Glisser pour élargir / réduire"></div>
           <div class="pl-head"><strong>▶ Lecteur</strong>
             <span class="pl-head-title" id="pl-mini"></span>
             <button class="pl-ico" id="pl-fold" title="Réduire / agrandir">▾</button>
@@ -23,21 +23,29 @@
           <div class="pl-body">
             <div class="pl-stage"><div id="pl-yt"></div></div>
             <div class="pl-now" id="pl-now"></div>
-            <div class="pl-qhead"><h3>File d'attente <span class="badge" id="pl-qn">0</span></h3>
-              <span><button class="ghost sm" id="pl-next" title="Clip suivant">⏭ Suivant</button>
-              <button class="ghost sm" id="pl-shuf" title="Mélanger la file">🔀</button>
-              <button class="ghost sm" id="pl-clear" title="Vider la file">Vider</button></span></div>
+            <div class="pl-qhead"><h3>Playlist <span class="badge" id="pl-qn">0</span></h3>
+              <span><button class="ghost sm" id="pl-next" title="Vidéo suivante">⏭ Suivant</button>
+              <button class="ghost sm" id="pl-shuf" title="Mélanger la playlist">🔀</button>
+              <button class="ghost sm" id="pl-clear" title="Vider la playlist">Vider</button></span></div>
             <ol class="pl-queue" id="pl-queue"></ol>
           </div>
         </aside>
         <div id="pl-ask" class="modal hidden"><div class="modal-box pl-askbox">
-          <h3>Un clip est en cours de lecture</h3>
+          <h3>Une vidéo est en cours de lecture</h3>
           <p class="muted" id="pl-ask-txt"></p>
           <div class="pl-askbtn"><button class="btn-main" id="pl-ask-now">Lancer à la place</button>
-            <button class="ghost" id="pl-ask-q">Mettre en file d'attente</button>
+            <button class="ghost" id="pl-ask-q">Ajouter à la playlist</button>
             <button class="ghost" id="pl-ask-no">Annuler</button></div></div></div>
         <div id="pl-toast" class="pl-toast hidden"></div>`);
       $("#pl-close").onclick = () => this.close();
+      try { const w = +localStorage.getItem(KEY + "_w"); if (w >= 360) this.setW(w); } catch (e) {}
+      $("#pl-grip").addEventListener("pointerdown", (e) => {
+        e.preventDefault(); const g = $("#pl-grip"); g.setPointerCapture(e.pointerId); document.body.classList.add("pl-drag");
+        const mv = (ev) => this.setW(window.innerWidth - ev.clientX);
+        const up = () => { g.removeEventListener("pointermove", mv); g.removeEventListener("pointerup", up); document.body.classList.remove("pl-drag");
+          try { localStorage.setItem(KEY + "_w", String(this.w)); } catch (e) {} window.dispatchEvent(new Event("resize")); };
+        g.addEventListener("pointermove", mv); g.addEventListener("pointerup", up);
+      });
       $("#pl-fold").onclick = () => { this.collapsed = !this.collapsed; this.layout(); };
       $("#pl-next").onclick = () => this.next();
       $("#pl-clear").onclick = () => { this.queue = []; this.save(); this.renderQueue(); };
@@ -69,6 +77,8 @@
         if (b) A().openBand(b.dataset.band); else if (g) A().gotoClips(g.dataset.clips);
       });
     },
+
+    setW(w) { this.w = Math.max(360, Math.min(w, Math.round(window.innerWidth * 0.6))); document.documentElement.style.setProperty("--plw", this.w + "px"); },
 
     // ---------- API YouTube ----------
     loadApi() {
@@ -120,9 +130,9 @@
       const it = isItem ? rowOrItem : this.item(rowOrItem);
       if (!it.id) return;
       if (!this.cur) { this.whenReady(() => this.play(it)); return; }
-      if (this.queue.length >= MAXQ) { this.toast("File pleine (200 clips)"); return; }
+      if (this.queue.length >= MAXQ) { this.toast("Playlist pleine (200 vidéos)"); return; }
       this.queue.push(it); this.save(); this.show(); this.renderQueue();
-      this.toast(`Ajouté à la file d'attente (${this.queue.length})`);
+      this.toast(`Ajouté à la playlist (${this.queue.length})`);
     },
     ask(on, it) {
       this.pending = on ? it : null;
@@ -155,11 +165,12 @@
       const a = A(), c = this.cur; if (!c) return;
       const h = a.state.data.clips.headers, cc = CONFIG.clips;
       $("#pl-mini").textContent = `${c.band} — ${c.title}`;
-      const info = a.dl(h, c.row, [cc.urlCol, cc.titleCol, cc.bandCol, "Colonne 1", "ACTION", "Column 1"]);
-      $("#pl-now").innerHTML = `<h2>${esc(c.title)}</h2>
-        <div class="pl-band">${c.k ? `<button class="link-btn" data-band="${esc(c.k)}">${esc(c.band)}</button>` : esc(c.band)}</div>
-        <div class="pl-links">${c.k ? `<button class="ghost sm" data-band="${esc(c.k)}">Fiche du groupe</button><button class="ghost sm" data-clips="${esc(c.k)}">Tous ses clips</button>` : ""}
-          <a class="ghost sm" href="${esc(c.url)}" target="_blank" rel="noopener">YouTube ↗</a></div>
+      const info = a.dl(h, c.row, [cc.urlCol, cc.titleCol, cc.bandCol, "Colonne 1", "ACTION", "Column 1", "ID METAL ARCHIVES"]);
+      $("#pl-now").innerHTML = `<div class="pl-top">
+          <div class="pl-tt"><h2>${esc(c.title)}</h2>
+            <div class="pl-band">${c.k ? `<button class="link-btn" data-band="${esc(c.k)}">${esc(c.band)}</button>` : esc(c.band)}</div></div>
+          <div class="pl-links">${c.k ? `<button class="ghost sm" data-band="${esc(c.k)}">Fiche du groupe</button><button class="ghost sm" data-clips="${esc(c.k)}">Toutes ses vidéos</button>` : ""}
+            <a class="ghost sm" href="${esc(c.url)}" target="_blank" rel="noopener">YouTube ↗</a></div></div>
         <div class="pl-info">${info}</div>`;
     },
     renderQueue() {
@@ -169,7 +180,7 @@
             <img src="https://i.ytimg.com/vi/${x.id}/mqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
             <div class="pl-qt"><b>${esc(x.title)}</b><span>${esc(x.band)}</span></div>
             <div class="pl-qb"><button data-act="play" title="Lancer maintenant">▶</button><button data-act="up" title="Monter">↑</button><button data-act="down" title="Descendre">↓</button><button data-act="rm" title="Retirer">✕</button></div></li>`).join("")
-        : `<li class="pl-empty">Vide. Utilise le bouton <b>+</b> d'un clip pour construire ta playlist.</li>`;
+        : `<li class="pl-empty">Vide. Utilise le bouton <b>＋</b> d'une vidéo pour construire ta playlist.</li>`;
     },
     toast(t) {
       const el = $("#pl-toast"); el.textContent = t; el.classList.remove("hidden");
