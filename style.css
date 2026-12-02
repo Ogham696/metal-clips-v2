@@ -380,3 +380,8 @@ body.pl-drag iframe{pointer-events:none}
 .cc.cdate{background:rgba(96,165,250,.13);color:#93c5fd;border-color:rgba(96,165,250,.28)}
 .flag{width:18px;height:14px;border-radius:2px;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
 @media(max-width:700px){.cclip{grid-template-columns:112px 1fr}.cadd{width:26px;height:26px;font-size:16px;left:4px;top:4px}}
+
+/* infos du lecteur sur deux colonnes (une seule si la colonne est étroite) */
+.pl-info{container-type:inline-size}
+.pl-info dl{grid-template-columns:auto minmax(0,1fr) auto minmax(0,1fr);gap:6px 14px}
+@container (max-width:430px){.pl-info dl{grid-template-columns:auto minmax(0,1fr)}}
