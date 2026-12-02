@@ -258,3 +258,20 @@ body.noscroll{overflow:hidden}
 .ht2{right:2%;top:150px;transform:rotate(2deg);z-index:3}
 @media(max-width:900px){.hero-visual{display:none}}
 .datebar.hidden{display:none}
+
+/* derniers clips : grille façon YouTube */
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 16px}
+.vgrid .vcard{flex:none;background:transparent;border:0;border-radius:0;overflow:visible}
+.vgrid .vcard:hover{transform:none}
+.vgrid .vthumb{border-radius:12px;overflow:hidden;transition:border-radius .15s}
+.vgrid .vcard:hover .vthumb{border-radius:4px}
+.vgrid .vbody{padding:10px 2px 0}
+.vgrid .vsong{font-size:16px}
+.vgrid .vplay{opacity:0;transition:opacity .15s,background .15s,transform .15s}
+.vgrid .vthumb:hover .vplay{opacity:1}
+@media(hover:none){.vgrid .vplay{opacity:1;width:38px;height:38px;font-size:15px}}
+.vdur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.8);color:#fff;border-radius:5px;padding:1px 6px;font-size:12px;font-variant-numeric:tabular-nums}
+.vcard.vmore{display:none}
+.vmore-row{display:flex;justify-content:center;margin-top:18px}
+@media(max-width:1000px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.vgrid{grid-template-columns:minmax(0,1fr)}}

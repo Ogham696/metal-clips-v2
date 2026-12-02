@@ -178,14 +178,16 @@
         .map((r) => ({ r, t: sortNum(clean(r[dH])) }))
         .filter((x) => x.t !== null && x.t > 1e11)
         .sort((a, b) => b.t - a.t)
-        .slice(0, CONFIG.homeCount || 20);
+        .slice(0, CONFIG.homeMax || 60);
+      const shownAtStart = CONFIG.homeCount || 12, durH = H(CONFIG.ytDurationCol || "DURATION");
 
       const clipCards = items.map(({ r }, i) => {
         const url = uH ? clean(r[uH]) : "", id = ytId(url), band = clean(r[bH]);
         const kind = clean(r[H("VIDEO'S TYPE")] || "");
-        return `<article class="vcard">
+        const dur = durH ? clean(r[durH]) : "";
+        return `<article class="vcard${i >= shownAtStart ? " vmore" : ""}">
           <button class="vthumb" ${hasUrl(r) ? `data-play="${i}"` : ""} aria-label="Lire">${id ? `<img loading="lazy" src="${ytThumb(id)}" alt="" referrerpolicy="no-referrer">` : ""}
-            <span class="vplay">▶</span>${kind ? `<span class="vkind">${esc(kind)}</span>` : ""}</button>
+            <span class="vplay">▶</span>${kind ? `<span class="vkind">${esc(kind)}</span>` : ""}${dur ? `<span class="vdur">${esc(dur.replace(/^00:/, ""))}</span>` : ""}</button>
           <div class="vbody"><h3 class="vsong">${esc(clean(r[tH]))}</h3>
             ${r.__k ? `<button class="link-btn card-band" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span class="card-band">${esc(band)}</span>`}
             <div class="vdate">${esc(clean(r[dH]))}</div></div></article>`;
@@ -224,7 +226,8 @@
           <div class="rail-wrap"><button class="rail-btn l" data-rail="-1" aria-label="Précédent">‹</button><div class="rail shorts-rail">${shortCards}</div><button class="rail-btn r" data-rail="1" aria-label="Suivant">›</button></div>` : ""}
 
         <div class="rail-head"><h2 class="section-title">🔥 Derniers clips</h2><button class="ghost" data-go="clips">Tout voir →</button></div>
-        ${items.length ? `<div class="rail-wrap"><button class="rail-btn l" data-rail="-1" aria-label="Précédent">‹</button><div class="rail">${clipCards}</div><button class="rail-btn r" data-rail="1" aria-label="Suivant">›</button></div>`
+        ${items.length ? `<div class="vgrid" id="vgrid">${clipCards}</div>
+          ${items.length > shownAtStart ? `<div class="vmore-row"><button class="btn-alt" data-more>Voir plus</button></div>` : ""}`
           : `<p class="muted">Aucun clip avec une date pour le moment.</p>`}
 
         <div id="discover"></div>
@@ -240,7 +243,7 @@
         const box = $("#discover"); if (!box) return;
         if (withLogo.length < 4) { box.innerHTML = ""; return; }
         box.innerHTML = `<div class="rail-head"><h2 class="section-title">🎲 À découvrir</h2><button class="ghost" data-shuffle>Autres groupes ↻</button></div>
-          <div class="tiles">${shuffle(withLogo).slice(0, 12).map((b) => `<button class="tile" data-band="${esc(b.k)}">
+          <div class="tiles">${shuffle(withLogo).slice(0, CONFIG.discoverCount || 8).map((b) => `<button class="tile" data-band="${esc(b.k)}">
             <span class="tile-logo"><img src="${esc(b.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>
             <b>${esc(b.name)}</b><span class="muted">${esc([b.country, b.genre.split(/[\/,]/)[0]].filter(Boolean).join(" · "))}</span></button>`).join("")}</div>`;
       };
@@ -255,11 +258,16 @@
 
       el.onclick = (e) => {
         const p = e.target.closest("[data-play]"), b = e.target.closest("[data-band]"), g = e.target.closest("[data-go]"),
-          s = e.target.closest("[data-short]"), r = e.target.closest("[data-rail]"), sh = e.target.closest("[data-shuffle]");
+          s = e.target.closest("[data-short]"), r = e.target.closest("[data-rail]"), sh = e.target.closest("[data-shuffle]"), mo = e.target.closest("[data-more]");
         if (p) A().openClip(items[+p.dataset.play].r);
         else if (s) SHORTS.open(+s.dataset.short);
         else if (r) { const rail = r.parentElement.querySelector(".rail"); rail.scrollBy({ left: +r.dataset.rail * rail.clientWidth * 0.85, behavior: "smooth" }); }
         else if (sh) drawDiscover();
+        else if (mo) {                                   // « Voir plus » : on dévoile les clips suivants
+          const hid = [...el.querySelectorAll(".vcard.vmore")];
+          hid.slice(0, CONFIG.homeMore || 9).forEach((x) => x.classList.remove("vmore"));
+          if (hid.length <= (CONFIG.homeMore || 9)) mo.remove();
+        }
         else if (b) A().openBand(b.dataset.band);
         else if (g) A().switchTab(g.dataset.go);
       };
