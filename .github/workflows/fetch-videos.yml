@@ -2,7 +2,7 @@ name: Récupération des vidéos YouTube
 
 on:
   schedule:
-    - cron: "30 4 * * *"        # chaque jour, vers 5h30-6h30 en Belgique
+    - cron: "17 8 * * *"        # chaque jour, vers 9h17-10h17 en Belgique
   workflow_dispatch:             # bouton « Run workflow »
   push:
     paths:                       # dès que tu modifies une liste d'entrée
