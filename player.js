@@ -15,7 +15,7 @@
     // ---------- éléments ----------
     build() {
       document.body.insertAdjacentHTML("beforeend", `
-        <aside id="pl" class="pl hidden" aria-label="Lecteur">
+        <aside id="pl" class="pl hidden" aria-label="Lecteur"><div class="pl-grip" id="pl-grip" title="Glisser pour élargir / réduire"></div>
           <div class="pl-head"><strong>▶ Lecteur</strong>
             <span class="pl-head-title" id="pl-mini"></span>
             <button class="pl-ico" id="pl-fold" title="Réduire / agrandir">▾</button>
@@ -38,6 +38,14 @@
             <button class="ghost" id="pl-ask-no">Annuler</button></div></div></div>
         <div id="pl-toast" class="pl-toast hidden"></div>`);
       $("#pl-close").onclick = () => this.close();
+      try { const w = +localStorage.getItem(KEY + "_w"); if (w >= 360) this.setW(w); } catch (e) {}
+      $("#pl-grip").addEventListener("pointerdown", (e) => {
+        e.preventDefault(); const g = $("#pl-grip"); g.setPointerCapture(e.pointerId); document.body.classList.add("pl-drag");
+        const mv = (ev) => this.setW(window.innerWidth - ev.clientX);
+        const up = () => { g.removeEventListener("pointermove", mv); g.removeEventListener("pointerup", up); document.body.classList.remove("pl-drag");
+          try { localStorage.setItem(KEY + "_w", String(this.w)); } catch (e) {} window.dispatchEvent(new Event("resize")); };
+        g.addEventListener("pointermove", mv); g.addEventListener("pointerup", up);
+      });
       $("#pl-fold").onclick = () => { this.collapsed = !this.collapsed; this.layout(); };
       $("#pl-next").onclick = () => this.next();
       $("#pl-clear").onclick = () => { this.queue = []; this.save(); this.renderQueue(); };
@@ -69,6 +77,8 @@
         if (b) A().openBand(b.dataset.band); else if (g) A().gotoClips(g.dataset.clips);
       });
     },
+
+    setW(w) { this.w = Math.max(360, Math.min(w, Math.round(window.innerWidth * 0.7))); document.documentElement.style.setProperty("--plw", this.w + "px"); },
 
     // ---------- API YouTube ----------
     loadApi() {

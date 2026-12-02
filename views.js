@@ -83,6 +83,7 @@
   window.__thumbNext = (img) => { const n = +img.dataset.q + 1; if (n < THUMB_Q.length) { img.dataset.q = n; img.src = ytThumb(img.dataset.id, THUMB_Q[n]); } };
   window.__thumbLoad = (img) => { if (img.naturalWidth && img.naturalWidth <= 120) window.__thumbNext(img); };
   const thumbImg = (id, cls = "") => `<img class="${cls}" loading="lazy" data-id="${id}" data-q="0" src="${ytThumb(id, THUMB_Q[0])}" alt="" referrerpolicy="no-referrer" onload="__thumbLoad(this)" onerror="__thumbNext(this)">`;
+  window.__thumbHTML = (id, cls = "") => thumbImg(id, cls);
   const fmtN = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 
   const SHORTS = {

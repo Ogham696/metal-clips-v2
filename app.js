@@ -380,7 +380,48 @@
     return v.split("\n").map((x) => `<span class="multi">${esc(x)}</span>`).join("");
   }
 
+  // ---------- Clips : cartes (miniature + infos sur 2 lignes) ----------
+  const SORTS = ["DATE", "BAND", "SONG", "COUNTRY", "VIDEO'S TYPE", "CHANNEL", "DURATION"];
+  function syncSortBar() {
+    const box = $("#sortbox"); if (!box) return;
+    box.style.display = state.tab === "clips" ? "" : "none";
+    if (state.tab !== "clips") return;
+    const sel = $("#sort-sel"), hs = state.data.clips.headers;
+    if (!sel.options.length) {
+      for (const n of SORTS) { const h = col(hs, n); if (h) sel.add(new Option(n === "BAND" ? "Groupe" : n === "SONG" ? "Titre" : n === "DATE" ? "Date" : n === "COUNTRY" ? "Pays" : n === "VIDEO'S TYPE" ? "Type" : n === "CHANNEL" ? "Chaîne" : "Durée", h)); }
+      sel.onchange = () => { state.sort = { col: sel.value, desc: state.sort.desc }; state.page = 1; render(); };
+      $("#sort-dir").onclick = () => { state.sort = { col: state.sort.col, desc: !state.sort.desc }; render(); };
+    }
+    if (state.sort.col) sel.value = state.sort.col;
+    $("#sort-dir").textContent = state.sort.desc ? "↓ décroissant" : "↑ croissant";
+  }
+
+  function clipCard(r, i) {
+    const c = CONFIG.clips, h = state.data.clips.headers, g = (n) => { const k = col(h, n); return k ? clean(r[k]) : ""; };
+    const url = g(c.urlCol), id = ytId(url), band = g(c.bandCol), feat = g("FEAT"), dur = g("DURATION").replace(/^00:/, "");
+    const used = new Set([c.urlCol, c.bandCol, c.titleCol, "FEAT", "DURATION", c.favCol, "VIDEO'S TYPE", "CHANNEL", "COUNTRY", "STYLE FROM SOURCES", c.dateCol, "EXTRA INFO", ...c.hide].map(norm));
+    const chip = (cls, v) => v ? `<span class="cc ${cls}">${esc(v)}</span>` : "";
+    const style = g("STYLE FROM SOURCES").split(/[\n,\/]+/).map((x) => x.trim()).filter(Boolean).join(" · ");
+    const extra = h.filter((x) => !used.has(norm(x)) && !/^column \d+$/i.test(x) && clean(r[x])).map((x) => chip("", `${x} : ${clean(r[x])}`)).join("");
+    const play = /^https?:/i.test(url) ? "data-clip" : "";
+    return `<article class="cclip" data-i="${i}">
+      <div class="cthumb ${play ? "" : "nolink"}" ${play ? `data-clip="1" role="button" tabindex="0" aria-label="Lire"` : ""}>${id ? window.__thumbHTML(id) : ""}${play ? '<span class="vplay">▶</span>' : ""}${dur ? `<span class="vdur">${esc(dur)}</span>` : ""}</div>
+      <div class="cbody">
+        <div class="cl1"><b class="csong">${esc(g(c.titleCol))}</b>${feat ? ` <span class="cfeat">ft. ${esc(feat)}</span>` : ""}
+          <span class="csep">—</span>${r.__k ? `<button class="link-btn" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span>${esc(band)}</span>`}
+          ${isFav(r) ? '<span class="star">★</span>' : ""}</div>
+        <div class="cl2">${chip("ctype", g("VIDEO'S TYPE"))}${chip("", g("CHANNEL"))}${chip("", g("COUNTRY"))}${chip("", style)}${chip("cdate", g(c.dateCol))}${extra}</div>
+        ${g("EXTRA INFO") ? `<div class="cl3">${esc(g("EXTRA INFO"))}</div>` : ""}
+      </div>
+      <div class="cact">${play ? `<button class="qbtn" data-q="1" title="Ajouter à la file d'attente">+ file</button>` : searchLink(r)}</div></article>`;
+  }
+
   function render() {
+    const asCards = state.tab === "clips";
+    $(".table-wrap").classList.toggle("hidden", asCards);
+    $("#clist").classList.toggle("hidden", !asCards);
+    syncSortBar();
+    if (asCards) return renderCards();
     const rows = filtered(), headers = visibleHeaders();
     const size = CONFIG.pageSize, pages = Math.max(1, Math.ceil(rows.length / size));
     state.page = Math.min(state.page, pages);
@@ -410,6 +451,28 @@
     $("#pager").onclick = (e) => {
       const b = e.target.closest("button"); if (!b) return;
       state.page += +b.dataset.p; render(); $(".table-wrap").scrollTop = 0;
+    };
+  }
+
+  function renderCards() {
+    const rows = filtered();
+    const size = CONFIG.pageSize, pages = Math.max(1, Math.ceil(rows.length / size));
+    state.page = Math.min(state.page, pages);
+    const slice = rows.slice((state.page - 1) * size, state.page * size);
+    syncDateBar();
+    $("#status").textContent = `${rows.length} résultat${rows.length > 1 ? "s" : ""}`;
+    $("#clist").innerHTML = slice.length ? slice.map((r) => clipCard(r, rows.indexOf(r))).join("") : `<p class="muted">Aucun clip.</p>`;
+    $("#pager").innerHTML = `<button ${state.page <= 1 ? "disabled" : ""} data-p="-1">←</button><span>Page ${state.page} / ${pages}</span><button ${state.page >= pages ? "disabled" : ""} data-p="1">→</button>`;
+    $("#clist").onclick = (e) => {
+      const card = e.target.closest(".cclip"); if (!card) return; const row = rows[+card.dataset.i];
+      const q = e.target.closest("[data-q]"), band = e.target.closest("[data-band]"), play = e.target.closest("[data-clip]");
+      if (q) { if (window.PLAYER) window.PLAYER.add(row); }
+      else if (band) openBand(band.dataset.band);
+      else if (play) openClip(row);
+    };
+    $("#pager").onclick = (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      state.page += +b.dataset.p; render(); window.scrollTo(0, 0);
     };
   }
 

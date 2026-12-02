@@ -48,6 +48,7 @@
       <input id="search" type="search" placeholder="Rechercher…" autocomplete="off">
       <div id="filters"></div>
       <label class="check"><input type="checkbox" id="only-fav"> Favoris</label>
+      <span id="sortbox" class="sortbox">Trier par <select id="sort-sel"></select> <button id="sort-dir" class="ghost"></button></span>
       <button id="reset" class="ghost">Réinitialiser</button>
     </section>
     <div id="datebar" class="datebar hidden">
@@ -64,6 +65,7 @@
     </div>
 
     <div id="status"></div>
+    <div id="clist" class="clist hidden"></div>
     <div class="table-wrap"><table id="table"><thead></thead><tbody></tbody></table></div>
     <div id="pager"></div>
   </section>
