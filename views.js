@@ -240,7 +240,7 @@
         const box = $("#discover"); if (!box) return;
         if (withLogo.length < 4) { box.innerHTML = ""; return; }
         box.innerHTML = `<div class="rail-head"><h2 class="section-title">🎲 À découvrir</h2><button class="ghost" data-shuffle>Autres groupes ↻</button></div>
-          <div class="tiles">${shuffle(withLogo).slice(0, 8).map((b) => `<button class="tile" data-band="${esc(b.k)}">
+          <div class="tiles">${shuffle(withLogo).slice(0, 12).map((b) => `<button class="tile" data-band="${esc(b.k)}">
             <span class="tile-logo"><img src="${esc(b.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>
             <b>${esc(b.name)}</b><span class="muted">${esc([b.country, b.genre.split(/[\/,]/)[0]].filter(Boolean).join(" · "))}</span></button>`).join("")}</div>`;
       };
