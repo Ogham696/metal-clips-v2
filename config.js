@@ -3,6 +3,8 @@
 //  Les noms de colonnes ne tiennent pas compte des majuscules.
 // ============================================================
 const CONFIG = {
+  // noms affichés à la place des noms de colonnes (affichage seulement : les données ne changent pas)
+  labels: { "STYLE FROM SOURCES": "STYLE" },
   clips: {
     // fichier généré par tools/build_data.py à partir des chaînes YouTube surveillées (voir le README)
     file: "data/clips.csv",
@@ -84,7 +86,7 @@ const CONFIG = {
   homeCount: 12,           // clips affichés au départ sur l'accueil (grille de 3 colonnes : un multiple de 3)
   homeMore: 9,             // clips ajoutés à chaque clic sur « Voir plus »
   homeMax: 60,             // nombre maximum de clips récents proposés sur l'accueil
-  discoverCount: 12,        // groupes « À découvrir » sur l'accueil
+  discoverCount: 8,        // groupes « À découvrir » sur l'accueil
   // infos Metal Archives récupérées par tools/update_ma_cache.py (laisse vide pour tout désactiver)
   maCacheFile: "data/ma_cache.json",
   // (la date et la durée viennent maintenant directement de YouTube, via tools/fetch_channels.py)
