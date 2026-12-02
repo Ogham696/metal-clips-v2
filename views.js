@@ -78,6 +78,11 @@
   // ================= ACCUEIL =================
   // En-tête, fil de Shorts (façon YouTube : on fait défiler, on clique sur ▶), derniers clips, groupes à découvrir.
   const ytThumb = (id, q = "mqdefault") => `https://i.ytimg.com/vi/${id}/${q}.jpg`;
+  // vignettes nettes : on tente la plus grande (1280×720), puis la suivante si YouTube ne l'a pas (erreur 404 ou image de 120 px)
+  const THUMB_Q = ["maxresdefault", "sddefault", "hqdefault"];
+  window.__thumbNext = (img) => { const n = +img.dataset.q + 1; if (n < THUMB_Q.length) { img.dataset.q = n; img.src = ytThumb(img.dataset.id, THUMB_Q[n]); } };
+  window.__thumbLoad = (img) => { if (img.naturalWidth && img.naturalWidth <= 120) window.__thumbNext(img); };
+  const thumbImg = (id, cls = "") => `<img class="${cls}" loading="lazy" data-id="${id}" data-q="0" src="${ytThumb(id, THUMB_Q[0])}" alt="" referrerpolicy="no-referrer" onload="__thumbLoad(this)" onerror="__thumbNext(this)">`;
   const fmtN = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 
   const SHORTS = {
@@ -186,7 +191,7 @@
         const kind = clean(r[H("VIDEO'S TYPE")] || "");
         const dur = durH ? clean(r[durH]) : "";
         return `<article class="vcard${i >= shownAtStart ? " vmore" : ""}">
-          <button class="vthumb" ${hasUrl(r) ? `data-play="${i}"` : ""} aria-label="Lire">${id ? `<img loading="lazy" src="${ytThumb(id)}" alt="" referrerpolicy="no-referrer">` : ""}
+          <button class="vthumb" ${hasUrl(r) ? `data-play="${i}"` : ""} aria-label="Lire">${id ? thumbImg(id) : ""}
             <span class="vplay">▶</span>${kind ? `<span class="vkind">${esc(kind)}</span>` : ""}${dur ? `<span class="vdur">${esc(dur.replace(/^00:/, ""))}</span>` : ""}</button>
           <div class="vbody"><h3 class="vsong">${esc(clean(r[tH]))}</h3>
             ${r.__k ? `<button class="link-btn card-band" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span class="card-band">${esc(band)}</span>`}
@@ -195,7 +200,7 @@
 
       // 3 vignettes inclinées à droite de l'en-tête (les clips les plus récents)
       const heroThumbs = items.slice(0, 3).map(({ r }) => ytId(uH ? clean(r[uH]) : "")).filter(Boolean)
-        .map((id, n) => `<img class="ht ht${n}" src="${ytThumb(id)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">`).join("");
+        .map((id, n) => thumbImg(id, `ht ht${n}`)).join("");
 
       SHORTS.items = SHORTS.list();
       const shortCards = SHORTS.items.slice(0, (CONFIG.shorts && CONFIG.shorts.railCount) || 24).map((x, i) => `<button class="scard" data-short="${i}" aria-label="Lire ${esc(x.title)}">
