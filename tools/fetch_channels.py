@@ -299,6 +299,9 @@ def main():
                 if pubs:
                     ch["last_published"] = max(pubs)
             print(f"[{e['raw']}] {ch.get('title', '?')} : {len(new)} nouvelle(s) vidéo(s)" + (" (historique complet)" if first_time and api else ""))
+            if not args.dry_run:                      # progression conservée : si le quota s'épuise plus loin, on reprend ici, pas au début
+                C.save_json(C.VIDEOS_FILE, videos)
+                C.save_json(C.CHANNELS_FILE, state)
         except ApiError as err:
             print(f"[{e['raw']}] erreur : {err}", file=sys.stderr)
             problems += 1
