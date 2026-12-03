@@ -13,7 +13,8 @@ input/legacy_clips.txt  <- clips repris de l'ancienne feuille (import_old.py, un
         |
         v   robot GitHub chaque jour  +  python tools/update_all.py sur ton PC
 data/videos.json        <- la « base » : toutes les vidéos récupérées
-data/band_ids.json      <- nom de groupe -> ID Metal Archives
+data/links.json         <- vidéo -> groupe Metal Archives (confirmé par chanson / à la main, ou « à confirmer »)
+data/ma_names.json      <- résultat de la recherche Metal Archives pour chaque nom de groupe
 data/ma_cache.json      <- infos des groupes relevées sur Metal Archives
 data/clips.csv, bands.csv   <- ce que lit le site
 data/to_review.txt      <- ce qui demande ton coup d'œil
@@ -21,7 +22,7 @@ data/to_review.txt      <- ce qui demande ton coup d'œil
 
 Deux moments de mise à jour :
 - **Chaque jour, automatiquement (GitHub Actions)** : le robot récupère les nouvelles vidéos de tes chaînes et met à jour `data/clips.csv`. Les nouveaux groupes apparaissent déjà dans le site, simplement sans infos Metal Archives.
-- **Quand tu veux, sur ton PC** (`python tools/update_all.py --push`) : cherche les nouveaux groupes sur Metal Archives, relève leurs infos (pays, ville, genre, logo…), met à jour le site et le fichier Lumia. Metal Archives refuse les serveurs de GitHub, c'est pourquoi cette partie reste sur ton PC.
+- **Quand tu veux, sur ton PC** (`python tools/update_all.py`) : cherche les nouveaux groupes sur Metal Archives, relève leurs infos (pays, ville, genre, logo…), met à jour le site et le fichier Lumia. Metal Archives refuse les serveurs de GitHub, c'est pourquoi cette partie reste sur ton PC.
 
 ## Mise en route (une seule fois)
 
@@ -33,7 +34,7 @@ Deux moments de mise à jour :
 2. Settings → Actions → General → Workflow permissions → **Read and write permissions**.
 3. Le dossier `.github` est caché : sur GitHub, utilise « Add file → Create new file » et tape `.github/workflows/fetch-videos.yml` comme nom, puis colle le contenu. Supprime l'ancien `.github/workflows/update-ma.yml`.
 4. Ajoute tes chaînes dans `input/channels.txt` (modifier le fichier sur GitHub lance tout de suite le robot) ou lance-le à la main : onglet **Actions** → « Récupération des vidéos YouTube » → **Run workflow**.
-5. Sur ton PC : `pip install enmet==0.9.1 curl_cffi`, puis `python tools/update_all.py --push`.
+5. Sur ton PC : `pip install enmet==0.9.1 curl_cffi`, puis `python tools/update_all.py`.
 
 ## Reprendre l'ancienne feuille Google (une seule fois)
 
@@ -41,7 +42,7 @@ Exporte tes deux onglets en CSV (Fichier → Télécharger → CSV : un fichier 
 
 ```
 python tools/import_old.py "clips.csv" "groupes.csv"        (--dry-run pour essayer sans écrire)
-python tools/update_all.py --push
+python tools/update_all.py
 ```
 
 Les clips (groupe, titre, lien, ID Metal Archives) vont dans `input/legacy_clips.txt` et les groupes hors Metal Archives (ID `X-…`) dans `input/extra_bands.csv`. Les dates et durées sont relues sur YouTube. Après ça, la feuille ne sert plus.
@@ -53,21 +54,21 @@ python tools/review.py
 ```
 
 S'ouvre dans le navigateur (sur ton PC uniquement) :
-- **Groupes à choisir** : pour les homonymes, chaque candidat avec pays, genre, **statut, année de formation et années d'activité** ; un clic pour choisir. Tu peux aussi chercher un autre nom, coller un ID ou une adresse Metal Archives, ou dire « pas sur Metal Archives ».
+- **À confirmer** : le groupe existe sur Metal Archives mais la chanson de la vidéo n'y a pas été retrouvée. **Aucun lien n'est fait tant que tu n'as pas confirmé.** Chaque candidat s'affiche avec pays, genre, statut, année de formation et années d'activité (« suggéré » quand un seul candidat est possible). Coche les vidéos concernées puis clique « Lier les vidéos cochées » sur le bon groupe. Tu peux aussi chercher un autre nom, coller un ID ou une adresse Metal Archives, ou créer une fiche à la main.
+- **Sans groupe** : aucun groupe de ce nom sur Metal Archives (retenté chaque semaine). Lier les vidéos à un groupe (autre orthographe) ou créer une fiche à la main.
 - **Titres illisibles** : corriger groupe / titre / ID, ou ignorer la vidéo.
-- **Groupes décidés** : ce que le robot a tranché seul (voir plus bas) et tes choix ; tu peux les changer.
-- **Hors Metal Archives** : créer ou modifier la fiche complète d'un groupe absent de Metal Archives : pays, ville, année, genre, thèmes, statut, années d'activité, label, logo. Un identifiant `X-…` est créé tout seul. Ces groupes ont leur place sur la carte et dans les jeux.
+- **Choix manuels** : les liens que tu as faits ; « Annuler » remet les vidéos en vérification.
+- **Chercher un groupe** : retrouver les vidéos d'un groupe, voir comment elles sont liées (par chanson, par chaîne, à la main), délier ou lier une vidéo.
+- **Fiches hors Metal Archives** : fiche complète d'un groupe absent de Metal Archives : pays, ville, année, genre, thèmes, statut, années d'activité, label, logo. Un identifiant `X-…` est créé tout seul ; les vidéos cochées y sont liées.
 - **Vidéos ignorées** : remettre en jeu une vidéo écartée par erreur.
 
-Tout est écrit dans `input/corrections.txt` et `input/extra_bands.csv` (tu peux aussi les éditer à la main). Ensuite : `python tools/update_all.py --push`.
+Les liens vidéo → groupe sont dans `data/links.json` ; les corrections de titres dans `input/corrections.txt` ; les fiches manuelles dans `input/extra_bands.csv`. Ensuite : `python tools/update_all.py`.
 
-**Méthode prudente : groupe + morceau.** Un groupe n'est pris tout seul que si un des morceaux de tes clips est retrouvé chez lui sur Metal Archives (recherche par morceau). Les noms alternatifs « (a.k.a. …) » sont pris en compte pour trouver les candidats.
-- Un seul groupe porte le nom mais aucun morceau n'est retrouvé (single récent pas encore sur Metal Archives, reprise…) : le groupe est **« à confirmer »**, sans ID, avec la ligne prête à valider dans l'interface.
-- Plusieurs homonymes : le morceau doit désigner un seul candidat. Sinon, tu choisis ; si un seul candidat existait de façon certaine aux dates des vidéos, il est simplement **suggéré** (mention « suggéré »).
-- Les cas à confirmer sont réessayés tous les 30 jours (le morceau finit parfois par apparaître sur Metal Archives).
-- Moins prudent : `python tools/resolve_bands.py --no-strict` (nom unique accepté sans morceau, les dates seules peuvent trancher).
-
-**Quand un nouveau clip arrive pour un groupe déjà connu :** si le groupe avait été tranché par morceau ou par statut, le robot refait la vérification avec le nouveau clip. Même résultat : rien ne change. Résultat différent : l'ID actuel est conservé mais le groupe est signalé « ⚠ à revérifier » (interface et `to_review.txt`) pour que tu décides. Les infos Metal Archives du groupe (statut, logo, label…) sont aussi relues dès qu'un clip plus récent que la dernière lecture arrive, au plus une fois par mois (`--new-clip-days`), et de toute façon tous les 180 jours. Ses choix automatiques sont listés dans « Groupes décidés » et dans `data/to_review.txt`.
+**Le lien groupe se fait par vidéo, jamais « par nom ».** Une vidéo n'est liée à un groupe Metal Archives que si sa chanson est retrouvée dans les morceaux de ce groupe (recherche par morceau), ou si tu l'as confirmée. Deux groupes homonymes ont donc chacun leurs vidéos.
+- Groupe trouvé mais chanson non retrouvée (single récent pas encore sur Metal Archives, titre différent, live, reprise…) : statut **« À confirmer »**, sans lien. Si la chanson apparaît plus tard chez ce groupe, le lien se fait tout seul (revérification tous les 30 jours).
+- Aucun groupe de ce nom : les vidéos restent sans groupe ; la recherche est retentée chaque semaine.
+- Les recherches se font par lots (`python tools/resolve_bands.py --limit 300`, les groupes les plus fournis en vidéos d'abord) ; on peut interrompre et reprendre : seules les vidéos pas encore vérifiées sont traitées.
+- Fichiers : `data/links.json` (une entrée par vidéo) et `data/ma_names.json` (résultat de la recherche pour chaque nom de groupe). L'ancien `data/band_ids.json` n'est plus utilisé : tu peux le supprimer.
 
 ## Au quotidien
 
@@ -75,15 +76,15 @@ Tout est écrit dans `input/corrections.txt` et `input/extra_bands.csv` (tu peux
 - **Ajouter un clip à la main** : une ligne dans `input/manual_clips.txt`, avec si tu veux `| Groupe | Titre | ID Metal Archives`.
 - **Corriger** : regarde `data/to_review.txt` (titres illisibles, groupes homonymes, vidéos ignorées…), recopie les lignes utiles dans `input/corrections.txt` en les complétant, puis relance `update_all.py` (ou attends le robot).
 - Le robot ignore tout seul : trailers, teasers, interviews, podcasts, albums complets, coulisses, directs, annonces, Shorts (moins de 45 s), premières pas encore sorties et vidéos privées. Une ligne `VIDEO | Groupe | Titre` dans `corrections.txt` remet une vidéo en jeu.
-- **Groupe et titre** sont lus dans le titre de la vidéo (« GROUPE - TITRE (Official Video) », avec `feat.`, `[Lyric Video]`, `| Label` retirés). Si le groupe porte exactement le nom d'un seul groupe de Metal Archives, son ID est pris automatiquement ; plusieurs homonymes = à choisir dans `corrections.txt` (`groupe | NOM | ID`).
-- Un groupe absent de Metal Archives peut quand même avoir sa fiche complète : le plus simple est l'interface `python tools/review.py` (onglet « Hors Metal Archives »), sinon un ID `X-…` dans `corrections.txt` + une ligne dans `input/extra_bands.csv`.
+- **Groupe et titre** sont lus dans le titre de la vidéo (« GROUPE - TITRE (Official Video) », avec `feat.`, `[Lyric Video]`, `| Label` retirés). Le groupe n'est lié à Metal Archives que si la chanson est retrouvée chez lui ; sinon la vidéo est « à confirmer » dans l'interface de revue.
+- Un groupe absent de Metal Archives peut quand même avoir sa fiche complète : le plus simple est l'interface `python tools/review.py` (onglet « Fiches hors Metal Archives »), sinon un ID `X-…` dans `corrections.txt` + une ligne dans `input/extra_bands.csv`.
 - Les clips sans ID restent affichés, sans fiche de groupe (pas de carte ni de jeux pour eux).
 
 ## Les commandes
 
 ```
-python tools/update_all.py              # tout mettre à jour
-python tools/update_all.py --push       # ... puis envoyer sur GitHub
+python tools/update_all.py              # tout mettre à jour, puis envoyer sur GitHub
+python tools/update_all.py --no-push    # ... sans envoyer
 python tools/update_all.py --full       # re-parcourir tout l'historique des chaînes
 python tools/fetch_channels.py          # seulement les vidéos (--dry-run pour voir sans écrire)
 python tools/resolve_bands.py           # seulement la recherche des groupes sur Metal Archives
