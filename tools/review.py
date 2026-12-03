@@ -3,12 +3,15 @@
 Interface de revue, sur ton PC :  python tools/review.py
 
 Ouvre une page dans le navigateur pour :
-  - choisir le bon groupe Metal Archives (homonymes), ou chercher/coller un ID à la main ;
+  - confirmer le groupe des vidéos « À confirmer » (groupe trouvé sur Metal Archives, chanson non retrouvée) :
+    on choisit le bon groupe pour les vidéos cochées, ou on cherche / colle un ID à la main ;
+  - lier à la main les vidéos des groupes introuvables sur Metal Archives ;
   - corriger le groupe / le titre / l'ID d'une vidéo, ou l'ignorer ;
   - remettre en jeu une vidéo ignorée ;
   - créer ou modifier la fiche d'un groupe absent de Metal Archives (pays, ville, année, genre, thèmes, statut, logo…).
 
-Tout est écrit dans input/corrections.txt et input/extra_bands.csv (les mêmes fichiers que tu peux éditer à la main).
+Les liens vidéo → groupe sont écrits dans data/links.json ; les corrections de titres dans input/corrections.txt ; les fiches manuelles
+dans input/extra_bands.csv (fichiers que tu peux aussi éditer à la main).
 Quand tu as fini :  python tools/update_all.py --push      (Ctrl+C ici pour arrêter l'interface)
 """
 import argparse
@@ -101,6 +104,54 @@ def save_band(d):
     rewrite(match, f"groupe | {name} | {mid}")
 
 
+# ---------------------------------------------------------------- liens vidéo -> groupe (data/links.json)
+def unlinked_ids(key):
+    """Vidéos de ce nom de groupe qui n'ont pas (encore) de groupe."""
+    return [r["id"] for r in C.records() if r["status"] == "ok" and not r["ma_id"] and I.key(r["band"]) == key]
+
+
+def link_videos(d):
+    mid = ma_id_of(d.get("ma_id"))
+    if not mid or mid.lower() == "aucun":
+        raise ValueError("ID manquant")
+    ids = list(dict.fromkeys(d.get("ids") or []))
+    if d.get("rest") and d.get("key"):
+        skip = set(d.get("skip") or [])           # vidéos affichées mais décochées : on n'y touche pas
+        ids += [i for i in unlinked_ids(d["key"]) if i not in ids and i not in skip]
+    if not ids:
+        raise ValueError("aucune vidéo cochée")
+    links = C.load_json(C.LINKS_FILE)
+    for vid in ids:
+        links[vid] = {"id": mid, "how": "manual", "t": C.today()}
+    C.save_json(C.LINKS_FILE, links)
+    return len(ids)
+
+
+def unlink_videos(d):
+    """Retire le lien d'une ou plusieurs vidéos (elles seront revérifiées au prochain passage)."""
+    links = C.load_json(C.LINKS_FILE)
+    ids = set(d.get("ids") or [])
+    if d.get("key"):
+        ids |= {r["id"] for r in C.records() if I.key(r["band"]) == d["key"] and (links.get(r["id"]) or {}).get("how") == "manual"}
+    for vid in ids:
+        links.pop(vid, None)
+    C.save_json(C.LINKS_FILE, links)
+    return len(ids)
+
+
+def inspect(d):
+    q = I.key(d.get("query", ""))
+    if len(q) < 2:
+        return []
+    out = []
+    for r in C.records():
+        if r["status"] == "ok" and q in I.key(r["band"]):
+            out.append({"id": r["id"], "title": r["title"], "band": r["band"], "ma_id": r["ma_id"], "link": r["link"]})
+            if len(out) >= 60:
+                break
+    return out
+
+
 # ---------------------------------------------------------------- groupes hors Metal Archives
 def read_extra():
     if not EXTRA.exists():
@@ -143,8 +194,9 @@ def save_extra(d):
     else:
         rows.append(row)
     write_extra(rows)
-    if d.get("link_name"):               # le nom du groupe dans les titres pointe désormais vers cette fiche
-        save_band({"name": d["link_name"], "id": bid})
+    if d.get("link_ids") or d.get("link_rest"):          # les vidéos cochées pointent désormais vers cette fiche
+        link_videos({"ids": d.get("link_ids") or [], "key": d.get("link_key", ""), "rest": d.get("link_rest"),
+                     "skip": d.get("link_skip") or [], "ma_id": bid})
     return bid
 
 
@@ -175,33 +227,49 @@ def ma_search(d):
 # ---------------------------------------------------------------- état affiché
 def state():
     recs = C.records()
-    band_ids = C.load_json(C.BAND_IDS_FILE)
+    names = C.load_json(C.NAMES_FILE)
+    links = C.load_json(C.LINKS_FILE)
     _, bc = C.parse_corrections()
-    by_band = {}
+    todo, nogroup, manual = {}, {}, {}
     for r in recs:
-        if r["band"]:
-            by_band.setdefault(I.key(r["band"]), []).append(r)
+        if r["status"] != "ok" or not r["band"]:
+            continue
+        k = I.key(r["band"])
+        if r["ma_id"]:
+            if r["link"] == "manual" or k in bc:
+                manual.setdefault(k, []).append(r)
+        elif r["link"] == "todo":
+            todo.setdefault(k, []).append(r)
+        elif k in names and not names[k].get("cands"):
+            nogroup.setdefault(k, []).append(r)
     vid = lambda r: {"id": r["id"], "title": r["title"], "channel": r["channel"], "band": r["band"], "song": r["song"],
                      "ma_id": r["ma_id"], "reason": r["ignore"] if isinstance(r["ignore"], str) else ""}
+
+    def card(k, rs, with_cands):
+        lk = lambda r: links.get(r["id"]) or {}
+        sug = {}
+        for r in rs:
+            if lk(r).get("suggest"):
+                sug[lk(r)["suggest"]] = sug.get(lk(r)["suggest"], 0) + 1
+        cands = []
+        if with_cands:
+            for c in (names.get(k) or {}).get("cands", []):
+                cands.append({**{x: c.get(x, "") for x in ("id", "name", "country", "genre", "status", "years", "formed")},
+                              "suggest": c["id"] in sug})
+        vs = [{"id": r["id"], "title": r["title"], "song": r["song"], "note": lk(r).get("note", ""), "ma_id": r["ma_id"],
+               "suggest": lk(r).get("suggest", "")} for r in rs[:40]]
+        return {"key": k, "name": rs[0]["band"], "n": len(rs), "videos": vs, "candidates": cands}
+
     out = {"titles": [vid(r) for r in recs if r["status"] == "review"][:400],
            "ignored": [vid(r) for r in recs if r["status"] == "ignored" and not r["forced"]][:400],
-           "undecided": [], "decided": [], "extra": read_extra()}
-    for k, v in sorted(band_ids.items(), key=lambda kv: kv[1].get("name", "").lower()):
-        vids = [{"id": r["id"], "title": r["title"]} for r in by_band.get(k, [])][:4]
-        item = {"key": k, "name": v.get("name", k), "how": v.get("how"), "id": bc.get(k) if k in bc else v.get("id", ""),
-                "candidates": v.get("candidates", []), "note": v.get("note", ""), "videos": vids,
-                "n": len(by_band.get(k, [])), "manual": k in bc}
-        if k not in by_band:
-            continue
-        if (v.get("how") in ("ambiguous", "none", "unconfirmed") or v.get("flag")) and k not in bc:
-            out["undecided"].append(item)
-        elif v.get("how") in ("song", "status") or k in bc:
-            out["decided"].append(item)
-    for k, v in bc.items():                  # choix faits pour un groupe encore absent de la base
-        if k not in band_ids and k in by_band:
-            out["decided"].append({"key": k, "name": by_band[k][0]["band"], "how": "manual", "id": v or "aucun", "candidates": [],
-                                   "note": "", "videos": [{"id": r["id"], "title": r["title"]} for r in by_band[k][:4]],
-                                   "n": len(by_band[k]), "manual": True})
+           "todo": [card(k, rs, True) for k, rs in sorted(todo.items(), key=lambda kv: -len(kv[1]))[:150]],
+           "nogroup": [card(k, rs, False) for k, rs in sorted(nogroup.items(), key=lambda kv: -len(kv[1]))[:150]],
+           "decided": [], "extra": read_extra()}
+    for k, rs in sorted(manual.items(), key=lambda kv: kv[1][0]["band"].lower()):
+        c = card(k, rs, False)
+        c.update({"id": rs[0]["ma_id"], "via_text": k in bc})
+        out["decided"].append(c)
+    out["counts"] = {"todo": sum(len(v) for v in todo.values()), "nogroup": sum(len(v) for v in nogroup.values())}
     out["names"] = sorted({r["band"] for r in recs if r["band"]}, key=str.lower)
     return out
 
@@ -211,7 +279,7 @@ def rebuild(_):
     return {"ok": True}
 
 
-ROUTES = {"/api/video": save_video, "/api/band": save_band, "/api/extra": save_extra, "/api/extra_delete": delete_extra,
+ROUTES = {"/api/video": save_video, "/api/band": save_band, "/api/link": link_videos, "/api/unlink": unlink_videos, "/api/inspect": inspect, "/api/extra": save_extra, "/api/extra_delete": delete_extra,
           "/api/search": ma_search, "/api/rebuild": rebuild}
 
 

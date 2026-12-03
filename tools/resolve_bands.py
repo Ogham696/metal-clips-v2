@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
 """
-Cherche sur Metal Archives l'identifiant de chaque groupe repéré dans les titres des vidéos
-et le range dans data/band_ids.json  (nom du groupe -> ID).
+Relie chaque VIDÉO à son groupe Metal Archives, seulement quand c'est vérifié.
 
- - un seul groupe porte exactement ce nom  -> ID enregistré automatiquement ;
- - plusieurs groupes homonymes             -> le robot essaie de trancher : (1) le titre du clip est cherché dans les morceaux
-                                              de chaque candidat (recherche par morceau de Metal Archives), (2) un seul candidat
-                                              existait aux dates des vidéos (statut, formation, années d'activité).
-                                              Sinon « ambigu » : candidats (pays, genre, statut, années) dans data/to_review.txt
-                                              ou, mieux, dans l'interface  python tools/review.py ;
- - aucun groupe de ce nom                  -> « introuvable » (groupe absent de Metal Archives, ou orthographe différente).
+Pour chaque vidéo dont le groupe n'est pas encore lié :
+ - on cherche sur Metal Archives les groupes qui portent exactement ce nom (résultat gardé dans data/ma_names.json) ;
+ - le titre de la chanson est cherché dans les morceaux de ces groupes (recherche par morceau de Metal Archives) :
+     · trouvé chez un seul groupe  -> vidéo liée à ce groupe (« confirmé par chanson »)
+     · pas trouvé / trouvé chez plusieurs -> statut « À CONFIRMER » : aucun lien tant que tu n'as pas confirmé dans
+       l'interface de revue (python tools/review.py) ; si la chanson apparaît plus tard chez le groupe, le lien se fait seul ;
+ - aucun groupe de ce nom -> les vidéos restent sans groupe ; la recherche est retentée toutes les semaines.
+
+Les liens sont dans data/links.json (une entrée par vidéo). Rien n'est regroupé « par nom » : deux groupes homonymes
+ont chacun leurs vidéos.
 
 À lancer sur ton PC (Metal Archives bloque les serveurs de GitHub).  Nécessite :  pip install curl_cffi
 
-    python tools/resolve_bands.py
+    python tools/resolve_bands.py                # un lot de 300 groupes (les plus fournis en vidéos d'abord)
     python tools/resolve_bands.py --limit 50
 """
 import argparse
@@ -33,9 +35,9 @@ MA_BASE = os.environ.get("MA_BASE", "https://www.metal-archives.com")
 RATE_WAITS = (20, 60, 120)
 MAX_FAILURES = 5
 EXIT_BLOCKED = 3
-RETRY_NONE_DAYS, RETRY_AMBIGUOUS_DAYS = 60, 30
-STRICT = True    # prudent : un groupe n'est pris tout seul que si un morceau du clip est retrouvé chez lui (--no-strict pour assouplir)
-ALGO = 3        # version de la méthode : les résultats d'une version plus ancienne sont revérifiés
+RETRY_NONE_DAYS = 7        # groupe introuvable : on retente chaque semaine
+RETRY_TODO_DAYS = 30       # « À confirmer » : on revérifie les morceaux au bout de 30 jours (la discographie a pu changer)
+AUTO = ("song", "channel", "manual")   # liens qui comptent comme confirmés
 
 
 def days_since(iso):
@@ -173,169 +175,122 @@ def song_search(get, band, song):
     return ids
 
 
-def decide(band, cands):
-    # même nom, ou même « a.k.a. » (ex. « Machine Head (a.k.a. MH) » ou « Machinehead (a.k.a. Machine Head) »)
-    exact = [c for c in cands if I.key(band) in {I.key(c["name"])} | {I.key(a) for a in c.get("akas", [])}]
-    if len(exact) == 1:
-        c = exact[0]
-        return {"id": c["id"], "how": "auto", "name": c["name"], "country": c["country"], "genre": c["genre"]}
-    if len(exact) > 1:
-        return {"id": "", "how": "ambiguous", "name": band, "candidates": exact[:8]}
-    return {"id": "", "how": "none", "name": band}
+def exact_candidates(band, found):
+    """Parmi les résultats de recherche : même nom, ou même « a.k.a. » (ex. « Machine Head (a.k.a. MH) »)."""
+    return [c for c in found if I.key(band) in {I.key(c["name"])} | {I.key(a) for a in c.get("akas", [])}]
 
 
-def settle(get, res, songs, years):
-    """Tranche un groupe ambigu : 1) morceau des clips trouvé chez un seul candidat, 2) un seul candidat actif aux dates des vidéos."""
-    cands = res["candidates"]
+def load_details(get, cands):
     for c in cands:
+        if c.get("detailed"):
+            continue
         try:
             band_details(get, c)
+            c["detailed"] = True
         except Blocked as e:
             print(f"     (détails de l'ID {c['id']} indisponibles : {e})")
-    found = {c["id"]: 0 for c in cands}
-    searched = 0
-    for song in songs[:4]:
-        try:
-            hits = song_search(get, res["name"], song) & set(found)
-        except Blocked as e:
-            print(f"     (recherche du morceau « {song} » impossible : {e})")
-            continue
-        searched += 1
-        for i in hits:
-            found[i] += 1
-    winners = [i for i, n in found.items() if n]
-    if searched and len(winners) == 1:
-        c = next(c for c in cands if c["id"] == winners[0])
-        return {**res, "id": c["id"], "how": "song", "country": c["country"], "genre": c["genre"],
-                "note": f"morceau trouvé chez ce groupe ({found[c['id']]}/{searched})"}
-    c = pick_by_years(cands, years)
-    if c:
-        if STRICT:        # prudent : les dates seules ne suffisent pas, on suggère mais c'est toi qui valides
-            c["suggest"] = True
-            return {**res, "note": f"suggestion : ID {c['id']} ({c['country']}), seul candidat actif aux dates des vidéos, mais aucun morceau confirmé"}
-        return {**res, "id": c["id"], "how": "status", "country": c["country"], "genre": c["genre"],
-                "note": f"seul candidat actif aux dates des vidéos ({c.get('years') or c.get('status')})"}
-    return res
-
-
-def confirm_unique(get, res, songs):
-    """Un seul groupe porte ce nom : on exige quand même qu'un des morceaux des clips soit retrouvé chez lui."""
-    cid, searched = res["id"], 0
-    for song in songs[:4]:
-        try:
-            hit = cid in song_search(get, res["name"], song)
-        except Blocked as e:
-            print(f"     (recherche du morceau « {song} » impossible : {e})")
-            continue
-        searched += 1
-        if hit:
-            return {**res, "how": "song", "note": f"morceau « {song} » confirmé chez ce groupe"}
-    cand = {"id": cid, "name": res["name"], "country": res.get("country", ""), "genre": res.get("genre", "")}
-    try:
-        band_details(get, cand)
-    except Blocked:
-        pass
-    why = "aucun morceau des clips retrouvé sur Metal Archives" if searched else "recherche par morceau impossible"
-    return {"id": "", "how": "unconfirmed", "name": res["name"], "candidates": [cand],
-            "note": f"un seul groupe de ce nom ({cand['country']}) mais {why} : à confirmer"}
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Trouve l'ID Metal Archives des groupes des vidéos.")
-    ap.add_argument("--limit", type=int, default=300, help="nombre maximum de groupes recherchés (0 = sans limite)")
-    ap.add_argument("--delay", type=float, default=2.5, help="pause entre deux recherches (secondes)")
+    ap = argparse.ArgumentParser(description="Relie les vidéos à leur groupe Metal Archives (vérification par chanson).")
+    ap.add_argument("--limit", type=int, default=300, help="nombre maximum de groupes par lot (0 = sans limite)")
+    ap.add_argument("--delay", type=float, default=1.5, help="pause entre deux demandes (secondes)")
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--no-strict", action="store_true",
-                    help="moins prudent : un groupe au nom unique est pris sans vérifier un morceau, et les dates seules peuvent trancher")
     args = ap.parse_args()
-    global STRICT
-    STRICT = not args.no_strict
 
-    band_ids = C.load_json(C.BAND_IDS_FILE)
-    counts, names, songs, years = {}, {}, {}, {}
-    total, _bc = {}, C.parse_corrections()[1]
+    names = C.load_json(C.NAMES_FILE)
+    links = C.load_json(C.LINKS_FILE)
+    bcorr = C.parse_corrections()[1]
+    pending = {}                        # clé du nom -> [vidéos à vérifier]
+    labels = {}
     for r in C.records():
-        if r["status"] == "ok" and r["band"] and not r["forced"]:
-            tk = I.key(r["band"])
-            total[tk] = total.get(tk, 0) + 1
-            names.setdefault(tk, r["band"])
-            if r["song"] and r["song"] not in songs.setdefault(tk, []):
-                songs[tk].append(r["song"])
-            if r["published"][:4].isdigit():
-                years.setdefault(tk, set()).add(int(r["published"][:4]))
-        if r["status"] == "ok" and not r["ma_id"]:
-            k = I.key(r["band"])
-            counts[k] = counts.get(k, 0) + 1
-            names.setdefault(k, r["band"])
-            if r["song"] and r["song"] not in songs.setdefault(k, []):
-                songs[k].append(r["song"])
-            if r["published"][:4].isdigit():
-                years.setdefault(k, set()).add(int(r["published"][:4]))
-    todo = []
-    for k in total:
-        if k in _bc:
-            continue                                  # choix fait à la main : on n'y touche pas
-        rec = band_ids.get(k)
-        if rec is None or rec.get("v") != ALGO:
-            todo.append(k)
-        elif rec.get("how") == "none" and days_since(rec.get("checked")) >= RETRY_NONE_DAYS:
-            todo.append(k)
-        elif rec.get("how") in ("ambiguous", "unconfirmed") and days_since(rec.get("checked")) >= RETRY_AMBIGUOUS_DAYS:
-            todo.append(k)
-    # groupes tranchés par morceau/statut : un nouveau clip arrive -> on revérifie (sans rien changer en silence)
-    recheck = [k for k, rec in band_ids.items()
-               if k not in todo and rec.get("how") in ("song", "status") and k not in _bc and "n" in rec and total.get(k, 0) > rec["n"]]
-    todo += recheck
-    counts = dict(total)
-    todo.sort(key=lambda k: -counts[k])             # les groupes les plus présents d'abord
-    print(f"{len(total)} groupes dans les vidéos, {len(todo)} à chercher ou à revérifier.")
+        if r["status"] != "ok" or r["ma_id"]:
+            continue
+        k = I.key(r["band"])
+        if not k or k in bcorr:
+            continue
+        lk = links.get(r["id"])
+        if lk and lk.get("how") in AUTO:
+            continue
+        if lk and lk.get("how") == "todo" and days_since(lk.get("t")) < RETRY_TODO_DAYS:
+            continue
+        nm = names.get(k)
+        if nm and not nm.get("cands") and days_since(nm.get("checked")) < RETRY_NONE_DAYS:
+            continue                     # introuvable, déjà cherché cette semaine
+        pending.setdefault(k, []).append(r)
+        labels.setdefault(k, r["band"])
+    todo = sorted(pending, key=lambda k: -len(pending[k]))
+    n_vid = sum(len(v) for v in pending.values())
+    print(f"{n_vid} vidéo(s) à vérifier, dans {len(todo)} groupe(s).")
     if args.limit and len(todo) > args.limit:
-        print(f"Limité à {args.limit} pour cette fois.")
+        print(f"Lot limité à {args.limit} groupes (relance pour la suite).")
         todo = todo[: args.limit]
     if args.dry_run or not todo:
         for k in todo[:40]:
-            print(f"  {names[k]}  ({counts[k]} vidéo(s))")
+            print(f"  {labels[k]}  ({len(pending[k])} vidéo(s))")
         return 0
 
     get = make_getter()
     slow = polite(get, args.delay)
-    ok = fail = streak = 0
+    counts = {"song": 0, "todo": 0, "none": 0}
+    fail = streak = since_save = 0
+
+    def save():
+        C.save_json(C.LINKS_FILE, links)
+        C.save_json(C.NAMES_FILE, names)
+
     try:
         for n, k in enumerate(todo, 1):
-            name = names[k]
+            name, vids = labels[k], pending[k]
             try:
-                res = decide(name, search(get, name))
-                if res["how"] == "ambiguous":
-                    res = settle(slow, res, songs.get(k, []), sorted(years.get(k, ())))
-                elif res["how"] == "auto" and STRICT:
-                    res = confirm_unique(slow, res, songs.get(k, []))
-                old = band_ids.get(k)
-                if k in recheck and old:
-                    if res.get("id") == old.get("id"):
-                        old.update({"n": total[k], "checked": C.today(), "v": ALGO})      # confirmé : rien ne change
-                        print(f"[{n}/{len(todo)}] {name} -> nouveau clip, choix confirmé (ID {old['id']})")
-                        time.sleep(max(0.0, args.delay))
-                        continue
-                    old.update({"flag": True, "n": total[k], "checked": C.today(), "v": ALGO, "candidates": res.get("candidates", old.get("candidates", [])),
-                                "note": f"⚠ nouveau clip : le résultat n'est plus le même ({res.get('how')}) ; garde ou change l'ID"})
-                    print(f"[{n}/{len(todo)}] {name} -> nouveau clip : à REVÉRIFIER (ID actuel {old['id']} conservé)")
-                    time.sleep(max(0.0, args.delay))
+                nm = names.get(k)
+                stale = nm and nm.get("cands") and days_since(nm.get("checked")) >= 30
+                if nm is None or (nm and not nm.get("cands")) or stale:
+                    nm = {"name": name, "cands": exact_candidates(name, search(slow, name)), "checked": C.today()}
+                    names[k] = nm
+                cands = nm["cands"]
+                if not cands:
+                    counts["none"] += len(vids)
+                    print(f"[{n}/{len(todo)}] {name} -> introuvable sur Metal Archives ({len(vids)} vidéo(s) sans groupe)")
+                    streak = 0
                     continue
-                if res.get("id") and res["how"] in ("song", "status"):
-                    res["n"] = total.get(k, 0)
-                res["checked"] = C.today()
-                res["v"] = ALGO
-                band_ids[k] = res
-                ok, streak = ok + 1, 0
-                if res["how"] in ("auto", "song", "status"):
-                    tag = f"-> {res.get('country', '')} (ID {res['id']}{'' if res['how'] == 'auto' else ', ' + res['note']})"
-                elif res["how"] == "unconfirmed":
-                    tag = f"-> À CONFIRMER ({res['note']})"
-                elif res["how"] == "ambiguous":
-                    tag = f"-> AMBIGU ({len(res['candidates'])} homonymes){' — ' + res['note'] if res.get('note') else ''}"
-                else:
-                    tag = "-> introuvable sur Metal Archives"
-                print(f"[{n}/{len(todo)}] {name} {tag}")
+                by_id = {c["id"]: c for c in cands}
+                memo, res = {}, {"song": 0, "todo": 0}
+                for r in sorted(vids, key=lambda x: x["published"], reverse=True):
+                    sk = I.key(r["song"])
+                    if sk not in memo:
+                        memo[sk] = song_search(slow, name, r["song"]) & set(by_id)
+                    hits = memo[sk]
+                    if len(hits) == 1:
+                        links[r["id"]] = {"id": next(iter(hits)), "how": "song", "t": C.today()}
+                        res["song"] += 1
+                    else:
+                        ids = sorted(hits) if hits else [c["id"] for c in cands]
+                        rec = {"id": "", "how": "todo", "cands": ids, "t": C.today(),
+                               "note": "chanson trouvée chez plusieurs groupes de ce nom" if hits else
+                                       ("chanson non trouvée sur Metal Archives" if len(cands) == 1 else "homonymes, chanson non trouvée")}
+                        if not hits:
+                            if len(cands) == 1:
+                                rec["suggest"] = cands[0]["id"]
+                            else:
+                                load_details(slow, cands)
+                                year = int(r["published"][:4]) if r["published"][:4].isdigit() else None
+                                pick = pick_by_years(cands, [year] if year else [])
+                                if pick:
+                                    rec["suggest"] = pick["id"]
+                        links[r["id"]] = rec
+                        res["todo"] += 1
+                    since_save += 1
+                    if since_save >= 25:
+                        save()
+                        since_save = 0
+                if res["todo"]:
+                    load_details(slow, cands)          # les propositions de la revue montrent pays, statut, années
+                counts["song"] += res["song"]
+                counts["todo"] += res["todo"]
+                streak = 0
+                print(f"[{n}/{len(todo)}] {name} ({len(cands)} candidat{'s' if len(cands) > 1 else ''}) -> "
+                      f"{res['song']} confirmée(s) par chanson, {res['todo']} à confirmer")
             except Blocked as e:
                 fail += 1
                 streak += 1
@@ -343,12 +298,11 @@ def main():
                 if streak >= MAX_FAILURES:
                     print(f"\n{streak} échecs d'affilée : Metal Archives refuse les demandes. Arrêt (reprise au prochain lancement).", file=sys.stderr)
                     return EXIT_BLOCKED
-            if n % 25 == 0:
-                C.save_json(C.BAND_IDS_FILE, band_ids)
             time.sleep(max(0.0, args.delay))
     finally:
-        C.save_json(C.BAND_IDS_FILE, band_ids)
-        print(f"\nTerminé : {ok} groupes traités, {fail} échecs. Base : {len(band_ids)} noms.")
+        save()
+        print(f"\nTerminé : {counts['song']} vidéos confirmées par chanson, {counts['todo']} à confirmer, "
+              f"{counts['none']} sans groupe trouvé, {fail} échecs.")
     return 0
 
 

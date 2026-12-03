@@ -29,7 +29,8 @@ BAND_COLUMNS = ["ID metal-archives", "Band", "Country of origin", "Location", "F
 def main():
     recs = C.records()
     ma_cache = C.load_json(C.MA_CACHE_FILE)
-    band_ids = C.load_json(C.BAND_IDS_FILE)
+    links = C.load_json(C.LINKS_FILE)
+    names = C.load_json(C.NAMES_FILE)
     channels = C.load_json(C.CHANNELS_FILE)
 
     # ---- clips.csv
@@ -83,31 +84,30 @@ def main():
         out.append(f"# {r['title']}   [{r['channel']}]")
         out.append(f"{r['id']} | {r['band']} | {r['song']} |")
     out += ["", ]
-    amb = {k: v for k, v in band_ids.items() if v.get("how") in ("ambiguous", "unconfirmed")}
-    amb.update({k: v for k, v in band_ids.items() if v.get("flag")})
-    pending = [k for k, v in amb.items() if k not in parse_band_keys()]
-    out.append(f"## Groupes à choisir ou à confirmer (homonymes, ou morceau non retrouvé) : choisis le bon ({len(pending)})  ->  groupe | NOM | ID")
-    for k in sorted(pending):
-        v = amb[k]
-        out.append(f"# {v['name']} :")
-        if v.get("note"):
-            out.append(f"#    ({v['note']})")
-        for c in v.get("candidates", []):
-            out.append(f"#    {c['id']}  {c['country']}  {c['genre']}  [{c.get('status', '?')}, {c.get('years') or c.get('formed') or '?'}]")
-        one = v.get("candidates", [])
-        out.append(f"groupe | {v['name']} | {one[0]['id'] if v.get('how') == 'unconfirmed' and len(one) == 1 else ''}")
+    # ---- À confirmer : vidéos dont le groupe est trouvé sur Metal Archives mais la chanson non (aucun lien tant que tu n'as pas confirmé)
+    todo_by_name = {}
+    for r in recs:
+        if r["status"] == "ok" and not r["ma_id"] and r["link"] == "todo":
+            todo_by_name.setdefault(I.key(r["band"]), []).append(r)
+    out.append(f"## À confirmer ({sum(len(v) for v in todo_by_name.values())} vidéos, {len(todo_by_name)} groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py")
+    for k, v in sorted(todo_by_name.items(), key=lambda kv: -len(kv[1]))[:300]:
+        cands = (names.get(k) or {}).get("cands", [])
+        out.append(f"# {v[0]['band']} ({len(v)} vidéos) :")
+        for c in cands:
+            out.append(f"#    {c['id']}  {c.get('country', '')}  {c.get('genre', '')}  [{c.get('status', '?')}, {c.get('years') or c.get('formed') or '?'}]")
     out.append("")
-    smart = sorted(((v["name"], v) for k, v in band_ids.items() if v.get("how") in ("song", "status") and k not in parse_band_keys()),
-                   key=lambda t: t[0].lower())
-    out.append(f"## Groupes confirmés automatiquement (morceau retrouvé) ({len(smart)}) : à vérifier si tu as un doute  ->  groupe | NOM | bon ID")
-    for n, v in smart[:300]:
-        out.append(f"# {n} -> ID {v['id']} ({v.get('country', '')}) : {v.get('note', '')}")
+    smart = sum(1 for r in recs if r["status"] == "ok" and r["link"] == "song")
+    out.append(f"## Vidéos confirmées par chanson : {smart}")
     out.append("")
-    none = sorted(v["name"] for k, v in band_ids.items() if v.get("how") == "none" and k not in parse_band_keys())
-    out.append(f"## Groupes introuvables sur Metal Archives ({len(none)}) : absents, ou orthographe différente ?")
-    out.append("# Si le groupe existe sous un autre nom :  groupe | NOM_DU_TITRE | ID     ;  s'il n'y est pas, rien à faire.")
-    for n in none[:400]:
-        out.append(f"# {n}")
+    nogroup = {}
+    for r in recs:
+        if r["status"] == "ok" and not r["ma_id"] and r["link"] != "todo":
+            k = I.key(r["band"])
+            if k in names and not names[k].get("cands"):
+                nogroup.setdefault(k, []).append(r)
+    out.append(f"## Groupes introuvables sur Metal Archives ({len(nogroup)}) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface")
+    for k, v in sorted(nogroup.items(), key=lambda kv: -len(kv[1]))[:400]:
+        out.append(f"# {v[0]['band']} ({len(v)} vidéos)")
     out.append("")
     ign = [r for r in recs if r["status"] == "ignored" and not r["forced"]]
     out.append(f"## Vidéos ignorées automatiquement ({len(ign)}) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre")
@@ -117,12 +117,8 @@ def main():
 
     n_id = sum(1 for r in shown if r["ma_id"])
     print(f"{len(shown)} clips ({n_id} liés à Metal Archives), {len(review)} titres à vérifier, "
-          f"{len(pending)} homonymes, {len(ign)} vidéos ignorées. Fichiers : data/clips.csv, data/bands.csv, data/to_review.txt")
+          f"{sum(len(v) for v in todo_by_name.values())} vidéos à confirmer, {len(ign)} vidéos ignorées. Fichiers : data/clips.csv, data/bands.csv, data/to_review.txt")
     return 0
-
-
-def parse_band_keys():
-    return C.parse_corrections()[1].keys()
 
 
 if __name__ == "__main__":

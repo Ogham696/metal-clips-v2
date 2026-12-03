@@ -12,7 +12,8 @@ DATA = ROOT / "data"
 INPUT = ROOT / "input"
 VIDEOS_FILE = DATA / "videos.json"
 CHANNELS_FILE = DATA / "channels.json"
-BAND_IDS_FILE = DATA / "band_ids.json"
+LINKS_FILE = DATA / "links.json"        # vidéo -> groupe Metal Archives (confirmé ou « à confirmer »)
+NAMES_FILE = DATA / "ma_names.json"      # résultat de la recherche Metal Archives pour chaque nom de groupe
 MA_CACHE_FILE = DATA / "ma_cache.json"
 CLIPS_CSV = DATA / "clips.csv"
 BANDS_CSV = DATA / "bands.csv"
@@ -131,7 +132,7 @@ def records():
     """Toutes les vidéos de la base avec groupe / titre / ID Metal Archives décidés, les plus récentes d'abord."""
     videos = load_json(VIDEOS_FILE)
     channels = load_json(CHANNELS_FILE)
-    band_ids = load_json(BAND_IDS_FILE)
+    links = load_json(LINKS_FILE)
     vcorr, bcorr = parse_corrections()
     by_channel = {c.get("id"): c for c in channels.values() if c.get("id")}
     out = []
@@ -156,12 +157,14 @@ def records():
             if changed:
                 rec["ignore"] = ""               # une correction remet la vidéo en jeu
                 rec["forced"] = True
+        lk = links.get(vid) or {}
+        rec["link"] = lk.get("how", "")           # song / channel / manual = confirmé ; todo = à confirmer ; "" = pas encore vu
         if not rec["ma_id"] and rec["band"]:
             k_band = ident.key(rec["band"])
-            if k_band in bcorr:
-                rec["ma_id"] = bcorr[k_band] or ""
-            else:
-                rec["ma_id"] = (band_ids.get(k_band) or {}).get("id", "") or ""
+            if lk.get("id") and lk.get("how") in ("song", "channel", "manual"):
+                rec["ma_id"] = lk["id"]            # lien vérifié pour CETTE vidéo
+            elif k_band in bcorr:
+                rec["ma_id"] = bcorr[k_band] or ""  # choix fait à la main pour tout ce nom (corrections.txt)
         rec["status"] = "ignored" if rec["ignore"] else ("ok" if rec["band"] and rec["song"] else "review")
         out.append(rec)
     out.sort(key=lambda r: r["published"], reverse=True)

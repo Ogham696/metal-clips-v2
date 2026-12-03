@@ -25,8 +25,8 @@ button.g{background:transparent;color:var(--fg);border:1px solid var(--line);bor
 <script>
 const $=(s,e=document)=>e.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let S=null,tab="undecided",editing=null;
-const TABS=[["undecided","Groupes à choisir"],["titles","Titres illisibles"],["decided","Groupes décidés"],["extra","Hors Metal Archives"],["ignored","Vidéos ignorées"]];
+let S=null,tab="todo",editing=null,found={};
+const TABS=[["todo","À confirmer"],["nogroup","Sans groupe"],["titles","Titres illisibles"],["decided","Choix manuels"],["inspect","Chercher un groupe"],["extra","Fiches hors Metal Archives"],["ignored","Vidéos ignorées"]];
 function toast(t,bad){const e=$("#toast");e.textContent=t;e.style.display="block";e.style.borderColor=bad?"var(--bad)":"var(--ok)";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",bad?5000:1800)}
 async function post(url,data){const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json","X-MC":"1"},body:JSON.stringify(data)});const j=await r.json();if(!j.ok){toast(j.error||"Erreur",true);throw new Error(j.error)}return j.result}
 async function load(){S=await (await fetch("/api/state")).json();render()}
@@ -34,34 +34,49 @@ const thumb=id=>`<a href="https://www.youtube.com/watch?v=${id}" target="_blank"
 const maLink=id=>/^\d+$/.test(id)?`<a href="https://www.metal-archives.com/bands/_/${id}" target="_blank">fiche ↗</a>`:"";
 function vids(list){return list.map(v=>`<div class="vid">${thumb(v.id)}<span>${esc(v.title)}</span></div>`).join("")}
 function render(){
-  $("#nav").innerHTML=TABS.map(([k,l])=>`<button class="${k==tab?"on":""}" onclick="tab='${k}';editing=null;render()">${l} (${S[k].length})</button>`).join("")+
+  $("#nav").innerHTML=TABS.map(([k,l])=>`<button class="${k==tab?"on":""}" onclick="tab='${k}';editing=null;render()">${l}${S[k]?" ("+S[k].length+")":""}</button>`).join("")+
    `<button class="g" onclick="doRebuild()">Mettre à jour to_review.txt</button>`;
   const m=$("#main");
-  if(tab=="undecided")m.innerHTML=S.undecided.length?S.undecided.map(bandCard).join(""):"<p>Rien à choisir 🎉</p>";
-  else if(tab=="decided")m.innerHTML=`<p class="mut">Groupes tranchés automatiquement (morceau, statut/années) ou par toi. Change si besoin.</p>`+S.decided.map(bandCard).join("");
+  if(tab=="todo")m.innerHTML=`<p class="mut">Le groupe existe sur Metal Archives mais la chanson n'y a pas été retrouvée : <b>aucun lien n'est fait tant que tu n'as pas confirmé</b>. Coche les vidéos, puis choisis le bon groupe. (${S.counts.todo} vidéos)</p>`+(S.todo.length?S.todo.map((b,i)=>groupCard(b,i,"todo")).join(""):"<p>Rien à confirmer 🎉</p>");
+  else if(tab=="nogroup")m.innerHTML=`<p class="mut">Aucun groupe de ce nom sur Metal Archives (retenté chaque semaine). Tu peux lier les vidéos à un groupe (autre orthographe), ou créer une fiche à la main. (${S.counts.nogroup} vidéos)</p>`+(S.nogroup.length?S.nogroup.map((b,i)=>groupCard(b,i,"nogroup")).join(""):"<p>Aucun 🎉</p>");
+  else if(tab=="decided")m.innerHTML=`<p class="mut">Liens que tu as faits à la main. « Annuler » remet les vidéos en vérification.</p>`+S.decided.map((b,i)=>groupCard(b,i,"decided")).join("");
+  else if(tab=="inspect")m.innerHTML=inspectView();
   else if(tab=="titles")m.innerHTML=S.titles.length?S.titles.map(titleCard).join(""):"<p>Tous les titres sont lisibles 🎉</p>";
   else if(tab=="ignored")m.innerHTML=`<p class="mut">Ignorées automatiquement (trailer, interview, Short…). « Garder » remet la vidéo en jeu.</p>`+S.ignored.map(ignCard).join("");
   else m.innerHTML=extraView();
 }
-function bandCard(b,i){
-  const arr=tab=="decided"?S.decided:S.undecided,idx=arr.indexOf(b);
-  const cs=(b.candidates||[]).map(c=>`<div class="cand ${c.id==b.id?"sel":""}"><div><b>${esc(c.name)}</b> ${c.suggest?'<span class="tag ok">suggéré</span> ':""}<span class="mut">${esc(c.country)} · ${esc(c.genre)}</span><br>
+const mk=(kind,i)=>kind+i;
+function checkedIds(id){return [...document.querySelectorAll(".ck"+id+":checked")].map(e=>e.value)}
+function skippedIds(id){return [...document.querySelectorAll(".ck"+id+":not(:checked)")].map(e=>e.value)}
+function candHtml(c,kind,i,sug){return `<div class="cand ${sug?"sel":""}"><div><b>${esc(c.name)}</b> ${sug?'<span class="tag ok">suggéré</span> ':""}<span class="mut">${esc(c.country)} · ${esc(c.genre)}</span><br>
    <span class="mut">${c.status?`<span class="tag ${/^active/i.test(c.status)?"ok":""}">${esc(c.status)}</span> `:""}formé ${esc(c.formed||"?")} · actif ${esc(c.years||"?")}</span> ${maLink(c.id)}</div>
-   <button class="b" onclick="pick(${idx},'${c.id}')">Choisir</button></div>`).join("");
-  const cur=(b.id?`<span class="tag ok">ID ${esc(b.id)}</span> ${maLink(b.id)}`:`<span class="tag bad">aucun ID</span>`)+(b.note?` <span class="mut">${esc(b.note)}</span>`:"");
-  return `<div class="card" id="b${idx}"><div class="row"><div style="flex:1"><h3 style="margin:0 0 4px">${esc(b.name)} <span class="mut">(${b.n} clip${b.n>1?"s":""})</span></h3>${cur}</div></div>
-   ${vids(b.videos)}${cs}
-   <div class="row" style="margin-top:8px"><input id="q${idx}" placeholder="Autre nom à chercher, ID ou adresse Metal Archives" style="flex:1" value="">
-    <button class="g" onclick="search(${idx})">Chercher</button><button class="g" onclick="setId(${idx})">Utiliser cet ID</button>
-    <button class="g" onclick="pick(${idx},'aucun')">Pas sur Metal Archives</button>
-    <button class="g" onclick="newExtraFor(${idx})">Créer une fiche à la main…</button>
-    ${b.manual?`<button class="g" onclick="unpick(${idx})">Annuler mon choix</button>`:""}</div><div id="r${idx}"></div></div>`;
+   <button class="b" onclick="linkTo('${kind}',${i},'${c.id}')">Lier les vidéos cochées</button></div>`}
+function groupCard(b,i,kind){
+  const id=mk(kind,i),editable=kind!="decided";
+  const vs=b.videos.map(v=>`<label class="vid" style="cursor:pointer;align-items:center">${editable?`<input type="checkbox" class="ck${id}" value="${v.id}" checked>`:""}${thumb(v.id)}<span>${esc(v.song||v.title)} ${v.note?`<span class="mut">· ${esc(v.note)}</span>`:""} ${v.suggest?`<span class="tag ok">→ ${esc(v.suggest)}</span>`:""}<br><span class="mut">${esc(v.title)}</span></span></label>`).join("");
+  const rest=editable&&b.n>b.videos.length?`<label class="mut"><input type="checkbox" id="rest${id}" checked> Appliquer aussi aux ${b.n-b.videos.length} autres vidéos de ce nom</label>`:"";
+  let body="";
+  if(kind=="decided")body=`<div class="row"><span class="tag ok">ID ${esc(b.id)}</span> ${maLink(b.id)}<button class="g" onclick="cancelManual(${i})">Annuler ces liens</button></div>`;
+  else body=(b.candidates||[]).map(c=>candHtml(c,kind,i,c.suggest)).join("")+
+   `<div class="row" style="margin-top:8px"><input id="q${id}" placeholder="Autre nom à chercher, ID ou adresse Metal Archives" style="flex:1">
+    <button class="g" onclick="search('${kind}',${i})">Chercher</button><button class="g" onclick="setId('${kind}',${i})">Utiliser cet ID</button>
+    <button class="g" onclick="newExtraFor('${kind}',${i})">Créer une fiche à la main…</button></div><div id="r${id}"></div>`;
+  return `<div class="card"><h3 style="margin:0 0 4px">${esc(b.name)} <span class="mut">(${b.n} vidéo${b.n>1?"s":""})</span></h3>${vs}${rest}${body}</div>`;
 }
-async function pick(i,id){const b=(tab=="decided"?S.decided:S.undecided)[i];await post("/api/band",{name:b.name,id});toast("Enregistré");load()}
-async function unpick(i){const b=S.decided[i];await post("/api/band",{name:b.name,remove:true});toast("Choix annulé");load()}
-async function setId(i){const b=(tab=="decided"?S.decided:S.undecided)[i],v=$("#q"+i).value.trim();if(!v)return;await post("/api/band",{name:b.name,id:v});toast("Enregistré");load()}
-async function search(i){const q=$("#q"+i).value.trim()||(tab=="decided"?S.decided:S.undecided)[i].name,r=$("#r"+i);r.innerHTML="<p class='mut'>Recherche sur Metal Archives…</p>";
-  try{const c=await post("/api/search",{query:q});r.innerHTML=c.length?c.map(x=>`<div class="cand"><div><b>${esc(x.name)}</b> <span class="mut">${esc(x.country)} · ${esc(x.genre)}</span><br><span class="mut">${esc(x.status||"")} · formé ${esc(x.formed||"?")} · actif ${esc(x.years||"?")}</span> ${maLink(x.id)}</div><button class="b" onclick="pick(${i},'${x.id}')">Choisir</button></div>`).join(""):"<p class='mut'>Aucun résultat.</p>"}catch(e){r.innerHTML=""}}
+async function linkWith(kind,i,mid){const b=S[kind][i],id=mk(kind,i),ids=checkedIds(id);if(!ids.length&&!$("#rest"+id)?.checked){toast("Aucune vidéo cochée",true);return}
+  const n=await post("/api/link",{ids,key:b.key,rest:!!$("#rest"+id)?.checked,skip:skippedIds(id),ma_id:mid});toast(n+" vidéo(s) liée(s)");load()}
+const linkTo=linkWith;
+async function setId(kind,i){const v=$("#q"+mk(kind,i)).value.trim();if(!v)return;linkWith(kind,i,v)}
+async function cancelManual(i){const b=S.decided[i];if(b.via_text)await post("/api/band",{name:b.name,remove:true});await post("/api/unlink",{key:b.key});toast("Liens annulés");load()}
+async function search(kind,i){const id=mk(kind,i),q=$("#q"+id).value.trim()||S[kind][i].name,r=$("#r"+id);r.innerHTML="<p class='mut'>Recherche sur Metal Archives…</p>";
+  try{const c=await post("/api/search",{query:q});r.innerHTML=c.length?c.map(x=>candHtml(x,kind,i,false)).join(""):"<p class='mut'>Aucun résultat.</p>"}catch(e){r.innerHTML=""}}
+function inspectView(){
+  return `<p class="mut">Retrouve les vidéos d'un groupe pour voir leur lien, le défaire ou le corriger.</p><div class="row"><input id="iq" placeholder="Nom du groupe" style="flex:1" list="names" onkeydown="if(event.key=='Enter')doInspect()"><button class="b" onclick="doInspect()">Chercher</button></div>`+
+  (found.list||[]).map((v,j)=>`<div class="card"><div class="vid">${thumb(v.id)}<span><b>${esc(v.title)}</b><br><span class="mut">${esc(v.band)}</span> ${v.ma_id?`<span class="tag ok">ID ${esc(v.ma_id)} · ${esc(({song:"par chanson",channel:"par chaîne",manual:"à la main"})[v.link]||"nom")}</span> ${maLink(v.ma_id)}`:`<span class="tag bad">${v.link=="todo"?"à confirmer":"sans groupe"}</span>`}</span></div>
+   <div class="row"><input id="il${j}" placeholder="ID Metal Archives ou adresse" style="width:260px"><button class="b" onclick="linkOne(${j})">Lier</button>${v.link?`<button class="g" onclick="unlinkOne(${j})">Délier</button>`:""}</div></div>`).join("")}
+async function doInspect(){const q=$("#iq").value;found={q,list:await post("/api/inspect",{query:q})};render();$("#iq").value=q}
+async function linkOne(j){const v=found.list[j],x=$("#il"+j).value.trim();if(!x)return;await post("/api/link",{ids:[v.id],ma_id:x});toast("Lié");const q=found.q;await load();found.q=q;$("#iq").value=q;doInspect()}
+async function unlinkOne(j){await post("/api/unlink",{ids:[found.list[j].id]});toast("Délié");const q=found.q;await load();$("#iq")&&($("#iq").value=q);doInspect()}
 function titleCard(v,i){return `<div class="card"><div class="vid">${thumb(v.id)}<span><b>${esc(v.title)}</b><br>${esc(v.channel)}</span></div>
   <div class="row"><input id="tb${i}" placeholder="Groupe" value="${esc(v.band)}" list="names"><input id="ts${i}" placeholder="Titre" value="${esc(v.song)}">
   <input id="ti${i}" placeholder="ID Metal Archives (facultatif)" style="width:200px"><button class="b" onclick="saveTitle(${i})">Enregistrer</button><button class="g" onclick="ignoreV('${v.id}')">Ignorer</button></div></div>`}
@@ -72,16 +87,16 @@ function ignCard(v,i){return `<div class="card"><div class="vid">${thumb(v.id)}<
 async function keepV(i){const v=S.ignored[i];await post("/api/video",{id:v.id,band:$("#ib"+i).value,song:$("#is"+i).value});toast("Remise en jeu");load()}
 const EX=["Band","Country of origin","Location","Formed in","Genre","Themes","Status","Years active","Label","URL Logo"];
 const EXL={"Band":"Nom du groupe","Country of origin":"Pays (en anglais, ex. Belgium)","Location":"Ville (ex. Liège)","Formed in":"Année de formation","Genre":"Genre","Themes":"Thèmes","Status":"Statut (Active, Split-up…)","Years active":"Années d'activité","Label":"Label","URL Logo":"Adresse de l'image du logo"};
-function newExtraFor(i){newExtra((tab=="decided"?S.decided:S.undecided)[i].name)}
-function newExtra(name){tab="extra";editing={"ID metal-archives":"","Band":name||"",link_name:name||""};render();scrollTo(0,0)}
+function newExtraFor(kind,i){const b=S[kind][i],id=mk(kind,i);newExtra(b.name,{link_key:b.key,link_ids:checkedIds(id),link_skip:skippedIds(id),link_rest:!!$("#rest"+id)?.checked})}
+function newExtra(name,link){tab="extra";editing={"ID metal-archives":"","Band":name||"",...(link||{})};render();scrollTo(0,0)}
 function extraView(){
-  let h=`<p class="mut">Groupes absents de Metal Archives : ils ont leur fiche, leur place sur la carte et leurs jeux, comme les autres. Un identifiant « X-… » est créé automatiquement.</p><button class="b" onclick="newExtra('')">+ Nouveau groupe</button>`;
+  let h=`<p class="mut">Groupes absents de Metal Archives : ils ont leur fiche, leur place sur la carte et leurs jeux, comme les autres. Un identifiant « X-… » est créé automatiquement.${editing&&editing.link_ids?` Les vidéos cochées (${editing.link_ids.length}${editing.link_rest?" + les autres du même nom":""}) seront liées à cette fiche.`:""}</p><button class="b" onclick="newExtra('')">+ Nouveau groupe</button>`;
   if(editing)h+=`<div class="card" style="margin-top:12px"><h3 style="margin-top:0">${editing["ID metal-archives"]?"Modifier "+esc(editing["ID metal-archives"]):"Nouvelle fiche"}</h3><div class="form">`+EX.map((c,j)=>`<label>${EXL[c]}<input id="e${j}" value="${esc(editing[c]||"")}"></label>`).join("")+`</div>
    <div class="row" style="margin-top:10px"><button class="b" onclick="saveExtra()">Enregistrer</button><button class="g" onclick="editing=null;render()">Annuler</button></div></div>`;
   h+=S.extra.map((r,i)=>`<div class="card"><div class="row"><div style="flex:1"><b>${esc(r.Band)}</b> <span class="tag">${esc(r["ID metal-archives"])}</span><br><span class="mut">${esc(r["Country of origin"])} ${esc(r.Location)} · ${esc(r.Genre)} · ${esc(r["Formed in"])}</span></div>
    <button class="g" onclick="editing=S.extra[${i}];render();scrollTo(0,0)">Modifier</button><button class="g" onclick="delExtra(${i})">Supprimer</button></div></div>`).join("");
   return h}
-async function saveExtra(){const d={"ID metal-archives":editing["ID metal-archives"],link_name:editing.link_name};EX.forEach((c,j)=>d[c]=$("#e"+j).value);const id=await post("/api/extra",d);toast("Fiche enregistrée ("+id+")");editing=null;load()}
+async function saveExtra(){const d={"ID metal-archives":editing["ID metal-archives"],link_key:editing.link_key,link_ids:editing.link_ids,link_skip:editing.link_skip,link_rest:editing.link_rest};EX.forEach((c,j)=>d[c]=$("#e"+j).value);const id=await post("/api/extra",d);toast("Fiche enregistrée ("+id+")");editing=null;load()}
 async function delExtra(i){if(!confirm("Supprimer cette fiche ?"))return;await post("/api/extra_delete",{id:S.extra[i]["ID metal-archives"]});load()}
 async function doRebuild(){await post("/api/rebuild",{});toast("data/to_review.txt et clips.csv mis à jour");load()}
 load();
