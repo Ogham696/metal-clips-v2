@@ -603,13 +603,11 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # ESCARNIUM 'Relentless Katabasis' (Track Premiere from 'Inexorable Entropy')   [Everlasting Spew Records]
 DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 
-## À confirmer (2694 vidéos, 208 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (3770 vidéos, 365 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # THE OCEAN (78 vidéos) :
 #    25189  Germany  Progressive/Atmospheric Sludge/Post-Metal  [Active, 2000-2018 (as The Ocean), 2018-present]
-# DISTANT (74 vidéos) :
-#    11530  Sweden  Symphonic Black/Folk Metal  [Split-up, 1999-?]
 # Imminence (73 vidéos) :
 #    3540322193  Germany  Black Metal  [On hold, 2009-2013]
 # Loathe (56 vidéos) :
@@ -685,17 +683,55 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # FM (28 vidéos) :
 #    3540522314  Colombia  Black Metal  [Active, 2004-present, 2004-present]
 #    3540539198  Germany  Heavy Metal  [Active, 1994-1998, 2013-present]
+# THE PROPHECY 23 (27 vidéos) :
+#    85158  Germany  Thrash Metal  [Active, 2001-present]
 # Vulvodynia (27 vidéos) :
 #    3540381723  South Africa  Deathcore/Brutal Death Metal  [Active, 2014-present]
+# TESSERACT (27 vidéos) :
+#    9432  Ukraine  Death Metal  [Split-up, 1991-1996, 1999-2007]
+# MONUMENTS (26 vidéos) :
+#    3540376876  Netherlands  Black/Doom Metal  [Changed name, 2012-2015, 2015-2019 (as Apotelesma), 2020-present (as Apotelesma)]
+# VEXED (26 vidéos) :
+#    3540385438  Italy  Thrash Metal  [Split-up, 1992-?]
+#    726  Italy  Black/Death/Thrash Metal  [On hold, 1996-?]
+# Engel (26 vidéos) :
+#    43656  Spain  Heavy Metal  [Split-up, 2002-2005]
+# BEAR (25 vidéos) :
+#    3540548125  Poland  Black Metal  [Active, N/A]
+# Forevermore (25 vidéos) :
+#    3540399112  Belgium  Power/Heavy Metal  [Active, 2009-present]
+# Oceana (25 vidéos) :
+#    43288  Italy  Gothic/Doom/Death Metal  [On hold, 1994-present]
+# Spite (24 vidéos) :
+#    3540348476  International  Black Metal/Punk  [Changed name, 2007-2019, 2019-present (as Τέλος)]
+#    3540366151  United States  Black Metal  [Active, 2010-present]
 # ARKONA (24 vidéos) :
 #    67894  Czechia  Heavy Metal/Hard Rock  [Unknown, 2004-?]
 #    3197  Poland  Black Metal  [Active, 1993-present]
 #    26171  Russia  Pagan/Folk Metal (early); Pagan/Folk/Black Metal (later)  [Active, 2002 (as Гиперборея), 2002-present]
 #    33677  Russia  Black Metal  [Changed name, 2003-2005, 2005-present (as Варяг)]
+# NOTHING (24 vidéos) :
+#    112301  Australia  Progressive Death/Thrash Metal  [Active, 2005-present]
+#    3540395639  Russia  Black Metal  [Active, 2010-present]
+#    24834  United States  Dark Ambient/Industrial  [Split-up, 1995-?]
+#    3540500730  United States  Doom Metal  [Split-up, N/A]
+#    46253  United States  Death Metal  [Split-up, 1990-?]
+#    3540380433  France  Black/Death Metal  [Split-up, 2012-2019, 2019-2022]
+#    3540568611  France  Death Metal  [Changed name, 2009-2019, 2020-present (as Ialdabaoth)]
+#    3540358943  Czechia  Post-Black Metal  [Split-up, 2011-2020]
 # Septicflesh (24 vidéos) :
 #    892  Greece  Atmospheric/Symphonic Death Metal  [Active, 1990-2003 (as Septic Flesh), 2007-present]
+# Deuce (24 vidéos) :
+#    24928  United Kingdom  NWOBHM/Heavy Metal  [Split-up, 1984-?, 2006]
+#    3540471143  United Kingdom  NWOBHM/Heavy Metal/Hard Rock  [Changed name, 1981-1988, 1988-1993 (as St. Hellier)]
+#    7377  United States  Heavy/Power Metal  [Changed name, 1978-1985, 1985-1988 (as Tension), 2011-present (as Tension)]
+#    3540459513  Poland  Heavy Metal  [Active, 2018-2021 (as Deuce), 2021-present]
 # DEEP PURPLE (23 vidéos) :
 #    1178  United Kingdom  Heavy Metal/Hard Rock  [Active, 1967-1968 (as Roundabout), 1968-1976, 1984-present]
+# A-Z (23 vidéos) :
+#    1325  United Kingdom  NWOBHM/Heavy Metal  [Changed name, 1979-1982, 1982 (as Aurora)]
+# EDGE OF PARADISE (23 vidéos) :
+#    3540308172  Brazil  Progressive Metal  [Changed name, 2008-2013, 2013-2014 (as Innerfact)]
 # Benighted (23 vidéos) :
 #    7447  Croatia  Progressive Melodic Black Metal  [Split-up, 1997-2003]
 #    3752  France  Black/Death Metal (early); Brutal Death Metal/Grindcore (later)  [Active, 1998-present]
@@ -709,8 +745,36 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    3540576621  Unknown  Melodic Death Metal  [Split-up, N/A]
 # After The Burial (23 vidéos) :
 #    101594  United States  Progressive Metalcore/Deathcore/Djent  [Active, 2004-present]
+# Gamma Ray (22 vidéos) :
+#    221  Germany  Power/Speed Metal  [Active, 1989-present]
+# MANEGARM (22 vidéos) :
+#    985  Sweden  Black/Folk/Viking Metal  [Active, 1995 (as Antikrist), 1995-present]
+# LOCRIAN (22 vidéos) :
+#    3540506710  United States  Progressive Thrash Metal  [Changed name, 2002-2004, 2004-2016 (as Vektor), 2020-present (as Vektor)]
 # Cannibal Corpse (22 vidéos) :
 #    186  United States  Death Metal  [Active, 1988-present]
+# The Kindred (22 vidéos) :
+#    4425  Australia  Melodic Death/Gothic Metal  [Split-up, ?-1993 (as Malleus Maleficarum), 1993-2000]
+#    3540507865  United Kingdom  Thrash/Speed/Death Metal  [Changed name, 1989-1990, 1990-1992 (as Salem Orchid), 1992-1993 (as Salem Orchid), 1995 (as Salem Orchid)]
+#    3540546958  United States  Thrash/Groove Metal  [Split-up, N/A]
+# Legend (22 vidéos) :
+#    3540284564  France  Heavy Metal  [Split-up, N/A]
+#    46533  France  Heavy/Power Metal  [Active, 1986-1990, 2020-present]
+#    3540261978  Germany  Heavy Metal  [Split-up, 1985-?]
+#    3540312098  Japan  Heavy Metal  [Active, ?-?, 2022-present]
+#    749  Jersey  NWOBHM, Heavy Metal  [Unknown, 1980-1984, 2002-?]
+#    101209  Korea, South  Power Metal  [Active, 2006-present]
+#    40335  United Kingdom  NWOBHM/Heavy Metal  [Split-up, 1979-1982]
+#    17660  United States  Epic Heavy Metal/Progressive Rock  [Changed name, 1978-1979, 2019-2023, 2023-present (as Legend Revisited)]
+#    3540312366  United States  Heavy Metal  [Split-up, N/A]
+#    3540483928  United States  Death/Black Metal  [Active, N/A]
+#    113317  Uruguay  Heavy Metal  [Split-up, 1998-?]
+#    3540490725  France  Heavy Metal  [Split-up, ? (as Breathless), ?-? (as Deathrider), ?-?]
+#    10569  United States  Progressive Metal  [Unknown, ?-2000, 2001-?]
+#    34940  Sweden  Melodic Heavy Metal  [Split-up, 2002-2005]
+#    77788  Germany  Heavy/Power Metal  [Split-up, 1986-?]
+# ZOMBI (21 vidéos) :
+#    3540530454  Belarus  Thrash Metal  [Unknown, 1986-?]
 # MAYHEM (21 vidéos) :
 #    3540416842  Argentina  Heavy/Thrash Metal  [Split-up, 1988-1996]
 #    69786  Brazil  Thrash/Death Metal  [Changed name, 1986-1989, 1989-1997 (as The Mist), 2018-present (as The Mist)]
@@ -728,20 +792,49 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    3540492388  United States  Heavy/Thrash Metal  [Changed name, 1984-1985, 1985-1993 (as Tyrranicide)]
 #    7406  United States  Heavy/Thrash Metal  [Split-up, 1983-?]
 #    75070  Germany  Thrash Metal  [Split-up, 1987-?]
+# The Dark Alamorte (21 vidéos) :
+#    3540481605  United States  Atmospheric Black/Death Metal/Deathcore  [Active, 2018-present]
+# THE HELL (21 vidéos) :
+#    3540395795  Serbia  Death Metal  [Active, 2013-present]
+# Hardline (20 vidéos) :
+#    27562  Finland  Heavy Metal  [Split-up, ?-1987 (as Mammoth), 1987-1990]
+#    2591  Norway  Heavy Metal  [On hold, 1982-1983 (as Lipservice), 1983-2011]
+# Gravemind (20 vidéos) :
+#    3540265022  United Kingdom  Thrash Metal  [Split-up, 2007-?]
 # Revocation (20 vidéos) :
 #    78107  United States  Technical Death/Thrash Metal  [Active, 2000-2006 (as Cryptic Warning), 2006-present]
 #    3540272650  United Kingdom  Death Metal  [Changed name, 2006-2012, 2012-2013 (as Proskynesis)]
 #    104158  Sweden  Melodic/Atmospheric Death Metal  [Split-up, 1995-1998, 1998-? (as Revokation)]
 # PEELINGFLESH (19 vidéos) :
 #    3540493982  United States  Slam/Brutal Death Metal/Hardcore  [Active, 2021-present]
+# GRAVEYARD (19 vidéos) :
+#    3540335306  Canada  Heavy Metal  [Unknown, 1983-1990, 2010-?]
+#    116815  Germany  Melodic Death/Groove Metal  [Changed name, 2003-2012, 2012-present (as Ceased to Exist)]
+#    117872  Germany  Heavy/Power Metal  [Split-up, 1996-2003, 2013-?]
+#    62724  Hungary  Heavy Metal  [Split-up, 2004-2008]
+#    3540365156  Mexico  Black Metal  [Split-up, 2010-2016, 2010-?, 2025]
+#    3540512826  Serbia  Heavy/Thrash/Power Metal  [Changed name, 2009-2011, 2011-? (as Still Graved)]
+#    111014  Spain  Death Metal  [Active, 2007-present]
+#    52177  United States  Black/Death/Doom Metal  [Active, 1990-present]
+#    3540288926  Finland  Melodic Death Metal  [Active, 2007-present]
 # The Acacia Strain (19 vidéos) :
 #    3540524984  United States  Deathcore  [Active, 2001-present]
+# Palace (19 vidéos) :
+#    57321  Germany  Heavy Metal  [Split-up, 1990-2024]
+#    3540413755  United States  Sludge/Drone/Doom Metal  [Split-up, N/A]
 # The Black Dahlia Murder (19 vidéos) :
 #    5450  United States  Melodic Death Metal  [Active, 2001-present]
 # HAKEN (19 vidéos) :
 #    3540270852  United Kingdom  Progressive Metal/Rock  [Active, 2007-present]
+# EPICA (19 vidéos) :
+#    3540261767  Argentina  Heavy/Progressive Metal  [Split-up, 1989-?]
+#    3540319703  Italy  Progressive Metal  [Unknown, 1990-1998, 2011-?]
+#    6716  Netherlands  Symphonic Metal  [Active, 2002-2003 (as Sahara Dust), 2003-present]
+#    112666  Argentina  Power Metal  [Unknown, N/A]
 # GAEREA (18 vidéos) :
 #    3540418247  Portugal  Black Metal (early); Post-Black/Alternative Metal (later)  [Active, 2016-present]
+# SONS OF APOLLO (18 vidéos) :
+#    3540432636  United States  Progressive Metal  [Split-up, 2017-2023]
 # Holy Grail (18 vidéos) :
 #    3540294870  United States  Heavy/Power Metal  [Split-up, 2008 (as Sorcerer), 2008-2022]
 #    3540419042  Russia  Melodic Heavy Metal  [Active, 2003-present]
@@ -783,6 +876,8 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # SABATON (15 vidéos) :
 #    484  Sweden  Power Metal  [Active, 1999 (as Aeon), 1999-present]
 #    459  Spain  Heavy Metal  [Split-up, 1995-2006, 2008-2016, 2017]
+# Loudblast (15 vidéos) :
+#    944  France  Death/Thrash Metal (early); Death Metal (later)  [Active, 1985-1999, 2000, 2002-present]
 # Darkest Hour (15 vidéos) :
 #    3484  United States  Melodic Death Metal/Metalcore  [Active, 1995-present]
 # HOUR OF PENANCE (15 vidéos) :
@@ -828,6 +923,10 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # Memoriam (12 vidéos) :
 #    3540419777  Cyprus  Melodic Death Metal  [Active, 2012-present]
 #    3540412502  United Kingdom  Death Metal  [Active, 2015-present]
+# GRAND MAGUS (12 vidéos) :
+#    7162  Sweden  Heavy/Doom Metal  [Active, 1996-1999 (as Smack), 1999-present]
+# REAPING ASMODEIA (11 vidéos) :
+#    3540496439  United States  Melodic/Technical Death Metal/Deathcore  [Active, 2013-present]
 # Ingested (11 vidéos) :
 #    53619  United Kingdom  Slam/Brutal Death Metal/Deathcore  [Active, 2006-present]
 # TANKARD (11 vidéos) :
@@ -836,12 +935,22 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    314  Greece  Melodic Black Metal, Gothic Metal  [Active, 1984-1987 (as Black Church), 1987-present]
 # NIGHTWISH (11 vidéos) :
 #    39  Finland  Symphonic Power Metal (early); Symphonic Metal (later)  [Active, 1996-present]
+# The CNK (11 vidéos) :
+#    10677  France  Symphonic/Electronic Metal  [Active, 1996-1999 (as Count Nosferatu), 2002-present]
+# TESTAMENT (10 vidéos) :
+#    3540520394  Czechia  Heavy/Groove Metal/RAC  [Split-up, 2002]
+#    3540491119  United Kingdom  Heavy Metal  [Split-up, 1982-1987]
+#    70  United States  Thrash Metal  [Active, 1983-1987 (as Legacy), 1987-present]
 # SIGNS OF THE SWARM (10 vidéos) :
 #    3540444626  United States  Deathcore  [Active, 2014-present]
+# Foscor (10 vidéos) :
+#    15277  Spain  Black Metal (early); Progressive Post-Metal/Rock (later)  [Active, 1997-present]
 # MYRKUR (10 vidéos) :
 #    23612  United Kingdom  Atmospheric Black/Doom Metal/Ambient, Electronic  [Split-up, 1997-2005]
 #    3540386032  United States  Atmospheric Black/Post-Metal/Folk  [Active, 2013-present]
 #    3540532639  United States  Black Metal  [Active, N/A]
+# ABYSMAL DAWN (10 vidéos) :
+#    27821  United States  Death Metal  [Active, 2003-present]
 # TEMPERANCE (10 vidéos) :
 #    3540377979  Italy  Melodic Heavy/Power Metal  [Active, 2013-present]
 #    4768  Sweden  Doom/Death/Thrash Metal  [Split-up, 1988-1991 (as No Remorse), 1991-?]
@@ -855,6 +964,11 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    53989  United States  Thrash Metal  [Active, 2004 (as Onslaught), 2004-present]
 # KORPIKLAANI (10 vidéos) :
 #    17431  Finland  Folk Metal  [Active, 1993-1997 (as Shamaani Duo), 1997-2000 (as Shaman), 2001-2003 (as Shaman), 2003-present]
+# MACHINE HEAD (10 vidéos) :
+#    111442  Italy  Heavy Metal/Hard Rock  [Split-up, 1985-1989]
+#    57610  Spain  Thrash Metal  [Split-up, 1991-?, ?-? (as Mother Under)]
+#    335  United States  Groove/Thrash Metal, Nu-Metal  [Active, 1991-present]
+#    3540496234  Japan  Heavy Metal  [Split-up, N/A]
 # LOST SOCIETY (10 vidéos) :
 #    48751  Canada  Thrash Metal  [Split-up, 1989-?]
 #    3540341228  Finland  Thrash Metal (early); Groove/Nu-Metal/Metalcore (later)  [Active, 2010-present]
@@ -865,10 +979,46 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # INCANTATION (9 vidéos) :
 #    885  United States  Death Metal  [Active, 1989-present]
 #    3540435949  Philippines  Brutal Death Metal  [Active, 2016-present]
+# Nightfall (9 vidéos) :
+#    3540330988  Canada  Black Metal  [Active, 2007-present]
+#    3540508814  France  Heavy/Progressive Metal  [Changed name, 1990-1993, 1993-1997 (as Fateful Dream)]
+#    3540505250  Germany  Power/Heavy Metal  [Split-up, N/A]
+#    1050  Greece  Melodic Black/Death/Doom Metal, Gothic Metal  [Active, 1991-present]
+#    3540428560  Norway  Death/Doom Metal  [Split-up, 1990-1992]
+#    37553  United Kingdom  Doom/Death Metal  [Split-up, 1989-1991 (as Asylum), 1991-1992]
+#    86967  United States  Melodic Death/Thrash Metal  [Unknown, 2004-2006 (as Blood Moon), 2006-?]
+#    97484  Italy  Progressive Metal  [Unknown, 2003-?]
+#    95195  Serbia  Symphonic Power/Progressive/Speed Metal  [Unknown, 2004-2010, 2016-?]
+#    3540433920  Sweden  Heavy/Thrash Metal  [Split-up, N/A]
+#    26960  United States  Heavy/Doom Metal  [Split-up, 1982-1985 (as Severe Warning), 1987-1990 (as Severe Warning), 1990-1994, 1995]
+#    1504  Sweden  Melodic Progressive Rock/Metal  [Active, 1994-2010, 2012-present]
+#    50591  Germany  Melodic Power Metal  [Split-up, 1999-?]
+#    3540359687  United States  Melodic Death/Folk Metal  [Split-up, 2007-2017]
+# Within Destruction (9 vidéos) :
+#    3540351327  Slovenia  Deathcore (early); Nu-Metal/Metalcore (later)  [Active, 2010-present]
+# THRESHOLD (9 vidéos) :
+#    114944  Australia  Death Metal  [Changed name, 1990-1997, 1997-1999 (as Rancor)]
+#    3540355194  Australia  Heavy Metal  [Split-up, 1995-1999]
+#    3540507971  Australia  Thrash/Groove Metal  [Split-up, N/A]
+#    3573  France  Progressive Thrash Metal  [Split-up, 1988-?]
+#    1114  United Kingdom  Progressive Metal  [Active, 1988-present]
+#    3540274990  United States  Progressive Metal  [Split-up, N/A]
+#    3540410797  United States  Heavy Metal  [Split-up, ?-1991]
+#    3540450647  United States  Melodic Heavy Metal  [Split-up, N/A]
+#    3540568104  United States  Thrash/Speed Metal  [Split-up, N/A]
+#    3540445319  Chile  Death Metal  [Active, 1999-present]
+#    3540507250  United States  Heavy Metal/Hard Rock  [Changed name, ? (as Threshold)]
 # Rivers of Nihil (9 vidéos) :
 #    3540301156  United States  Progressive/Technical Death Metal  [Active, 2009-present]
+# STILLBIRTH (9 vidéos) :
+#    114423  Germany  Death Metal/Grindcore  [Changed name, ?-2004, 2004-? (as Inkompetent)]
+#    40706  Germany  Brutal Death Metal/Deathcore  [Active, 1999-2004, 2006-present]
+#    18293  Italy  Death Metal  [Split-up, 1997-2009]
+#    69449  Spain  Melodic Doom/Death Metal  [Split-up, 2000-?]
 # SOILWORK (9 vidéos) :
 #    26  Sweden  Melodic Death/Groove Metal (early); Metalcore/Melodic Groove Metal (later)  [Active, 1995-1996 (as Inferior Breed), 1996-present]
+# Intronaut (9 vidéos) :
+#    36723  United States  Progressive/Post-Metal  [Active, 2004-present]
 # HELLYEAH (9 vidéos) :
 #    90772  United States  Groove/Nu-Metal  [Split-up, 2006-2021]
 # BEHEMOTH (9 vidéos) :
@@ -886,12 +1036,23 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    10  Sweden  Melodic Death Metal  [Active, 1995-present]
 #    3540335196  United States  Heavy Metal  [Changed name, 1994-1998, 1998-? (as ShadowLord)]
 #    16260  United States  Death/Thrash Metal  [Split-up, 1984-1986]
+# THY ART IS MURDER (9 vidéos) :
+#    3540316559  Australia  Deathcore  [Active, 2006-present]
 # ACCEPT (9 vidéos) :
 #    198  Germany  Heavy Metal  [Active, 1968-1969 (as Band X), 1969-1989, 1992-1997, 2005, 2009-present]
+# Shining (9 vidéos) :
+#    3540520629  China  Neoclassical/Gothic/Black Metal  [Active, N/A]
+#    2256  Sweden  Black Metal  [Active, 1996 (as Voorhees), 1996-2004, 2004-2023, 2025-present]
 # Nita Strauss (8 vidéos) :
 #    3540447394  United States  Progressive Metal/Shred  [Active, 2017-present]
 # THE HAUNTED (8 vidéos) :
 #    85  Sweden  Melodic Death/Thrash/Groove Metal  [Active, 1996-present]
+# GRUESOME (8 vidéos) :
+#    9136  Norway  Brutal Death Metal  [Split-up, 2000-2005]
+#    3540392674  United States  Death Metal (early); Progressive Death Metal (later)  [Active, 2014-present]
+#    44554  Germany  Gothic/Progressive Metal/Rock  [Active, 1998-present]
+# Stoned Jesus (8 vidéos) :
+#    3540313444  Ukraine  Doom/Stoner Metal/Rock  [Active, 2009-present]
 # ATOLL (8 vidéos) :
 #    3540406348  United States  Brutal Death Metal  [Active, 2014-present]
 # SETH (8 vidéos) :
@@ -905,6 +1066,8 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    3540554953  United States  Crossover/Thrash/Groove Metal, Rap Rock/Hardcore  [Active, 1990-2006, 2009-present]
 # KREATOR (8 vidéos) :
 #    157  Germany  Thrash Metal  [Active, 1982 (as Tyrant), 1982 (as Metal Militia), 1982-1984 (as Tormentor), 1984-present]
+# Exocrine (8 vidéos) :
+#    3540402152  France  Progressive/Technical Death Metal  [Active, 2013-present]
 # BURNING WITCHES (8 vidéos) :
 #    3540420779  Switzerland  Heavy/Power Metal  [Active, 2015-present]
 # NECRONOMICON (8 vidéos) :
@@ -958,10 +1121,16 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    2530  Germany  Death/Folk Metal (early); Heavy/Groove/Folk Metal/Rock (later)  [Active, 1995-present]
 # EXMORTUS (8 vidéos) :
 #    23401  United States  Neoclassical/Technical Thrash/Death Metal  [Active, 2002-present]
+# VADER (8 vidéos) :
+#    145  Poland  Death/Thrash Metal  [Active, 1983-present]
 # Stryper (7 vidéos) :
 #    81757  United States  Heavy Metal, Hard Rock  [Active, 1980-1981 (as Roxx), 1981-1983 (as Roxx Regime), 1983-1993, 2003-present]
+# Vanden Plas (7 vidéos) :
+#    1400  Germany  Progressive Metal  [Active, 1986-present]
 # Harakiri For The Sky (7 vidéos) :
 #    3540354014  Austria  Post-Black Metal  [Active, 2011-present]
+# BEFORE THE DAWN (7 vidéos) :
+#    8508  Finland  Melodic Death/Gothic Metal  [Active, 1999-2013, 2021-present]
 # Veil Of Maya (7 vidéos) :
 #    12766  Italy  Progressive Metal  [Unknown, 1996-?]
 #    45084  United States  Technical Deathcore (early); Djent/Technical Metalcore (later)  [Active, 2004-2024, 2026-present]
@@ -978,14 +1147,20 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    126397  United States  Thrash/Death Metal  [Split-up, N/A]
 # MOONSPELL (7 vidéos) :
 #    61  Portugal  Gothic Metal  [Active, 1989-1992 (as Morbid God), 1992-present]
+# Nero di Marte (7 vidéos) :
+#    3540356029  Italy  Progressive Death/Post-Metal  [Active, 2007-2012 (as Murder Therapy), 2012-present]
 # Six Feet Under (7 vidéos) :
 #    3540504292  Canada  Thrash/Speed Metal/Crossover  [Split-up, 1984-1992]
 #    44549  Sweden  Heavy Metal, Hard Rock  [Split-up, 1982-1985]
 #    1067  United States  Death/Groove Metal, Death 'n' Roll  [Active, 1993-present]
 #    3540316217  Germany  Death Metal  [Split-up, N/A]
 #    3540321592  United States  Thrash Metal  [Split-up, N/A]
+# Pretty Maids (7 vidéos) :
+#    1197  Denmark  Melodic Heavy Metal  [Active, 1981-1991, 1991-present]
 # VISIONS OF ATLANTIS (7 vidéos) :
 #    8937  Austria  Melodic/Symphonic Power Metal  [Active, 1995-1998 (as Vipera Aspis), 1998-2000 (as The V.A.), 2000-present]
+# SEPULTURA (7 vidéos) :
+#    78  Brazil  Death/Thrash Metal (early); Nu-Metal, Groove/Thrash Metal (later)  [Split-up, 1984-2026]
 # SONATA ARCTICA (7 vidéos) :
 #    192  Finland  Power Metal  [Active, 1996-1999 (as Tricky Beans), 1999 (as Tricky Means), 1999-present]
 # Upon A Burning Body (7 vidéos) :
@@ -998,6 +1173,8 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # Entheos (7 vidéos) :
 #    3540390865  Canada  Experimental Black Metal  [Active, 2010-2014 (as Givre), 2014-present]
 #    3540521376  United States  Technical/Progressive Deathcore  [Active, 2015-present]
+# SONIC SYNDICATE (7 vidéos) :
+#    47836  Sweden  Melodic Groove Metal (early); Alternative Rock/Metalcore (later)  [Unknown, 2002-2005 (as Fallen Angels), 2005-?]
 # Defiled (6 vidéos) :
 #    76846  Australia  Death Metal  [Split-up, ?-2002, 2009-?]
 #    2216  Japan  Death Metal  [Active, 1992-present]
@@ -1014,6 +1191,8 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    3540466852  United States  Melodic Metalcore  [Active, 2006-present]
 # Insanity Alert (6 vidéos) :
 #    3540344568  Austria  Thrash Metal/Crossover  [Active, 2011-present]
+# HAMMER KING (6 vidéos) :
+#    3540395840  Germany  Heavy/Power Metal  [Active, 2015-present]
 # HIDEOUS DIVINITY (6 vidéos) :
 #    113436  Italy  Technical/Brutal Death Metal  [Active, 2007-present]
 # Tsjuder (6 vidéos) :
@@ -1024,8 +1203,17 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    3540261016  United States  Technical/Melodic Death Metal  [Active, 2006-2008 (as Allegiance), 2008-present]
 # DAGOBA (6 vidéos) :
 #    26507  France  Groove/Industrial Metal  [Active, 1997-present]
+# Endseeker (6 vidéos) :
+#    3540403734  Germany  Death Metal  [Split-up, 2014-2026]
+# VAN CANTO (6 vidéos) :
+#    87185  Germany  A Cappella/Power Metal  [Active, 2006-present]
+# King Diamond (6 vidéos) :
+#    255  Denmark  Heavy Metal  [Active, 1985-present]
 # ABORTED (6 vidéos) :
 #    213  Belgium  Death Metal  [Active, 1995-present]
+# EVIL INVADERS (6 vidéos) :
+#    3540294192  Belgium  Thrash/Speed Metal  [Active, 2007-present]
+#    79106  Brazil  Thrash Metal  [On hold, 2006-2010]
 # Ultra vomit (6 vidéos) :
 #    17841  France  Death Metal/Grindcore (early); Various (later)  [Active, 1999-present]
 # OBSCURA (6 vidéos) :
@@ -1034,22 +1222,58 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    77943  Sweden  Death Metal  [Changed name, 1997-2003, 2003-2006 (as Imperious)]
 #    3540411424  United States  Atmospheric Black Metal  [Active, N/A]
 #    119388  Germany  Thrash/Death Metal  [Split-up, 1993-2012 (as Obscura), 2012-2024]
+# CALIGULA'S HORSE (6 vidéos) :
+#    3540339155  Australia  Progressive Metal/Rock  [Active, 2010-present]
+# TWILIGHT FORCE (6 vidéos) :
+#    3540382043  Sweden  Symphonic Power Metal  [Active, 2011-present]
 # Battle Beast (6 vidéos) :
 #    3540325827  Finland  Heavy/Power Metal, Hard Rock  [Active, 2005-present]
 # SKELETONWITCH (6 vidéos) :
 #    16879  United States  Melodic Death/Thrash Metal  [On hold, 2003-present]
+# TOXIC HOLOCAUST (6 vidéos) :
+#    3578  United States  Speed/Thrash/Black Metal  [Active, 1999-present]
 # Anciients (5 vidéos) :
 #    3540359168  Canada  Extreme Progressive Metal  [Active, 2009-present]
 # Imperium Dekadenz (5 vidéos) :
 #    36355  Germany  Black Metal  [Active, 2004-present]
+# MALADIE (5 vidéos) :
+#    3540349058  Germany  Progressive/Avant-garde Black Metal  [Active, 2009-present]
+# BLIND GUARDIAN (5 vidéos) :
+#    3  Germany  Speed Metal (early); Power Metal (later)  [Active, 1984-1987 (as Lucifer's Heritage), 1987-present]
 # AVULSED (5 vidéos) :
 #    982  Spain  Death Metal  [Active, 1991-present]
 # Carpathian Forest (5 vidéos) :
 #    147  Norway  Black Metal  [Active, 1990-1992 (as Enthrone), 1992-present]
+# THE LION'S DAUGHTER (5 vidéos) :
+#    3540327501  United States  Progressive/Blackened Sludge Metal  [Split-up, 2007-2025]
+# EXHUMED (5 vidéos) :
+#    3540263208  France  Death Metal  [Split-up, N/A]
+#    3540515502  Norway  Death Metal  [Split-up, N/A]
+#    54487  Sweden  Death Metal  [Changed name, 1990, 1990-1993 (as Morpheus)]
+#    143  United States  Goregrind (early); Death Metal/Grindcore (later)  [Active, 1990-2005, 2010-present]
+#    3540302001  United States  Death Metal  [Split-up, 1991-1993]
+#    56608  United States  Death Metal  [Split-up, 1992-?, ?-? (as Devoured)]
+#    21732  Italy  Thrash/Groove Metal  [Unknown, 1996-?]
+#    8948  Sweden  Melodic Death/Viking Metal  [Split-up, 1991-1999, 2001-?]
 # SÓLSTAFIR (5 vidéos) :
 #    3213  Iceland  Black/Viking Metal (early); Post-Metal/Rock (later)  [Active, 1995-present]
 # IN FLAMES (5 vidéos) :
 #    11  Sweden  Melodic Death Metal (early); Melodic Groove Metal/Metalcore/Alternative Rock (later)  [Active, 1990-present]
+# LUCIFER (5 vidéos) :
+#    3540421527  Belarus  Black/Thrash Metal  [Active, 1988-?, ?-2020, 2020-2021 (as Храм Змея), 2021-present]
+#    3540363776  Czechia  Black Metal  [Active, 2010-present]
+#    3540477146  Finland  Thrash Metal  [Split-up, 1987-1988 (as Anti-Septic Death), 1988-?]
+#    71842  Germany  Black Metal  [Split-up, N/A]
+#    3540575495  Indonesia  Black/Death Metal  [Active, 1997-present]
+#    3540391390  International  Heavy/Doom Metal/Rock  [Active, 2014-present]
+#    62452  Japan  Heavy Metal  [Split-up, 1988-1989 (as The Lucifer), 1989-?]
+#    3540287027  Lithuania  Thrash/Death Metal  [Unknown, 2006-?]
+#    36056  Sweden  Death Metal  [Split-up, 1990-?]
+#    7182  United States  Death Metal  [Split-up, 1998-2004]
+#    84131  United States  Blackened Heavy Metal  [Split-up, 1989-?]
+#    3540396395  Germany  Heavy Metal  [Active, 2009-present]
+#    97252  Germany  Gothic Metal/Rock  [Split-up, 1999-2005, ?-2010]
+#    13228  Brazil  Death Metal  [Active, 1989-1994, 2019-present]
 # Rage (5 vidéos) :
 #    900  Germany  Heavy/Speed/Power Metal  [Active, 1983-1986 (as Avenger), 1986 (as Furious Rage), 1986-present]
 #    3540575737  Brazil  Groove/Death Metal  [Active, 2024-present]
@@ -1060,6 +1284,17 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # NECROPHAGIA (5 vidéos) :
 #    16012  United States  Speed/Thrash Metal  [Changed name, 1984-1987, 1987-1989 (as Nekroholocaust), 2014-present (as Nekroseizure)]
 #    406  United States  Death Metal  [Split-up, 1983-1987, 1998-2018]
+# ENFORCER (5 vidéos) :
+#    81629  Belgium  Heavy Metal  [Split-up, 1987-?]
+#    3540277822  Brazil  Heavy/Power Metal  [Split-up, 1988-?]
+#    56967  Brazil  Heavy Metal  [Split-up, 2004-2010]
+#    3540454667  Canada  Heavy Metal  [Active, 1986-1994, 2018-present]
+#    48849  Chile  Thrash/Speed Metal  [Active, 2001-present]
+#    105066  Malaysia  Atmospheric Folk/Black Metal  [Changed name, ?-?, ?-? (as Uprising)]
+#    3540272544  Netherlands  Thrash Metal  [Split-up, 2001-2008]
+#    53941  Sweden  Heavy/Speed Metal  [Active, 2004-present]
+#    125676  United States  Heavy/Power/Thrash Metal (early); Industrial/Thrash Metal (later)  [Split-up, 1987-1995]
+#    16161  United States  Heavy/Power/Doom Metal  [Unknown, 1983-?]
 # Fates Warning (5 vidéos) :
 #    604  United States  Progressive Heavy/Power Metal (early); Progressive Metal (later)  [Active, 1982-1984 (as Misfit), 1984-present]
 # Misery Index (5 vidéos) :
@@ -1093,24 +1328,55 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    3540261524  Switzerland  Heavy Metal  [Split-up, N/A]
 # Beyond Creation (5 vidéos) :
 #    3540316039  Canada  Progressive/Technical Death Metal  [Active, 2005-2009 (as Behind Human Creation), 2009-2010 (as Behind Creation), 2010-present]
+# DELAIN (5 vidéos) :
+#    10897  Netherlands  Symphonic Metal/Rock  [Active, 2002-present]
+# DEFEATED SANITY (5 vidéos) :
+#    11052  Germany  Technical Brutal Death Metal  [Active, 1993-present]
 # ELUVEITIE (5 vidéos) :
 #    13991  Switzerland  Folk/Melodic Death Metal/Metalcore, Folk  [Active, 2002-present]
 # Saint Vitus (5 vidéos) :
 #    35  United States  Doom Metal  [On hold, 1978-1981 (as Tyrant), 1981-1991, 1992-1996, 2003, 2008-2019]
+# FOZZY (5 vidéos) :
+#    1402  United States  Heavy/Groove Metal/Hard Rock  [Active, 1999-2000 (as Fozzy Osbourne), 2000-present]
 # KATAKLYSM (5 vidéos) :
 #    887  Canada  Death Metal (early); Melodic Death/Groove Metal (later)  [Active, 1991-present]
 #    3540576642  Chile  Death/Thrash Metal  [Active, 2025-present]
 # The Faceless (5 vidéos) :
 #    3540517977  Cuba  Symphonic Gothic Metal  [Split-up, 2012-?]
 #    74954  United States  Technical Deathcore (early); Progressive/Technical Death Metal (later)  [Active, 2004-present]
+# WINDSWEPT (4 vidéos) :
+#    3540570376  New Zealand  Black Metal  [Active, 2024-present]
+#    3540421633  Ukraine  Black Metal  [Active, 2014-2017 (as Herbarium), 2017-present]
 # VOIVOD (4 vidéos) :
 #    115  Canada  Thrash Metal (early); Progressive Metal (later)  [Active, 1981, 1982-present]
+# PARTY CANNON (4 vidéos) :
+#    3540337014  United Kingdom  Slam/Brutal Death Metal  [Active, 2010-present]
 # The Old Dead Tree (4 vidéos) :
 #    8297  France  Gothic Metal  [Active, 1997-2009, 2013, 2017, 2019-present]
+# Seven Spires (4 vidéos) :
+#    3540385624  United States  Symphonic Metal  [Active, 2013-present]
+# EISREGEN (4 vidéos) :
+#    2392  Germany  Black/Death/Gothic Metal  [Active, 1995-present]
+# Archgoat (4 vidéos) :
+#    4357  Finland  Black/Death/War Metal  [Active, 1989-1993, 2004-present]
 # Osiah (4 vidéos) :
 #    3540370774  United Kingdom  Technical Deathcore  [Active, 2009-2012 (as Humanity Depraved), 2012-present]
+# Mantar (4 vidéos) :
+#    3540376439  Germany  Sludge Metal (early); Sludge/Black Metal (later)  [Active, 2012-present]
+# Oceans of Slumber (4 vidéos) :
+#    3540438000  United States  Progressive Metal/Rock  [Active, 2011-present]
+# Replacire (4 vidéos) :
+#    3540354685  United States  Technical Death Metal  [Active, 2010-present]
 # RIVERSIDE (4 vidéos) :
 #    16437  Poland  Progressive Rock/Metal  [Active, 2001-present]
+# A Wake in Providence (4 vidéos) :
+#    3540548554  United States  Deathcore (early); Symphonic Deathcore (later)  [Active, 2010-present]
+# Secret Sphere (4 vidéos) :
+#    1069  Italy  Melodic Power/Progressive Metal  [Active, 1997-present]
+# ARCHSPIRE (4 vidéos) :
+#    3540326229  Canada  Technical Death Metal  [Active, 2007-2009 (as Defenestrated), 2009-present]
+# WRISTMEETRAZOR (4 vidéos) :
+#    3540542576  United States  Metalcore  [Active, 2017-present]
 # PARADISE LOST (4 vidéos) :
 #    191  United Kingdom  Doom/Death Metal, Gothic Metal/Rock  [Active, 1988-present]
 # WOLFHEART (4 vidéos) :
@@ -1120,6 +1386,18 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    22065  Iceland  Black Metal  [Split-up, 2003-2006]
 #    38883  Italy  Heavy Metal  [Active, 2002-present]
 #    3540485357  Spain  Heavy Metal  [Split-up, 2012-2018]
+# BELPHEGOR (4 vidéos) :
+#    1952  Austria  Black/Death Metal  [Active, 1991-1992 (as Betrayer), 1992-present]
+#    38929  Netherlands  Black Metal  [Changed name, 1990-1991 (as R.A.H.), 1991 (as Maledict), 1991 (as Fortress of Doom), 1991-1992, 1992-1998 (as Inverted Pentagram), 1998-2000 (as Omnihierophantom), 2015-present (as Inverted Pentagram)]
+#    36871  United States  Black Metal/Grindcore  [Split-up, 1992-1993]
+#    121416  Finland  Black Metal  [Changed name, 1995-?, 1997-1998 (as Nargoventor), 1998-present (as Azaghal)]
+#    41003  Hungary  Melodic Thrash Metal  [Split-up, 1988-?]
+#    3540264272  Peru  Black/Death Metal  [Unknown, 1999-? (as Nosferatu), 2001 (as Morbius), 2001-?]
+#    1951  Poland  Black Metal  [Split-up, 1998-?]
+#    39927  Poland  Black/Thrash Metal  [Split-up, 1989-?]
+#    3540569704  Spain  Black/Death Metal/Grindcore  [Changed name, 1995-1997, 2021-present (as Infernaculum)]
+# PRIMAL FEAR (4 vidéos) :
+#    1029  Germany  Speed/Power Metal  [Active, 1997-present]
 # Agressor (4 vidéos) :
 #    112960  Argentina  Death Metal  [Active, ?-2010, 2025-present]
 #    4404  Brazil  Thrash Metal  [On hold, 1984-2015]
@@ -1132,36 +1410,106 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    29437  Mexico  Speed/Thrash Metal  [Active, 1985-1993, 2004-2012, 2014-present]
 #    3540256042  Bulgaria  Thrash/Death Metal  [Split-up, 1987-1995]
 #    3540389001  Poland  Thrash Metal  [Split-up, 2013-2014]
+# Lizzy Borden (4 vidéos) :
+#    1544  United States  Heavy/Power Metal  [Active, 1983-1996, 1999-2004, 2006-present]
+# Exumer (4 vidéos) :
+#    1529  Germany  Thrash Metal  [Active, 1984-1985 (as Tartaros), 1985-1991, 2001, 2008-present]
+#    3540419695  Brazil  Black Metal  [Active, 2013-present]
+# OBITUARY (4 vidéos) :
+#    165  United States  Death Metal  [Active, 1984-1986 (as Executioner), 1986-1988 (as Xecutioner), 1988-1998, 2003-present]
+# ORGANECTOMY (4 vidéos) :
+#    3540327257  New Zealand  Slam/Brutal Death Metal  [Active, ? (as Scat Hammer), 2010-present]
 # Pentagram (4 vidéos) :
 #    47229  Mexico  Thrash Metal  [Active, 1987-?, 2005-2016, 2019-present]
 #    23295  Sweden  Death/Thrash Metal  [Changed name, 1986-1987, 1987-1994 (as Tribulation)]
 #    268  Türkiye  Thrash Metal (early); Heavy/Middle Eastern Folk Metal (later)  [Active, 1987-present, 2001-present (as Mezarkabul)]
 #    443  United States  Doom Metal  [Active, 1971-1972, 1972 (as Macabre), 1972-1977, 1978-1979, 1980-1983 (as Death Row), 1983-2005, 2008-present]
 #    4285  Chile  Thrash/Death Metal  [Active, 1985-1988 (as Pentagram), 1991-1992 (as Pentagram), 2001 (as Pentagram), 2009-2012 (as Pentagram), 2012-present]
+# My Insanity (4 vidéos) :
+#    11087  Germany  Gothic Metal  [Active, 1996-1997 (as Crypt), 1997-2010, 2015-present]
+#    36293  United States  Thrash Metal  [Split-up, N/A]
+# Griffin (4 vidéos) :
+#    3170  Norway  Heavy Metal  [Unknown, 1998-?]
+#    607  United States  Power/Speed Metal  [Active, 1980-1982 (as Sinister Savage), 1982-1990, 2011, 2023-present]
+#    3540387441  France  Melodic Black Metal  [Active, 2012-present]
+# Dawn of Relic (4 vidéos) :
+#    5250  Finland  Melodic Black/Death Metal  [Unknown, 1993-2005, 2009-?]
+# Chaostar (4 vidéos) :
+#    3932  Greece  Ambient/Darkwave/Neoclassical  [Active, 1998-2004, 2008-present]
+# EYEHATEGOD (4 vidéos) :
+#    1624  United States  Sludge/Doom Metal  [Active, 1988 (as Snuffleupagus on Acid), 1988-present]
 # Watain (4 vidéos) :
 #    5173  Sweden  Black Metal  [Active, 1998-present]
+# NEVERMORE (4 vidéos) :
+#    15125  United States  Heavy Metal  [Split-up, 1983-?]
+#    3540410796  United States  Progressive Heavy/Power Metal  [Split-up, 1991-1997]
+#    44  United States  Groove/Progressive Metal  [Active, 1992-2011, 2024-present]
+# Carrion Vael (3 vidéos) :
+#    3540424911  United States  Melodic Death Metal  [Active, 2008-2018, 2018-present]
+# Sparzanza (3 vidéos) :
+#    5625  Sweden  Stoner Metal  [Active, 1996-present]
 # PIG DESTROYER (3 vidéos) :
 #    799  United States  Grindcore  [Active, 1997-present]
+# The Crown (3 vidéos) :
+#    132  Sweden  Melodic Death/Thrash Metal  [Active, 1990-1998 (as Crown of Thorns), 1998-2004, 2008-2009 (as Dobermann), 2009-present]
+#    3540391940  China  Thrash Metal  [Split-up, 1993-1996]
+# Wormed (3 vidéos) :
+#    3985  Spain  Brutal/Technical Death Metal  [Active, 1998-present]
 # Necrowretch (3 vidéos) :
 #    3540276192  France  Death/Black Metal  [Active, 2008 (as Vlad Rituals), 2008 (as Worm Eater), 2008-present]
 # KRISIUN (3 vidéos) :
 #    197  Brazil  Death Metal  [Active, 1990-present]
 # AMORPHIS (3 vidéos) :
 #    1  Finland  Progressive/Death/Doom Metal (early); Melodic Heavy Metal/Rock (later)  [Active, 1990-present]
+# The Great Old Ones (3 vidéos) :
+#    3540343608  France  Post-Black Metal  [Active, 2009-present]
+# INSOMNIUM (3 vidéos) :
+#    2332  Finland  Melodic Death Metal  [Active, 1997-present]
+# CLOAK (3 vidéos) :
+#    3540392940  United States  Black/Death Metal  [Changed name, 2014-2017, 2017-present (as Succumb)]
+#    3540399212  United States  Gothic/Black Metal  [Active, 2013-present]
+#    3540515550  Canada  Black Metal  [Active, N/A]
+# CREMATORY (3 vidéos) :
+#    39184  Brazil  Black/Death Metal  [Split-up, 1992-1994]
+#    563  Germany  Gothic/Death Metal (early); Industrial/Gothic Metal (later)  [Active, 1991-2001, 2003-present]
+#    3540422062  Slovakia  Death Metal  [Changed name, ?-?, ?-? (as Cremation)]
+#    4593  Sweden  Death Metal  [Split-up, 1989-1993]
+#    60106  Poland  Death/Thrash Metal  [Split-up, 1989-1991]
 # Cattle Decapitation (3 vidéos) :
 #    2840  United States  Progressive Death Metal/Grindcore  [Active, 1996-present]
 # HOLYCIDE (3 vidéos) :
 #    3540392256  Spain  Thrash Metal  [Active, 2004-present]
+# DEATHWHITE (3 vidéos) :
+#    3540386003  United States  Melodic Doom/Gothic Metal  [On hold, 2012-present]
+# Fractal Universe (3 vidéos) :
+#    3540392749  France  Progressive/Technical Death Metal  [Active, 2013-present]
+# Krosis (3 vidéos) :
+#    3540463498  United States  Progressive Death Metal/Deathcore  [Active, 2014-present]
+#    3540459281  Colombia  Black Metal  [Active, 2016-present]
 # ABBATH (3 vidéos) :
 #    3540404950  Norway  Black Metal  [Active, 2015-present]
 # Orbit Culture (3 vidéos) :
 #    3540375116  Sweden  Melodic Death/Groove Metal  [Active, 2013-present]
+# BIRDFLESH (3 vidéos) :
+#    2186  Sweden  Grindcore  [Active, 1992-present]
+# BLOODY HAMMERS (3 vidéos) :
+#    3540355453  United States  Doom Metal/Hard Rock  [Active, 2012-present]
+# HEAVEN SHALL BURN (3 vidéos) :
+#    3010  Germany  Melodic Death Metal/Metalcore  [Active, 1995-1997 (as B4 the Fall), 1997-1998 (as Consense), 1998-present]
 # Ensiferum (3 vidéos) :
 #    332  Finland  Epic Folk Metal  [Active, 1995-present]
+# VENOM PRISON (3 vidéos) :
+#    3540398958  United Kingdom  Death Metal/Hardcore (early); Melodic Death Metal/Metalcore (later)  [On hold, 2014-2022]
+# NAILED TO OBSCURITY (3 vidéos) :
+#    115052  Germany  Melodic Doom/Death Metal  [Active, 2005-present]
 # Cannabis Corpse (3 vidéos) :
 #    84344  United States  Death Metal  [Split-up, 2006-2025]
+# CRYSTAL BALL (3 vidéos) :
+#    768  Switzerland  Heavy Metal/Hard Rock  [Active, 1995-1998 (as Cherry Pie), 1998-present]
 # Svart Crown (3 vidéos) :
 #    60528  France  Black/Death Metal  [Split-up, 2004-2022]
+# ANTHRAX (3 vidéos) :
+#    169  United States  Thrash Metal, Groove Metal  [Active, 1981-present]
 # Atrox (3 vidéos) :
 #    3540558181  Canada  Thrash Metal  [Split-up, N/A]
 #    58495  Colombia  Thrash Metal  [Split-up, 2002-2009]
@@ -1176,117 +1524,25 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    37308  Netherlands  Death Metal  [Split-up, ? (as Atrox), 1998-2001]
 # Oxiplegatz (3 vidéos) :
 #    7750  Sweden  Avant-garde/Symphonic Black Metal  [Split-up, 1993-?]
+# HATEBREED (3 vidéos) :
+#    3540592722  United States  Hardcore/Metalcore  [Active, 1994-present]
+# Venomous Concept (3 vidéos) :
+#    20713  United States  Hardcore Punk  [Active, 2003-present]
 # UNLEASHED (3 vidéos) :
 #    359  Sweden  Death Metal  [Active, 1989-present]
 #    1921  United States  Heavy/Power Metal  [Split-up, 1985-?]
 # SYLOSIS (3 vidéos) :
 #    79468  United Kingdom  Melodic Thrash/Death Metal/Metalcore  [Active, 2000-2016, 2019-present]
+# WINDS OF PLAGUE (3 vidéos) :
+#    42210  United States  Symphonic Deathcore  [Active, 2002-2005 (as Bleak December), 2005-present]
 # Catherine (3 vidéos) :
 #    3540571260  United States  Metalcore  [Split-up, 2003-2009]
 # Make Them Suffer (2 vidéos) :
 #    3540328594  Australia  Symphonic Deathcore (early); Deathcore/Metalcore (later)  [Active, 2008-present]
-# GREEN CARNATION (2 vidéos) :
-#    103  Norway  Death Metal (early); Gothic/Progressive Metal/Rock (later)  [Active, 1990-1992, 1998-2007, 2014-present]
-# The Red Shore (2 vidéos) :
-#    105291  Australia  Technical Deathcore  [Active, 2004-2011, 2019-present]
-# Eclipse (2 vidéos) :
-#    3540412045  Bangladesh  Progressive Metal  [Active, 2004-2008, ?-present]
-#    38989  Belgium  Doom/Gothic Metal  [Split-up, 1999-?]
-#    128662  Brazil  Power Metal  [Split-up, 1998-2000]
-#    90793  Brazil  Heavy Metal/Hard Rock  [Split-up, N/A]
-#    64539  Canada  Black Metal  [Changed name, 2005-2006, 2006-2020 (as Apep), 2020-present (as Abhorrent Void)]
-#    3540553716  Colombia  Heavy Metal  [Active, N/A]
-#    26065  Finland  Black Metal  [Split-up, N/A]
-#    98100  France  Progressive Heavy Metal/Hard Rock  [Split-up, 1981-1998]
-#    3540283297  Germany  Heavy Metal  [Changed name, 2003-2008, 2008-2009 (as Syndrion)]
-#    3540332637  Germany  Blackened Death Metal  [Active, 2008-present]
-#    3540488354  Germany  Melodic Heavy Metal/Hard Rock  [Split-up, 1979-? (as Eclipse of the Sun), ?-?]
-#    38789  Germany  Black Metal  [Split-up, 1992-1993 (as Dying Dirge), 1993 (as Testimony), 1993-1996 (as Sorcerer), 1996-?]
-#    3540261810  Greece  Melodic Heavy Metal  [Split-up, 1995-?]
-#    42952  Hungary  Thrash Metal (early); Progressive Metal (later)  [On hold, 1990-present]
-#    3540305973  India  Melodic Heavy/Power Metal, Hard Rock  [Active, 2004-2009, 2012-present]
-#    20931  Italy  Heavy Metal  [Split-up, 1999-?]
-#    88053  Italy  Heavy Metal  [Split-up, 1992-2002]
-#    3540565122  Nepal  Technical Death Metal  [Active, 2015-present]
-#    3540463210  Netherlands  Raw Symphonic Black Metal  [Changed name, 1993, 1993-1994 (as Astral)]
-#    3540577625  Netherlands  Black Metal  [Split-up, N/A]
-#    10879  Poland  Symphonic Black Metal  [Active, 1997-?, 2019-present]
-#    48934  Russia  Black Metal  [Split-up, N/A]
-#    72502  Russia  Death Metal  [Split-up, 1993-1997]
-#    112156  Serbia  Death/Thrash Metal  [Split-up, 1994-?]
-#    3540455509  Sweden  Melodic Heavy Metal/Hard Rock  [Active, 1999-present]
-#    29249  Ukraine  Brutal Death Metal/Grindcore  [Active, 1995-present]
-#    3540353417  Canada  Power Metal  [Active, 2003-2009 (as Eclipse), 2009-present]
-#    3540284734  Italy  Melodic Death Metal/Metalcore  [Split-up, 2004-2007 (as Eclipse), 2007-2016]
-#    39298  Netherlands  Death/Thrash Metal with Groove influences  [Split-up, 1995-2000]
-#    3540399655  France  Melodic Death Metal  [Split-up, 2011-2019]
-#    16148  Poland  Blackened Death Metal  [Changed name, 1998-?, 2007-2017 (as Hell United)]
-#    70408  Spain  Melodic Heavy/Power Metal  [Split-up, 2003-2007]
-#    59853  Denmark  Death Metal  [Split-up, 2004-2006]
-#    3540459403  Japan  Heavy Metal  [Unknown, 2009-?]
-#    3540532868  Türkiye  Black Metal  [Active, 2023-present]
-#    107607  France  Folk Metal/Rock  [Active, 1999-present]
-# TRIBULATION (2 vidéos) :
-#    3540392637  Chile  Black/Thrash Metal  [Active, 2008-present]
-#    68786  Norway  Thrash Metal  [Split-up, 1988-?]
-#    13434  Sweden  Thrash Metal/Crossover  [Split-up, 1986-1987 (as Pentagram), 1987-1994]
-#    39589  Sweden  Death Metal (early); Gothic Metal (later)  [Active, 2001-2004 (as Hazard), 2004-present]
-#    3540410975  United States  Heavy Metal  [Split-up, N/A]
-#    3540432195  United States  Black/Death Metal  [Changed name, 2017 (as Decimation Antichrist), 2017, 2017-2019 (as Weltering), 2019-2020 (as Weltering)]
-#    3540499987  United States  Heavy Metal  [Split-up, N/A]
-#    3540449352  Colombia  Black/Thrash Metal  [Active, 2015-present]
-# NERVOSA (2 vidéos) :
-#    3540350698  Brazil  Thrash/Death Metal  [Active, 2010-present]
-# Crystal Lake (2 vidéos) :
-#    15227  Brazil  Thrash Metal  [Active, 1998-present]
-#    77925  Italy  Heavy/Speed Metal  [Split-up, 1989-?]
-#    3540350189  Japan  Metalcore  [Active, 2002-present]
-#    3540283952  Netherlands  Thrash Metal  [Changed name, 1989-1994, 1994-present (as Crustacean)]
-#    3540280425  Poland  Progressive Rock/Metal  [Changed name, 2003-2011, 2011-present (as Logic Mess)]
-#    3540452460  El Salvador  Melodic Death Metal/Metalcore  [Active, 2018-present]
-# Anaal Nathrakh (2 vidéos) :
-#    1314  United Kingdom  Industrial Black Metal/Grindcore  [Active, 1999-present]
-# CALIBAN (2 vidéos) :
-#    9547  Germany  Metalcore  [Active, 1997 (as Never Again), 1997-present]
-#    7166  Finland  Melodic Death/Folk/Power Metal  [Split-up, 1994-1998 (as Caliban), 1998-2000, 2002-2003, 2005-2007]
-# EXTINCTION A.D. (1 vidéos) :
-#    3540373558  United States  Thrash Metal/Hardcore  [Active, 2013-present]
-# Burner (1 vidéos) :
-#    18667  United Kingdom  NWOBHM/Heavy Metal  [Unknown, 1980-1981 (as The Savage Dogs), 1981-1985, 2005-?]
-#    3540527870  United Kingdom  Death Metal/Hardcore  [Active, 2021-present]
-#    80478  United States  Heavy Metal  [Split-up, 1997-?]
-# CELESTIAL SANCTUARY (1 vidéos) :
-#    3540461097  United Kingdom  Death Metal  [Active, 2019-present]
-# Rotten Sound (1 vidéos) :
-#    2927  Finland  Grindcore  [Active, 1993-present]
-# ALESTORM (1 vidéos) :
-#    116989  United Kingdom  Folk/Power Metal  [Active, 2004-2007 (as Battleheart), 2007-present]
-# EXTERMINATION DISMEMBERMENT (1 vidéos) :
-#    3540318825  Belarus  Slam/Brutal Death Metal  [Active, 2009-present]
-# Fallujah (1 vidéos) :
-#    3540255104  United States  Deathcore (early); Progressive/Technical Death Metal (later)  [Active, 2007-present]
-# INQUISITION (1 vidéos) :
-#    3540552102  Australia  Thrash Metal/Crossover  [Split-up, N/A]
-#    3897  Austria  Doom/Death Metal  [On hold, 1989-1996]
-#    6665  Colombia  Thrash Metal (early); Black Metal (later)  [Active, 1988-1990 (as Guillotina), 1990-present]
-#    28502  Netherlands  Melodic Death Metal  [Split-up, 1992-?]
-#    3540390596  Argentina  Death Metal  [Active, 2008-present]
-#    874  Chile  Progressive Heavy/Power Metal  [Active, 1993-1995 (as Santa Inquisicion), 1995-present]
-# Ava Inferi (1 vidéos) :
-#    55906  Portugal  Gothic/Doom Metal  [Split-up, 2005-2013]
-# DEATH ANGEL (1 vidéos) :
-#    179  United States  Thrash Metal  [Active, 1982 (as Dark Theory), 1982-1991, 1991-1995 (as The Organization), 2001-present]
-# Weedeater (1 vidéos) :
-#    14104  United States  Doom/Sludge/Stoner Metal  [Active, 1995-present]
-# Nightrage (1 vidéos) :
-#    4431  Greece  Melodic Death Metal  [Active, 2000-present]
-# SAMAEL (1 vidéos) :
-#    31  Switzerland  Black Metal (early); Electronic/Industrial Metal (later)  [Active, 1987-present]
-#    3540479087  Spain  Atmospheric Black Metal  [On hold, 2018-2024]
 
-## Vidéos confirmées par chanson : 6883
+## Vidéos confirmées par chanson : 10012
 
-## Groupes introuvables sur Metal Archives (184) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (301) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Dance Gavin Dance (353 vidéos)
 # August Burns Red (169 vidéos)
 # I See Stars (143 vidéos)
@@ -1471,8 +1727,137 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # The Garden (28 vidéos)
 # NOVELISTS (28 vidéos)
 # ELECTRIC CALLBOY (28 vidéos)
+# WE BUTTER THE BREAD WITH BUTTER (28 vidéos)
+# Kublai Khan TX (27 vidéos)
+# Dååth (27 vidéos)
+# Kingsmen (27 vidéos)
+# Danny Elfman (27 vidéos)
+# BLACK STAR RIDERS (27 vidéos)
+# Le Butcherettes (27 vidéos)
+# Structures (27 vidéos)
+# VENUES (26 vidéos)
+# AGNOSTIC FRONT (26 vidéos)
+# Joyce Manor (26 vidéos)
+# PUPIL SLICER (26 vidéos)
+# HUNNY (26 vidéos)
+# Savage Hands (26 vidéos)
+# THECITYISOURS (26 vidéos)
+# Justin Courtney Pierre (26 vidéos)
+# The Frights (26 vidéos)
+# In Hearts Wake (26 vidéos)
+# Tribute to Dead Can Dance (26 vidéos)
+# Northlane (26 vidéos)
+# Peggio Punx (26 vidéos)
+# Frank Turner (26 vidéos)
+# BLACKTOOTHED (25 vidéos)
+# Oh, Sleeper (25 vidéos)
+# REIGNING TV (25 vidéos)
+# Justice For The Damned (25 vidéos)
+# Story Of The Year (25 vidéos)
+# WEDNESDAY 13 (25 vidéos)
+# The HU (25 vidéos)
+# Haste The Day (25 vidéos)
+# LONG DISTANCE CALLING (25 vidéos)
+# SUBWAY TO SALLY (25 vidéos)
+# PROFILER (25 vidéos)
+# NYLIST (25 vidéos)
+# Broadside (25 vidéos)
+# Locket (25 vidéos)
+# Jeff Scott Soto (25 vidéos)
+# HYVMINE (25 vidéos)
+# Make Do And Mend (25 vidéos)
+# Evan Brewer (25 vidéos)
+# DEFOCUS (24 vidéos)
+# Finger Eleven (24 vidéos)
+# Poppy (24 vidéos)
+# Windwaker (24 vidéos)
+# AVIANA (24 vidéos)
+# DREGG (24 vidéos)
+# LiL Lotus (24 vidéos)
+# Black Orchid Empire (24 vidéos)
+# Royal Thunder (24 vidéos)
+# All Good Things (24 vidéos)
+# L.A. Guns (24 vidéos)
+# Save Face (24 vidéos)
+# Wayward Sons (24 vidéos)
+# The Wise Man's Fear (24 vidéos)
+# Bad Religion (24 vidéos)
+# 8kids (24 vidéos)
+# VITJA (24 vidéos)
+# Go Radio (24 vidéos)
+# Galactic Empire (24 vidéos)
+# Alesana (24 vidéos)
+# THE SAFETY FIRE (24 vidéos)
+# Upon This Dawning (24 vidéos)
+# The Distillers (23 vidéos)
+# John Diva & The Rockets Of Love (23 vidéos)
+# Acres (23 vidéos)
+# Night Ranger (23 vidéos)
+# Electric Mob (23 vidéos)
+# Ye Banished Privateers (23 vidéos)
+# Perfect Plan (23 vidéos)
+# Seventh Crystal (23 vidéos)
+# FOUR STROKE BARON (23 vidéos)
+# Kill The Lights (23 vidéos)
+# TIM BOWNESS (23 vidéos)
+# THE DISASTER AREA (23 vidéos)
+# Gone Is Gone (23 vidéos)
+# Wildways (23 vidéos)
+# Shiraz Lane (22 vidéos)
+# HYPNO5E (22 vidéos)
+# INFECTED RAIN (22 vidéos)
+# Joel Hoekstra's 13 (22 vidéos)
+# Caskets (22 vidéos)
+# THE TANGENT (22 vidéos)
+# BREATHE ATLANTIS (22 vidéos)
+# BLUES PILLS (22 vidéos)
+# THE 69 EYES (22 vidéos)
+# NEW DEADLINE (22 vidéos)
+# THE PARIAH (22 vidéos)
+# Celebrating Jon Lord (22 vidéos)
+# MAVIS (21 vidéos)
+# HALF ME (21 vidéos)
+# VICIOUS RAIN (21 vidéos)
+# Creye (21 vidéos)
+# Impure Wilhelmina (21 vidéos)
+# SPACE OF VARIATIONS (21 vidéos)
+# OUR HOLLOW, OUR HOME (21 vidéos)
+# Oceano (21 vidéos)
+# Sylvaine (21 vidéos)
+# Revolution Saints (21 vidéos)
+# Heart Of Gold (21 vidéos)
+# OF COLOURS (21 vidéos)
+# Black Peaks (21 vidéos)
+# The Bouncing Souls (21 vidéos)
+# My Enemies & I (21 vidéos)
+# TEXTURES (21 vidéos)
+# Dayshell (21 vidéos)
+# Ten After Two (21 vidéos)
+# Burden of a Day (21 vidéos)
+# Harem Scarem (20 vidéos)
+# Watch Out Stampede (20 vidéos)
+# Comeback Kid (20 vidéos)
+# Chez Kane (20 vidéos)
+# Issa (20 vidéos)
+# Adult Mom (20 vidéos)
+# Skarlett Riot (20 vidéos)
+# Diamond Construct (20 vidéos)
+# AMARANTHE (20 vidéos)
+# THOTCRIME (20 vidéos)
 
-## Vidéos ignorées automatiquement (33898) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (33910) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         VIOLET ETERNAL - Singularity vertical  #PowerMetal  #JapaneseMetal #youtubeshorts #shorts   [ROCKSHOTS Records]  mtg10RmkNc4
+# album complet Harakiri For The Sky - Reliving The Trauma - Live at Theater Akzent Vienna (Full Album)   [AOP Records]  W0LRYTE4rXs
+# short         FOR YOUR CONSIDERATION: POWER-THRASH METAL ALBUM OF THE YEAR #PowerThrash #PowerMetal #AnubisBand   [M-Theory Audio]  d9GDZAsURZY
+# album complet Slaughtergate - By the Blood of the Goat (Full Album)   [Black Metal Promotion]  43TwlnOyjPY
+# short         COLIN PETERIK shares the story behind his new single SUNSHINE.   [BraveWords Records]  KwNfA84ttnU
+# short         FATHOM "A PRODUCT OF VIOLENCE" OUT NOW!   [SLAM WORLDWIDE]  W2yVtPPvw-s
+# short         Now playing in theaters nationwide, JOSEPHINE “an instant classic.” (ROLLING STONE) Get tickets now.   [SUMERIAN]  -RxJ3hvL9tA
+# teaser        BLOOD INCANTATION | TEASER   [Century Media Records]  Lj-gzY3e168
+# short         A must watch for parents. JOSEPHINE is only in theaters now.   [SUMERIAN]  _PtVICwavhg
+# short         Raimund Ennenga - 15 Years of Apostasy Records   [Apostasy Records]  _1jBWsFoIRo
+# short         Ruins of Perception - "Nameless Deceiver" #metal #deathcore #heavymetalsongs   [Seek & Strike]  kUpm6MaaXGI
+# short         ‘Bounce (featuring Fred Durst)’ - Ando San is out NOW! NEW album, ‘I Wish You Would’ is out 3.19.27!   [SUMERIAN]  LPeH2L4n-68
 # short         “Lost” by @CurrentsCT is out now! OUR FATES LIE IN TANDEM (out 2/12/27)   [riserecords]  5WJjmBN0MlQ
 # short         Drive She Said - "Forever" (YT Shorts)   [Frontiers Music srl]  je3jJmRTRak
 # short         FOR YOUR CONSIDERATION: PROG-DEATH METAL ALBUM OF THE YEAR #ProgressiveDeathMetal #Abstracted   [M-Theory Audio]  Rc2rfPU9u9A
@@ -1761,15 +2146,3 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         two years of a world in darkness... #LurkingTerror #MexicanAmericanMetal #OldSchoolDeathMetal #OSDM   [M-Theory Audio]  7MgSUKvBzbI
 # album complet Weedeater - Jason...The Dragon (Official Album Stream)   [Season of Mist]  SkzxRkpGXzw
 # short         DEATH BY A THOUSAND SL*TS "MAKE IT BOUNCE" OUT NOW!   [SLAM WORLDWIDE]  D66nt8J32DY
-# short         F.O.A.D. Records’ November 2026 releases   [F.O.A.D. Records]  uVrxZoz5mds
-# short         Today officially marks two decades of Sumerian Records! ⚔️ Stay tuned for anniversary surprises!   [SUMERIAN]  OAnQCQ8xDJs
-# short         SECRET RULE - LIVE CONCERT#modernmetal #live #youtubeshorts #shorts   [ROCKSHOTS Records]  Cz0qp67nPkI
-# short         when your metal is too heavy   [The Circle Pit]  t2syqoOvJ8o
-# short         GRIMSCRIBE "THE CULT" OUT NOW!   [SLAM WORLDWIDE]  EAvbbSn-K1o
-# short         Lacabra are supporting Fear Factory, etc. #ProgressiveDeathMetal #MelodicDeathMetal #SeattleMetal   [M-Theory Audio]  nIWsbr89MiQ
-# album complet Insanir - Deus Belli (Full Album)   [Black Metal Promotion]  U9NXAt_5V7g
-# album complet Weedeater - Goliathan (Official Album Stream)   [Season of Mist]  -IYB4zvp1LM
-# short         Which colour do you prefer!?! #metal #hardcore #metalcore #vinylrecords #vinylrecords #vinyl   [Greyscale Records]  rbSZHp86CEA
-# short         BEEN GUTTED "EAT YOUR FINGERS" OUT NOW!   [SLAM WORLDWIDE]  gzHfKZmeka8
-# short         v 0 y a g e r | @starsetonline | out now   [Fearless Records]  geYNElqVVo8
-# short         From Ashes To New are taking egos down a notch 💀 Watch the official music video for “After Death”   [Better Noise Music]  fZt0sWFUydM
