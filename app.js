@@ -363,10 +363,24 @@
   function visibleHeaders() {
     const cfg = CONFIG[state.tab];
     const hidden = new Set(cfg.hide.map(norm));
-    return state.data[state.tab].headers.filter((h) => !hidden.has(norm(h)) && !/^column \d+$/i.test(h) || (state.tab === "bands" && CONFIG.bands.nameCols.some((c) => norm(c) === norm(h))));
+    const hs = state.data[state.tab].headers.filter((h) => !hidden.has(norm(h)) && !/^column \d+$/i.test(h) || (state.tab === "bands" && CONFIG.bands.nameCols.some((c) => norm(c) === norm(h))));
+    if (state.tab === "bands" && (CONFIG.bands.social || []).length) hs.push(SOCIAL_COL);     // colonne virtuelle d'icônes
+    return hs;
+  }
+
+  // ---------- Réseaux sociaux (icônes) ----------
+  const SOCIAL_COL = "Réseaux";
+  function socialHtml(row, withNames) {
+    const bh = state.data.bands.headers, out = [];
+    for (const [colName, cls, label, txt] of CONFIG.bands.social || []) {
+      const h = col(bh, colName), url = h ? clean(row[h]) : "";
+      if (/^https?:\/\//i.test(url)) out.push(`<a class="soc ${cls}" href="${esc(url)}" target="_blank" rel="noopener" title="${esc(label)}">${esc(txt)}${withNames ? `<span>${esc(label)}</span>` : ""}</a>`);
+    }
+    return out.length ? `<span class="socs${withNames ? " socs-big" : ""}">${out.join("")}</span>` : "";
   }
 
   function cellHTML(h, row) {
+    if (state.tab === "bands" && h === SOCIAL_COL) return socialHtml(row, false);
     const v = clean(row[h]);
     const cfg = CONFIG[state.tab];
     if (state.tab === "clips" && norm(h) === norm(cfg.urlCol) && !/^https?:/i.test(v)) return searchLink(row);
@@ -525,7 +539,8 @@
     let info = "";
     if (b) {
       const bh = state.data.bands.headers;
-      info += dl(bh, b, [...CONFIG.bands.nameCols, "BAND"].concat(CONFIG.bands.maIdCol ? [CONFIG.bands.maIdCol] : [], CONFIG.bands.logoCol ? [CONFIG.bands.logoCol] : []));
+      info += dl(bh, b, [...CONFIG.bands.nameCols, "BAND"].concat(CONFIG.bands.maIdCol ? [CONFIG.bands.maIdCol] : [], CONFIG.bands.logoCol ? [CONFIG.bands.logoCol] : [], (CONFIG.bands.social || []).map((x) => x[0])));
+      info += socialHtml(b, true);
       const idH = col(bh, CONFIG.bands.maIdCol), id = idH && clean(b[idH]);
       if (id && /^\d+$/.test(id)) info += `<p><a href="https://www.metal-archives.com/bands/_/${id}" target="_blank" rel="noopener">Metal Archives ↗</a></p>`;
       if (b.__ma) info += `<p class="muted small">Infos issues de Metal Archives${typeof b.__ma === "string" ? " (relevé du " + esc(b.__ma) + ")" : ""}.</p>`;

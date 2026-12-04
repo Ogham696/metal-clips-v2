@@ -138,3 +138,11 @@ puis ouvre http://localhost:8000.
 1. Crée un dépôt GitHub et envoie-y tous ces fichiers.
 2. Settings → Pages → Source : branche `main`, dossier `/ (root)`.
 3. Le site est disponible sur `https://<ton-user>.github.io/<repo>/`.
+
+## Réseaux sociaux des groupes
+
+`python tools/update_ma_cache.py` lit, en plus de la fiche de chaque groupe, l'onglet « liens » de Metal Archives (une requête de plus par groupe) et garde **Spotify, YouTube, Facebook, Instagram, X/Twitter, TikTok, Bandcamp et le site officiel** dans `data/ma_cache.json`. Les liens de la section « Official » passent avant ceux de « Unofficial » ; marchandise, labels et tablatures sont ignorés.
+- Les fiches déjà dans le cache sans leurs liens sont complétées au passage suivant (une seule requête chacune, rien d'autre n'est relu). Les groupes sans liens sont marqués « relevés » et ne sont pas redemandés.
+- Sur le site : colonne **Réseaux** (icônes cliquables) dans l'onglet Groupes, et une ligne d'icônes avec les noms dans la fiche du groupe.
+- Groupes hors Metal Archives : les mêmes champs existent dans leur fiche (interface de revue, onglet « Fiches hors Metal Archives »).
+- La chaîne YouTube du groupe est gardée pour la surveillance des chaînes de groupes (étape suivante).

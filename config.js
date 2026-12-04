@@ -49,7 +49,12 @@ const CONFIG = {
     nameCols: ["Band"],
     // tri par défaut : ordre alphabétique (conservé quand on filtre)
     defaultSort: { col: "Band", desc: false },
-    hide: ["ID metal-archives", "URL Logo", "Status", "Years active", "Label"],
+    hide: ["ID metal-archives", "URL Logo", "Status", "Years active", "Label",
+           "Spotify", "YouTube", "Facebook", "Instagram", "Twitter", "TikTok", "Bandcamp", "Website"],
+    // réseaux affichés en icônes (colonne « Réseaux » du tableau et fiche du groupe) : [colonne, classe, nom affiché, texte de l'icône]
+    social: [["Spotify", "sp", "Spotify", "Sp"], ["YouTube", "yt", "YouTube", "▶"], ["Facebook", "fb", "Facebook", "f"],
+             ["Instagram", "ig", "Instagram", "Ig"], ["Twitter", "tw", "X / Twitter", "X"], ["TikTok", "tk", "TikTok", "Tk"],
+             ["Bandcamp", "bc", "Bandcamp", "Bc"], ["Website", "web", "Site officiel", "🌐"]],
     // colonne contenant l'URL du logo (affiché en haut de la fiche du groupe)
     logoCol: "URL Logo",
     // colonne du pays (carte et quiz des pays)
@@ -70,6 +75,8 @@ const CONFIG = {
       "Status": "status",
       "Years active": "years_active",
       "Label": "label",
+      "Spotify": "spotify", "YouTube": "youtube", "Facebook": "facebook", "Instagram": "instagram",
+      "Twitter": "twitter", "TikTok": "tiktok", "Bandcamp": "bandcamp", "Website": "website",
     },
     filters: [
       { col: "Country of origin" },
