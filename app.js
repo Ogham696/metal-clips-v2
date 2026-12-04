@@ -8,6 +8,7 @@
   const state = {
     tab: "clips",
     data: { clips: { headers: [], rows: [] }, bands: { headers: [], rows: [] } },
+    showAlts: false,         // afficher aussi les « autres versions » d'une même chanson
     dateFrom: "", dateTo: "", // filtre de dates (AAAA-MM-JJ) de l'onglet Clips
     bandKey: "",            // groupe choisi depuis une fiche : n'affiche que ses clips
     bandIndex: new Map(),   // NOM -> ligne groupe
@@ -157,6 +158,19 @@
     // ignore les lignes sans nom de groupe (ex. ligne vide remplie de #N/A)
     const bandH = col(state.data.clips.headers, CONFIG.clips.bandCol);
     state.data.clips.rows = state.data.clips.rows.filter((r) => clean(r[bandH]));
+    // « autres versions » : même groupe + même chanson (colonne ALT OF = lien de la vidéo mise en avant)
+    state.data.clips.alts = [];
+    const altH = col(state.data.clips.headers, "ALT OF"), urlH0 = col(state.data.clips.headers, CONFIG.clips.urlCol);
+    if (altH && urlH0) {
+      const byUrl = new Map(state.data.clips.rows.map((r) => [clean(r[urlH0]), r]));
+      const main = [];
+      for (const r of state.data.clips.rows) {
+        const m = byUrl.get(clean(r[altH]));
+        if (clean(r[altH]) && m) { r.__altOf = m; (m.__alts ||= []).push(r); state.data.clips.alts.push(r); } else main.push(r);
+      }
+      state.data.clips.all = state.data.clips.rows;
+      state.data.clips.rows = main;
+    }
     const nameH = CONFIG.bands.nameCols.map((c) => col(state.data.bands.headers, c)).filter(Boolean);
     state.data.bands.rows = state.data.bands.rows.filter((r) => nameH.some((h) => clean(r[h])));
     await applyYouTube();
@@ -166,12 +180,14 @@
     // (un groupe sans ID reçoit une clé unique : il s'affiche, mais aucun clip ne peut s'y rattacher)
     state.data.bands.rows.forEach((r, i) => { r.__k = bandId(r) || "row-" + i; state.bandIndex.set(r.__k, r); });
     // clips par groupe + compléments depuis les groupes
-    for (const r of state.data.clips.rows) {
+    for (const r of state.data.clips.rows.concat(state.data.clips.alts)) {
       const k = clipId(r);
       r.__k = state.bandIndex.has(k) ? k : "";
       if (!r.__k) continue;
-      if (!state.clipsByBand.has(k)) state.clipsByBand.set(k, []);
-      state.clipsByBand.get(k).push(r);
+      if (!r.__altOf) {
+        if (!state.clipsByBand.has(k)) state.clipsByBand.set(k, []);
+        state.clipsByBand.get(k).push(r);
+      }
       const b = state.bandIndex.get(k);
       if (b) for (const [cc, bc] of Object.entries(CONFIG.clips.fillFromBands)) {
         const ch = col(state.data.clips.headers, cc), bh = col(state.data.bands.headers, bc);
@@ -193,8 +209,9 @@
   function bindEvents() {
     document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.tab)));
     let t; $("#search").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.search = e.target.value; state.page = 1; render(); }, 150); });
+    $("#show-alts").addEventListener("change", (e) => { state.showAlts = e.target.checked; state.page = 1; render(); });
     $("#only-fav").addEventListener("change", (e) => { state.onlyFav = e.target.checked; state.page = 1; render(); });
-    $("#reset").addEventListener("click", () => { state.search = ""; state.filters = {}; state.onlyFav = false; state.sort = defaultSort(state.tab); $("#search").value = ""; $("#only-fav").checked = false; state.dateFrom = state.dateTo = ""; state.bandKey = ""; buildFilters(); state.page = 1; render(); });
+    $("#reset").addEventListener("click", () => { state.search = ""; state.filters = {}; state.onlyFav = false; state.sort = defaultSort(state.tab); $("#search").value = ""; $("#only-fav").checked = false; state.showAlts = false; $("#show-alts").checked = false; state.dateFrom = state.dateTo = ""; state.bandKey = ""; buildFilters(); state.page = 1; render(); });
     bindDateBar();
     $("#modal-close").addEventListener("click", closeModal);
     $("#modal").addEventListener("click", (e) => { if (e.target.id === "modal") closeModal(); });
@@ -324,7 +341,8 @@
   }
 
   function filtered() {
-    const cfg = CONFIG[state.tab], { headers, rows } = state.data[state.tab];
+    const cfg = CONFIG[state.tab], { headers } = state.data[state.tab];
+    const rows = state.tab === "clips" && state.showAlts && state.data.clips.all ? state.data.clips.all : state.data[state.tab].rows;
     const q = norm(state.search);
     const favH = col(state.data.clips.headers, CONFIG.clips.favCol);
     const dateH = state.tab === "clips" ? col(headers, CONFIG.clips.dateCol) : "";
@@ -395,15 +413,38 @@
     return v.split("\n").map((x) => `<span class="multi">${esc(x)}</span>`).join("");
   }
 
+  // ---------- Vues YouTube ----------
+  function fmtViews(n) {
+    if (!(n >= 0)) return "";
+    if (n < 1000) return String(n);
+    const f = (x) => (x >= 10 ? Math.round(x) : Math.round(x * 10) / 10).toString().replace(".", ",");
+    return n < 1e6 ? f(n / 1e3) + " k" : f(n / 1e6) + " M";
+  }
+  function agoFr(iso) {
+    const t = isoToMs(iso); if (t === null) return "";
+    const d = Math.max(0, Math.round((dayUTC(new Date()) - t) / 864e5));
+    if (d === 0) return "aujourd'hui"; if (d === 1) return "hier";
+    if (d < 14) return `il y a ${d} jours`;
+    if (d < 60) return `il y a ${Math.round(d / 7)} semaines`;
+    return `il y a ${Math.round(d / 30)} mois`;
+  }
+  const rowViews = (r) => { const h = col(state.data.clips.headers, "VIEWS"), v = h ? parseInt(clean(r[h]), 10) : NaN; return Number.isFinite(v) && v >= 0 ? v : null; };
+  function viewsChip(r) {
+    const n = rowViews(r); if (n === null) return "";
+    const d = clean(r[col(state.data.clips.headers, "VIEWS DATE")] || ""), tip = d ? "Mis à jour " + agoFr(d) : "";
+    return `<span class="cc cviews" tabindex="0" ${tip ? `title="${esc(tip)}" data-age="${esc(tip)}"` : ""}>👁 ${fmtViews(n)}</span>`;
+  }
+
   // ---------- Clips : cartes (miniature + infos sur 2 lignes) ----------
-  const SORTS = ["DATE", "BAND", "SONG", "COUNTRY", "VIDEO'S TYPE", "CHANNEL", "DURATION"];
+  const SORTS = ["DATE", "VIEWS", "BAND", "SONG", "COUNTRY", "VIDEO'S TYPE", "CHANNEL", "DURATION"];
   function syncSortBar() {
     const box = $("#sortbox"); if (!box) return;
     box.style.display = state.tab === "clips" ? "" : "none";
+    const al = $("#alts-label"); if (al) al.style.display = state.tab === "clips" && state.data.clips.alts && state.data.clips.alts.length ? "" : "none";
     if (state.tab !== "clips") return;
     const sel = $("#sort-sel"), hs = state.data.clips.headers;
     if (!sel.options.length) {
-      for (const n of SORTS) { const h = col(hs, n); if (h) sel.add(new Option(n === "BAND" ? "Groupe" : n === "SONG" ? "Titre" : n === "DATE" ? "Date" : n === "COUNTRY" ? "Pays" : n === "VIDEO'S TYPE" ? "Type" : n === "CHANNEL" ? "Chaîne" : "Durée", h)); }
+      for (const n of SORTS) { const h = col(hs, n); if (h) sel.add(new Option(n === "BAND" ? "Groupe" : n === "SONG" ? "Titre" : n === "DATE" ? "Date" : n === "VIEWS" ? "Vues" : n === "COUNTRY" ? "Pays" : n === "VIDEO'S TYPE" ? "Type" : n === "CHANNEL" ? "Chaîne" : "Durée", h)); }
       sel.onchange = () => { state.sort = { col: sel.value, desc: state.sort.desc }; state.page = 1; render(); };
       $("#sort-dir").onclick = () => { state.sort = { col: state.sort.col, desc: !state.sort.desc }; render(); };
     }
@@ -418,7 +459,7 @@
   function clipCard(r, i) {
     const c = CONFIG.clips, h = state.data.clips.headers, g = (n) => { const k = col(h, n); return k ? clean(r[k]) : ""; };
     const url = g(c.urlCol), id = ytId(url), band = g(c.bandCol), feat = g("FEAT"), dur = g("DURATION").replace(/^00:/, "");
-    const used = new Set([c.urlCol, c.bandCol, c.titleCol, "FEAT", "DURATION", c.favCol, "VIDEO'S TYPE", "CHANNEL", "COUNTRY", "STYLE FROM SOURCES", c.dateCol, "EXTRA INFO", ...c.hide].map(norm));
+    const used = new Set([c.urlCol, c.bandCol, c.titleCol, "FEAT", "DURATION", c.favCol, "VIDEO'S TYPE", "CHANNEL", "COUNTRY", "STYLE FROM SOURCES", c.dateCol, "EXTRA INFO", "VIEWS", "VIEWS DATE", "ALT OF", "VERSIONS", ...c.hide].map(norm));
     const chip = (cls, v, pre = "") => v ? `<span class="cc ${cls}">${pre}${esc(v)}</span>` : "";
     const style = g("STYLE FROM SOURCES").split(/[\n,]+/).map((x) => x.trim()).filter(Boolean).join(" · ");
     const extra = h.filter((x) => !used.has(norm(x)) && !/^column \d+$/i.test(x) && clean(r[x])).map((x) => chip("", `${lab(x)} : ${clean(r[x])}`)).join("");
@@ -431,7 +472,9 @@
         <div class="cl1"><b class="csong">${esc(g(c.titleCol))}</b>${feat ? ` <span class="cfeat">ft. ${esc(feat)}</span>` : ""}
           <span class="csep">—</span>${r.__k ? `<button class="link-btn" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span>${esc(band)}</span>`}
           ${isFav(r) ? '<span class="star">★</span>' : ""}${play ? "" : " " + searchLink(r)}</div>
-        <div class="cl2">${chip("ctype " + kindClass(type), type)}${country ? `<span class="cc ccountry">${typeof flagImg === "function" ? flagImg(country) : ""}${esc(country)}</span>` : ""}${chip("cstyle", style, "🎸 ")}${chip("cchan", g("CHANNEL"), "🏷 ")}${chip("cdate", g(c.dateCol), "📅 ")}${extra}</div>
+        <div class="cl2">${chip("ctype " + kindClass(type), type)}${country ? `<span class="cc ccountry">${typeof flagImg === "function" ? flagImg(country) : ""}${esc(country)}</span>` : ""}${chip("cstyle", style, "🎸 ")}${chip("cchan", g("CHANNEL"), "🏷 ")}${chip("cdate", g(c.dateCol), "📅 ")}${viewsChip(r)}${extra}</div>
+        ${r.__alts ? `<button class="calt-btn" data-alts="${i}">▾ ${r.__alts.length} autre${r.__alts.length > 1 ? "s" : ""} version${r.__alts.length > 1 ? "s" : ""}</button><div class="calts hidden" id="alts${i}"></div>` : ""}
+        ${r.__altOf ? `<div class="cl3">Autre version de « ${esc(clean(r.__altOf[col(h, c.titleCol)]))} »</div>` : ""}
         ${g("EXTRA INFO") ? `<div class="cl3">${esc(g("EXTRA INFO"))}</div>` : ""}
       </div></article>`;
   }
@@ -474,6 +517,20 @@
     };
   }
 
+  function toggleAlts(btn, row) {
+    const box = $("#alts" + btn.dataset.alts), open = box.classList.toggle("hidden") === false;
+    btn.textContent = btn.textContent.replace(/^[▾▴]/, open ? "▴" : "▾");
+    if (!open || box.dataset.done) return;
+    box.dataset.done = 1;
+    const h = state.data.clips.headers, g = (r, n) => { const k = col(h, n); return k ? clean(r[k]) : ""; };
+    box.innerHTML = row.__alts.map((a, j) => {
+      const id = ytId(g(a, CONFIG.clips.urlCol)), t = g(a, "VIDEO'S TYPE");
+      return `<div class="calt"><div class="cthumb calt-th" data-altplay="${j}" role="button">${id ? window.__thumbHTML(id) : ""}<span class="vplay">▶</span></div>
+        <div class="calt-body"><span class="cc ctype ${kindClass(t)}">${esc(t)}</span> ${esc(g(a, "CHANNEL"))} <span class="muted">· ${esc(g(a, CONFIG.clips.dateCol))}</span> ${viewsChip(a)}</div>
+        <button class="qbtn" data-altq="${j}" title="Ajouter à la playlist">＋</button></div>`;
+    }).join("");
+  }
+
   function renderCards() {
     const rows = filtered();
     const size = CONFIG.pageSize, pages = Math.max(1, Math.ceil(rows.length / size));
@@ -486,6 +543,9 @@
     $("#clist").onclick = (e) => {
       const card = e.target.closest(".cclip"); if (!card) return; const row = rows[+card.dataset.i];
       const q = e.target.closest("[data-q]"), band = e.target.closest("[data-band]"), play = e.target.closest("[data-clip]");
+      const ab = e.target.closest("[data-alts]"), ap = e.target.closest("[data-altplay]"), aq = e.target.closest("[data-altq]");
+      if (ab) { toggleAlts(ab, row); return; }
+      if (ap || aq) { const a = (row.__alts || [])[+(ap || aq).dataset[ap ? "altplay" : "altq"]]; if (a) { if (ap) openClip(a); else if (window.PLAYER) window.PLAYER.add(a); } return; }
       if (q) { if (window.PLAYER) window.PLAYER.add(row); }
       else if (band) openBand(band.dataset.band);
       else if (play) openClip(row);
@@ -523,7 +583,7 @@
       : `<p><a href="${esc(url)}" target="_blank" rel="noopener">Ouvrir la vidéo ↗</a></p>`;
     const band = clean(row[col(h, c.bandCol)]);
     openModal(`<h2>${esc(band)} — ${esc(clean(row[col(h, c.titleCol)]))}</h2>${player}` +
-      dl(h, row, [c.urlCol, "Colonne 1", "ACTION", "Column 1", "ID METAL ARCHIVES"]) +
+      dl(h, row, [c.urlCol, "Colonne 1", "ACTION", "Column 1", "ID METAL ARCHIVES", "VIEWS", "VIEWS DATE", "ALT OF", "VERSIONS"]) +
       (row.__k ? `<button class="ghost" id="to-band">Voir la fiche du groupe</button>` : ""));
     const tb = $("#to-band"); if (tb) tb.onclick = () => openBand(row.__k);
   }
@@ -556,7 +616,7 @@
   }
 
   // petit "API" partagé avec views.js (accueil, carte, jeux)
-  window.APP = { dl, state, clean, esc, col, norm, sortNum, hasUrl, searchLink, bandName, ytId, openClip, openBand, gotoBands, gotoClips, switchTab };
+  window.APP = { fmtViews, agoFr, rowViews, viewsChip, dl, state, clean, esc, col, norm, sortNum, hasUrl, searchLink, bandName, ytId, openClip, openBand, gotoBands, gotoClips, switchTab };
 
   init();
 })();

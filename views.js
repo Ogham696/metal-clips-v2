@@ -188,17 +188,25 @@
         .slice(0, CONFIG.homeMax || 60);
       const shownAtStart = CONFIG.homeCount || 12, durH = H(CONFIG.ytDurationCol || "DURATION");
 
-      const clipCards = items.map(({ r }, i) => {
+      // les plus vues parmi les vidéos publiées ces N derniers jours (nécessite data/views.json : tools/update_views.py)
+      const topMs = Date.now() - (CONFIG.topDays || 30) * 864e5;
+      const topItems = (dH ? state.data.clips.rows : []).map((r) => ({ r, t: sortNum(clean(r[dH])), v: A().rowViews(r) }))
+        .filter((x) => x.v !== null && x.t !== null && x.t >= topMs).sort((a, b) => b.v - a.v).slice(0, CONFIG.topCount || 9).map((x) => x.r);
+      const refs = { L: items.map((x) => x.r), T: topItems };
+      const card = (r, ref, cls = "") => {
         const url = uH ? clean(r[uH]) : "", id = ytId(url), band = clean(r[bH]);
-        const kind = clean(r[H("VIDEO'S TYPE")] || "");
-        const dur = durH ? clean(r[durH]) : "";
-        return `<article class="vcard${i >= shownAtStart ? " vmore" : ""}">
-          <button class="vthumb" ${hasUrl(r) ? `data-play="${i}"` : ""} aria-label="Lire">${id ? thumbImg(id) : ""}
+        const kind = clean(r[H("VIDEO'S TYPE")] || ""), dur = durH ? clean(r[durH]) : "";
+        return `<article class="vcard${cls}">
+          <button class="vthumb" ${hasUrl(r) ? `data-play="${ref}"` : ""} aria-label="Lire">${id ? thumbImg(id) : ""}
             <span class="vplay">▶</span>${kind ? `<span class="vkind">${esc(kind)}</span>` : ""}${dur ? `<span class="vdur">${esc(dur.replace(/^00:/, ""))}</span>` : ""}</button>
           <div class="vbody"><h3 class="vsong">${esc(clean(r[tH]))}</h3>
             ${r.__k ? `<button class="link-btn card-band" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span class="card-band">${esc(band)}</span>`}
-            <div class="vdate">${esc(clean(r[dH]))}${hasUrl(r) ? `<button class="vq" data-qadd="${i}" title="Ajouter à la playlist">＋ Playlist</button>` : ""}</div></div></article>`;
-      }).join("");
+            <div class="vdate">${esc(clean(r[dH]))} ${A().viewsChip(r)}${hasUrl(r) ? `<button class="vq" data-qadd="${ref}" title="Ajouter à la playlist">＋ Playlist</button>` : ""}</div></div></article>`;
+      };
+      const topCards = topItems.map((r, i) => card(r, "T" + i)).join("");
+
+      const clipCards = items.map(({ r }, i) => card(r, "L" + i, i >= shownAtStart ? " vmore" : "")).join("");
+      
 
       // 3 vignettes inclinées à droite de l'en-tête (les clips les plus récents)
       const heroThumbs = items.slice(0, 3).map(({ r }) => ytId(uH ? clean(r[uH]) : "")).filter(Boolean)
@@ -236,6 +244,9 @@
           ${items.length > shownAtStart ? `<div class="vmore-row"><button class="btn-alt" data-more>Voir plus</button></div>` : ""}`
           : `<p class="muted">Aucune vidéo avec une date pour le moment.</p>`}
 
+        ${topCards ? `<div class="rail-head"><h2 class="section-title">🏆 Les plus vues · ${CONFIG.topDays || 30} derniers jours</h2><button class="ghost" data-go="clips">Toutes les vidéos →</button></div>
+          <div class="vgrid">${topCards}</div>` : ""}
+
         <div id="discover"></div>
 
         <section class="gamebar">
@@ -264,10 +275,11 @@
 
       el.onclick = (e) => {
         const qa = e.target.closest("[data-qadd]");
-        if (qa) { if (window.PLAYER) window.PLAYER.add(items[+qa.dataset.qadd].r); return; }
+        const pick = (ref) => refs[ref[0]][+ref.slice(1)];
+        if (qa) { if (window.PLAYER) window.PLAYER.add(pick(qa.dataset.qadd)); return; }
         const p = e.target.closest("[data-play]"), b = e.target.closest("[data-band]"), g = e.target.closest("[data-go]"),
           s = e.target.closest("[data-short]"), r = e.target.closest("[data-rail]"), sh = e.target.closest("[data-shuffle]"), mo = e.target.closest("[data-more]");
-        if (p) A().openClip(items[+p.dataset.play].r);
+        if (p) A().openClip(pick(p.dataset.play));
         else if (s) SHORTS.open(+s.dataset.short);
         else if (r) { const rail = r.parentElement.querySelector(".rail"); rail.scrollBy({ left: +r.dataset.rail * rail.clientWidth * 0.85, behavior: "smooth" }); }
         else if (sh) drawDiscover();

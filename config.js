@@ -93,6 +93,8 @@ const CONFIG = {
   homeCount: 12,           // clips affichés au départ sur l'accueil (grille de 3 colonnes : un multiple de 3)
   homeMore: 9,             // clips ajoutés à chaque clic sur « Voir plus »
   homeMax: 60,             // nombre maximum de clips récents proposés sur l'accueil
+  topCount: 9,             // vidéos dans « Les plus vues » de l'accueil (un multiple de 3)
+  topDays: 30,             // … publiées ces N derniers jours
   discoverCount: 8,        // groupes « À découvrir » sur l'accueil
   // infos Metal Archives récupérées par tools/update_ma_cache.py (laisse vide pour tout désactiver)
   maCacheFile: "data/ma_cache.json",

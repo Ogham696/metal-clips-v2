@@ -146,3 +146,9 @@ puis ouvre http://localhost:8000.
 - Sur le site : colonne **Réseaux** (icônes cliquables) dans l'onglet Groupes, et une ligne d'icônes avec les noms dans la fiche du groupe.
 - Groupes hors Metal Archives : les mêmes champs existent dans leur fiche (interface de revue, onglet « Fiches hors Metal Archives »).
 - La chaîne YouTube du groupe est gardée pour la surveillance des chaînes de groupes (étape suivante).
+
+## Vues YouTube et doublons de titre
+
+**Vues** : `python tools/update_views.py` (lancé aussi par `update_all.py`, sauf avec `--no-views`) relève le nombre de vues dans `data/views.json`, un fichier à part, écrit seulement depuis ton PC (le robot GitHub n'y touche pas : pas de conflit). Coût : 1 unité de quota pour 50 vidéos. Relevés de moins en moins fréquents : chaque jour pour les vidéos de moins de 30 jours, chaque semaine jusqu'à 1 an, chaque mois au-delà. Chaque lancement relève au plus 400 appels (20 000 vidéos), les jamais relevées d'abord ; `--max-calls N` pour changer. Sur le site : pastille « 👁 1,2 M » sur chaque vidéo (survol ou appui = « Mis à jour il y a X jours »), tri par vues, et section **🏆 Les plus vues · 30 derniers jours** sur l'accueil (`topCount` et `topDays` dans `config.js`).
+
+**Doublons** : pour un même groupe et une même chanson, une seule vidéo est affichée, choisie par type (Official Video, puis Lyric Video, Visualizer, Video, Audio, Playthrough, Live), puis par nombre de vues. Les autres sont des « autres versions » : bouton « ▾ N autres versions » sur la carte, et case **Autres versions** dans l'onglet Vidéos pour tout voir. Rien n'est supprimé : tout est calculé à chaque `build_data.py` (colonnes `ALT OF` et `VERSIONS` de `data/clips.csv`). L'ordre de préférence est la constante `KIND_ORDER` de `tools/build_data.py`.

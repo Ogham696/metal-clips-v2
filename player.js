@@ -165,7 +165,7 @@
       const a = A(), c = this.cur; if (!c) return;
       const h = a.state.data.clips.headers, cc = CONFIG.clips;
       $("#pl-mini").textContent = `${c.band} — ${c.title}`;
-      const info = a.dl(h, c.row, [cc.urlCol, cc.titleCol, cc.bandCol, "Colonne 1", "ACTION", "Column 1", "ID METAL ARCHIVES"]);
+      const info = a.dl(h, c.row, [cc.urlCol, cc.titleCol, cc.bandCol, "Colonne 1", "ACTION", "Column 1", "ID METAL ARCHIVES", "VIEWS", "VIEWS DATE", "ALT OF", "VERSIONS"]);
       $("#pl-now").innerHTML = `<div class="pl-top">
           <div class="pl-tt"><h2>${esc(c.title)}</h2>
             <div class="pl-band">${c.k ? `<button class="link-btn" data-band="${esc(c.k)}">${esc(c.band)}</button>` : esc(c.band)}</div></div>

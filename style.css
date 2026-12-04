@@ -395,3 +395,18 @@ body.pl-drag iframe{pointer-events:none}
 .soc.ig{background:linear-gradient(45deg,#f09433,#dc2743 50%,#8a3ab9)}.soc.tw{background:#000;border:1px solid #444}
 .soc.tk{background:#111;border:1px solid #25f4ee;color:#25f4ee}.soc.bc{background:#629aa9}.soc.web{background:#6b7280}
 .socs-big{margin:10px 0 4px}.socs-big .soc{height:30px;padding:0 12px;border-radius:15px}
+
+/* ===== Vues, autres versions ===== */
+.cc.cviews{position:relative;background:rgba(250,204,21,.13);color:#fde68a;border-color:rgba(250,204,21,.28);cursor:default}
+.cc.cviews:focus{outline:none}
+.cc.cviews[data-age]:focus::after{content:attr(data-age);position:absolute;bottom:130%;left:0;background:#000;color:#fff;padding:4px 8px;border-radius:6px;white-space:nowrap;z-index:6;font-size:11px;font-weight:400}
+.vdate .cc.cviews{margin-left:6px;padding:1px 8px}
+.calt-btn{margin-top:8px;background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:14px;padding:3px 12px;font-size:12px;cursor:pointer}
+.calt-btn:hover{color:var(--text);border-color:var(--accent2)}
+.calts{margin-top:8px;display:flex;flex-direction:column;gap:6px}
+.calts.hidden{display:none}
+.calt{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.03);border-radius:8px;padding:4px 6px}
+.calt-th{width:96px;flex:none;border-radius:6px}
+.calt-th .vplay{width:24px;height:24px;font-size:10px}
+.calt-body{flex:1;min-width:0;font-size:13px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.calt .qbtn{margin:0;flex:none}
