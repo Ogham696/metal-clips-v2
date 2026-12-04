@@ -23,7 +23,7 @@ SHORT_COLUMNS = ["SHORT'S URL", "TITLE", "CHANNEL", "BAND", "ID METAL ARCHIVES",
 MAX_SHORTS = 500
 SHORTS_DAYS = 7        # on ne propose que les Shorts des 7 derniers jours, jamais plus
 BAND_COLUMNS = ["ID metal-archives", "Band", "Country of origin", "Location", "Formed in", "Genre", "Themes",
-                "Status", "Years active", "Label", "URL Logo"]
+                "Status", "Years active", "Label", "URL Logo", "Spotify", "YouTube", "Facebook", "Instagram", "Twitter", "TikTok", "Bandcamp", "Website"]
 
 
 def main():

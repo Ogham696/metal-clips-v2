@@ -85,8 +85,8 @@ async function ignoreV(id){await post("/api/video",{id,ignore:true});toast("Igno
 function ignCard(v,i){return `<div class="card"><div class="vid">${thumb(v.id)}<span><b>${esc(v.title)}</b><br>${esc(v.channel)} <span class="tag">${esc(v.reason)}</span></span></div>
   <div class="row"><input id="ib${i}" placeholder="Groupe" list="names"><input id="is${i}" placeholder="Titre"><button class="b" onclick="keepV(${i})">Garder</button></div></div>`}
 async function keepV(i){const v=S.ignored[i];await post("/api/video",{id:v.id,band:$("#ib"+i).value,song:$("#is"+i).value});toast("Remise en jeu");load()}
-const EX=["Band","Country of origin","Location","Formed in","Genre","Themes","Status","Years active","Label","URL Logo"];
-const EXL={"Band":"Nom du groupe","Country of origin":"Pays (en anglais, ex. Belgium)","Location":"Ville (ex. Liège)","Formed in":"Année de formation","Genre":"Genre","Themes":"Thèmes","Status":"Statut (Active, Split-up…)","Years active":"Années d'activité","Label":"Label","URL Logo":"Adresse de l'image du logo"};
+const EX=["Band","Country of origin","Location","Formed in","Genre","Themes","Status","Years active","Label","URL Logo","Spotify","YouTube","Facebook","Instagram","Twitter","TikTok","Bandcamp","Website"];
+const EXL={"Band":"Nom du groupe","Country of origin":"Pays (en anglais, ex. Belgium)","Location":"Ville (ex. Liège)","Formed in":"Année de formation","Genre":"Genre","Themes":"Thèmes","Status":"Statut (Active, Split-up…)","Years active":"Années d'activité","Label":"Label","URL Logo":"Adresse de l'image du logo","Spotify":"Spotify (adresse)","YouTube":"Chaîne YouTube (adresse)","Facebook":"Facebook (adresse)","Instagram":"Instagram (adresse)","Twitter":"X / Twitter (adresse)","TikTok":"TikTok (adresse)","Bandcamp":"Bandcamp (adresse)","Website":"Site officiel (adresse)"};
 function newExtraFor(kind,i){const b=S[kind][i],id=mk(kind,i);newExtra(b.name,{link_key:b.key,link_ids:checkedIds(id),link_skip:skippedIds(id),link_rest:!!$("#rest"+id)?.checked})}
 function newExtra(name,link){tab="extra";editing={"ID metal-archives":"","Band":name||"",...(link||{})};render();scrollTo(0,0)}
 function extraView(){

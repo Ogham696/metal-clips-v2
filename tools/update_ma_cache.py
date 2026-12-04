@@ -26,6 +26,7 @@ Le script est poli avec Metal Archives : une requête environ par seconde, et il
 tout seul si le site commence à refuser les demandes.
 """
 import argparse
+from urllib.parse import urlparse
 import csv
 import datetime as dt
 import io
@@ -160,6 +161,74 @@ def days_since(iso):
 
 
 # ---------------------------------------------------------------- Metal Archives
+_HTTP = {}      # session curl_cffi partagée (remplie par install_browser_http) : sert aussi à lire l'onglet « liens »
+LINKS_URL = "https://www.metal-archives.com/link/ajax-list/type/band/id/{id}"
+PLATFORMS = ("spotify", "youtube", "facebook", "instagram", "twitter", "tiktok", "bandcamp", "website")
+
+
+def platform_of(url):
+    host = re.sub(r"^(www|m|open|mobile)\.", "", (urlparse(url).netloc or "").lower())
+    for plat, doms in (("spotify", ("spotify.com",)), ("youtube", ("youtube.com", "youtu.be")), ("facebook", ("facebook.com", "fb.com")),
+                       ("instagram", ("instagram.com",)), ("twitter", ("twitter.com", "x.com")), ("tiktok", ("tiktok.com",)),
+                       ("bandcamp", ("bandcamp.com",))):
+        if any(host == d or host.endswith("." + d) for d in doms):
+            return plat
+    return None
+
+
+def parse_links(html):
+    """Page « liens » d'un groupe sur Metal Archives -> {spotify: url, youtube: url, …}.
+    On prend en priorité les liens de la section « Official », sinon « Unofficial » ; marchandise, labels, tablatures… sont ignorés."""
+    found = {}
+    has_headers = bool(re.search(r'id="header_', html))
+    section = "" if has_headers else "official"
+    for row in re.split(r"(?i)<tr", html):
+        m = re.search(r'id="header_([^"]+)"', row)
+        if m:
+            section = m.group(1).strip().lower()
+            continue
+        rank = 0 if section.startswith("official") and "merch" not in section else 1 if section.startswith("unofficial") else None
+        if rank is None:
+            continue
+        for url in re.findall(r'href="(https?://[^"]+)"', row):
+            if "metal-archives.com" in url:
+                continue
+            plat = platform_of(url) or ("website" if rank == 0 else None)
+            if plat and (plat not in found or rank < found[plat][0]):
+                found[plat] = (rank, url.replace("&amp;", "&"))
+    return {p: u for p, (_, u) in found.items()}
+
+
+def fetch_links(band_id):
+    """Réseaux sociaux et chaîne YouTube du groupe (une requête). None si la connexion type Chrome n'est pas en place."""
+    if not _HTTP:
+        return None
+    for wait in RATE_LIMIT_WAITS + (None,):
+        r = _HTTP["session"].get(LINKS_URL.format(id=band_id), headers={**_HTTP["headers"], "X-Requested-With": "XMLHttpRequest"}, timeout=30)
+        if r.status_code != 429 or wait is None:
+            break
+        print(f"   (429 : Metal Archives demande de ralentir, pause de {wait} s)", flush=True)
+        time.sleep(wait)
+    r.raise_for_status()
+    return parse_links(r.text)
+
+
+def add_links(rec, band_id):
+    """Ajoute les liens à la fiche ; sans erreur, la date « links_checked » est posée (sinon on réessaiera au prochain passage)."""
+    try:
+        lk = fetch_links(band_id)
+    except Exception as e:  # noqa: BLE001
+        print(f"   (liens indisponibles : {type(e).__name__}: {str(e)[:80]})", file=sys.stderr)
+        return False
+    if lk is None:
+        return False
+    for p in PLATFORMS:
+        rec.pop(p, None)
+    rec.update(lk)
+    rec["links_checked"] = today()
+    return True
+
+
 def install_browser_http(cookie=""):
     """Metal Archives (Cloudflare) refuse les requêtes Python classiques (403).
     On remplace la couche HTTP d'enmet par curl_cffi, qui imite l'empreinte d'un vrai Chrome.
@@ -177,6 +246,7 @@ def install_browser_http(cookie=""):
     headers = {"Accept-Language": "en-US,en;q=0.9"}
     if cookie:
         headers["Cookie"] = cookie
+    _HTTP["session"], _HTTP["headers"] = session, headers
 
     def _get(self, resource):
         url = urljoin(pages._METALLUM_URL, resource)
@@ -305,6 +375,9 @@ def main():
                 todo.append(i)  # nouveau clip : statut, logo, label… ont peut-être changé
         # d'abord les groupes jamais interrogés
         todo.sort(key=lambda i: i in cache)
+    links_only = [] if args.only else [i for i, _ in entries if i not in todo and (cache.get(i) or {}).get("country") is not None
+                                       and not (cache.get(i) or {}).get("error") and not (cache.get(i) or {}).get("links_checked")]
+    todo += links_only                   # fiches déjà relevées mais sans les liens : une seule requête chacune
     if args.limit and len(todo) > args.limit:
         print(f"{len(todo)} à interroger ; limité à {args.limit} pour cette fois (le reste suivra au prochain passage).")
         todo = todo[: args.limit]
@@ -338,10 +411,25 @@ def main():
         for n, band_id in enumerate(todo, 1):
             label = f"[{n}/{len(todo)}] {band_id} {names.get(band_id, '')}".strip()
             try:
+                if band_id in links_only:
+                    rec = dict(cache[band_id])
+                    ok_links = add_links(rec, band_id)
+                    cache[band_id] = rec
+                    print(f"{label} -> liens : {(', '.join(p for p in PLATFORMS if p in rec) or 'aucun') if ok_links else 'ÉCHEC'}")
+                    streak = 0 if ok_links else streak + 1
+                    if streak >= MAX_CONSECUTIVE_FAILURES:
+                        print(f"\n{streak} échecs d'affilée : arrêt (reprise au prochain passage).", file=sys.stderr)
+                        return EXIT_BLOCKED
+                    if n % 25 == 0:
+                        save_cache(cache)
+                    time.sleep(max(0.0, args.delay))
+                    continue
                 cache[band_id] = fetch_band(band_id)
+                time.sleep(min(1.0, args.delay))
+                add_links(cache[band_id], band_id)
                 ok += 1
                 streak = 0
-                print(f"{label} -> {cache[band_id].get('country', '?')}")
+                print(f"{label} -> {cache[band_id].get('country', '?')} ({', '.join(p for p in PLATFORMS if p in cache[band_id]) or 'pas de liens'})")
             except Exception as e:  # noqa: BLE001
                 if classify(e) == "not_found":
                     cache[band_id] = {"error": "not_found", "checked": today()}

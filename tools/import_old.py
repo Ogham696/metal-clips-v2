@@ -20,7 +20,7 @@ import sys
 import mc_common as C
 
 EXTRA_COLUMNS = ["ID metal-archives", "Band", "Country of origin", "Location", "Formed in", "Genre", "Themes",
-                 "Status", "Years active", "Label", "URL Logo"]
+                 "Status", "Years active", "Label", "URL Logo", "Spotify", "YouTube", "Facebook", "Instagram", "Twitter", "TikTok", "Bandcamp", "Website"]
 
 
 def norm(h):
