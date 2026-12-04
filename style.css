@@ -410,3 +410,10 @@ body.pl-drag iframe{pointer-events:none}
 .calt-th .vplay{width:24px;height:24px;font-size:10px}
 .calt-body{flex:1;min-width:0;font-size:13px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .calt .qbtn{margin:0;flex:none}
+
+/* onglets du top (30 jours / tous les temps) */
+.toptabs{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:3px;gap:2px}
+.toptabs button{background:transparent;border:0;color:var(--muted);padding:5px 14px;border-radius:16px;cursor:pointer;font-size:13px}
+.toptabs button:hover{color:var(--text)}
+.toptabs button.on{background:var(--accent);color:#fff}
+.vgrid.hidden{display:none}

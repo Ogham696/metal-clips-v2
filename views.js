@@ -192,7 +192,10 @@
       const topMs = Date.now() - (CONFIG.topDays || 30) * 864e5;
       const topItems = (dH ? state.data.clips.rows : []).map((r) => ({ r, t: sortNum(clean(r[dH])), v: A().rowViews(r) }))
         .filter((x) => x.v !== null && x.t !== null && x.t >= topMs).sort((a, b) => b.v - a.v).slice(0, CONFIG.topCount || 9).map((x) => x.r);
-      const refs = { L: items.map((x) => x.r), T: topItems };
+      // les plus vues de tous les temps
+      const topAll = (dH ? state.data.clips.rows : []).map((r) => ({ r, v: A().rowViews(r) })).filter((x) => x.v !== null)
+        .sort((a, b) => b.v - a.v).slice(0, CONFIG.topCount || 9).map((x) => x.r);
+      const refs = { L: items.map((x) => x.r), T: topItems, A: topAll };
       const card = (r, ref, cls = "") => {
         const url = uH ? clean(r[uH]) : "", id = ytId(url), band = clean(r[bH]);
         const kind = clean(r[H("VIDEO'S TYPE")] || ""), dur = durH ? clean(r[durH]) : "";
@@ -204,6 +207,7 @@
             <div class="vdate">${esc(clean(r[dH]))} ${A().viewsChip(r)}${hasUrl(r) ? `<button class="vq" data-qadd="${ref}" title="Ajouter à la playlist">＋ Playlist</button>` : ""}</div></div></article>`;
       };
       const topCards = topItems.map((r, i) => card(r, "T" + i)).join("");
+      const allCards = topAll.map((r, i) => card(r, "A" + i)).join("");
 
       const clipCards = items.map(({ r }, i) => card(r, "L" + i, i >= shownAtStart ? " vmore" : "")).join("");
       
@@ -244,8 +248,10 @@
           ${items.length > shownAtStart ? `<div class="vmore-row"><button class="btn-alt" data-more>Voir plus</button></div>` : ""}`
           : `<p class="muted">Aucune vidéo avec une date pour le moment.</p>`}
 
-        ${topCards ? `<div class="rail-head"><h2 class="section-title">🏆 Les plus vues · ${CONFIG.topDays || 30} derniers jours</h2><button class="ghost" data-go="clips">Toutes les vidéos →</button></div>
-          <div class="vgrid">${topCards}</div>` : ""}
+        ${topCards || allCards ? `<div class="rail-head"><h2 class="section-title">🏆 Les plus vues</h2>
+          <div class="toptabs" role="tablist"><button class="on" data-toptab="30" role="tab">${CONFIG.topDays || 30} derniers jours</button><button data-toptab="all" role="tab">De tous les temps</button></div></div>
+          <div class="vgrid" id="top30">${topCards || '<p class="muted">Pas encore de vues pour les vidéos récentes (lance update_all).</p>'}</div>
+          <div class="vgrid hidden" id="topall">${allCards}</div>` : ""}
 
         <div id="discover"></div>
 
@@ -275,6 +281,13 @@
 
       el.onclick = (e) => {
         const qa = e.target.closest("[data-qadd]");
+        const tt = e.target.closest("[data-toptab]");
+        if (tt) {
+          el.querySelectorAll("[data-toptab]").forEach((x) => x.classList.toggle("on", x === tt));
+          $("#top30").classList.toggle("hidden", tt.dataset.toptab !== "30");
+          $("#topall").classList.toggle("hidden", tt.dataset.toptab !== "all");
+          return;
+        }
         const pick = (ref) => refs[ref[0]][+ref.slice(1)];
         if (qa) { if (window.PLAYER) window.PLAYER.add(pick(qa.dataset.qadd)); return; }
         const p = e.target.closest("[data-play]"), b = e.target.closest("[data-band]"), g = e.target.closest("[data-go]"),
