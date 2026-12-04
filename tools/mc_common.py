@@ -15,6 +15,7 @@ CHANNELS_FILE = DATA / "channels.json"
 LINKS_FILE = DATA / "links.json"        # vidéo -> groupe Metal Archives (confirmé ou « à confirmer »)
 NAMES_FILE = DATA / "ma_names.json"      # résultat de la recherche Metal Archives pour chaque nom de groupe
 MA_CACHE_FILE = DATA / "ma_cache.json"
+VIEWS_FILE = DATA / "views.json"        # vidéo -> nombre de vues YouTube et date du relevé (écrit seulement depuis le PC)
 CLIPS_CSV = DATA / "clips.csv"
 BANDS_CSV = DATA / "bands.csv"
 REVIEW_FILE = DATA / "to_review.txt"

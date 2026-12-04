@@ -18,7 +18,10 @@ import mc_common as C
 import mc_identify as I
 
 CLIP_COLUMNS = ["BAND", "SONG", "FEAT", "EXTRA INFO", "CLIP'S URL", "VIDEO'S TYPE", "CHANNEL",
-                "ID METAL ARCHIVES", "STYLE FROM SOURCES", "COUNTRY", "DATE", "DURATION"]
+                "ID METAL ARCHIVES", "STYLE FROM SOURCES", "COUNTRY", "DATE", "DURATION",
+                "VIEWS", "VIEWS DATE", "ALT OF", "VERSIONS"]
+# ordre de préférence entre les versions d'une même chanson : la première est affichée, les autres sont « autres versions »
+KIND_ORDER = {"Official Video": 0, "Lyric Video": 1, "Visualizer": 2, "Video": 3, "Audio": 4, "Playthrough": 5, "Live": 6}
 SHORT_COLUMNS = ["SHORT'S URL", "TITLE", "CHANNEL", "BAND", "ID METAL ARCHIVES", "DATE", "DURATION"]
 MAX_SHORTS = 500
 SHORTS_DAYS = 7        # on ne propose que les Shorts des 7 derniers jours, jamais plus
@@ -32,9 +35,29 @@ def main():
     links = C.load_json(C.LINKS_FILE)
     names = C.load_json(C.NAMES_FILE)
     channels = C.load_json(C.CHANNELS_FILE)
+    views = C.load_json(C.VIEWS_FILE)
 
     # ---- clips.csv
     shown = [r for r in recs if r["status"] == "ok"]
+
+    # ---- doublons : même groupe + même chanson = une seule vidéo mise en avant, les autres deviennent « autres versions »
+    def nviews(r):
+        return (views.get(r["id"]) or {}).get("v", -1)
+
+    groups = {}
+    for r in shown:
+        sk = I.key(r["song"])
+        if sk:
+            groups.setdefault((r["ma_id"] or "n:" + I.key(r["band"]), sk), []).append(r)
+    alt_of, n_alts = {}, {}
+    for members in groups.values():
+        if len(members) < 2:
+            continue
+        members.sort(key=lambda r: (KIND_ORDER.get(r["kind"], 3), -nviews(r), r["published"] or "", r["id"]))
+        main = members[0]
+        for r in members[1:]:
+            alt_of[r["id"]] = main["id"]
+        n_alts[main["id"]] = len(members) - 1
     C.DATA.mkdir(parents=True, exist_ok=True)
     with open(C.CLIPS_CSV, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -43,7 +66,9 @@ def main():
             ma = ma_cache.get(r["ma_id"]) if r["ma_id"] else None
             band = (ma or {}).get("name") if ma and not ma.get("error") and ma.get("name") else r["band"]
             w.writerow([band, r["song"], r["feat"], "", f"https://www.youtube.com/watch?v={r['id']}", r["kind"], r["channel"],
-                        r["ma_id"], "", "", C.fmt_date_fr(r["published"]), C.fmt_duration(r["duration"])])
+                        r["ma_id"], "", "", C.fmt_date_fr(r["published"]), C.fmt_duration(r["duration"]),
+                        nviews(r) if nviews(r) >= 0 else "", (views.get(r["id"]) or {}).get("t", "") if nviews(r) >= 0 else "",
+                        f"https://www.youtube.com/watch?v={alt_of[r['id']]}" if r["id"] in alt_of else "", n_alts.get(r["id"], "")])
 
     # ---- shorts.csv : les Shorts (liste officielle YouTube), pour le fil vertical de l'accueil
     cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=SHORTS_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -116,7 +141,7 @@ def main():
     C.REVIEW_FILE.write_text("\n".join(out) + "\n", encoding="utf-8")
 
     n_id = sum(1 for r in shown if r["ma_id"])
-    print(f"{len(shown)} clips ({n_id} liés à Metal Archives), {len(review)} titres à vérifier, "
+    print(f"{len(shown) - len(alt_of)} clips affichés + {len(alt_of)} autres versions ({n_id} liés à Metal Archives), {len(review)} titres à vérifier, "
           f"{sum(len(v) for v in todo_by_name.values())} vidéos à confirmer, {len(ign)} vidéos ignorées. Fichiers : data/clips.csv, data/bands.csv, data/to_review.txt")
     return 0
 

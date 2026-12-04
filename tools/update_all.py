@@ -27,7 +27,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 # fichiers envoyés sur GitHub (ni le dossier export/, ni la clé d'API)
-PUSH_PATHS = ["data/videos.json", "data/channels.json", "data/links.json", "data/ma_names.json", "data/ma_cache.json",
+PUSH_PATHS = ["data/videos.json", "data/channels.json", "data/links.json", "data/ma_names.json", "data/views.json", "data/ma_cache.json",
               "data/clips.csv", "data/shorts.csv", "data/bands.csv", "data/to_review.txt", "input"]
 
 
@@ -110,7 +110,10 @@ def main():
     codes = []
     if do_push:
         pull()
-    codes.append(run("fetch_channels.py", *(["--full"] if full else [])))
+    fetched = run("fetch_channels.py", *(["--full"] if full else []))
+    codes.append(fetched)
+    if fetched != 3 and "--no-views" not in argv:        # 3 = quota YouTube épuisé : on ne tente pas les vues
+        codes.append(run("update_views.py"))
     codes.append(run("resolve_bands.py", *limit))
     codes.append(run("build_data.py"))
     codes.append(run("update_ma_cache.py", *limit))
