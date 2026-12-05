@@ -206,8 +206,20 @@
             ${r.__k ? `<button class="link-btn card-band" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span class="card-band">${esc(band)}</span>`}
             <div class="vdate">${esc(clean(r[dH]))} ${A().viewsChip(r)}${hasUrl(r) ? `<button class="vq" data-qadd="${ref}" title="Ajouter à la playlist">＋ Playlist</button>` : ""}</div></div></article>`;
       };
-      const topCards = topItems.map((r, i) => card(r, "T" + i)).join("");
-      const allCards = topAll.map((r, i) => card(r, "A" + i)).join("");
+      // classement : une ligne par vidéo (rang, miniature, titre/groupe, vues)
+      const rankRow = (r, ref, n) => {
+        const url = uH ? clean(r[uH]) : "", id = ytId(url), band = clean(r[bH]);
+        const kind = clean(r[H("VIDEO'S TYPE")] || ""), dur = durH ? clean(r[durH]) : "";
+        return `<article class="rrow">
+          <span class="rnum${n <= 3 ? " r" + n : ""}">${n}</span>
+          <button class="rthumb" ${hasUrl(r) ? `data-play="${ref}"` : ""} aria-label="Lire">${id ? thumbImg(id) : ""}<span class="vplay">▶</span>${dur ? `<span class="vdur">${esc(dur.replace(/^00:/, ""))}</span>` : ""}</button>
+          <div class="rbody"><h3 class="vsong">${esc(clean(r[tH]))}</h3>
+            ${r.__k ? `<button class="link-btn card-band" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span class="card-band">${esc(band)}</span>`}
+            <div class="vdate">${kind ? `<span class="rkind">${esc(kind)}</span>` : ""}${esc(clean(r[dH]))}</div></div>
+          <div class="rviews">${A().viewsChip(r)}${hasUrl(r) ? `<button class="vq" data-qadd="${ref}" title="Ajouter à la playlist">＋</button>` : ""}</div></article>`;
+      };
+      const topCards = topItems.map((r, i) => rankRow(r, "T" + i, i + 1)).join("");
+      const allCards = topAll.map((r, i) => rankRow(r, "A" + i, i + 1)).join("");
 
       const clipCards = items.map(({ r }, i) => card(r, "L" + i, i >= shownAtStart ? " vmore" : "")).join("");
       
@@ -240,6 +252,11 @@
           </div>
         </section>
 
+        ${`<div class="rail-head"><h2 class="section-title">🏆 Les plus vues</h2>
+          <div class="toptabs" role="tablist"><button class="on" data-toptab="30" role="tab">Sorties des ${CONFIG.topDays || 30} derniers jours</button><button data-toptab="all" role="tab">De tous les temps</button></div></div>
+          <div class="toplist" id="top30">${topCards || '<p class="muted">Aucune vidéo sortie ces derniers jours avec des vues récupérées (lance update_all, ou update_views.py).</p>'}</div>
+          <div class="toplist hidden" id="topall">${allCards || '<p class="muted">Pas encore de vues récupérées (lance update_all, ou update_views.py).</p>'}</div>`}
+
         ${shortCards ? `<div class="rail-head"><h2 class="section-title">⚡ Shorts</h2><button class="ghost" data-short="0">Ouvrir le fil plein écran</button></div>
           <div class="rail-wrap"><button class="rail-btn l" data-rail="-1" aria-label="Précédent">‹</button><div class="rail shorts-rail">${shortCards}</div><button class="rail-btn r" data-rail="1" aria-label="Suivant">›</button></div>` : ""}
 
@@ -247,11 +264,6 @@
         ${items.length ? `<div class="vgrid" id="vgrid">${clipCards}</div>
           ${items.length > shownAtStart ? `<div class="vmore-row"><button class="btn-alt" data-more>Voir plus</button></div>` : ""}`
           : `<p class="muted">Aucune vidéo avec une date pour le moment.</p>`}
-
-        ${`<div class="rail-head"><h2 class="section-title">🏆 Les plus vues</h2>
-          <div class="toptabs" role="tablist"><button class="on" data-toptab="30" role="tab">Sorties des ${CONFIG.topDays || 30} derniers jours</button><button data-toptab="all" role="tab">De tous les temps</button></div></div>
-          <div class="vgrid" id="top30">${topCards || '<p class="muted">Aucune vidéo sortie ces derniers jours avec des vues récupérées (lance update_all, ou update_views.py).</p>'}</div>
-          <div class="vgrid hidden" id="topall">${allCards || '<p class="muted">Pas encore de vues récupérées (lance update_all, ou update_views.py).</p>'}</div>`}
 
         <div id="discover"></div>
 
