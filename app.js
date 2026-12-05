@@ -24,6 +24,7 @@
   const normId = (v) => clean(v).replace(/\s/g, "");
   const bandId = (row) => { const h = col(state.data.bands.headers, CONFIG.bands.maIdCol); return h ? normId(row[h]) : ""; };
   const clipId = (row) => { const h = col(state.data.clips.headers, CONFIG.clips.maIdCol); return h ? normId(row[h]) : ""; };
+  const isHttp = (u) => /^https?:\/\//i.test(u || "");
   const bandName = (row) => {
     for (const c of CONFIG.bands.nameCols) { const h = col(state.data.bands.headers, c); if (h && clean(row[h])) return clean(row[h]); }
     return "";
@@ -340,6 +341,9 @@
     return null;
   }
 
+  const nbVids = (r) => (state.clipsByBand.get(r.__k) || []).filter((c) => !c.__altOf).length;
+  const nbAll = (r) => (state.clipsByBand.get(r.__k) || []).length;        // doublons (autres versions) compris
+  const sv = (r, c) => (c === "__nv" ? String(nbAll(r)) : clean(r[c]));
   function filtered() {
     const cfg = CONFIG[state.tab], { headers } = state.data[state.tab];
     const rows = state.tab === "clips" && state.showAlts && state.data.clips.all ? state.data.clips.all : state.data[state.tab].rows;
@@ -367,7 +371,7 @@
     const { col: sc, desc } = state.sort;
     if (sc) {
       out = out.slice().sort((a, b) => {
-        const x = clean(a[sc]), y = clean(b[sc]);
+        const x = sv(a, sc), y = sv(b, sc);
         if (!x && y) return 1; if (x && !y) return -1;
         const nx = sortNum(x), ny = sortNum(y);
         const c = nx !== null && ny !== null ? nx - ny : x.localeCompare(y, undefined, { numeric: true });
@@ -446,12 +450,18 @@
   const SORTS = ["DATE", "VIEWS", "BAND", "SONG", "COUNTRY", "VIDEO'S TYPE", "CHANNEL", "DURATION"];
   function syncSortBar() {
     const box = $("#sortbox"); if (!box) return;
-    box.style.display = state.tab === "clips" ? "" : "none";
+    box.style.display = state.tab === "clips" || state.tab === "bands" ? "" : "none";
     const al = $("#alts-label"); if (al) al.style.display = state.tab === "clips" && state.data.clips.alts && state.data.clips.alts.length ? "" : "none";
-    if (state.tab !== "clips") return;
+    if (state.tab !== "clips" && state.tab !== "bands") return;
     const sel = $("#sort-sel"), hs = state.data.clips.headers;
-    if (!sel.options.length) {
-      for (const n of SORTS) { const h = col(hs, n); if (h) sel.add(new Option(n === "BAND" ? "Groupe" : n === "SONG" ? "Titre" : n === "DATE" ? "Date" : n === "VIEWS" ? "Vues" : n === "COUNTRY" ? "Pays" : n === "VIDEO'S TYPE" ? "Type" : n === "CHANNEL" ? "Chaîne" : "Durée", h)); }
+    if (sel.dataset.tab !== state.tab) {
+      sel.dataset.tab = state.tab; sel.innerHTML = "";
+      if (state.tab === "bands") {
+        const bh = state.data.bands.headers;
+        for (const [n, l] of [["Band", "Nom"], ["Country of origin", "Pays"], ["Formed in", "Formé en"], ["Genre", "Genre"], ["__nv", "Nombre de vidéos"]]) { const h = n === "__nv" ? n : col(bh, n); if (h) sel.add(new Option(l, h)); }
+      } else for (const n of SORTS) { const h = col(hs, n); if (h) sel.add(new Option(n === "BAND" ? "Groupe" : n === "SONG" ? "Titre" : n === "DATE" ? "Date" : n === "VIEWS" ? "Vues" : n === "COUNTRY" ? "Pays" : n === "VIDEO'S TYPE" ? "Type" : n === "CHANNEL" ? "Chaîne" : "Durée", h)); }
+    }
+    if (!sel.onchange) {
       sel.onchange = () => { state.sort = { col: sel.value, desc: state.sort.desc }; state.page = 1; render(); };
       $("#sort-dir").onclick = () => { state.sort = { col: state.sort.col, desc: !state.sort.desc }; render(); };
     }
@@ -487,11 +497,13 @@
   }
 
   function render() {
-    const asCards = state.tab === "clips";
-    $(".table-wrap").classList.toggle("hidden", asCards);
+    const asCards = state.tab === "clips", asBands = state.tab === "bands";
+    $(".table-wrap").classList.toggle("hidden", asCards || asBands);
     $("#clist").classList.toggle("hidden", !asCards);
+    $("#blist").classList.toggle("hidden", !asBands);
     syncSortBar();
     if (asCards) return renderCards();
+    if (asBands) return renderBandCards();
     const rows = filtered(), headers = visibleHeaders();
     const size = CONFIG.pageSize, pages = Math.max(1, Math.ceil(rows.length / size));
     state.page = Math.min(state.page, pages);
@@ -538,13 +550,53 @@
     }).join("");
   }
 
+  // ---------- Groupes : cartes ----------
+  function bandCard(r, i) {
+    const h = state.data.bands.headers, g = (n) => { const k = col(h, n); return k ? clean(r[k]) : ""; };
+    const name = bandName(r), logo = g(CONFIG.bands.logoCol), country = g("Country of origin"), loc = g("Location"), formed = g("Formed in");
+    const genres = g("Genre").split(/[\/,]+/).map((x) => x.trim()).filter(Boolean), themes = g("Themes"), status = g("Status"), years = g("Years active");
+    const nv = nbAll(r), nalt = nv - nbVids(r), sc = /active/i.test(status) && !/split|changed/i.test(status) ? "k-off" : /split/i.test(status) ? "k-live" : /on hold|unknown|changed/i.test(status) ? "k-lyr" : "k-oth";
+    const chip = (cls, t, pre = "") => (t ? `<span class="cc ${cls}">${pre}${esc(t)}</span>` : "");
+    return `<article class="bcard" data-i="${i}">
+      <div class="blogo">${isHttp(logo) ? `<img src="${esc(logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.textContent=this.alt">` : esc(name.slice(0, 1).toUpperCase())}</div>
+      <div class="bmain">
+        <h3><button class="link-btn" data-band="${esc(r.__k)}">${esc(name)}</button></h3>
+        <div class="bl1">${country ? `<span class="cc ccountry">${typeof flagImg === "function" ? flagImg(country) : ""}${esc(country)}</span>` : ""}${loc ? `<span class="bloc">📍 ${esc(loc)}</span>` : ""}</div>
+        <div class="bl2">${genres.slice(0, 4).map((x) => chip("cstyle", x)).join("")}</div>
+        ${themes ? `<div class="bthemes">${esc(themes)}</div>` : ""}
+        <div class="bl3">${chip("cdate", formed, "📅 Formé en ")}${status ? `<span class="cc ${sc}" ${years ? `title="Années d'activité : ${esc(years)}"` : ""}>${esc(status)}</span>` : ""}</div>
+      </div>
+      <div class="bside">${nv ? `<button class="btn-alt bvids" data-vids="${esc(r.__k)}">▶ ${nv} vidéo${nv > 1 ? "s" : ""}</button>${nalt ? `<span class="muted bnalt" title="Les autres versions d'une même chanson sont comptées">dont ${nalt} autre${nalt > 1 ? "s" : ""} version${nalt > 1 ? "s" : ""}</span>` : ""}` : `<span class="muted">Aucune vidéo</span>`}${socialHtml(r, false)}</div>
+    </article>`;
+  }
+  function renderBandCards() {
+    const rows = filtered();
+    const size = CONFIG.pageSize, pages = Math.max(1, Math.ceil(rows.length / size));
+    state.page = Math.min(state.page, pages);
+    const slice = rows.slice((state.page - 1) * size, state.page * size);
+    $("#status").textContent = `${rows.length} résultat${rows.length > 1 ? "s" : ""}`;
+    const totV = rows.reduce((n, r) => n + nbAll(r), 0);
+    $("#status").textContent = `${rows.length} groupe${rows.length > 1 ? "s" : ""} · ${totV.toLocaleString("fr-FR")} vidéo${totV > 1 ? "s" : ""}` + (rows.length < state.data.bands.rows.length ? ` (sur ${state.data.bands.rows.length.toLocaleString("fr-FR")} groupes)` : "");
+    $("#blist").innerHTML = slice.length ? slice.map((r) => bandCard(r, rows.indexOf(r))).join("") : `<p class="muted">Aucun groupe.</p>`;
+    $("#pager").innerHTML = `<button ${state.page <= 1 ? "disabled" : ""} data-p="-1">←</button><span>Page ${state.page} / ${pages}</span><button ${state.page >= pages ? "disabled" : ""} data-p="1">→</button>`;
+    $("#blist").onclick = (e) => {
+      const v = e.target.closest("[data-vids]"), b = e.target.closest("[data-band]");
+      if (v) gotoClips(v.dataset.vids); else if (b) openBand(b.dataset.band);
+    };
+    $("#pager").onclick = (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      state.page += +b.dataset.p; render(); window.scrollTo(0, 0);
+    };
+  }
+
   function renderCards() {
     const rows = filtered();
     const size = CONFIG.pageSize, pages = Math.max(1, Math.ceil(rows.length / size));
     state.page = Math.min(state.page, pages);
     const slice = rows.slice((state.page - 1) * size, state.page * size);
     syncDateBar();
-    $("#status").textContent = `${rows.length} résultat${rows.length > 1 ? "s" : ""}`;
+    const totC = (state.data.clips.all || state.data.clips.rows).length;
+    $("#status").textContent = `${rows.length.toLocaleString("fr-FR")} résultat${rows.length > 1 ? "s" : ""}` + (rows.length < totC ? ` (sur ${totC.toLocaleString("fr-FR")} vidéos au total)` : "");
     $("#clist").innerHTML = slice.length ? slice.map((r) => clipCard(r, rows.indexOf(r))).join("") : `<p class="muted">Aucun clip.</p>`;
     $("#pager").innerHTML = `<button ${state.page <= 1 ? "disabled" : ""} data-p="-1">←</button><span>Page ${state.page} / ${pages}</span><button ${state.page >= pages ? "disabled" : ""} data-p="1">→</button>`;
     $("#clist").onclick = (e) => {
