@@ -198,7 +198,7 @@
       const sh = state.data.shorts, idH = col(sh.headers, CONFIG.shorts.maIdCol);
       for (const r of sh.rows) { const id = idH ? normId(r[idH]) : ""; r.__k = state.bandIndex.has(id) ? id : ""; }
     }
-    $("#count-clips").textContent = state.data.clips.rows.length;
+    $("#count-clips").textContent = (state.data.clips.all || state.data.clips.rows).length; // total réel, doublons compris
     $("#count-bands").textContent = state.data.bands.rows.length;
     bindEvents();
     const fromHash = (location.hash || "").slice(1);

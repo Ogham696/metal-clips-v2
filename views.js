@@ -248,10 +248,10 @@
           ${items.length > shownAtStart ? `<div class="vmore-row"><button class="btn-alt" data-more>Voir plus</button></div>` : ""}`
           : `<p class="muted">Aucune vidéo avec une date pour le moment.</p>`}
 
-        ${topCards || allCards ? `<div class="rail-head"><h2 class="section-title">🏆 Les plus vues</h2>
-          <div class="toptabs" role="tablist"><button class="on" data-toptab="30" role="tab">${CONFIG.topDays || 30} derniers jours</button><button data-toptab="all" role="tab">De tous les temps</button></div></div>
-          <div class="vgrid" id="top30">${topCards || '<p class="muted">Pas encore de vues pour les vidéos récentes (lance update_all).</p>'}</div>
-          <div class="vgrid hidden" id="topall">${allCards}</div>` : ""}
+        ${`<div class="rail-head"><h2 class="section-title">🏆 Les plus vues</h2>
+          <div class="toptabs" role="tablist"><button class="on" data-toptab="30" role="tab">Sorties des ${CONFIG.topDays || 30} derniers jours</button><button data-toptab="all" role="tab">De tous les temps</button></div></div>
+          <div class="vgrid" id="top30">${topCards || '<p class="muted">Aucune vidéo sortie ces derniers jours avec des vues récupérées (lance update_all, ou update_views.py).</p>'}</div>
+          <div class="vgrid hidden" id="topall">${allCards || '<p class="muted">Pas encore de vues récupérées (lance update_all, ou update_views.py).</p>'}</div>`}
 
         <div id="discover"></div>
 
