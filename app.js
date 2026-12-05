@@ -431,7 +431,14 @@
   const rowViews = (r) => { const h = col(state.data.clips.headers, "VIEWS"), v = h ? parseInt(clean(r[h]), 10) : NaN; return Number.isFinite(v) && v >= 0 ? v : null; };
   function viewsChip(r) {
     const n = rowViews(r); if (n === null) return "";
-    const d = clean(r[col(state.data.clips.headers, "VIEWS DATE")] || ""), tip = d ? "Mis à jour " + agoFr(d) : "";
+    const d = clean(r[col(state.data.clips.headers, "VIEWS DATE")] || ""); let tip = d ? "Mis à jour " + agoFr(d) : "";
+    // prochaine mise à jour estimée : vidéo < 30 j → chaque jour, < 1 an → chaque semaine, sinon chaque mois
+    const t0 = isoToMs(d), pub = sortNum(clean(r[col(state.data.clips.headers, CONFIG.clips.dateCol)] || ""));
+    if (t0 !== null) {
+      const age = pub !== null && pub > 1e11 ? (Date.now() - pub) / 864e5 : 9999, every = age < 30 ? 1 : age < 365 ? 7 : 30;
+      const days = Math.ceil((t0 + every * 864e5 - Date.now()) / 864e5);
+      tip += days <= 0 ? " · prochaine mise à jour : à la prochaine passe" : days === 1 ? " · prochaine mise à jour : demain environ" : ` · prochaine mise à jour : dans ~${days} jours`;
+    }
     return `<span class="cc cviews" tabindex="0" ${tip ? `title="${esc(tip)}" data-age="${esc(tip)}"` : ""}>👁 ${fmtViews(n)}</span>`;
   }
 
