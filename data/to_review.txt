@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (4039)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (4057)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Henrik Palm: I Wanna Be Your Dork (Official Video)   [The Svart Records Channel]
 c3JA3xWDMF8 |  | Henrik Palm: I Wanna Be Your Dork |
 # Josephine (2026) | Premiere Recap (Channing Tatum, Gemma Chan, Mason Reeves)   [SUMERIAN]
@@ -224,6 +224,8 @@ XL2ai1WhpKs |  | Another Time |
 9SC5R9xd0ws |  | David Reece’s BANGALORE CHOIR “I Never Meant To” Official Music Video on BraveWords Records |
 # Doodswens: The Black Flame (Official Video) [UNCENSORED VERSION]   [The Svart Records Channel]
 ph_YfC3LmCI |  | Doodswens: The Black Flame |
+# Stratovarius Deep Unknown   [StratovariusOfficial]
+obXw5vfLU_w |  | Stratovarius Deep Unknown |
 # Episode 2: In Conversation With Michael Sweet of Stryper   [Frontiers Music srl]
 7ff7BBKJuRk |  | Episode 2: In Conversation With Michael Sweet of Stryper |
 # Key highlights from our Frontiers Music 30th Anniversary Celebration   [Frontiers Music srl]
@@ -600,10 +602,8 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 JqrRCDL5wog |  | CARTILAGE 'Tales From The Entrails: A Necrology' |
 # Jack Starr “Rise Up” Official Music Video from Out Of The Darkness Part II on BraveWords Records   [BraveWords Records]
 rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The Darkness Part II on BraveWords Records |
-# ESCARNIUM 'Relentless Katabasis' (Track Premiere from 'Inexorable Entropy')   [Everlasting Spew Records]
-DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 
-## À confirmer (8217 vidéos, 1345 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (8781 vidéos, 1489 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # THE OCEAN (78 vidéos) :
@@ -1222,6 +1222,8 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    3540589627  France  Epic Black Metal  [Active, 2026-present]
 # HORISONT (11 vidéos) :
 #    113636  Romania  Progressive Metal  [Split-up, N/A]
+# PARADISE LOST (11 vidéos) :
+#    191  United Kingdom  Doom/Death Metal, Gothic Metal/Rock  [Active, 1988-present]
 # NIGHTWISH (11 vidéos) :
 #    39  Finland  Symphonic Power Metal (early); Symphonic Metal (later)  [Active, 1996-present]
 # Eighteen Visions (11 vidéos) :
@@ -1594,24 +1596,10 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    33315  Sweden  Black Metal  [Split-up, 2002-2013]
 #    3540389555  United States  Sludge/Doom/Heavy Metal  [Split-up, 1993-1996]
 #    66324  Italy  Groove/Thrash Metal  [Split-up, 1998-?]
-# THUNDER (8 vidéos) :
-#    102755  Brazil  Black Metal  [Active, 2004-present]
-#    50428  Czechia  Heavy Metal  [Split-up, 1999-?]
-#    102697  France  Heavy Metal/Hard Rock  [Split-up, 1984-1990]
-#    35899  France  Black Metal  [Split-up, ?-2003]
-#    3051  Germany  Heavy Metal  [Split-up, 1981-1985]
-#    41870  Italy  Heavy Metal  [Changed name, 1982-?, ?-? (as Schwartz)]
-#    42256  Poland  Pagan Black Metal  [Split-up, 1994-?]
-#    3540426260  Sweden  Melodic Heavy Metal/Hard Rock  [Split-up, 1987-1989]
-#    96100  United States  Heavy/Power Metal  [Split-up, 1986-1987 (as Cutthroat), 1987-?]
-#    3540458904  United Kingdom  Heavy/Stoner Metal  [Active, N/A]
-#    54077  Sweden  Power Metal  [Split-up, 1999-?]
-#    3540328564  Colombia  Heavy Metal  [Split-up, 2007-?, 2016-2022]
-#    107939  United States  Heavy Metal  [Split-up, 1978-1980]
 
-## Vidéos confirmées par chanson : 19763
+## Vidéos confirmées par chanson : 20549
 
-## Groupes introuvables sur Metal Archives (1177) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (1272) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Dance Gavin Dance (353 vidéos)
 # August Burns Red (169 vidéos)
 # I See Stars (143 vidéos)
@@ -2013,11 +2001,14 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # TOXPACK (16 vidéos)
 # AWAKE THE DREAMER (16 vidéos)
 
-## Vidéos ignorées automatiquement (33935) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (36739) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         BERIEDIR - Diva #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  hSAa8FEctgs
+# short         Would you change anything about your favorite Stratovarius album? 🤘 #Stratovarius #Powermetal   [Stratovarius Official]  3CjngF0hx10
+# short         ARCH ENEMY LIVE IN LATIN AMERICA 2027   [Arch Enemy]  FQC-dn0eKiA
 # album complet Nekyian - Impure Stargazing (Full Album)   [Black Metal Promotion]  Cbbm_-nZKzw
 # short         AXDXT "ROBO NEANT" OUT NOW!   [SLAM WORLDWIDE]  ra_9JNmUXHg
 # short         Keep it nonchalant. | ‘Confidant’ - Palaye Royale   [SUMERIAN]  vdTNISFxHIw
+# short         Der Schrei!  #konzert #liebe #apokalypse #schreinachten #dieapokalyptischenreiter   [DIE APOKALYPTISCHEN REITER]  7G4eU8ZdU8g
 # short         JOSEPHINE will leave you asking what would you do in this situation? See JOSEPHINE in theaters now.   [SUMERIAN]  q8WtlaNWuSs
 # short         "This movie shakes you as a parent in just the right way.” See JOSEPHINE, now playing in theaters.   [SUMERIAN]  vD8irm4-9_s
 # short         OPHIDIAN BLACK MASS "PANDEMONIUM" OUT NOW!   [SLAM WORLDWIDE]  dY9-J1LQGsw
@@ -2030,6 +2021,7 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # album complet Umbra Conscientia - The Shine of Thagirion (Full Album)   [Black Metal Promotion]  TxA2ffEtKik
 # short         HARLEKIN "EVIL NEVER DIES" OUT NOW!   [SLAM WORLDWIDE]  UXmTkdqk2FA
 # short         Have you checked out the new Bitter Breath EP yet?? 🔥   [SUMERIAN]  45hLGr8HtCI
+# coulisses     A look back at the making of Avenge the Fallen! 🔥 #heavymetal #metalmusic #metalstudio #musicstudio   [HammerFall]  itarQAh5xvw
 # short         FOR YOUR CONSIDERATION: SLUDGE METAL ALBUM OF THE YEAR #SludgeMetal #FinlandMetal #BlackRoyalBand   [M-Theory Audio]  pUXVqsZI_9U
 # short         ASYNCRITUS "SAVAGE LEVIATHAN" OUT NOW!   [SLAM WORLDWIDE]  NMQV3WQ9tW0
 # short         @Parkwaydriveofficial’s live album ‘HOME live at the Sydney Opera House’ is out now 🎻   [Epitaph Records]  UeUqIVyyD-0
@@ -2042,6 +2034,7 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         VIOLET ETERNAL - Singularity vertical  #PowerMetal  #JapaneseMetal #youtubeshorts #shorts   [ROCKSHOTS Records]  mtg10RmkNc4
 # album complet Harakiri For The Sky - Reliving The Trauma - Live at Theater Akzent Vienna (Full Album)   [AOP Records]  W0LRYTE4rXs
 # short         FOR YOUR CONSIDERATION: POWER-THRASH METAL ALBUM OF THE YEAR #PowerThrash #PowerMetal #AnubisBand   [M-Theory Audio]  d9GDZAsURZY
+# short         Almost 30 years ago, Visions opened with a betrayal. Full version out now! #Stratovarius #Powermetal   [Stratovarius Official]  uY58QoLhvWs
 # album complet Slaughtergate - By the Blood of the Goat (Full Album)   [Black Metal Promotion]  43TwlnOyjPY
 # short         COLIN PETERIK shares the story behind his new single SUNSHINE.   [BraveWords Records]  KwNfA84ttnU
 # short         FATHOM "A PRODUCT OF VIOLENCE" OUT NOW!   [SLAM WORLDWIDE]  W2yVtPPvw-s
@@ -2055,6 +2048,8 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         Drive She Said - "Forever" (YT Shorts)   [Frontiers Music srl]  je3jJmRTRak
 # short         FOR YOUR CONSIDERATION: PROG-DEATH METAL ALBUM OF THE YEAR #ProgressiveDeathMetal #Abstracted   [M-Theory Audio]  Rc2rfPU9u9A
 # album complet Amenhotep - Utterances for the Dead (Full Album Premiere)   [Black Metal Promotion]  vxM_yzaz3N8
+# short         NORDIC DATES 2027   [Meshuggah]  8sed-pG63s0
+# short         VREID x The Norwegian National Opera & Ballet | Tons of Rock 2027   [Vreid]  7DDoAPTuGZY
 # album complet Arctora - Dressed In Golden Sunlight (Full Album)   [Art Gates Records]  kwtX0Pl25Nk
 # short         if this riff was an energy drink... 😬   [The Circle Pit]  YvHnno5CUUE
 # album complet STAGNANT CESSPOOL - EYE FOR AN EYE [OFFICIAL ALBUM STREAM] (2026) SW EXCLUSIVE   [SLAM WORLDWIDE]  mxeeBOXxMm8
@@ -2066,10 +2061,12 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         @CalvaLouise - "Chains" OUT NOW! #CalvaLouise #NewMusic #Rock #Metal   [Mascot Records]  bqPe1l9wAyE
 # album complet Stormruler - Morning Nautical Twilight (Full Album Premiere)   [Black Metal Promotion]  z7vLA3X80sY
 # short         Astral Experience - Versus 🆚 // YA DISPONIBLE   [Art Gates Records]  7HYKfIzdgic
+# short         Anyone want to climb up every mountain on the moon with us? #allhailblacksabbath #ozzyforever   [Mastodon]  WQaj-vGSi00
 # short         Bounce. Tomorrow. Ando San featuring... who do you think?   [SUMERIAN]  TX5m5JAzCl0
 # short         DYER'S GATE "WOMB OF ABSENCE" OUT NOW!   [SLAM WORLDWIDE]  IWQMYaSVOQ4
 # direct        Josephine (2026) | Premiere Q&A (Channing Tatum, Gemma Chan, Mason Reeves, Beth De Araujo)   [SUMERIAN]  TSbfsLhMz5w
 # short         Sumerian Records proudly welcomes Bitter Breath to the family! 🖤   [SUMERIAN]  QwEfdM2Euzg
+# short         From the vaults of 1992. Pity The Sadness, lost in the Shades of God.   [Paradise Lost]  M93iIA1qYis
 # short         Jaded Heart - "Helldriver" (YT Shorts)   [Frontiers Music srl]  MyrM84X78l0
 # short         Silveroller - "Silver Sun" (YT Shorts)   [Frontiers Music srl]  eeLD0K4XPx4
 # album complet Ruadh - Rising (Full Album Premiere)   [Black Metal Promotion]  blWpAwcemm4
@@ -2078,6 +2075,7 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         WORMURMUR "VALKENBERG'S KEY" OUT NOW!   [SLAM WORLDWIDE]  5pjzRJjM-LQ
 # short         FOR YOUR CONSIDERATION: HARDCORE EP OF THE YEAR #Hardcore #LAHardcore #Cutthroat #CutthroatLA   [M-Theory Audio]  Ff8yKuEjZDA
 # short         Drowning so it seems, your mouth is full of poison. ‘Mouthful Of Poison XXV’ - Kittie   [SUMERIAN]  46s1v0WZIDE
+# short         “Hymns in Dissonance” live from Toronto, ON   [Whitechapel]  Ml1m4HIfNi0
 # short         BERIEDIR - Snakesinger #progressivemetal  #alternativemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  FJFglLbb69s
 # short         👀   [SUMERIAN]  lgj__DqpTcg
 # short         FOR YOUR CONSIDERATION: PROG-POWER METAL ALBUM OF THE YEAR #PowerProg #PowerProgMetal #Novareign   [M-Theory Audio]  adYYKbCDF1k
@@ -2100,6 +2098,7 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         CASUAL CRUELTY "REGICIDE" OUT NOW!   [SLAM WORLDWIDE]  7lRg66ncZlY
 # short         StonedJesus - Psuedo Silk Kimono (Marillion Cover) #prog #marillion #metal #stoner #doom #doomgaze   [Season of Mist]  bHh9SaGt4Ns
 # album complet Necronautical - The Second Death (Full Album Premiere)   [Black Metal Promotion]  _Ig8UDi5qqY
+# short         THOSE VOCALS!! 🔥 Noa Gruman | DELAIN – We Are Fire   [Delain Official]  i7maOuetJHk
 # short         From hell into the dark! #outnow #metalmusic   [Scarlet Records]  O7bX5zL2R6s
 # short         Gargoyl signs to Metal Blade! | First single/rendition of Nirvana's "Heart-Shaped Box" now playing!   [Metal Blade Records]  dGuNN-24TII
 # short         Say "Happy Birthday!" to Caio D'Angelo #Claustrofobia #DeathThrash #GrooveMetal #BrazilMetal   [M-Theory Audio]  v4cepJLwXt0
@@ -2108,6 +2107,7 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         HEATHEN - Goddess of the Light   [Napalm Records]  BxZZiHA3i80
 # short         Oddland - "Soar" Acoustic (YT Shorts)   [Frontiers Music srl]  ks_JfZvkYHg
 # short         Highlights from the JOSEPHINE premiere. See it nationwide December 4 🤍   [SUMERIAN]  sYEmqIWug2I
+# short         Some solos become part of a musician's identity. Which solo lives rent-free in your head?   [Stratovarius Official]  NfekroUQcWo
 # album complet The Promise Ring - "Between Pacific Coasts" (Full Album Stream)   [Epitaph Records]  _zOKYE-WiAU
 # album complet The Promise Ring - "Anne You Will Sing" (Full Album Stream)   [Epitaph Records]  wp7_dEns_v8
 # album complet The Promise Ring - "A Picture Postcard" (Full Album Stream)   [Epitaph Records]  ADnbkKYqpQY
@@ -2126,6 +2126,7 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         PYROCLAST - Prisoner Game #powermetal #youtubeshorts #shorts   [ROCKSHOTS Records]  sXFbnRGewzY
 # short         BLOOD INCANTATION | STARSPAWN (10TH ANNIVERSARY EDITION)   [Century Media Records]  UoKMXmK2CCU
 # short         GOLIAS "DEATHLIFT" OUT NOW!   [SLAM WORLDWIDE]  Sa6ofzmv2jg
+# short         ARCH ENEMY - TO THE LAST BREATH   [Arch Enemy]  I8ANdBS_o2E
 # short         StormWarning - "Shine and Shade" (YT Shorts)   [Frontiers Music srl]  qRlxx9bgWJw
 # short         Available now.@thrownband black/black edition limited run.EU shop only.   [Arising Empire]  _9H_O5qeZI0
 # short         Lifesick "No Bark, All Bite" | December 3rd   [Metal Blade Records]  4-Q1lpwEHwI
@@ -2133,11 +2134,14 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         With 6 UK dates left to go, here's @TheHara telling you *exactly* why you've got to see them! 😉   [Mascot Records]  1CuUNe5BvMM
 # album complet AVULSED - Eminence in Putrescence (2026 Redux) [Full Album]   [XtreemMusic]  qDMP7duMUJY
 # short         SECRET RULE - (LIVE CONCERT) #modernmetal #live #youtubeshorts #shorts   [ROCKSHOTS Records]  qGVEWW9HLUI
+# short         Stuttgart 🫶🤘🔥 #eluveitie   [eluveitieofficial]  6COhH23fkkQ
 # album complet Totenmesse - Married the Triumph and Raped the Compromise (Full Album Premiere)   [Black Metal Promotion]  mLzzq6tQXPs
 # short         THROAT "GOD.IS.WATCHING" OUT NOW!   [SLAM WORLDWIDE]  yS0uK4SXzeI
 # short         VINYL AS LOW AS $10! (sale now through Cyber Monday) #BlackFriday #CyberMonday #HeavyMetal   [M-Theory Audio]  dqEQNjs6t0M
 # album complet Stygian Prism - Sins Beyond Redemption (Full Album Premiere)   [Black Metal Promotion]  aeCSufoa8Kw
+# short         Advent, Advent #metal #konzert #metalhead   [DIE APOKALYPTISCHEN REITER]  3FshhXLjVvI
 # short         VICTORIA K - Incubus #gothicmetal #femalefrontedmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  hptS2t9h4Co
+# short         Vreid Newsletter - sign up now!   [Vreid]  3b7ikx3E4yI
 # short         I heard you want that Death Metal   [The Circle Pit]  FaeBQRV2KZU
 # short         'Crestfallen' - Imminence for the GRAMMYs #GlobalSpin Editorial Series⚔️🔥   [SUMERIAN]  vJIXJjCZ-qg
 # short         TERRORDACTYL "INDOMINUS" OUT NOW!   [SLAM WORLDWIDE]  VO00xmd9wEk
@@ -2145,23 +2149,28 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         PHIL SOUSSAN COSMO FIGHTER PART ONE is OUT NOW on all digital services!   [BraveWords Records]  jsPK2BooZIQ
 # short         $5 CASSETTES! (sale now through Cyber Monday) #BlackFriday #CyberMonday #Thrash #DeathMetal   [M-Theory Audio]  oWfaBbA3MHk
 # short         you can't dance to metal music   [The Circle Pit]  CpDNcqZw6S8
+# short         ARCH ENEMY LIVE IN LATIN AMERICA 2027   [Arch Enemy]  m28tBE-O_eA
 # short         Up to 50% off storewide. free stickers and free keychains. Our Black Friday sale 11/27–11/30!   [SharpTone Records]  DoEhbRcYfmM
 # short         R.O.T. "BROLY" OUT NOW!   [SLAM WORLDWIDE]  Fy7grt5SL6Q
 # short         BERIEDIR - Snakesinger #progressivemetal  #alternativemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  lbHI_h08mAQ
 # short         'Half Gone' by @revnoir_ taken from their new album 'Sometimes I feel you, sometimes I don't' 🖤   [Arising Empire]  hdzgwS9wEtc
 # album complet Abadir - Ænei (Full Album)   [Black Metal Promotion]  1xaWq8B3RE8
+# short         DELAIN – WE ARE FIRE | Which line burns in you? ❤️‍🔥   [Delain Official]  IG-LgiB_yeg
 # short         ‘Empty Hands’ - Poppy exclusive (featuring alternate artwork) now available in select record stores!   [SUMERIAN]  xKC6rOxWFCc
 # short         Exclusive 'Mile End Kicks: Music Inspired by the Motion Picture' vinyl is in select record stores!🎧   [SUMERIAN]  yZqFT921Fwg
+# short         ⚡️THE POISONOUS WEAPONS TOUR: UK / EUROPE 2027 IS OFFICIALLY ON SALE⚡️   [Mastodon]  O4d5wMcBL1s
 # short         It's been three weeks since @afterlifefl gave us their third album 'The Pain That Shapes Us'! 🖤   [Mascot Records]  9hvYx8Ahlu4
 # short         CDs AS LOW AS $1! (sale now through Cyber Monday) #BlackFriday #CyberMonday #Hardcore #BlackMetal   [M-Theory Audio]  clozg-wrRiE
 # short         I SHARPENED THE BLADES YOU DROVE THROUGH MY SPINE! #shorts #lyricnoel #cagefightldn   [Judge & Jury]  TIuDJ5IKbkA
 # short         VIONANT "MOTHER EARTH" (FEAT. STEN GOVERS OF SUN EATER) OUT NOW!   [SLAM WORLDWIDE]  CKypPrrOpW4
 # album complet ROSETTA - Temporal Lapse (Full Album Stream)   [Pelagic Records]  sIAJ1QF_8nM
+# short         TICKETS ON SALE NOW!   [Paradise Lost]  l5_kyHCUHI8
 # short         DISSOCIATED "A THOUSAND VOICES" OUT NOW!   [SLAM WORLDWIDE]  LdGQQ2Pfjk0
 # short         LACHRYMAE "KARMAVORE" OUT NOW!   [SLAM WORLDWIDE]  QL5OAEZYizo
 # short         KINGCROWN - Back To The 80's #powermetal  #heavymetal #youtubeshorts #shorts   [ROCKSHOTS Records]  G5AsbRno8nU
 # album complet Withered Land - Piesni Vietru (Full Album Stream)   [Immortal Frost Productions]  A6L2BfeynIw
 # short         I came here to pet cats and listen to Death Metal   [The Circle Pit]  Rw2guQ4Lv2o
+# short         Years have passed. The hunt never ended:  “Hunting High and Low” live in Tampere. ⚜️ #Powermetal   [Stratovarius Official]  TMZ5U0NWmqQ
 # short         KNIFE TALK "EXISTENCE DENIED" OUT NOW!   [SLAM WORLDWIDE]  mqxcjYPtQkE
 # short         KNOSIS ft. @lilxlotus — “GAREKI” out now! new album EXDEUS out Feb 19. #knosis #sharptonerecords   [SharpTone Records]  QStYBeGyLxI
 # short         Thankful for loud music & the fans who keep it alive. Celebrate with 30–40% off the ENTIRE BNM STORE   [Better Noise Music]  fmGVSUzXGCI
@@ -2169,6 +2178,7 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         VINYL AS LOW AS $10! (sale now through Cyber Monday) #BlackFriday #CyberMonday #BlackMetal   [M-Theory Audio]  ywZxdu5agMo
 # album complet Contrarian "Escaping Depravity" (Official Album Stream)   [Willowtip Records]  A2OzI4ohZ_k
 # short         Ars Nova - Thanatos feat. Jessie Williams 🪽// YA DISPONIBLE   [Art Gates Records]  0Wmd4SjZDFk
+# short         Thulcandra - "In The Light Of Darkness" European Tour 2027   [Thulcandraofficial]  BN92Yr1jt30
 # album complet LEVIATHAN - Die To This (full album stream)   [Profound Lore Records]  nf0W_7uAFSU
 # short         "what are you thankful for?" blastbeats.   [The Circle Pit]  xmdRIm9ZO_U
 # short         $5 CASSETTES! (sale now through Cyber Monday) #BlackFriday #CyberMonday #Thrash #DeathMetal   [M-Theory Audio]  zojk8mCh194
@@ -2197,6 +2207,7 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         FLAMESTRIKE - Enslaved By The Steel #epicmetal #powermetal #youtubeshorts #shorts   [ROCKSHOTS Records]  i0_gzZnyfa4
 # short         A PARTICULAR PROCLIVITY FOR PAIN 🥀🎩The new track from @chiodos is out now on all platforms.   [SharpTone Records]  -t9T3K7VXfc
 # album complet Nyrak - Empires of Ash (Full Album Premiere)   [Black Metal Promotion]  tV2zTilBcww
+# short         Diesen Freitag - Asgards Ruf 🤘   [Asenblut]  9elKnLdWMCw
 # short         BLEEDSKIN "PARASITE" OUT NOW!   [SLAM WORLDWIDE]  81EcxBysQ7g
 # short         The 'Confidant' - Palaye Royale Official Music Video is out NOW! ⭐️   [SUMERIAN]  kkVbEMpigtg
 # short         The new Tanith single "Convocations of Eagles" has been out for a week already!   [Metal Blade Records]  WaQ-Os0UdBc
@@ -2205,17 +2216,22 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         Today, we're celebrating Trey's birthday! #DeathRattle #GrooveMetal #Metalcore   [M-Theory Audio]  wji1FS3Kz7Y
 # short         MANNTRA x IN EXTREMO - Name The Liar   [Napalm Records]  QVXLPqIILE0
 # short         @TheHara - "Every Part Of Me" is OUT NOW! 🔥   [Mascot Records]  cb03ZNYCJLk
+# short         THEY DON’T KNOW WHAT THE FUCK THEY’RE DOING  🎬 Watch: https://youtu.be/RTCkNhzsjws   [sevenkingdoms1]  Lx8F3oPpqtw
 # short         'The Hell I Overcame' - Bad Omens was released on this day 8 years ago! 🖤   [SUMERIAN]  DYTgZFwrRv8
 # short         Nothing hits like home 🖤 'Hits Like Home' - BONESUK   [SUMERIAN]  CIShz-OP1oY
+# short         ARCH ENEMY - NEMESIS (OFFICIAL LIVE VIDEO)   [Arch Enemy]  bkjtGuFGyo0
 # album complet DISFEAR - The Last Nail [FULL ALBUM STREAM]   [RelapseRecords]  D5hD-6ehiLk
+# short         “Hickory Creek” live from Myrtle Beach, SC   [Whitechapel]  c6cvtprYRHc
 # short         how Tech Death do you like your riffs? 🤔   [The Circle Pit]  m05V6i6hxjc
 # album complet Kalt Vindur - The Void of Time (Full Album Premiere)   [Black Metal Promotion]  nh2Y2Qdiy1A
 # short         BERIEDIR - Diva #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  YK9wsdvij7M
 # short         CHIRONEX "LINDWYRM" OUT NOW!   [SLAM WORLDWIDE]  6lukFXepZIk
 # short         Vertigo - "Straight To Your Heart" (YT Shorts)   [Frontiers Music srl]  S-E_ftgLV1g
 # short         Seventh Wonder - "Silver Lining" (YT Shorts)   [Frontiers Music srl]  Njg2_Hjhj50
+# short         28 years of Chaosphere   [Meshuggah]  OiLn4uy3f2w
 # short         Void Sector Zero - Ammutseba   [Season of Mist]  xNAMU9edXs8
 # short         "When it all comes down, I'll be VICTORIOUS" 🔥🔥🔥Some #MondayMotivation from @KingdomCollapse!   [Mascot Records]  zGRLasi4GKY
+# short         190.000 voices. One sky. ⚜️ Which city should WE storm next? #Stratovarius #Powermetal #Drone   [Stratovarius Official]  QTQl7S09xy0
 # album complet Oerheks - De Stroom (Full Album Premiere)   [Black Metal Promotion]  mEMQ7pLlF3o
 # short         Become all that you hate. Thus love all that you are. | Last round of Cloak's "Nigredo - Initium".   [Metal Blade Records]  XSBXvuPgPeQ
 # short         Wish a "Happy Birthday" to Chris Adler! #Firstborne #HardRock #HeavyMetal   [M-Theory Audio]  IufppMoTXMg
@@ -2223,7 +2239,9 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         KNIFEBACK "PHANTOMS" OUT NOW!   [SLAM WORLDWIDE]  nSXEQPMcRn4
 # short         Listen to metal all day?   [The Circle Pit]  k1wLMLWAGRc
 # short         ALETHEYA - Shame   [ROCKSHOTS Records]  TgIaLwD-Yj0
+# short         Letzte Show mit Arnd in Hamburg ! #metal   [Darkness Thrash]  qm2eHXRm1hI
 # short         DISGRACEFUL LIFE "TERMINAL PSYCHOTIC STATE" OUT NOW!   [SLAM WORLDWIDE]  jSkK_X27Xwg
+# short         Hearts on fire! Burning, burning with desire! ❤️‍🔥#hammerfall #heavymetal #heartsonfire   [HammerFall]  QEbtt_Aj_gc
 # short         BE MY CONFIDANT | 'Confidant' - Palaye Royale   [SUMERIAN]  MCR3G9tBDec
 # album complet Sum Lights - Obverting Polarity (Full Album Premiere)   [Black Metal Promotion]  443cIoZJZYk
 # short         BLACK PEGASUS "THE ANGEL OF THE LORD" OUT NOW!   [SLAM WORLDWIDE]  kMx2Meh1EYE
@@ -2250,9 +2268,11 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         You’re just a lie... #shorts #homicidestage #morninginmay #theredjumpsuitapparatus #judgeandjury   [Judge & Jury]  YfPoDmvBLv8
 # short         WRAITHBEARER "THE WITHERING RITUAL" (FT. RYAN VAIL & ERIC ELLIS) OUT NOW!   [SLAM WORLDWIDE]  -i5oVYKVL5g
 # short         OUT NOW❗#EndlessChain #MelodicDeathMetal #FinlandMetal #GothicMetal   [M-Theory Audio]  KFVngOVEFpk
+# short         Fast… faster… “Speed Of Light”. 🤘 #Stratovarius #Powermetal #Metal   [Stratovarius Official]  6_nr98xrprI
 # short         ‘Confidant’ - Palaye Royale is out NOW! 🖤 Grab your exclusive 7” vinyl at sumerianrecords.com 🔥   [SUMERIAN]  WAEVYfqVCdE
 # short         Girish And The Chronicles - "Mindhole" (YT Shorts)   [Frontiers Music srl]  IXZ9hMYHQNM
 # short         The day is finally here! 👀 'Until We Disappear', the second album from @AnyGivenSin is OUT NOW!   [Mascot Records]  nBjx0geF5fo
+# short         OUT NOW: GOTHIC LIVE AT ROADBURN 10th ANNIVERSARY EDITION   [Paradise Lost]  F7ziVTbOUn0
 # album complet Miško Boba - Paneriai (Full Album Premiere)   [Black Metal Promotion]  Fnn-RmQH-gg
 # short         THUNDERMOTHER - “Time Is Never Wasted (When You’re Wasted All The Time   [Napalm Records]  YHfHuPLpBnQ
 # short         Gojira’s masterpiece "From Mars To Sirius" on double gatefold zoetrope picture disc #Gojira  #metal   [LISTENABLE RECORDS]  NlidPgGDF0U
@@ -2269,6 +2289,7 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         new @secondharbour  in rotation today. stream “Cyclical” everywhere right now 💙   [SharpTone Records]  HuZvzbRdiTk
 # short         90's Prog Band Reunites #DivineRegale #ProgMetal #ProgressiveMetal #ProgRock #ProgressiveRock   [M-Theory Audio]  kdleH_g7b2k
 # short         OBSERVER "KILL YOUR GHOST" OUT NOW!   [SLAM WORLDWIDE]  e-AjGCjwEIo
+# short         Been a few weeks since tour wrapped and we’re already missing ya! Where should we go next?   [Mastodon]  76BzpSWeg8M
 # short         'Confidant' - Palaye Royale is out tomorrow! Pre-order the 7" vinyl to hear an exclusive b-side!   [SUMERIAN]  yonzgTtcmEo
 # short         METATRONE - Il Mio Dolore #powermetal #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  89i5ntd4xVA
 # short         MAVIS - Tracing Shadows out now! #arisingempire #metalore #emo #newsingle   [Arising Empire]  bNKtHq14uX4
@@ -2281,36 +2302,3 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # album complet Thy Catafalque - XIII: Sárga erdő (Official Album Stream)   [Season of Mist]  ZthYndLe3yM
 # short         Happy birthday to Walter Cianciusi - guitarist for Headless! #ProgRock #ProgressiveRock #HardRock   [M-Theory Audio]  c23ERut1NlU
 # short         SLAUGHTER THE GIANT "DEAD BY DAWN" OUT NOW!   [SLAM WORLDWIDE]  RdkNk3BlVR8
-# short         BLINKY "VULGARITY" OUT NOW!   [SLAM WORLDWIDE]  Z_rqFi2OnKk
-# short         you know a metal band is good when... 🤘🏰   [The Circle Pit]  KmQ16NOONdo
-# short         Your mouthful of lead and lies. ‘Mouthful of Poison XXV’ - Kittie   [SUMERIAN]  M64h7-nNFYE
-# short         Chaosbay's new single/video "Good" is now playing! | New album out March 12th!   [Metal Blade Records]  gBXXw2OngK8
-# short         Unverkalt - Penumbrian Lament (Live From The Outside) #metal #postmetal   [Season of Mist]  xlE8TIQiUuY
-# short         DEAD FLESH "PRIMAL" OUT NOW!   [SLAM WORLDWIDE]  EB6s3RuaxxM
-# album complet Somn - Consecration (Full Album)   [AOP Records]  0F8jsxWb3xs
-# short         Nordjevel - Damnous #blackmetal #norwegianblackmetal  #metal   [Season of Mist]  ZnyZoY-U3wQ
-# short         'Left For Good' - Bad Omens was released 1 year ago today! 🖤   [SUMERIAN]  jGaD-aBiyI0
-# short         Nicklas Sonne - "Aslak" (YT Shorts)   [Frontiers Music srl]  Q5XrhchF1ZM
-# short         "They’ll kill us all just to stay alive." @pod - "VAMPIRES & PARASITES" OUT NOW!   [Mascot Records]  zCWVEeYkcxY
-# interview     Neal Morse & The Resonance - River of Light (Band Interview Pt.2)   [InsideOutMusicTV]  vN_Lo4Ns0uA
-# album complet Weedeater - God Luck and Good Speed (Official Album Stream)   [Season of Mist]  T6d9s_Emc2Q
-# short         SERENITY - Melancholia   [Napalm Records]  9rHgurAeX2Q
-# short         why were you late for work?   [The Circle Pit]  2M-1nbANzK4
-# short         JOSEPHINE Original Motion Picture Score available Nov. 20. Score composed by Miles Ross.   [SUMERIAN]  BbivFpK7ciE
-# short         24/7, still feeding your ego. 'ego' - sace6   [SUMERIAN]  wP7iGo53scY
-# short         Cloak drops guitar playthrough for "Nigredo - Initium"!   [Metal Blade Records]  FA_ynTtZcN0
-# short         PLACIDUSAX "COGNITIVE PUTREFACTION" (FEAT. PEELINGFLESH) OUT NOW!   [SLAM WORLDWIDE]  2xEwQisOAfg
-# short         TALES AND LEGENDS - The Covenant #PowerMetal #SymphonicMetal #youtubeshorts #shorts   [ROCKSHOTS Records]  foQJJFTaJkQ
-# album complet Bonjour Tristesse - Disaster Triumphant (Full Album)   [AOP Records]  AC6gz32WTiY
-# short         This is the process of the pain. ‘The Process Of Pain’ - Carnifex (ft. Chaney Crabb of ENTHEOS)   [SUMERIAN]  Y9L5BIFY0iU
-# album complet Grist - Der einsame Pfad (Full Album)   [Black Metal Promotion]  mfhgSbQZY7s
-# short         MACERATION - Mercy to the Miserable | Out This Friday! #DeathMetal #Vinyl #DeathMetalVinyl   [Emanzipation Productions]  RT-gBFcV5fU
-# short         Tanith's new single, "Convocation of Eagles" now playing! | New album, out Feb. 19th!   [Metal Blade Records]  HdEtNhzJPoU
-# short         Happy birthday to Devin Reiche of Anubis! #PowerMetal #HeavyMetal   [M-Theory Audio]  F6oCN9JCz-8
-# short         ABISMO ÓNIX "MOTHER MAR" (FEAT. MAYA POBST OF VULVODYNIA) OUT NOW!   [SLAM WORLDWIDE]  thcGevE4sFY
-# short         Grief Ritual new single 🔥   [Church Road Records]  9wWs-diVLwI
-# short         CHRIS HARMS - U† I†   [Napalm Records]  _rDdl5hxpEA
-# short         BODY PRISON EP OUT THIS WEEK 🩸 #deathcore #metal #hardcore #bodyprison #vinyl   [Greyscale Records]  Wqv-1JWVgc8
-# short         LACABRA CONVERSATIONS #Lacabra #SeattleMetal #BlackenedDeathMetal #ProgressiveDeathMetal   [M-Theory Audio]  IlSbH3P59wQ
-# short         Are you weird too? Rent or buy THE INCOMER NOW! 🐦   [SUMERIAN]  akPA72pvX64
-# short         🤘REIGNING TV x CLAWFINGER Episode#24   [Reigning Phoenix Music]  f4W29mTRGsw
