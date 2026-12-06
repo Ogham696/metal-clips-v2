@@ -241,7 +241,7 @@
           <h2 class="hero-title">Des vidéos <em>metal</em>, tous les jours.</h2>
           <p class="hero-sub">Chaque matin, les nouvelles vidéos de tes labels et chaînes préférés, classés par groupe.</p>
           <div class="hero-stats">
-            <span><b data-count="${state.data.clips.rows.length}">0</b> vidéos</span>
+            <span><b data-count="${(state.data.clips.all || state.data.clips.rows).length}">0</b> vidéos</span>
             <span><b data-count="${state.data.bands.rows.length}">0</b> groupes</span>
             <span><b data-count="${countries.size}">0</b> pays</span>
           </div>
