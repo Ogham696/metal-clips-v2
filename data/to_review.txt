@@ -603,7 +603,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # ESCARNIUM 'Relentless Katabasis' (Track Premiere from 'Inexorable Entropy')   [Everlasting Spew Records]
 DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 
-## À confirmer (7252 vidéos, 1093 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (7766 vidéos, 1221 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # THE OCEAN (78 vidéos) :
@@ -1609,9 +1609,9 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 #    3540328564  Colombia  Heavy Metal  [Split-up, 2007-?, 2016-2022]
 #    107939  United States  Heavy Metal  [Split-up, 1978-1980]
 
-## Vidéos confirmées par chanson : 17904
+## Vidéos confirmées par chanson : 18909
 
-## Groupes introuvables sur Metal Archives (976) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (1072) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Dance Gavin Dance (353 vidéos)
 # August Burns Red (169 vidéos)
 # I See Stars (143 vidéos)
@@ -2013,7 +2013,9 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # TOXPACK (16 vidéos)
 # AWAKE THE DREAMER (16 vidéos)
 
-## Vidéos ignorées automatiquement (33931) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (33933) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         AXDXT "ROBO NEANT" OUT NOW!   [SLAM WORLDWIDE]  ra_9JNmUXHg
+# short         Keep it nonchalant. | ‘Confidant’ - Palaye Royale   [SUMERIAN]  vdTNISFxHIw
 # short         JOSEPHINE will leave you asking what would you do in this situation? See JOSEPHINE in theaters now.   [SUMERIAN]  q8WtlaNWuSs
 # short         "This movie shakes you as a parent in just the right way.” See JOSEPHINE, now playing in theaters.   [SUMERIAN]  vD8irm4-9_s
 # short         OPHIDIAN BLACK MASS "PANDEMONIUM" OUT NOW!   [SLAM WORLDWIDE]  dY9-J1LQGsw
@@ -2312,5 +2314,3 @@ DEAOR_8MsdQ |  | ESCARNIUM 'Relentless Katabasis' |
 # short         🤘REIGNING TV x CLAWFINGER Episode#24   [Reigning Phoenix Music]  f4W29mTRGsw
 # short         Brand NEW Boundaries - 'Yearning: The unbeautiful after' variant is selling fast! 🔥 Get yours now!   [SUMERIAN]  WFNoiK938no
 # short         exactly how your mom hears metal vocals 🤘   [The Circle Pit]  LBl9RLTTENM
-# short         TERMINANT "CONFLAGRATION" (FEAT. MARVIN RUIZ OF DEVOURMENT) OUT NOW!   [SLAM WORLDWIDE]  WAk6S9IICYc
-# short         MACERATION - Extreme Obscene Fest 2026 | Full Show Now on YouTube! #DeathMetal #Shorts #DanishMetal   [Emanzipation Productions]  l4ZJMgymBAM
