@@ -444,7 +444,7 @@
     if (t0 !== null) {
       const age = pub !== null && pub > 1e11 ? (Date.now() - pub) / 864e5 : 9999, every = age < 30 ? 1 : age < 365 ? 7 : 30;
       const days = Math.ceil((t0 + every * 864e5 - Date.now()) / 864e5);
-      tip += days <= 0 ? " · prochaine mise à jour : très bientôt" : days === 1 ? " · prochaine mise à jour : demain environ" : ` · prochaine mise à jour : dans ~${days} jours`;
+      tip += days <= 0 ? " · prochaine mise à jour : très bientôt" : days === 1 ? " · prochaine mise à jour : demain" : ` · prochaine mise à jour : dans ~${days} jours`;
     }
     return `<span class="cc cviews" tabindex="0" ${tip ? `title="${esc(tip)}" data-age="${esc(tip)}"` : ""}>👁 ${fmtViews(n)}</span>`;
   }
