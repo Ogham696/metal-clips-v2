@@ -15,6 +15,7 @@ CHANNELS_FILE = DATA / "channels.json"
 LINKS_FILE = DATA / "links.json"        # vidéo -> groupe Metal Archives (confirmé ou « à confirmer »)
 NAMES_FILE = DATA / "ma_names.json"      # résultat de la recherche Metal Archives pour chaque nom de groupe
 MA_CACHE_FILE = DATA / "ma_cache.json"
+BAND_CHANNELS_FILE = DATA / "band_channels.json"   # chaîne YouTube de chaque groupe (source, contrôle du nom, état du suivi)
 VIEWS_FILE = DATA / "views.json"        # vidéo -> nombre de vues YouTube et date du relevé (écrit seulement depuis le PC)
 CLIPS_CSV = DATA / "clips.csv"
 BANDS_CSV = DATA / "bands.csv"
@@ -136,6 +137,10 @@ def records():
     links = load_json(LINKS_FILE)
     vcorr, bcorr = parse_corrections()
     by_channel = {c.get("id"): c for c in channels.values() if c.get("id")}
+    # chaînes de groupes suivies (acceptées) : leurs vidéos sont attribuées au groupe, « confirmées par chaîne »
+    for bid, bc in load_json(BAND_CHANNELS_FILE).items():
+        if bc.get("id") and bc.get("status") == "ok":
+            by_channel[bc["id"]] = {"band_channel": True, "band_name": bc.get("name", ""), "band_id": bid}
     out = []
     for vid, v in videos.items():
         ch = by_channel.get(v.get("channel_id"), {})
@@ -166,6 +171,8 @@ def records():
                 rec["ma_id"] = lk["id"]            # lien vérifié pour CETTE vidéo
             elif k_band in bcorr:
                 rec["ma_id"] = bcorr[k_band] or ""  # choix fait à la main pour tout ce nom (corrections.txt)
+        if not rec["ma_id"] and ch.get("band_id") and not rec["ignore"]:
+            rec["ma_id"], rec["link"] = ch["band_id"], "channel"      # vidéo de la chaîne du groupe : lien confirmé par la chaîne
         rec["status"] = "ignored" if rec["ignore"] else ("ok" if rec["band"] and rec["song"] else "review")
         out.append(rec)
     out.sort(key=lambda r: r["published"], reverse=True)

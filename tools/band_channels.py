@@ -1,0 +1,302 @@
+#!/usr/bin/env python3
+"""
+Surveille la chaîne YouTube de chaque groupe et ajoute ses nouvelles vidéos (data/videos.json).
+Les vidéos d'une chaîne de groupe sont « confirmées par chaîne » : elles sont liées au groupe sans autre vérification.
+
+D'où vient la chaîne d'un groupe :
+    1. la colonne « YouTube » de sa fiche manuelle (input/extra_bands.csv)   <- ta saisie PRIME toujours
+    2. le lien YouTube relevé sur Metal Archives (data/ma_cache.json)
+  Seules les adresses de CHAÎNE comptent (/@nom, /channel/UC…, /c/nom, /user/nom) : une vidéo, une playlist… sont ignorées.
+
+Contrôle du nom (chaînes venant de Metal Archives seulement) : le nom du groupe doit se retrouver dans l'adresse ou dans le nom de
+la chaîne. Sinon la chaîne est mise « à vérifier » (onglet « Chaînes à vérifier » de la revue) et n'est PAS suivie tant que tu ne l'as
+pas acceptée. Une chaîne refusée n'est plus jamais reproposée (sauf si l'adresse change). Une chaîne saisie à la main n'est pas contrôlée.
+
+Suivi :
+    - première fois         : tout l'historique (API YouTube), 1 unité de quota pour 50 vidéos
+    - ensuite, chaque jour  : flux RSS de la chaîne (sans quota) ; l'API ne sert qu'à lire les vidéos nouvelles
+    - une fois par mois     : un passage API pour rattraper ce que le flux RSS (15 dernières vidéos) aurait pu manquer
+  Les chaînes de labels (fetch_channels.py) passent toujours avant : ce script ne s'occupe que du quota restant (--max-units).
+
+    python tools/band_channels.py --dry-run         # liste ce qui serait fait, sans rien écrire ni appeler YouTube
+    python tools/band_channels.py                   # au plus 600 unités de quota et 400 chaînes par lancement
+    python tools/band_channels.py --limit 50        # palier de test : 50 nouvelles chaînes au plus
+    python tools/band_channels.py --max-units 200
+"""
+import argparse
+import csv
+import datetime as dt
+import re
+import sys
+import unicodedata
+
+import fetch_channels as F
+import mc_common as C
+from progress import Progress
+
+CHANNEL_URL = re.compile(r"^https?://(?:www\.|m\.)?youtube\.com/(@[^/?#\s]+|channel/UC[\w-]{22}|c/[^/?#\s]+|user/[^/?#\s]+)(?:[/?#].*)?$", re.I)
+SUFFIXES = ("official", "band", "music", "metal", "tv", "yt", "channel", "tube", "topic", "vevo", "officiel", "oficial")
+MONTHLY_DAYS = 30           # un passage API de rattrapage par mois et par chaîne
+RETRY_ERROR_DAYS = 14       # chaîne introuvable : on réessaie après ce délai
+SAVE_EVERY = 25
+
+
+# ---------------------------------------------------------------- aides
+def nk(s):
+    """Nom réduit à ses lettres et chiffres, sans accents, en minuscules."""
+    t = unicodedata.normalize("NFD", str(s or ""))
+    return re.sub(r"[^a-z0-9]", "", "".join(c for c in t if not unicodedata.combining(c)).lower())
+
+
+def channel_url(raw):
+    """Adresse normalisée d'une chaîne, ou None si ce n'est pas une adresse de chaîne."""
+    m = CHANNEL_URL.match((raw or "").strip())
+    return "https://www.youtube.com/" + m.group(1) if m else None
+
+
+def handle_of(url):
+    """Partie « nom » de l'adresse (vide pour /channel/UC…, qui ne contient aucun nom)."""
+    m = re.search(r"youtube\.com/(?:@|c/|user/)([^/?#\s]+)", url or "", re.I)
+    return m.group(1) if m else ""
+
+
+def name_ok(band, *texts):
+    """Le nom du groupe se retrouve-t-il dans l'adresse / le nom de la chaîne ?
+    Noms courts (≤ 5 lettres : Ghost, Dark…) : égalité, ou avec un suffixe du genre « official »."""
+    b = nk(band)
+    if not b:
+        return False
+    for t in texts:
+        h = nk(t)
+        if not h:
+            continue
+        if len(b) <= 5:
+            if h == b or any(h in (b + s, "the" + b, "the" + b + s) for s in SUFFIXES):
+                return True
+        elif b in h or (len(h) >= 5 and b.startswith(h)):
+            return True
+    return False
+
+
+def days_since(iso):
+    try:
+        return (dt.date.fromisoformat(C.today()) - dt.date.fromisoformat((iso or "")[:10])).days
+    except ValueError:
+        return 10 ** 6
+
+
+# ---------------------------------------------------------------- d'où viennent les chaînes
+def read_extra():
+    f = C.INPUT / "extra_bands.csv"
+    if not f.exists():
+        return []
+    with open(f, newline="", encoding="utf-8-sig") as fh:
+        return list(csv.DictReader(fh))
+
+
+def candidates():
+    """-> (dict ID groupe -> {name, url, source}, liste des adresses refusées pour leur forme [(ID, nom, adresse)])"""
+    out, bad = {}, []
+    for bid, rec in C.load_json(C.MA_CACHE_FILE).items():
+        raw = (rec.get("youtube") or "").strip()
+        if not raw:
+            continue
+        url = channel_url(raw)
+        if url:
+            out[bid] = {"name": rec.get("name") or bid, "url": url, "source": "ma"}
+        else:
+            bad.append((bid, rec.get("name") or bid, raw))
+    for row in read_extra():
+        low = {(k or "").strip().lower(): (v or "").strip() for k, v in row.items()}
+        bid, raw = low.get("id metal-archives", ""), low.get("youtube", "")
+        if not bid or not raw:
+            continue
+        url = channel_url(raw)
+        if url:
+            out[bid] = {"name": low.get("band") or bid, "url": url, "source": "manual"}      # la saisie manuelle prime
+        else:
+            bad.append((bid, low.get("band") or bid, raw))
+    return out, bad
+
+
+# ---------------------------------------------------------------- une chaîne
+def decide(bid, cand, api, state):
+    """Résout la chaîne (identifiant UC…) et décide : ok / review. Met à jour state[bid]. Renvoie False si introuvable."""
+    st = state.setdefault(bid, {})
+    st.update({"name": cand["name"], "url": cand["url"], "source": cand["source"]})
+    info = F.resolve_channel({"raw": cand["url"]}, api)
+    if not info:
+        st.update({"status": "error", "note": "chaîne introuvable", "checked": C.today()})
+        return False
+    st.update({"id": info["id"], "title": info.get("title", ""), "uploads": info.get("uploads", ""), "checked": C.today()})
+    st.pop("note", None)
+    twin = next((b for b, o in state.items() if b != bid and o.get("id") == info["id"] and o.get("status") == "ok"), None)
+    if cand["source"] == "manual":
+        st["status"] = "ok"                                     # ton choix : pas de contrôle
+    elif twin:
+        st["status"], st["note"] = "review", f"cette chaîne est déjà suivie pour {state[twin].get('name', twin)}"
+    elif name_ok(cand["name"], handle_of(cand["url"]), info.get("title", "")):
+        st["status"] = "ok"
+    else:
+        st["status"], st["note"] = "review", "le nom du groupe n'apparaît ni dans l'adresse ni dans le nom de la chaîne"
+    return True
+
+
+def poll_rss(st, api, videos):
+    """Chaîne suivie, jour ordinaire : flux RSS (gratuit) ; l'API ne lit que les vidéos nouvelles."""
+    feed = [d for d in F.rss_videos(st["id"]) if d["id"] not in videos and d["published"] <= C.now_iso()]
+    if not feed:
+        return []
+    if not api:
+        return [F.to_record(d, "channel", C.today()) for d in feed]
+    new = []
+    for d in api.details([d["id"] for d in feed]).values():
+        if d["live"] in ("upcoming", "live") or d["privacy"] == "private":
+            continue
+        new.append(F.to_record(d, "channel", C.today()))
+    return new
+
+
+def update(bid, st, api, videos, full=False):
+    """Nouvelles vidéos d'une chaîne suivie -> liste de fiches."""
+    first = not st.get("full_done")
+    if api and (first or full or days_since(st.get("api_checked")) >= MONTHLY_DAYS):
+        new, _ = F.fetch_new(st, st.get("url", ""), api, videos, full=first or full)
+        st["api_checked"] = C.today()
+    else:
+        new = poll_rss(st, api, videos)
+    if api:
+        st["full_done"] = True           # sans clé d'API, seul le flux RSS a été lu : l'historique reste à faire
+    st["last_run"] = C.today()
+    return new
+
+
+# ---------------------------------------------------------------- programme
+def main():
+    ap = argparse.ArgumentParser(description="Suit les chaînes YouTube des groupes.")
+    ap.add_argument("--dry-run", action="store_true", help="liste ce qui serait fait, sans appeler YouTube ni rien écrire")
+    ap.add_argument("--limit", type=int, default=400, help="nouvelles chaînes (examen + historique complet) traitées au plus par lancement ; les relevés RSS quotidiens ne sont pas limités (0 = sans limite)")
+    ap.add_argument("--max-units", type=int, default=600, help="quota YouTube utilisé au plus par lancement (1 appel = 1 unité)")
+    ap.add_argument("--only", help="ne traite que le groupe (ID Metal Archives ou morceau du nom) correspondant")
+    args = ap.parse_args()
+
+    cands, bad = candidates()
+    state = C.load_json(C.BAND_CHANNELS_FILE)
+    if args.only:
+        q = args.only.lower()
+        cands = {b: c for b, c in cands.items() if q == b.lower() or q in c["name"].lower()}
+
+    # ce qui change depuis la dernière fois : adresse modifiée -> on réévalue ; refusée / à vérifier -> on n'y touche pas
+    todo_decide, todo_fetch = [], []
+    for bid, c in cands.items():
+        st = state.get(bid) or {}
+        if st.get("url") != c["url"] or st.get("source") != c["source"]:
+            todo_decide.append(bid)
+        elif st.get("status") == "error":
+            if days_since(st.get("checked")) >= RETRY_ERROR_DAYS:
+                todo_decide.append(bid)
+        elif st.get("status") == "off":
+            st["status"] = "ok"                                  # l'adresse est revenue : on reprend le suivi
+            todo_fetch.append(bid)
+        elif st.get("status") == "ok" and st.get("last_run") != C.today():
+            todo_fetch.append(bid)
+    for bid in list(state):                                      # fiche retirée / adresse supprimée : on arrête de suivre
+        if bid not in cands and not args.only and state[bid].get("status") == "ok" and state[bid].get("source"):
+            state[bid]["status"] = "off"
+    never = [b for b in todo_fetch if not state[b].get("full_done")]
+    status = {}
+    for st in state.values():
+        status[st.get("status")] = status.get(st.get("status"), 0) + 1
+
+    n_man = sum(1 for c in cands.values() if c["source"] == "manual")
+    print(f"{len(cands)} chaîne(s) de groupes trouvée(s) ({n_man} saisie(s) à la main, {len(cands) - n_man} via Metal Archives).")
+    if bad:
+        print(f"{len(bad)} adresse(s) YouTube ignorée(s) : ce n'est pas une adresse de chaîne (vidéo, playlist…).")
+        for bid, name, raw in bad[:5]:
+            print(f"    {name} : {raw}")
+    print(f"À examiner : {len(todo_decide)} nouvelle(s) ; à relever aujourd'hui : {len(todo_fetch)} ({len(never)} jamais relevée(s), historique complet).")
+    print("État connu : " + (", ".join(f"{n} {k}" for k, n in sorted(status.items(), key=lambda x: str(x[0]))) or "rien encore"))
+    if args.dry_run:
+        for bid in (todo_decide + never)[:20]:
+            c = cands[bid]
+            print(f"    {c['name']}  ->  {c['url']}  [{'à la main' if c['source'] == 'manual' else 'Metal Archives'}]")
+        est = len(todo_decide) + (len(never) + len(todo_decide)) * 3
+        print(f"Quota estimé : au moins {est} unité(s) (examen d'une chaîne = 1, historique complet = 3 et plus selon sa taille ; "
+              "les relevés quotidiens passent par RSS, sans quota).")
+        print("(essai : rien n'a été écrit)")
+        return 0
+
+    key = C.api_key()
+    api = F.Api(key) if key else None
+    if not api:
+        print("Pas de clé d'API YouTube : adresses @… / UC… / chaîne web lues sans quota, mais seulement les 15 dernières vidéos par chaîne.")
+    videos = C.load_json(C.VIDEOS_FILE)
+    # les chaînes nouvelles (examen + historique complet, qui coûtent du quota) sont limitées par --limit ;
+    # les relevés quotidiens par RSS (gratuits) se font pour toutes les chaînes dues
+    heavy = todo_decide + [b for b in todo_fetch if not state[b].get("full_done")]
+    light = sorted((b for b in todo_fetch if state[b].get("full_done")), key=lambda b: state[b].get("last_run", ""))
+    queue = (heavy[: args.limit] if args.limit else heavy) + light
+    prog = Progress("Chaînes de groupes", len(queue))
+    added, problems, since_save, stopped = 0, 0, 0, ""
+
+    def save():
+        for bid, d in C.load_json(C.BAND_CHANNELS_FILE).items():          # décision prise dans la revue pendant le lancement : elle gagne
+            if bid in state and d.get("decided") and d.get("decided") != state[bid].get("decided"):
+                state[bid]["status"], state[bid]["decided"] = d.get("status"), d["decided"]
+        C.save_json(C.BAND_CHANNELS_FILE, state)
+        if added:
+            C.save_json(C.VIDEOS_FILE, videos)
+
+    try:
+        for bid in queue:
+            if api and api.units >= args.max_units:
+                stopped = f"limite de {args.max_units} unités de quota atteinte pour ce lancement : reprise au prochain."
+                break
+            c = cands[bid]
+            prog.start(c["name"])
+            try:
+                if bid in todo_decide:
+                    if not decide(bid, c, api, state):
+                        prog.log(f"[{c['name']}] chaîne introuvable ({c['url']})", err=True)
+                        problems += 1
+                        prog.finish_item(c["name"])
+                        continue
+                    if state[bid]["status"] != "ok":
+                        prog.log(f"   à vérifier : {c['name']} -> {state[bid].get('title') or c['url']}")
+                        prog.finish_item(c["name"])
+                        continue
+                st = state[bid]
+                new = update(bid, st, api, videos)
+                for r in new:
+                    videos[r["id"]] = r
+                added += len(new)
+                if new:
+                    st["last_published"] = max([st.get("last_published", "")] + [r["published"] for r in new])
+                    st["videos"] = st.get("videos", 0) + len(new)
+                prog.finish_item(c["name"], len(new))
+            except F.ApiError as err:
+                prog.log(f"[{c['name']}] erreur : {err}", err=True)
+                problems += 1
+                prog.finish_item(c["name"])
+            since_save += 1
+            if since_save >= SAVE_EVERY:
+                save()
+                since_save = 0
+    except SystemExit as e:                                      # quota épuisé : on garde ce qui est fait
+        save()
+        prog.close()
+        print("Quota YouTube épuisé : les chaînes restantes reprendront au prochain lancement.", file=sys.stderr)
+        return e.code or 3
+    finally:
+        save()
+    prog.close()
+    if stopped:
+        print(stopped)
+    review = sum(1 for s in state.values() if s.get("status") == "review")
+    print(f"Terminé : {added} vidéo(s) ajoutée(s)" + (f", {problems} problème(s)" if problems else "") +
+          (f". {review} chaîne(s) à vérifier dans la revue (onglet « Chaînes à vérifier »)." if review else "."))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

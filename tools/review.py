@@ -264,7 +264,7 @@ def state():
            "ignored": [vid(r) for r in recs if r["status"] == "ignored" and not r["forced"]][:400],
            "todo": [card(k, rs, True) for k, rs in sorted(todo.items(), key=lambda kv: -len(kv[1]))[:150]],
            "nogroup": [card(k, rs, False) for k, rs in sorted(nogroup.items(), key=lambda kv: -len(kv[1]))[:150]],
-           "decided": [], "extra": read_extra()}
+           "decided": [], "extra": read_extra(), "channels": band_channels_state()}
     for k, rs in sorted(manual.items(), key=lambda kv: kv[1][0]["band"].lower()):
         c = card(k, rs, False)
         c.update({"id": rs[0]["ma_id"], "via_text": k in bc})
@@ -274,13 +274,38 @@ def state():
     return out
 
 
+def band_channels_state():
+    """Chaînes de groupes à vérifier (le nom du groupe n'est pas dans l'adresse ni dans le nom de la chaîne) et chaînes refusées."""
+    out = []
+    for bid, st in C.load_json(C.BAND_CHANNELS_FILE).items():
+        if st.get("status") in ("review", "refused"):
+            out.append({"id": bid, "name": st.get("name", bid), "url": st.get("url", ""), "title": st.get("title", ""),
+                        "note": st.get("note", ""), "source": st.get("source", ""), "status": st["status"]})
+    out.sort(key=lambda x: (x["status"] != "review", x["name"].lower()))
+    return out
+
+
+def decide_channel(d):
+    """Accepter (« ok »), refuser (« refused ») ou remettre à vérifier (« review ») la chaîne proposée pour un groupe."""
+    bid, how = clean(d.get("id")), clean(d.get("decision"))
+    if how not in ("ok", "refused", "review"):
+        raise ValueError("décision inconnue")
+    data = C.load_json(C.BAND_CHANNELS_FILE)
+    if bid not in data:
+        raise ValueError("chaîne inconnue")
+    data[bid]["status"] = how
+    data[bid]["decided"] = C.today()
+    C.save_json(C.BAND_CHANNELS_FILE, data)
+    return how
+
+
 def rebuild(_):
     build_data.main()
     return {"ok": True}
 
 
 ROUTES = {"/api/video": save_video, "/api/band": save_band, "/api/link": link_videos, "/api/unlink": unlink_videos, "/api/inspect": inspect, "/api/extra": save_extra, "/api/extra_delete": delete_extra,
-          "/api/search": ma_search, "/api/rebuild": rebuild}
+          "/api/search": ma_search, "/api/bchan": decide_channel, "/api/rebuild": rebuild}
 
 
 class Handler(http.server.BaseHTTPRequestHandler):

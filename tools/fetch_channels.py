@@ -27,6 +27,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 import mc_common as C
+from progress import Progress
 
 API_BASE = os.environ.get("YT_API_BASE", "https://www.googleapis.com/youtube/v3")
 RSS_BASE = os.environ.get("YT_RSS_BASE", "https://www.youtube.com/feeds/videos.xml")
@@ -64,9 +65,11 @@ def http_get(url, retries=4):
 class Api:
     def __init__(self, key):
         self.key = key
+        self.units = 0          # appels faits (1 appel = 1 unité de quota, sauf recherches, qu'on n'utilise pas)
 
     def get(self, endpoint, **params):
         params["key"] = self.key
+        self.units += 1
         try:
             return json.loads(http_get(f"{API_BASE}/{endpoint}?{urllib.parse.urlencode(params)}"))
         except ApiError as e:
@@ -214,6 +217,57 @@ def oembed(vid):
             "published": C.now_iso(), "duration": None, "embeddable": True, "live": "none", "privacy": "public"}
 
 
+def fetch_new(ch, raw, api, videos, full=False):
+    """Vidéos nouvelles d'UNE chaîne déjà résolue (ch["id"]) -> (liste de fiches, première_fois).
+    Avec la clé d'API : historique complet la première fois, ensuite seulement ce qui est plus récent que ce qu'on a déjà.
+    Sans clé : flux RSS (15 dernières vidéos)."""
+    e = {"raw": raw}
+    first_time = full or not ch.get("full_done")
+    new = []
+    if api:
+        # Shorts : liste officielle « UUSH… » de la chaîne (une page de 50 par jour suffit après la première fois)
+        short_ids = set()
+        first_shorts = first_time or not ch.get("shorts_done")
+        try:
+            token, pages = "", 0
+            while True:
+                page_ids, token = api.playlist_page("UUSH" + ch["id"][2:], token)
+                pages += 1
+                short_ids.update(page_ids)
+                unknown = [i for i in page_ids if not (videos.get(i) or {}).get("short")]
+                if not token or (not first_shorts and (not unknown or pages >= MAX_PAGES_UPDATE)):
+                    break
+            ch["shorts_done"] = True
+        except ApiError as err:
+            if err.code not in (400, 404):         # 404 : chaîne sans Shorts
+                print(f"[{e['raw']}] Shorts indisponibles ({err})", file=sys.stderr)
+        for sid in short_ids:
+            v = videos.get(sid)
+            if v and v.get("source") != "manual" and not v.get("short"):
+                v["short"], v["ignore"] = True, "short"
+        playlist = ch.get("uploads") or "UU" + ch["id"][2:]
+        token, pages, ids = "", 0, []
+        while True:
+            page_ids, token = api.playlist_page(playlist, token)
+            pages += 1
+            ids += page_ids
+            unknown = [i for i in page_ids if i not in videos]
+            if not token or (not first_time and (not unknown or pages >= MAX_PAGES_UPDATE)):
+                break
+        todo = [i for i in dict.fromkeys(ids) if i not in videos]
+        for d in api.details(todo).values():
+            if d["live"] in ("upcoming", "live") or d["privacy"] == "private":
+                continue                          # première / direct pas encore terminé : repris au prochain passage
+            new.append(to_record(d, "channel", C.today(), short=d["id"] in short_ids))
+    else:
+        if first_time:
+            print(f"[{e['raw']}] sans clé d'API : seulement les 15 dernières vidéos.")
+        for d in rss_videos(ch["id"]):
+            if d["id"] not in videos and d["published"] <= C.now_iso():
+                new.append(to_record(d, "channel", C.today()))
+    return new, first_time
+
+
 def main():
     ap = argparse.ArgumentParser(description="Récupère les vidéos des chaînes YouTube surveillées.")
     ap.add_argument("--dry-run", action="store_true", help="n'écrit rien, montre ce qui serait fait")
@@ -233,60 +287,21 @@ def main():
     if not entries:
         print("input/channels.txt est vide : aucune chaîne à surveiller.")
 
+    prog = Progress("Chaînes de labels", len(entries))
     for e in entries:
+        prog.start(e["raw"])
         ch = state.setdefault(e["key"], {})
         ch.update({"input": e["raw"], "band_channel": e["band_channel"], "band_name": e["band_name"]})
         try:
             if not ch.get("id"):
                 info = resolve_channel(e, api)
                 if not info:
-                    print(f"[{e['raw']}] chaîne introuvable : vérifie l'adresse.", file=sys.stderr)
+                    prog.log(f"[{e['raw']}] chaîne introuvable : vérifie l'adresse.", err=True)
                     problems += 1
+                    prog.finish_item(e["raw"])
                     continue
                 ch.update({"id": info["id"], "title": info["title"], "uploads": info["uploads"]})
-            first_time = args.full or not ch.get("full_done")
-            new = []
-            if api:
-                # Shorts : liste officielle « UUSH… » de la chaîne (une page de 50 par jour suffit après la première fois)
-                short_ids = set()
-                first_shorts = first_time or not ch.get("shorts_done")
-                try:
-                    token, pages = "", 0
-                    while True:
-                        page_ids, token = api.playlist_page("UUSH" + ch["id"][2:], token)
-                        pages += 1
-                        short_ids.update(page_ids)
-                        unknown = [i for i in page_ids if not (videos.get(i) or {}).get("short")]
-                        if not token or (not first_shorts and (not unknown or pages >= MAX_PAGES_UPDATE)):
-                            break
-                    ch["shorts_done"] = True
-                except ApiError as err:
-                    if err.code not in (400, 404):         # 404 : chaîne sans Shorts
-                        print(f"[{e['raw']}] Shorts indisponibles ({err})", file=sys.stderr)
-                for sid in short_ids:
-                    v = videos.get(sid)
-                    if v and v.get("source") != "manual" and not v.get("short"):
-                        v["short"], v["ignore"] = True, "short"
-                playlist = ch.get("uploads") or "UU" + ch["id"][2:]
-                token, pages, ids = "", 0, []
-                while True:
-                    page_ids, token = api.playlist_page(playlist, token)
-                    pages += 1
-                    ids += page_ids
-                    unknown = [i for i in page_ids if i not in videos]
-                    if not token or (not first_time and (not unknown or pages >= MAX_PAGES_UPDATE)):
-                        break
-                todo = [i for i in dict.fromkeys(ids) if i not in videos]
-                for d in api.details(todo).values():
-                    if d["live"] in ("upcoming", "live") or d["privacy"] == "private":
-                        continue                          # première / direct pas encore terminé : repris au prochain passage
-                    new.append(to_record(d, "channel", C.today(), short=d["id"] in short_ids))
-            else:
-                if first_time:
-                    print(f"[{e['raw']}] sans clé d'API : seulement les 15 dernières vidéos.")
-                for d in rss_videos(ch["id"]):
-                    if d["id"] not in videos and d["published"] <= C.now_iso():
-                        new.append(to_record(d, "channel", C.today()))
+            new, first_time = fetch_new(ch, e["raw"], api, videos, full=args.full)
             if new and not ch.get("title"):
                 ch["title"] = new[0]["channel"]
             for r in new:
@@ -298,13 +313,17 @@ def main():
                 pubs = [v["published"] for v in videos.values() if v.get("channel_id") == ch["id"] and v.get("published")]
                 if pubs:
                     ch["last_published"] = max(pubs)
-            print(f"[{e['raw']}] {ch.get('title', '?')} : {len(new)} nouvelle(s) vidéo(s)" + (" (historique complet)" if first_time and api else ""))
+            prog.finish_item(ch.get("title") or e["raw"] , len(new))
+            if first_time and api and new:
+                prog.log(f"   ({ch.get('title') or e['raw']} : historique complet récupéré)")
             if not args.dry_run:                      # progression conservée : si le quota s'épuise plus loin, on reprend ici, pas au début
                 C.save_json(C.VIDEOS_FILE, videos)
                 C.save_json(C.CHANNELS_FILE, state)
         except ApiError as err:
-            print(f"[{e['raw']}] erreur : {err}", file=sys.stderr)
+            prog.log(f"[{e['raw']}] erreur : {err}", err=True)
             problems += 1
+            prog.finish_item(e["raw"])
+    prog.close(f"{len(entries)} chaîne(s) de labels contrôlée(s).")
 
     # clips manuels
     manual = manual_entries()

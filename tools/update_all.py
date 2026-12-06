@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Tout mettre à jour d'une commande, sur ton PC :
 
-    1. récupère les nouvelles vidéos des chaînes YouTube (fetch_channels.py)
+    1. récupère les nouvelles vidéos des chaînes YouTube de labels (fetch_channels.py), puis celles des chaînes de groupes
+       (band_channels.py), puis relève le nombre de vues (update_views.py) : dans cet ordre si le quota YouTube manque
     2. cherche les groupes sur Metal Archives (resolve_bands.py)
     3. fabrique les fichiers du site (build_data.py)
     4. relève les infos des groupes sur Metal Archives (update_ma_cache.py)
@@ -27,7 +28,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 # fichiers envoyés sur GitHub (ni le dossier export/, ni la clé d'API)
-PUSH_PATHS = ["data/videos.json", "data/channels.json", "data/links.json", "data/ma_names.json", "data/views.json", "data/ma_cache.json",
+PUSH_PATHS = ["data/videos.json", "data/channels.json", "data/links.json", "data/ma_names.json", "data/views.json", "data/band_channels.json", "data/ma_cache.json",
               "data/clips.csv", "data/shorts.csv", "data/bands.csv", "data/to_review.txt", "input"]
 
 
@@ -112,7 +113,21 @@ def main():
         pull()
     fetched = run("fetch_channels.py", *(["--full"] if full else []))
     codes.append(fetched)
-    if fetched != 3 and "--no-views" not in argv:        # 3 = quota YouTube épuisé : on ne tente pas les vues
+    # priorité du quota YouTube : 1) chaînes de labels  2) chaînes de groupes  3) nombre de vues
+    quota_out = fetched == 3
+    if "--no-bands" in argv:
+        print("\n(Chaînes de groupes non relevées : option --no-bands.)")
+    elif quota_out:
+        print("\n(Chaînes de groupes NON relevées cette fois : quota YouTube épuisé. Elles reprendront au prochain lancement.)")
+    else:
+        bc = run("band_channels.py")
+        codes.append(bc)
+        quota_out = bc == 3
+    if "--no-views" in argv:
+        print("\n(Vues YouTube non relevées : option --no-views.)")
+    elif quota_out:
+        print("\n(Vues YouTube NON relevées cette fois : quota YouTube épuisé. Elles reprendront au prochain lancement.)")
+    else:
         codes.append(run("update_views.py"))
     codes.append(run("resolve_bands.py", *limit))
     codes.append(run("build_data.py"))
