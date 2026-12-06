@@ -12,6 +12,7 @@
     dateFrom: "", dateTo: "", // filtre de dates (AAAA-MM-JJ) de l'onglet Clips
     bandKey: "",            // groupe choisi depuis une fiche : n'affiche que ses clips
     bandIndex: new Map(),   // NOM -> ligne groupe
+    clipsAllByBand: new Map(), // clé -> toutes les lignes, autres versions comprises
     clipsByBand: new Map(), // NOM -> [lignes clip]
     search: "", filters: {}, onlyFav: false,
     sort: { col: null, desc: false }, page: 1,
@@ -185,6 +186,7 @@
       const k = clipId(r);
       r.__k = state.bandIndex.has(k) ? k : "";
       if (!r.__k) continue;
+      (state.clipsAllByBand.get(k) || state.clipsAllByBand.set(k, []).get(k)).push(r);     // avec les autres versions (pour les totaux)
       if (!r.__altOf) {
         if (!state.clipsByBand.has(k)) state.clipsByBand.set(k, []);
         state.clipsByBand.get(k).push(r);
@@ -244,6 +246,7 @@
     closeModal();
     switchTab("clips");
     state.bandKey = bandKey || "";
+    state.showAlts = !!bandKey; $("#show-alts").checked = state.showAlts;
     buildFilters(); render();
     window.scrollTo(0, 0);
   }
@@ -342,7 +345,7 @@
   }
 
   const nbVids = (r) => (state.clipsByBand.get(r.__k) || []).filter((c) => !c.__altOf).length;
-  const nbAll = (r) => (state.clipsByBand.get(r.__k) || []).length;        // doublons (autres versions) compris
+  const nbAll = (r) => (state.clipsAllByBand.get(r.__k) || []).length;        // doublons (autres versions) compris
   const sv = (r, c) => (c === "__nv" ? String(nbAll(r)) : clean(r[c]));
   function filtered() {
     const cfg = CONFIG[state.tab], { headers } = state.data[state.tab];
@@ -665,8 +668,9 @@
       if (b.__ma) info += `<p class="muted small">Infos issues de Metal Archives${typeof b.__ma === "string" ? " (relevé du " + esc(b.__ma) + ")" : ""}.</p>`;
     } else info += "<p>Groupe absent de la table des groupes.</p>";
     let html = `<h2>${esc(name)}</h2><div class="band-top"><div class="band-info">${info}</div>${logoHtml}</div>`;
+    const nAll = (state.clipsAllByBand.get(k) || []).length, nAlt = nAll - clips.length;
     html += clips.length
-      ? `<div class="band-clips"><button class="btn-main" id="band-clips-btn">▶ Voir les ${clips.length} vidéo${clips.length > 1 ? "s" : ""}</button>` +
+      ? `<div class="band-clips"><button class="btn-main" id="band-clips-btn">▶ Voir les ${nAll} vidéo${nAll > 1 ? "s" : ""}</button>` + (nAlt ? `<span class="muted small">dont ${nAlt} autre${nAlt > 1 ? "s" : ""} version${nAlt > 1 ? "s" : ""}</span>` : "") +
         (clips.length === 1 && hasUrl(clips[0]) ? `<button class="ghost" id="band-play">Lancer directement</button>` : "") + `</div>`
       : `<p class="muted">Aucune vidéo pour ce groupe.</p>`;
     openModal(html);
