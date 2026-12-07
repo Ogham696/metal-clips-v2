@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (4153)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (4154)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Henrik Palm: I Wanna Be Your Dork (Official Video)   [The Svart Records Channel]
 c3JA3xWDMF8 |  | Henrik Palm: I Wanna Be Your Dork |
 # Josephine (2026) | Premiere Recap (Channing Tatum, Gemma Chan, Mason Reeves)   [SUMERIAN]
@@ -603,9 +603,11 @@ eIvs__ToPH4 |  | FOETOREM 'Demo 2025' |
 # February 2025 Releases!   [Frontiers Music srl]
 ldQEhKF6HE0 |  | February 2025 Releases! |
 
-## À confirmer (10851 vidéos, 1887 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (11505 vidéos, 1980 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
+# TROOPERS (81 vidéos) :
+#    3540454407  Germany  Heavy/Thrash Metal/Punk/Oi!  [Active, 1982-present]
 # THE OCEAN (78 vidéos) :
 #    25189  Germany  Progressive/Atmospheric Sludge/Post-Metal  [Active, 2000-2018 (as The Ocean), 2018-present]
 # Imminence (73 vidéos) :
@@ -1005,6 +1007,8 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 #    124  Italy  Gothic Metal/Rock (early); Alternative Rock/Metal (later)  [Active, 1994-1995 (as Sleep of Right), 1995-1997 (as Ethereal), 1997-present]
 # CHILDREN OF BODOM (16 vidéos) :
 #    22  Finland  Melodic Death/Power Metal  [Active, 1993-1997 (as Inearthed), 1997-2019, 2025-present]
+# WALLS OF JERICHO (16 vidéos) :
+#    3540587171  United States  Metalcore/Hardcore  [Active, 1998-2001, 2003-present]
 # Art of Dying (16 vidéos) :
 #    3540311717  United States  Melodic Death Metal/Metalcore  [Changed name, 2004-2006, 2006-present (as A Vision Grotesque)]
 # Greyhaven (15 vidéos) :
@@ -1087,6 +1091,10 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 #    124941  Germany  Heavy Metal  [Active, 2006-present]
 # FLOTSAM AND JETSAM (14 vidéos) :
 #    621  United States  Power/Thrash Metal  [Active, 1981-1982 (as Paradox), 1982-1983 (as Dredlox), 1983-1984 (as Dogz), 1984-present]
+# NASTY (14 vidéos) :
+#    3540372850  United States  Power/Heavy Metal  [Split-up, 1990-2006]
+#    3540388936  Germany  Thrash Metal  [Split-up, ?-1988 (as Nasty Blutschande), 1988-?]
+#    3540351221  Russia  Black Metal  [Split-up, 2008-2012, 2015-2019]
 # Wowod (14 vidéos) :
 #    3540436863  Russia  Blackened Hardcore/Post-Metal  [Active, 2016-present]
 # COLD (14 vidéos) :
@@ -1097,6 +1105,8 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 #    3540314510  United States  Thrash/Groove Metal  [Split-up, 1989-?]
 #    3540450913  United States  Black Metal  [Active, 2017-present]
 #    3540572421  United States  Depressive Black Metal  [Active, 2023-present]
+# ACIDEZ (14 vidéos) :
+#    3540385494  Mexico  Hardcore Punk (early); Speed/Thrash Metal/Hardcore Punk (later)  [Active, 2003-present]
 # Lifelong (14 vidéos) :
 #    3540464476  Netherlands  Doom/Sludge Metal  [Active, N/A]
 # DREAM THEATER (14 vidéos) :
@@ -1231,6 +1241,8 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 #    2309  Israel  Doom/Death/Middle Eastern Folk Metal (early); Middle Eastern Folk/Progressive Metal (later)  [Active, 1991-1992 (as Resurrection), 1992-1997, 2001-present]
 # POWERWOLF (12 vidéos) :
 #    34543  Germany  Power Metal  [Active, 2004-present]
+# HATEBREED (12 vidéos) :
+#    3540592722  United States  Hardcore/Metalcore  [Active, 1994-present]
 # Cruelty (12 vidéos) :
 #    3540395788  Australia  Thrash Metal  [Split-up, 1989-1992]
 #    3540540608  Australia  Avant-garde Black/Death Metal  [Unknown, N/A]
@@ -1248,6 +1260,8 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # ZAIUS (12 vidéos) :
 #    25040  United States  Stoner Metal  [Active, 1999-present]
 #    3540493939  United Kingdom  NWOBHM/Heavy Metal/Hard Rock  [Split-up, 1979-1981, 1985]
+# PAURA (12 vidéos) :
+#    61875  Brazil  Metalcore  [Active, 1995-present]
 # THE NEW BLACK (12 vidéos) :
 #    3540273112  Germany  Southern/Groove Metal  [Active, 2008-present]
 # KISSIN' DYNAMITE (12 vidéos) :
@@ -1339,6 +1353,9 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 #    3540479583  United States  Death Metal/Goregrind  [Changed name, 2013-2015, 2015-2016 (as Bone Shard), 2016-present (as Mental Dissonance)]
 #    3540496627  United States  Thrash Metal  [Split-up, N/A]
 #    3540509693  United States  Thrash Metal/Crossover  [Split-up, N/A]
+# FINAL PRAYER (11 vidéos) :
+#    11805  United States  Death/Thrash Metal  [Split-up, N/A]
+#    3540495917  United States  Heavy Metal  [Split-up, N/A]
 # SWASHBUCKLE (11 vidéos) :
 #    45228  United States  Death/Thrash Metal  [Active, 2005-present]
 # INTO ETERNITY (11 vidéos) :
@@ -1380,6 +1397,8 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 #    3540329064  Slovakia  Melodic Death Metal/Metalcore  [Unknown, 2008-?]
 # CONSUMED BY VULTURES (10 vidéos) :
 #    3540403668  Switzerland  Brutal Death Metal  [Active, 2013-present]
+# ANTI ANTI ANTI (10 vidéos) :
+#    3540465311  Germany  Thrash Metal/Crossover  [Active, 2018-present]
 # Harm's Way (10 vidéos) :
 #    49330  Sweden  Heavy/Stoner Metal  [Split-up, 2003-2009]
 # SIGNS OF THE SWARM (10 vidéos) :
@@ -1399,6 +1418,13 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 #    69128  United States  Heavy/Power Metal  [Split-up, N/A]
 # POST MORTAL POSSESSION (10 vidéos) :
 #    3540388505  United States  Brutal Death Metal  [Active, 2013-present]
+# RESISTOR (10 vidéos) :
+#    3540416097  Germany  Thrash Metal  [Split-up, 2012-2013 (as Deathscendants), 2012-2018]
+#    3540544654  Netherlands  Progressive/Melodic Death Metal  [Split-up, 2000-?]
+#    3540469497  United States  Melodic Death Metal  [Active, N/A]
+#    3540373585  Serbia  Progressive Metal  [On hold, 2004-2012]
+#    3540322820  Romania  Groove/Thrash Metal  [Active, 2008-present]
+#    3540580577  Argentina  Technical Groove/Heavy Metal (early); Brutal Death Metal (later)  [Active, 2022-present]
 # NIGHTMARE (10 vidéos) :
 #    108538  Brazil  Thrash/Death Metal  [Split-up, 1987-1988]
 #    3540389084  Brazil  Speed Metal  [Active, 2008-present]
@@ -1458,6 +1484,8 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 #    3540477361  International  Technical/Brutal Death Metal  [Active, 2020-present]
 # PUTRIFIED J (10 vidéos) :
 #    3540347602  Belgium  Slam/Brutal Death Metal  [Active, 2009-present]
+# TOXIC YOUTH (10 vidéos) :
+#    3540479337  Italy  Crossover/Heavy Metal  [Active, 1990-present]
 # SKID ROW (10 vidéos) :
 #    1657  United States  Heavy Metal, Hard Rock  [Active, 1986-1997, 1999-present]
 # Helpless (10 vidéos) :
@@ -1513,8 +1541,6 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 #    16260  United States  Death/Thrash Metal  [Split-up, 1984-1986]
 # Departe (10 vidéos) :
 #    3540416599  Australia  Post-Black/Death Metal  [Unknown, 2011-2012 (as Ørannis), 2012-?]
-# WALLS OF JERICHO (10 vidéos) :
-#    3540587171  United States  Metalcore/Hardcore  [Active, 1998-2001, 2003-present]
 # LOST SOCIETY (10 vidéos) :
 #    48751  Canada  Thrash Metal  [Split-up, 1989-?]
 #    3540341228  Finland  Thrash Metal (early); Groove/Nu-Metal/Metalcore (later)  [Active, 2010-present]
@@ -1522,6 +1548,9 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 #    219  United Kingdom  Hardcore Punk (early); Grindcore/Death Metal (later)  [Active, 1981 (as Political Unrest), 1981 (as Civil Defence), 1981-present]
 # Beneath The Massacre (10 vidéos) :
 #    35773  Canada  Technical Death Metal/Deathcore  [Active, 2004-present]
+# DEVIL INSIDE (10 vidéos) :
+#    83087  Spain  Thrash/Death Metal  [Split-up, 2005-2012]
+#    3540296165  France  Heavy/Thrash Metal  [Split-up, 2003-2010]
 # Recon (10 vidéos) :
 #    1655  United States  Progressive Heavy/Power Metal  [Split-up, 1987-1990, 2001, 2002-2007]
 # BLOODLETTING PRINCE (9 vidéos) :
@@ -1532,76 +1561,12 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 #    3540527178  Australia  Melodic Death Metal/Deathcore  [Active, N/A]
 #    3540501995  Canada  Black Metal  [Active, 2020-present]
 #    3540412482  United States  Black/Thrash Metal  [Changed name, 2016-2018, 2018-2019 (as Purgatorial Blue Flame)]
-# CEREMONY (9 vidéos) :
-#    3540280222  Australia  Raw Black Metal  [Active, 2009-present]
-#    36948  Denmark  Death Metal  [Split-up, 1990-?]
-#    3540369964  Greece  Black Metal  [Changed name, 1992-1993, 1993-1998 (as Darkest Oath), 2006-present (as Darkest Oath)]
-#    4389  Netherlands  Death Metal  [Active, 1989-1995, 2015-present]
-#    89466  Switzerland  Death Metal  [Changed name, 1992-1993, 1993-1999 (as Cranium), 1999-2004 (as The Cranium)]
-#    38171  United States  Black Metal  [Split-up, 1991-1994]
-#    4847  United States  Death/Thrash Metal  [Changed name, 1990-1993, 1993-? (as Internecine)]
-# ART OF ATTRITION (9 vidéos) :
-#    3540511654  Canada  Technical Deathcore  [Active, 2019-present]
-# INFESTATION (9 vidéos) :
-#    3540555766  Colombia  Thrash Metal  [Active, 2006-present]
-#    3540529443  Germany  Thrash Metal  [Active, 2021-present]
-#    3540477132  India  Death Metal  [Active, 2016-present]
-#    3540388575  Lithuania  Slam/Brutal Death Metal/Goregrind  [Active, 2014-present]
-#    89948  Mexico  Death Metal  [Active, 1989-1992 (as Descurtizer), 1992-?, 2011-?, 2014-2015, 2014-present]
-#    3540421784  Poland  Thrash/Death Metal  [Active, 2013-? (as Metal of Honor), ?-present]
-#    38243  Sweden  Death Metal  [Split-up, 1990]
-#    8784  United Kingdom  Death Metal  [Unknown, 1996-?]
-#    29146  United States  Death Metal  [Split-up, N/A]
-#    30434  United States  Death Metal  [Split-up, N/A]
-#    3540260818  United States  Death/Thrash Metal  [Split-up, ?-1992]
-#    3540492621  United States  Death Metal/Grindcore  [Split-up, N/A]
-#    56448  United States  Death Metal  [Split-up, 1990-?]
-#    3540332577  Mexico  Death Metal  [Split-up, 1989-?]
-# INSECT INSIDE (9 vidéos) :
-#    3540457209  Russia  Slam/Brutal Death Metal/Deathcore  [Active, 2017-present]
-# SEVERANCE (9 vidéos) :
-#    3540494501  Australia  Deathcore/Groove Metal  [Split-up, 2011-2014]
-#    3540373548  Brazil  Thrash/Death Metal  [Split-up, 2010-2011]
-#    3540540668  Canada  Melodic Death/Groove Metal/Metalcore  [Active, 2008-2012, 2017-present]
-#    3540582340  France  Thrash Metal/Crossover/Hardcore  [Active, N/A]
-#    111515  Italy  Heavy Metal/Hard Rock  [Changed name, 1984-1991, 2018, 2022-present (as Super Severance Evolution)]
-#    3540312690  United Kingdom  Death Metal  [Changed name, 1990-1992 (as Periodic Slaughter), 1992-1993, 1993-1994 (as Agonist)]
-#    1949  United States  Death Metal  [Active, 1989-1990 (as Rest in Pain), 1990-present]
-#    3540364759  United States  Death Metal  [Split-up, 1990-1992]
-#    61600  United States  Groove Metal/Metalcore  [Changed name, 2002-?, ?-present (as Mara)]
-#    3540478962  Canada  Thrash Metal  [Split-up, 1989-1992, ?-2013]
-#    108183  United Kingdom  Death Metal  [Active, 2006-present]
-#    3540277377  United States  Heavy Metal  [Unknown, 2008-?]
-# INCANTATION (9 vidéos) :
-#    885  United States  Death Metal  [Active, 1989-present]
-#    3540435949  Philippines  Brutal Death Metal  [Active, 2016-present]
-# WINTER'S GATE (9 vidéos) :
-#    120498  Sweden  Heavy Metal  [Split-up, ?-1998 (as War Toast), 1998-2005]
-# Nightfall (9 vidéos) :
-#    3540330988  Canada  Black Metal  [Active, 2007-present]
-#    3540508814  France  Heavy/Progressive Metal  [Changed name, 1990-1993, 1993-1997 (as Fateful Dream)]
-#    3540505250  Germany  Power/Heavy Metal  [Split-up, N/A]
-#    1050  Greece  Melodic Black/Death/Doom Metal, Gothic Metal  [Active, 1991-present]
-#    3540428560  Norway  Death/Doom Metal  [Split-up, 1990-1992]
-#    37553  United Kingdom  Doom/Death Metal  [Split-up, 1989-1991 (as Asylum), 1991-1992]
-#    86967  United States  Melodic Death/Thrash Metal  [Unknown, 2004-2006 (as Blood Moon), 2006-?]
-#    97484  Italy  Progressive Metal  [Unknown, 2003-?]
-#    95195  Serbia  Symphonic Power/Progressive/Speed Metal  [Unknown, 2004-2010, 2016-?]
-#    3540433920  Sweden  Heavy/Thrash Metal  [Split-up, N/A]
-#    26960  United States  Heavy/Doom Metal  [Split-up, 1982-1985 (as Severe Warning), 1987-1990 (as Severe Warning), 1990-1994, 1995]
-#    1504  Sweden  Melodic Progressive Rock/Metal  [Active, 1994-2010, 2012-present]
-#    50591  Germany  Melodic Power Metal  [Split-up, 1999-?]
-#    3540359687  United States  Melodic Death/Folk Metal  [Split-up, 2007-2017]
-# Glenn Hughes (9 vidéos) :
-#    4915  United Kingdom  Doom/Heavy Metal  [Active, 1996-2006, 2021-present]
-# AURI (9 vidéos) :
-#    3540427108  United Kingdom  Black Metal  [Active, N/A]
-# Within Destruction (9 vidéos) :
-#    3540351327  Slovenia  Deathcore (early); Nu-Metal/Metalcore (later)  [Active, 2010-present]
+# Vendetta FM (9 vidéos) :
+#    3540566566  Spain  Thrash/Groove Metal, Nu-Metal  [Active, 2007-present]
 
-## Vidéos confirmées par chanson : 22267
+## Vidéos confirmées par chanson : 22321
 
-## Groupes introuvables sur Metal Archives (1561) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (1759) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Dance Gavin Dance (353 vidéos)
 # August Burns Red (169 vidéos)
 # I See Stars (143 vidéos)
@@ -1627,12 +1592,13 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # Sleeping With Sirens (84 vidéos)
 # Oceans Ate Alaska (81 vidéos)
 # LORD OF THE LOST (80 vidéos)
+# PUNISHABLE ACT (78 vidéos)
 # The Word Alive (76 vidéos)
 # TO THE GRAVE (75 vidéos)
 # Stray From The Path (75 vidéos)
 # Currents (74 vidéos)
 # Holding Absence (73 vidéos)
-# Stick To Your Guns (72 vidéos)
+# Stick To Your Guns (73 vidéos)
 # Palisades (71 vidéos)
 # MARATHONMANN (67 vidéos)
 # Eidola (66 vidéos)
@@ -1645,22 +1611,22 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # The Color Morale (63 vidéos)
 # Motion City Soundtrack (62 vidéos)
 # Ice Nine Kills (62 vidéos)
+# The Ghost Inside (62 vidéos)
 # As It Is (62 vidéos)
 # Starbenders (61 vidéos)
 # Touché Amoré (61 vidéos)
 # Cory Marks (61 vidéos)
 # Escape The Fate (61 vidéos)
-# The Ghost Inside (60 vidéos)
 # Crippled Black Phoenix (59 vidéos)
 # Pierce the Veil (57 vidéos)
 # Silent Planet (57 vidéos)
 # Sixx:A.M. (57 vidéos)
 # DON BROCO (55 vidéos)
+# JINJER (55 vidéos)
 # Chelsea Grin (55 vidéos)
 # The Summer Set (55 vidéos)
 # The Funeral Portrait (54 vidéos)
 # The World is a Beautiful Place & I am No Longer Afraid to Die (54 vidéos)
-# JINJER (53 vidéos)
 # ANY GIVEN DAY (52 vidéos)
 # Night Riots (52 vidéos)
 # Knuckle Puck (51 vidéos)
@@ -1675,13 +1641,13 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # A Loss For Words (47 vidéos)
 # Motionless In White (47 vidéos)
 # Chunk! No, Captain Chunk! (46 vidéos)
+# SUICIDE SILENCE (45 vidéos)
 # Dave Hause (45 vidéos)
 # Eths (45 vidéos)
 # Dirty Heads (44 vidéos)
 # Varials (44 vidéos)
 # ANNISOKAY (44 vidéos)
 # 156/Silence (44 vidéos)
-# SUICIDE SILENCE (44 vidéos)
 # Demon Hunter (44 vidéos)
 # Cane Hill (44 vidéos)
 # I, The Breather (44 vidéos)
@@ -1710,6 +1676,7 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # Tilian (38 vidéos)
 # Get Scared (38 vidéos)
 # THE DILLINGER ESCAPE PLAN (38 vidéos)
+# AGNOSTIC FRONT (37 vidéos)
 # CAPSTAN (37 vidéos)
 # The Ongoing Concept (37 vidéos)
 # WE BUTTER THE BREAD WITH BUTTER (37 vidéos)
@@ -1722,6 +1689,7 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # EMIL BULLS (36 vidéos)
 # Mestis (36 vidéos)
 # Thomas Giles (36 vidéos)
+# ANTICOPS (36 vidéos)
 # Eva Under Fire (35 vidéos)
 # Exist Immortal (35 vidéos)
 # Spiritbox (35 vidéos)
@@ -1742,20 +1710,22 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # PORT NOIR (33 vidéos)
 # The Last Ten Seconds of Life (33 vidéos)
 # GOTTHARD (33 vidéos)
+# THE OKLAHOMA KID (33 vidéos)
 # ENGST (33 vidéos)
 # Pattern-Seeking Animals (33 vidéos)
 # Volumes (33 vidéos)
 # Des Rocs (32 vidéos)
 # Foreigner (32 vidéos)
 # The NOISE (32 vidéos)
-# THE OKLAHOMA KID (32 vidéos)
 # Sevendust (32 vidéos)
 # Real Friends (32 vidéos)
 # From First To Last (32 vidéos)
 # BONES UK (31 vidéos)
 # THE VINTAGE CARAVAN (31 vidéos)
+# TOXPACK (31 vidéos)
 # Extortionist (31 vidéos)
 # FUTURE PALACE (31 vidéos)
+# WORST (31 vidéos)
 # Magnolia Park (31 vidéos)
 # Architects (31 vidéos)
 # Lonely Robot (31 vidéos)
@@ -1763,6 +1733,7 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # Parkway Drive (31 vidéos)
 # PVRIS (31 vidéos)
 # ABANDON ALL SHIPS (31 vidéos)
+# RADIO DEAD ONES (31 vidéos)
 # Sirens & Sailors (31 vidéos)
 # iwrestledabearonce (31 vidéos)
 # Before Their Eyes (31 vidéos)
@@ -1778,14 +1749,17 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # Jonathan Davis (30 vidéos)
 # Set It Off (30 vidéos)
 # KEN mode (30 vidéos)
+# THE HEADLINES (30 vidéos)
 # Kingdom Of Giants (29 vidéos)
 # Every Time I Die (29 vidéos)
 # BURY TOMORROW (29 vidéos)
 # My Ticket Home (29 vidéos)
+# Troopers DVD: Rücksichtslos & Geisteskrank (29 vidéos)
 # Lower Than Atlantis (29 vidéos)
 # Big Big Train (28 vidéos)
 # OUR MIRAGE (28 vidéos)
 # Crazy Lixx (28 vidéos)
+# DEAFNESS BY NOISE (28 vidéos)
 # The Garden (28 vidéos)
 # NOVELISTS (28 vidéos)
 # ELECTRIC CALLBOY (28 vidéos)
@@ -1795,9 +1769,10 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # Danny Elfman (27 vidéos)
 # BLACK STAR RIDERS (27 vidéos)
 # Le Butcherettes (27 vidéos)
+# Northlane (27 vidéos)
 # Structures (27 vidéos)
+# Justice For The Damned (26 vidéos)
 # VENUES (26 vidéos)
-# AGNOSTIC FRONT (26 vidéos)
 # Joyce Manor (26 vidéos)
 # PUPIL SLICER (26 vidéos)
 # HUNNY (26 vidéos)
@@ -1807,34 +1782,37 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # The Frights (26 vidéos)
 # In Hearts Wake (26 vidéos)
 # Tribute to Dead Can Dance (26 vidéos)
-# Northlane (26 vidéos)
 # Peggio Punx (26 vidéos)
 # Frank Turner (26 vidéos)
 # BLACKTOOTHED (25 vidéos)
 # Oh, Sleeper (25 vidéos)
 # REIGNING TV (25 vidéos)
-# Justice For The Damned (25 vidéos)
 # Story Of The Year (25 vidéos)
 # WEDNESDAY 13 (25 vidéos)
 # The HU (25 vidéos)
 # Haste The Day (25 vidéos)
 # LONG DISTANCE CALLING (25 vidéos)
 # SUBWAY TO SALLY (25 vidéos)
+# DREGG (25 vidéos)
 # PROFILER (25 vidéos)
 # NYLIST (25 vidéos)
 # Broadside (25 vidéos)
 # Locket (25 vidéos)
 # Jeff Scott Soto (25 vidéos)
+# The Wise Man's Fear (25 vidéos)
+# Bad Religion (25 vidéos)
+# BAD BRIANS (25 vidéos)
 # HYVMINE (25 vidéos)
 # Make Do And Mend (25 vidéos)
 # Evan Brewer (25 vidéos)
 # Night Ranger (24 vidéos)
+# The Distillers (24 vidéos)
 # DEFOCUS (24 vidéos)
 # Finger Eleven (24 vidéos)
+# Comeback Kid (24 vidéos)
 # Poppy (24 vidéos)
 # Windwaker (24 vidéos)
 # AVIANA (24 vidéos)
-# DREGG (24 vidéos)
 # LiL Lotus (24 vidéos)
 # Black Orchid Empire (24 vidéos)
 # Royal Thunder (24 vidéos)
@@ -1842,8 +1820,7 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # L.A. Guns (24 vidéos)
 # Save Face (24 vidéos)
 # Wayward Sons (24 vidéos)
-# The Wise Man's Fear (24 vidéos)
-# Bad Religion (24 vidéos)
+# THE DISASTER AREA (24 vidéos)
 # 8kids (24 vidéos)
 # VITJA (24 vidéos)
 # Go Radio (24 vidéos)
@@ -1851,7 +1828,6 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # Alesana (24 vidéos)
 # THE SAFETY FIRE (24 vidéos)
 # Upon This Dawning (24 vidéos)
-# The Distillers (23 vidéos)
 # John Diva & The Rockets Of Love (23 vidéos)
 # Acres (23 vidéos)
 # SCHATTENMANN (23 vidéos)
@@ -1862,11 +1838,13 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # FOUR STROKE BARON (23 vidéos)
 # Kill The Lights (23 vidéos)
 # TIM BOWNESS (23 vidéos)
-# THE DISASTER AREA (23 vidéos)
 # Gone Is Gone (23 vidéos)
 # Wildways (23 vidéos)
+# SHAM 69 (23 vidéos)
+# Lifesick (22 vidéos)
 # Shiraz Lane (22 vidéos)
 # HYPNO5E (22 vidéos)
+# Boundaries (22 vidéos)
 # INFECTED RAIN (22 vidéos)
 # Joel Hoekstra's 13 (22 vidéos)
 # Caskets (22 vidéos)
@@ -1879,11 +1857,14 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # Celebrating Jon Lord (22 vidéos)
 # MAVIS (21 vidéos)
 # HALF ME (21 vidéos)
+# MATRIARCHS (21 vidéos)
 # VICIOUS RAIN (21 vidéos)
 # Creye (21 vidéos)
 # Impure Wilhelmina (21 vidéos)
 # SPACE OF VARIATIONS (21 vidéos)
 # J.B.O. (21 vidéos)
+# DEEZ NUTS (21 vidéos)
+# Biohazard (21 vidéos)
 # OUR HOLLOW, OUR HOME (21 vidéos)
 # Oceano (21 vidéos)
 # Sylvaine (21 vidéos)
@@ -1893,6 +1874,7 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # STAHLMANN (21 vidéos)
 # Black Peaks (21 vidéos)
 # The Bouncing Souls (21 vidéos)
+# Bring Me The Horizon (21 vidéos)
 # My Enemies & I (21 vidéos)
 # TEXTURES (21 vidéos)
 # Dayshell (21 vidéos)
@@ -1900,7 +1882,6 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # Burden of a Day (21 vidéos)
 # Harem Scarem (20 vidéos)
 # Watch Out Stampede (20 vidéos)
-# Comeback Kid (20 vidéos)
 # Chez Kane (20 vidéos)
 # Issa (20 vidéos)
 # Adult Mom (20 vidéos)
@@ -1911,16 +1892,18 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # GOING OFF (20 vidéos)
 # Neal Morse (20 vidéos)
 # Dead Lakes (20 vidéos)
+# SICK OF IT ALL (20 vidéos)
 # MONSTER MAGNET (20 vidéos)
 # The Drowned God (20 vidéos)
 # Plague Vendor (20 vidéos)
 # SNOW BURIAL (20 vidéos)
 # Lisa Stansfield (20 vidéos)
+# Obey The Brave (20 vidéos)
 # Every Avenue (20 vidéos)
 # Teenage Time Killers (20 vidéos)
 # Emily's Army (20 vidéos)
-# Bring Me The Horizon (20 vidéos)
 # Make Me Famous (20 vidéos)
+# BEAT DOWN (20 vidéos)
 # Tides Of Man (20 vidéos)
 # Clarity Process (20 vidéos)
 # I Set My Friends On Fire (20 vidéos)
@@ -1930,11 +1913,11 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # PSYCHOPUNCH (19 vidéos)
 # GHOST IRIS (19 vidéos)
 # The Gloom In The Corner (19 vidéos)
-# DEEZ NUTS (19 vidéos)
 # OU (19 vidéos)
 # Boston Manor (19 vidéos)
 # MONKEY3 (19 vidéos)
 # Adna (19 vidéos)
+# Kill The Kong (19 vidéos)
 # Hyro The Hero (19 vidéos)
 # ÅRABROT (19 vidéos)
 # Thrice (19 vidéos)
@@ -1947,7 +1930,6 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # Forever The Sickest Kids (19 vidéos)
 # Dead Silence Hides My Cries (19 vidéos)
 # Misser (19 vidéos)
-# Lifesick (18 vidéos)
 # Miles Ross (18 vidéos)
 # ACCVSED (18 vidéos)
 # CORELEONI (18 vidéos)
@@ -1972,8 +1954,8 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # Valleyheart (18 vidéos)
 # Milestones (18 vidéos)
 # Dead Letter Circus (18 vidéos)
+# ALL FOR NOTHING (18 vidéos)
 # At The Drive In (18 vidéos)
-# Obey The Brave (18 vidéos)
 # Punk Goes Pop Vol. 6 (18 vidéos)
 # City In the Sea (18 vidéos)
 # Circle of Contempt (18 vidéos)
@@ -1985,25 +1967,10 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # Treat (17 vidéos)
 # QUEEN OF THE RING, AARON GILHUIS (17 vidéos)
 # Propagandhi (17 vidéos)
-# The Linda Lindas (17 vidéos)
-# Danny Worsnop (17 vidéos)
-# The Treatment (17 vidéos)
-# VOODOO CIRCLE (17 vidéos)
-# HEART OF A COWARD (17 vidéos)
-# Monasteries (17 vidéos)
-# Sweet & Lynch (17 vidéos)
-# FOREVER STILL (17 vidéos)
-# Dead Posey (17 vidéos)
-# Death Therapy (17 vidéos)
-# BENT KNEE (17 vidéos)
-# Wolves Like Us (17 vidéos)
-# Millencolin (17 vidéos)
-# Árstíðir (17 vidéos)
-# Sworn In (17 vidéos)
-# Punk Goes 90s Vol. 2 (17 vidéos)
-# ††† (Crosses) (17 vidéos)
 
-## Vidéos ignorées automatiquement (42220) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (44186) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         Meridian Veil - The Last Garden   [Season of Mist]  jjwbgm1Z6_8
+# short         @starsetonline | [r e v e l a t 1 0 n s] | 0ut n0w   [Fearless Records]  Q9b7cofNDOg
 # short         Celestial Sanctuary's James Burke rips through "Subhuman Scum"!   [Metal Blade Records]  VotA9Mltqp4
 # short         FORGOTTEN TALES - A Thousand Lies #melodicpowermetal #symphonicpowermetal #youtubeshorts #shorts   [ROCKSHOTS Records]  bTiVzvow3EM
 # short         Static Dress just wrapped up their headline tour where they played ‘Injury Episode’ in full! 𐀏   [SUMERIAN]  89v0F4zthGY
@@ -2026,6 +1993,7 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # short         AXDXT "ROBO NEANT" OUT NOW!   [SLAM WORLDWIDE]  ra_9JNmUXHg
 # short         Keep it nonchalant. | ‘Confidant’ - Palaye Royale   [SUMERIAN]  vdTNISFxHIw
 # short         Der Schrei!  #konzert #liebe #apokalypse #schreinachten #dieapokalyptischenreiter   [DIE APOKALYPTISCHEN REITER]  7G4eU8ZdU8g
+# short         Plague Over Japan 2027! #livemetal #metal #shorts #blackmetal #deathmetal   [Aegror]  3QM5VQYpHxA
 # short         JOSEPHINE will leave you asking what would you do in this situation? See JOSEPHINE in theaters now.   [SUMERIAN]  q8WtlaNWuSs
 # short         "This movie shakes you as a parent in just the right way.” See JOSEPHINE, now playing in theaters.   [SUMERIAN]  vD8irm4-9_s
 # short         OPHIDIAN BLACK MASS "PANDEMONIUM" OUT NOW!   [SLAM WORLDWIDE]  dY9-J1LQGsw
@@ -2129,6 +2097,7 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # short         METATRONE - Il Mio Dolore #powermetal #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  2TowHx6WuKE
 # short         ARCTORA – The Hour of Storms ⚡ | Melodic Death Metal #shorts   [Art Gates Records]  fxf916lrly4
 # short         MACERATION - Mercy to the Miserable | Rave Reviews! #DeathMetal #Shorts #ExtremeMetal #DanishMetal   [Emanzipation Productions]  vCuIZl3rd0Y
+# short         Dec 5th we'll be joining ELEINE album release, together with Eastern High🤘See you Mejeriet in Lund 🔥   [Liv Sin Official]  r9BvT15z_gw
 # short         CASUAL CRUELTY "REGICIDE" OUT NOW!   [SLAM WORLDWIDE]  7lRg66ncZlY
 # short         Todavía no podéis escuchar Versus. Ellos sí. .#AstralExperience #ModernMetal #Metalcore #Djent   [Astral Experience]  14JEFvVww48
 # short         StonedJesus - Psuedo Silk Kimono (Marillion Cover) #prog #marillion #metal #stoner #doom #doomgaze   [Season of Mist]  bHh9SaGt4Ns
@@ -2190,6 +2159,7 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # short         Entombed inside a forgotten moment. 'Death will follow me' - Boundaries   [SUMERIAN]  X-N_JKWrJI8
 # short         PHIL SOUSSAN COSMO FIGHTER PART ONE is OUT NOW on all digital services!   [BraveWords Records]  jsPK2BooZIQ
 # short         $5 CASSETTES! (sale now through Cyber Monday) #BlackFriday #CyberMonday #Thrash #DeathMetal   [M-Theory Audio]  oWfaBbA3MHk
+# short         Gammacide Black Friday Sale   [Gammacide]  Fyutj4yCc_k
 # short         you can't dance to metal music   [The Circle Pit]  CpDNcqZw6S8
 # short         ARCH ENEMY LIVE IN LATIN AMERICA 2027   [Arch Enemy]  m28tBE-O_eA
 # short         Up to 50% off storewide. free stickers and free keychains. Our Black Friday sale 11/27–11/30!   [SharpTone Records]  DoEhbRcYfmM
@@ -2227,6 +2197,7 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # short         @DraggedUnder dropped 'Beautiful World' (feat. @pinkishnoise) two weeks ago! 🔥   [Mascot Records]  NvAD-hVOT5Q
 # short         VINYL AS LOW AS $10! (sale now through Cyber Monday) #BlackFriday #CyberMonday #BlackMetal   [M-Theory Audio]  ywZxdu5agMo
 # album complet Contrarian "Escaping Depravity" (Official Album Stream)   [Willowtip Records]  A2OzI4ohZ_k
+# annonce       LIV SIN  -  PRAISE THE WINNERS   [Liv Sin Official]  uhumIDK46I4
 # short         Ars Nova - Thanatos feat. Jessie Williams 🪽// YA DISPONIBLE   [Art Gates Records]  0Wmd4SjZDFk
 # short         Thulcandra - "In The Light Of Darkness" European Tour 2027   [Thulcandraofficial]  BN92Yr1jt30
 # album complet LEVIATHAN - Die To This (full album stream)   [Profound Lore Records]  nf0W_7uAFSU
@@ -2298,9 +2269,3 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # album complet Oerheks - De Stroom (Full Album Premiere)   [Black Metal Promotion]  mEMQ7pLlF3o
 # short         Become all that you hate. Thus love all that you are. | Last round of Cloak's "Nigredo - Initium".   [Metal Blade Records]  XSBXvuPgPeQ
 # short         Wish a "Happy Birthday" to Chris Adler! #Firstborne #HardRock #HeavyMetal   [M-Theory Audio]  IufppMoTXMg
-# short         NANOWAR OF STEEL - Feet and Greet (live at Summer Breeze)   [Napalm Records]  -_NVqqpCtEw
-# short         KNIFEBACK "PHANTOMS" OUT NOW!   [SLAM WORLDWIDE]  nSXEQPMcRn4
-# short         Listen to metal all day?   [The Circle Pit]  k1wLMLWAGRc
-# short         ALETHEYA - Shame   [ROCKSHOTS Records]  TgIaLwD-Yj0
-# short         Versus · pre-save ya disponible · Astral Experience   [Astral Experience]  ddiwt9XUz3s
-# short         Letzte Show mit Arnd in Hamburg ! #metal   [Darkness Thrash]  qm2eHXRm1hI
