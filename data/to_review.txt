@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (4057)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (4058)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Henrik Palm: I Wanna Be Your Dork (Official Video)   [The Svart Records Channel]
 c3JA3xWDMF8 |  | Henrik Palm: I Wanna Be Your Dork |
 # Josephine (2026) | Premiere Recap (Channing Tatum, Gemma Chan, Mason Reeves)   [SUMERIAN]
@@ -603,7 +603,7 @@ JqrRCDL5wog |  | CARTILAGE 'Tales From The Entrails: A Necrology' |
 # Jack Starr “Rise Up” Official Music Video from Out Of The Darkness Part II on BraveWords Records   [BraveWords Records]
 rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The Darkness Part II on BraveWords Records |
 
-## À confirmer (8781 vidéos, 1489 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (9219 vidéos, 1618 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # THE OCEAN (78 vidéos) :
@@ -973,6 +973,8 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    944  France  Death/Thrash Metal (early); Death Metal (later)  [Active, 1985-1999, 2000, 2002-present]
 # Unisonic (15 vidéos) :
 #    3540340579  Germany  Melodic Power Metal/Hard Rock  [Split-up, 2009-2017]
+# GWAR (15 vidéos) :
+#    31515  United States  Various  [Active, 1984 (as Gwaaarrrgghhlllgh), 1984-present]
 # Darkest Hour (15 vidéos) :
 #    3484  United States  Melodic Death Metal/Metalcore  [Active, 1995-present]
 # HOUR OF PENANCE (15 vidéos) :
@@ -1097,6 +1099,9 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    3540478987  Austria  Technical Deathcore  [Active, 2016-2020 (as Dayum), 2020-present]
 # TORTUROUS INCEPTION (12 vidéos) :
 #    3540321839  United States  Technical/Brutal Death Metal  [Active, 2005-2006 (as Vomitous Rectum), 2008-2011 (as Vomitous Rectum), 2011-present]
+# Queensrÿche (12 vidéos) :
+#    340  United States  Progressive Heavy/Power Metal (early/later); Hard Rock (mid)  [Active, 1980-1981 (as Cross + Fire), 1981-1982 (as The Mob), 1982-present]
+#    3540363904  United States  Heavy/Groove Metal  [Changed name, 2012-2014, 2014-present (as Operation: Mindcrime)]
 # BONESAWER (12 vidéos) :
 #    15244  Brazil  Death Metal/Grindcore  [Changed name, 1991-1993, 1993-? (as Asterlot)]
 #    125356  Germany  Black/Death Metal  [Changed name, 1990-1991, 1991-? (as Fermenting Innards)]
@@ -1587,19 +1592,10 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    3540452670  Japan  Thrash/Speed Metal  [Split-up, N/A]
 #    3540576458  Russia  Depressive Black Metal  [Active, 2025-present]
 #    3540352475  Chile  Death Metal  [Active, 2010-present]
-# OF THE BETRAYER (8 vidéos) :
-#    3540526034  United States  Blackened Death Metal/Symphonic Deathcore  [Active, N/A]
-# Waste (8 vidéos) :
-#    3540407642  Chile  Brutal Death Metal  [Active, 2008-2015 (as Despilfarro), 2015-present]
-#    2629  Germany  Melodic Heavy Metal  [Split-up, 1985-?]
-#    105052  Italy  Thrash Metal/Crossover  [Split-up, 1999-?]
-#    33315  Sweden  Black Metal  [Split-up, 2002-2013]
-#    3540389555  United States  Sludge/Doom/Heavy Metal  [Split-up, 1993-1996]
-#    66324  Italy  Groove/Thrash Metal  [Split-up, 1998-?]
 
-## Vidéos confirmées par chanson : 20549
+## Vidéos confirmées par chanson : 21230
 
-## Groupes introuvables sur Metal Archives (1272) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (1364) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Dance Gavin Dance (353 vidéos)
 # August Burns Red (169 vidéos)
 # I See Stars (143 vidéos)
@@ -1824,6 +1820,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # HYVMINE (25 vidéos)
 # Make Do And Mend (25 vidéos)
 # Evan Brewer (25 vidéos)
+# Night Ranger (24 vidéos)
 # DEFOCUS (24 vidéos)
 # Finger Eleven (24 vidéos)
 # Poppy (24 vidéos)
@@ -1849,7 +1846,6 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # The Distillers (23 vidéos)
 # John Diva & The Rockets Of Love (23 vidéos)
 # Acres (23 vidéos)
-# Night Ranger (23 vidéos)
 # Electric Mob (23 vidéos)
 # Ye Banished Privateers (23 vidéos)
 # Perfect Plan (23 vidéos)
@@ -2001,10 +1997,18 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # TOXPACK (16 vidéos)
 # AWAKE THE DREAMER (16 vidéos)
 
-## Vidéos ignorées automatiquement (36739) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (38674) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# teaser        BLOOD INCANTATION | TEASER   [Century Media Records]  odj_57ZIegk
+# short         Night Ranger - "Feliz Navidad" (YT Shorts)   [Frontiers Music srl]  8PrjcxiKYBQ
+# short         AWAKE CONSCIOUSNESS – Fight Your Inner Demons 🔥 Get Kusali Chöd #shorts   [Art Gates Records]  YwB-siUon1s
+# short         Vypera - "Somebody's Calling" (YT Shorts)   [Frontiers Music srl]  t3ryhvSUQW4
+# short         Happy birthday to Joshua Lopez, bassist of power-prog metal act Immortal Guardian! #ImmortalGuardian   [M-Theory Audio]  4YBGEtWgKLc
+# short         ANOINTING OF THE SICK "GOD MONEY" OUT NOW!   [SLAM WORLDWIDE]  -yyy0Etor60
+# short         not sure if metal vocals or...   [The Circle Pit]  cJEXiRgY7j8
 # short         BERIEDIR - Diva #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  hSAa8FEctgs
 # short         Would you change anything about your favorite Stratovarius album? 🤘 #Stratovarius #Powermetal   [Stratovarius Official]  3CjngF0hx10
 # short         ARCH ENEMY LIVE IN LATIN AMERICA 2027   [Arch Enemy]  FQC-dn0eKiA
+# short         FROZEN SOUL X MACHINE HEAD LIVE   [Machine Head]  7tYOwWYo5h8
 # album complet Nekyian - Impure Stargazing (Full Album)   [Black Metal Promotion]  Cbbm_-nZKzw
 # short         AXDXT "ROBO NEANT" OUT NOW!   [SLAM WORLDWIDE]  ra_9JNmUXHg
 # short         Keep it nonchalant. | ‘Confidant’ - Palaye Royale   [SUMERIAN]  vdTNISFxHIw
@@ -2018,17 +2022,20 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         Król Nieumarły już dostępny!   [Via Nocturna]  58cZBf57meQ
 # short         Give your holiday playlist a heavier upgrade 🤘🎄   [Better Noise Music]  40LfWnzr56E
 # short         SECRET RULE - (LIVE CONCERT) #modernmetal #live #youtubeshorts #shorts   [ROCKSHOTS Records]  D8lRGErkpo4
+# short         MY PALE COMRADE is pouring now, in cans and on draft at all Burghers locations.   [GWAR]  po8DoXfOylE
 # album complet Umbra Conscientia - The Shine of Thagirion (Full Album)   [Black Metal Promotion]  TxA2ffEtKik
 # short         HARLEKIN "EVIL NEVER DIES" OUT NOW!   [SLAM WORLDWIDE]  UXmTkdqk2FA
 # short         Have you checked out the new Bitter Breath EP yet?? 🔥   [SUMERIAN]  45hLGr8HtCI
 # coulisses     A look back at the making of Avenge the Fallen! 🔥 #heavymetal #metalmusic #metalstudio #musicstudio   [HammerFall]  itarQAh5xvw
 # short         FOR YOUR CONSIDERATION: SLUDGE METAL ALBUM OF THE YEAR #SludgeMetal #FinlandMetal #BlackRoyalBand   [M-Theory Audio]  pUXVqsZI_9U
+# short         #Vocals Warmups for #singing #metal #powermetal #heavymetal #singer   [DragonForce]  62IEUyGI1tY
 # short         ASYNCRITUS "SAVAGE LEVIATHAN" OUT NOW!   [SLAM WORLDWIDE]  NMQV3WQ9tW0
 # short         @Parkwaydriveofficial’s live album ‘HOME live at the Sydney Opera House’ is out now 🎻   [Epitaph Records]  UeUqIVyyD-0
 # short         Move over, Mariah 🙂‍↕️🙂‍↕️   [Better Noise Music]  aUJEIeh-FL8
 # short         We’re getting in our feels with @IPrevailBand and their stripped version of “Annihilate Me”⛓️‍💥   [Fearless Records]  FaHGQNVeGBo
 # short         The best gifts don’t fit under the tree🎄🖤   [Better Noise Music]  RtubbwgoluQ
 # short         when heavy music makes you lose control of your face 😡   [The Circle Pit]  Qd1ZPEqf5vs
+# short         MY PALE COMRADE, Burghers Brewing x GWAR. Fresh cans and draft at all Burghers locations tomorrow   [GWAR]  uvCIP9dZEGI
 # short         FOR YOUR CONSIDERATION: BLACK METAL ALBUM OF THE YEAR #BlackMetal #PaganMetal #PolandMetal #Varmia   [M-Theory Audio]  755Wjxoz1MU
 # short         ​@ArchersTV keeping us fed with “The Dirt” (Reimagined)⚰️   [Fearless Records]  pZ7K-Tewd0c
 # short         VIOLET ETERNAL - Singularity vertical  #PowerMetal  #JapaneseMetal #youtubeshorts #shorts   [ROCKSHOTS Records]  mtg10RmkNc4
@@ -2056,16 +2063,19 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         STAGNANT CESSPOOL "EYE FOR AN EYE" OUT NOW!   [SLAM WORLDWIDE]  LCB6tmwhCBU
 # short         FOR YOUR CONSIDERATION: MELODIC BLACK METAL ALBUM OF THE YEAR #MelodicBlackMetal #OldMoon   [M-Theory Audio]  cBV19wd3h1Y
 # direct        Is clear a color? 👀 @ChanningTatum. JOSEPHINE in theaters tomorrow, watch the full Q&A now!   [SUMERIAN]  ebR75Yc1XC4
+# short         This got personal quickly! #passingthephonechallenge #passingthephone #metal   [DragonForce]  Zp0x14XrPdg
 # short         DUST - Fragments Of Mirror #deathmetal #extrememetal #youtubeshorts #shorts   [ROCKSHOTS Records]  9zUt6OI-5Rg
 # short         FOR YOUR CONSIDERATION: THRASH EP OF THE YEAR #Thrash #ThrashMetal #Cyclone #CycloneBand   [M-Theory Audio]  sCigYXLxBrg
 # short         @CalvaLouise - "Chains" OUT NOW! #CalvaLouise #NewMusic #Rock #Metal   [Mascot Records]  bqPe1l9wAyE
 # album complet Stormruler - Morning Nautical Twilight (Full Album Premiere)   [Black Metal Promotion]  z7vLA3X80sY
+# short         20 years. One hell of a journey. 🔥Lately, we've been quiet. Not idle. Something is coming. 👀   [Dreamshade]  rWZkPdxB01c
 # short         Astral Experience - Versus 🆚 // YA DISPONIBLE   [Art Gates Records]  7HYKfIzdgic
 # short         Anyone want to climb up every mountain on the moon with us? #allhailblacksabbath #ozzyforever   [Mastodon]  WQaj-vGSi00
 # short         Bounce. Tomorrow. Ando San featuring... who do you think?   [SUMERIAN]  TX5m5JAzCl0
 # short         DYER'S GATE "WOMB OF ABSENCE" OUT NOW!   [SLAM WORLDWIDE]  IWQMYaSVOQ4
 # direct        Josephine (2026) | Premiere Q&A (Channing Tatum, Gemma Chan, Mason Reeves, Beth De Araujo)   [SUMERIAN]  TSbfsLhMz5w
 # short         Sumerian Records proudly welcomes Bitter Breath to the family! 🖤   [SUMERIAN]  QwEfdM2Euzg
+# short         GWAR WILL BE DOMINATING @RIOT_FEST NEXT YEAR. OUR FIRST TIME THERE. TIX @ GWAR.NET   [GWAR]  FxbqQuwzuEw
 # short         From the vaults of 1992. Pity The Sadness, lost in the Shades of God.   [Paradise Lost]  M93iIA1qYis
 # short         Jaded Heart - "Helldriver" (YT Shorts)   [Frontiers Music srl]  MyrM84X78l0
 # short         Silveroller - "Silver Sun" (YT Shorts)   [Frontiers Music srl]  eeLD0K4XPx4
@@ -2100,8 +2110,10 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # album complet Necronautical - The Second Death (Full Album Premiere)   [Black Metal Promotion]  _Ig8UDi5qqY
 # short         THOSE VOCALS!! 🔥 Noa Gruman | DELAIN – We Are Fire   [Delain Official]  i7maOuetJHk
 # short         From hell into the dark! #outnow #metalmusic   [Scarlet Records]  O7bX5zL2R6s
+# short         Who would you not let date your sister? #powermetal #metal #metalhead #metalfans   [DragonForce]  2e6cb6UkN8A
 # short         Gargoyl signs to Metal Blade! | First single/rendition of Nirvana's "Heart-Shaped Box" now playing!   [Metal Blade Records]  dGuNN-24TII
 # short         Say "Happy Birthday!" to Caio D'Angelo #Claustrofobia #DeathThrash #GrooveMetal #BrazilMetal   [M-Theory Audio]  v4cepJLwXt0
+# short         check our new release now! #marillion #stonedjesus   [Stoned Jesus]  buzWChEV1v4
 # short         Velvet Rush - "Black Storm" (YT Shorts)   [Frontiers Music srl]  zIbO2lTenWo
 # album complet Carro del Sole - Sonnambulismo Solare (Full Album Premiere)   [Black Metal Promotion]  EJfyAhfXYGE
 # short         HEATHEN - Goddess of the Light   [Napalm Records]  BxZZiHA3i80
@@ -2133,6 +2145,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # album complet Fjallsbur - Drýsilhamur (Full Album)   [Black Metal Promotion]  _O5l7-PiO8o
 # short         With 6 UK dates left to go, here's @TheHara telling you *exactly* why you've got to see them! 😉   [Mascot Records]  1CuUNe5BvMM
 # album complet AVULSED - Eminence in Putrescence (2026 Redux) [Full Album]   [XtreemMusic]  qDMP7duMUJY
+# short         Who do you agree with the most? 😂   [DragonForce]  zOH7rQ_gBAw
 # short         SECRET RULE - (LIVE CONCERT) #modernmetal #live #youtubeshorts #shorts   [ROCKSHOTS Records]  qGVEWW9HLUI
 # short         Stuttgart 🫶🤘🔥 #eluveitie   [eluveitieofficial]  6COhH23fkkQ
 # album complet Totenmesse - Married the Triumph and Raped the Compromise (Full Album Premiere)   [Black Metal Promotion]  mLzzq6tQXPs
@@ -2167,6 +2180,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         TICKETS ON SALE NOW!   [Paradise Lost]  l5_kyHCUHI8
 # short         DISSOCIATED "A THOUSAND VOICES" OUT NOW!   [SLAM WORLDWIDE]  LdGQQ2Pfjk0
 # short         LACHRYMAE "KARMAVORE" OUT NOW!   [SLAM WORLDWIDE]  QL5OAEZYizo
+# short         Can you believe musicians?   [DragonForce]  qgJ1H0Vy4wY
 # short         KINGCROWN - Back To The 80's #powermetal  #heavymetal #youtubeshorts #shorts   [ROCKSHOTS Records]  G5AsbRno8nU
 # album complet Withered Land - Piesni Vietru (Full Album Stream)   [Immortal Frost Productions]  A6L2BfeynIw
 # short         I came here to pet cats and listen to Death Metal   [The Circle Pit]  Rw2guQ4Lv2o
@@ -2180,18 +2194,21 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         Ars Nova - Thanatos feat. Jessie Williams 🪽// YA DISPONIBLE   [Art Gates Records]  0Wmd4SjZDFk
 # short         Thulcandra - "In The Light Of Darkness" European Tour 2027   [Thulcandraofficial]  BN92Yr1jt30
 # album complet LEVIATHAN - Die To This (full album stream)   [Profound Lore Records]  nf0W_7uAFSU
+# short         DragonForce One Off Special Guests This Tour!   [DragonForce]  xin6B1QrDbE
 # short         "what are you thankful for?" blastbeats.   [The Circle Pit]  xmdRIm9ZO_U
 # short         $5 CASSETTES! (sale now through Cyber Monday) #BlackFriday #CyberMonday #Thrash #DeathMetal   [M-Theory Audio]  zojk8mCh194
 # short         BEYOND SUFFERING "SPEAKING IN TONGUES" OUT NOW!   [SLAM WORLDWIDE]  t-0SouqMY-Y
 # short         New vinyl variant for @TheFuneralPortrait’s Greetings From Suffocate City is out now! Link in bio.   [Better Noise Music]  YnzkuWD16H0
 # short         NEKOMATA - Functional Beauty #metalcore #powercore #youtubeshorts #shorts   [ROCKSHOTS Records]  PWX7AUsU3wc
 # short         Happy birthday to Martin Söderqvist! #SmashAtoms #SwedishRock #Grunge   [M-Theory Audio]  SUHjovEfHOM
+# short         RESTOCKED FOR THE HOLIDAYS‼️🥃   [Machine Head]  jr4kp4O1XoQ
 # album complet Oakenthrone - Ad Silvam (Full Album Premiere)   [Black Metal Promotion]  u4fK75jvWps
 # short         STMN "CHAINSCRIPT.BRK" OUT NOW!   [SLAM WORLDWIDE]  vzvXVDRhPzw
 # short         Stream "Homicide Stage" Everywhere Today! #shorts #morninginmay #theredjumpsuitapparatus   [Judge & Jury]  aHOcHHn4GWI
 # short         Stryper - "Reason for the Season" (YT Shorts)   [Frontiers Music srl]  yYkd_P6Vnjk
 # short         SUBHUMAN SCUUUUUUUM! Prep those stank-faces because this one's nasty. New Celestial Sanctuary!   [Metal Blade Records]  oNJoZNMTnC4
 # album complet Astral Lore - Astral Lore II (Full Album)   [Black Metal Promotion]  xzAjM08Htyw
+# short         November 25, 2026   [S A M A E L TV]  NhK-9utXmyY
 # short         Say Grace - Dead End ❌ // OUT NOW!   [Art Gates Records]  i-dN4im0yd8
 # short         SUICIDE SILENCE | GRACELESS | OUT NOW   [Century Media Records]  UJED3Esi6OQ
 # short         SLAMINEM "THE SLAM SHADY LP" OUT NOW!   [SLAM WORLDWIDE]  YPqcZha1_JU
@@ -2219,10 +2236,12 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         THEY DON’T KNOW WHAT THE FUCK THEY’RE DOING  🎬 Watch: https://youtu.be/RTCkNhzsjws   [sevenkingdoms1]  Lx8F3oPpqtw
 # short         'The Hell I Overcame' - Bad Omens was released on this day 8 years ago! 🖤   [SUMERIAN]  DYTgZFwrRv8
 # short         Nothing hits like home 🖤 'Hits Like Home' - BONESUK   [SUMERIAN]  CIShz-OP1oY
+# short         GTA 6 Lets You Play in a Band   [DragonForce]  ZW23gjNm-E0
 # short         ARCH ENEMY - NEMESIS (OFFICIAL LIVE VIDEO)   [Arch Enemy]  bkjtGuFGyo0
 # album complet DISFEAR - The Last Nail [FULL ALBUM STREAM]   [RelapseRecords]  D5hD-6ehiLk
 # short         “Hickory Creek” live from Myrtle Beach, SC   [Whitechapel]  c6cvtprYRHc
 # short         how Tech Death do you like your riffs? 🤔   [The Circle Pit]  m05V6i6hxjc
+# short         "... You Know I'm Not A Savior"   [Machine Head]  af8SzWGinO4
 # album complet Kalt Vindur - The Void of Time (Full Album Premiere)   [Black Metal Promotion]  nh2Y2Qdiy1A
 # short         BERIEDIR - Diva #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  YK9wsdvij7M
 # short         CHIRONEX "LINDWYRM" OUT NOW!   [SLAM WORLDWIDE]  6lukFXepZIk
@@ -2243,9 +2262,11 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         DISGRACEFUL LIFE "TERMINAL PSYCHOTIC STATE" OUT NOW!   [SLAM WORLDWIDE]  jSkK_X27Xwg
 # short         Hearts on fire! Burning, burning with desire! ❤️‍🔥#hammerfall #heavymetal #heartsonfire   [HammerFall]  QEbtt_Aj_gc
 # short         BE MY CONFIDANT | 'Confidant' - Palaye Royale   [SUMERIAN]  MCR3G9tBDec
+# short         Five albums that inspired our new album, Songs to Moon - part I #stonedjesus #thesongstrilogy   [Stoned Jesus]  5XhzFwAfTZQ
 # album complet Sum Lights - Obverting Polarity (Full Album Premiere)   [Black Metal Promotion]  443cIoZJZYk
 # short         BLACK PEGASUS "THE ANGEL OF THE LORD" OUT NOW!   [SLAM WORLDWIDE]  kMx2Meh1EYE
 # short         GTA 6 is finally here and productivity is at an all-time low 🔥 We've got your soundtrack covered   [Better Noise Music]  zK3hITVlMC0
+# short         THESE VIRTUAL MAGGOTS ARE MAKING US MAD!!!   [GWAR]  tDVJA_AOwww
 # short         SECRET RULE - (LIVE CONCERT) #modernmetal #live #youtubeshorts #shorts   [ROCKSHOTS Records]  MpdtSlVXXA4
 # album complet Shrine of Eligos - ...and You Shall Find Him Beneath (Full Album Premiere)   [Black Metal Promotion]  nh2fybI9Wjs
 # short         Technical Death Metal vs School Band Director   [The Circle Pit]  WSpOsxZNBNE
@@ -2277,28 +2298,3 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         THUNDERMOTHER - “Time Is Never Wasted (When You’re Wasted All The Time   [Napalm Records]  YHfHuPLpBnQ
 # short         Gojira’s masterpiece "From Mars To Sirius" on double gatefold zoetrope picture disc #Gojira  #metal   [LISTENABLE RECORDS]  NlidPgGDF0U
 # short         Grey Sky Bleed - Dust Thou Art ⚫️ // OUT NOW!   [Art Gates Records]  cUVVxHF0hFU
-# album complet CHANTS 'Echoes' (Full Album Stream)   [Everlasting Spew Records]  ja_wcsmg1xM
-# short         Crossbone Skully - Condemned to Rock 'N Roll   [earMUSIC]  FW9wm4sV4Jk
-# short         MACERATION - "Mercy to the Miserable" | OUT NOW! 🇩🇰 #DeathMetal #OldSchoolDeathMetal #DanishMetal   [Emanzipation Productions]  1gFbh3RYUdQ
-# album complet Grey Sky Bleed - Only Dust You Are (Full Album)   [Art Gates Records]  Ebu971xejXs
-# short         The guys in STORM FORCE talk about the song YOU’RE NEVER ALONE from the new album TRUTH.   [BraveWords Records]  d2ckNM-cADk
-# short         ICYMI: @fftlvideos dropped "They Said Your Ghost Was A Promise (Acoustic)"🐦‍⬛   [Fearless Records]  i-eTMmkltQw
-# album complet MACERATION - Mercy to the Miserable (full album)   [Emanzipation Productions]  yUr2bgMslXc
-# short         “With Me (First Dance Version)” from @Sum41 is out now   [riserecords]  3cn4J2QYBrI
-# short         Search Better Noise Music wherever you listen 🤘   [Better Noise Music]  CPRk4gnA1AE
-# short         new @secondharbour  in rotation today. stream “Cyclical” everywhere right now 💙   [SharpTone Records]  HuZvzbRdiTk
-# short         90's Prog Band Reunites #DivineRegale #ProgMetal #ProgressiveMetal #ProgRock #ProgressiveRock   [M-Theory Audio]  kdleH_g7b2k
-# short         OBSERVER "KILL YOUR GHOST" OUT NOW!   [SLAM WORLDWIDE]  e-AjGCjwEIo
-# short         Been a few weeks since tour wrapped and we’re already missing ya! Where should we go next?   [Mastodon]  76BzpSWeg8M
-# short         'Confidant' - Palaye Royale is out tomorrow! Pre-order the 7" vinyl to hear an exclusive b-side!   [SUMERIAN]  yonzgTtcmEo
-# short         METATRONE - Il Mio Dolore #powermetal #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  89i5ntd4xVA
-# short         MAVIS - Tracing Shadows out now! #arisingempire #metalore #emo #newsingle   [Arising Empire]  bNKtHq14uX4
-# album complet Egata - Nightwail (Full Album Premiere)   [Black Metal Promotion]  B6XjhsQgMLs
-# short         We'll burn before we catch the sun, the end has just begun ⚔️‘Crestfallen' - Imminence   [SUMERIAN]  StuHwVpB4og
-# short         FLOYA - IDWK out now! #arisingempire #metalcore #newmusic #rock   [Arising Empire]  LJH18fznGzE
-# short         Harley Flanagan Show - Episode 3 featuring Hunt Sales   [BLKIIBLK]  7Ewu6CLKysU
-# short         New Doctor Visor EP out now!   [Via Nocturna]  Mq0DG4ZxjyY
-# short         Celestial Sanctuary's new single "Subhuman Scum" is now playing!   [Metal Blade Records]  vOk6xJiLNKA
-# album complet Thy Catafalque - XIII: Sárga erdő (Official Album Stream)   [Season of Mist]  ZthYndLe3yM
-# short         Happy birthday to Walter Cianciusi - guitarist for Headless! #ProgRock #ProgressiveRock #HardRock   [M-Theory Audio]  c23ERut1NlU
-# short         SLAUGHTER THE GIANT "DEAD BY DAWN" OUT NOW!   [SLAM WORLDWIDE]  RdkNk3BlVR8
