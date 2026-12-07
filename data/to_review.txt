@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (4058)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (4153)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Henrik Palm: I Wanna Be Your Dork (Official Video)   [The Svart Records Channel]
 c3JA3xWDMF8 |  | Henrik Palm: I Wanna Be Your Dork |
 # Josephine (2026) | Premiere Recap (Channing Tatum, Gemma Chan, Mason Reeves)   [SUMERIAN]
@@ -350,6 +350,8 @@ iAnJYMadK6Q |  | Rust |
 YanTE1oqoNs |  | Turntail |
 # ALCATRAZZ “STAND AND WAIT YOUR TURN” from the Album PRIOR CONVICTIONS on BraveWords Records   [BraveWords Records]
 x1mJnQwPvw0 |  | ALCATRAZZ “STAND AND WAIT YOUR TURN” from the Album PRIOR CONVICTIONS on BraveWords Records |
+# Aftermovie: Houle @ Motocultor 2025   [Les Acteurs de l'Ombre Productions]
+JsQW-ppLJlM |  | Aftermovie: Houle @ Motocultor 2025 |
 # Joni Ekman: Ostoksilla (Official Video)   [The Svart Records Channel]
 jxpI58U3x6o |  | Joni Ekman: Ostoksilla |
 # Kuolemankello: Paarmojen herra (Official Video)   [The Svart Records Channel]
@@ -572,6 +574,8 @@ Y_xCbK8stqk |  | ESCARNIUM 'Cancerous Abyss' |
 WQgEglAvUT8 |  | THUS SPOKE ZARATHUSTRA -SANTOSHA |
 # Rokets: Overload (Official Video)   [The Svart Records Channel]
 U__JotLbgXM |  | Rokets: Overload |
+# Shade Empire   The Apostle (Official Music Video)   [Candlelight]
+Wl5L9eu1074 |  | Shade Empire The Apostle |
 # March 2025 Releases!   [Frontiers Music srl]
 7IbcrpbMmXE |  | March 2025 Releases! |
 # GOLEM OF GORE 'Chronic Obstructive Caustic Vomit' w/ Tom/Haggus (Track Premiere)   [Everlasting Spew Records]
@@ -598,12 +602,8 @@ TD_MKcoCMkk |  | Refused are F*cking Dead |
 eIvs__ToPH4 |  | FOETOREM 'Demo 2025' |
 # February 2025 Releases!   [Frontiers Music srl]
 ldQEhKF6HE0 |  | February 2025 Releases! |
-# CARTILAGE 'Tales From The Entrails: A Necrology' (Full EP Stream)   [Everlasting Spew Records]
-JqrRCDL5wog |  | CARTILAGE 'Tales From The Entrails: A Necrology' |
-# Jack Starr “Rise Up” Official Music Video from Out Of The Darkness Part II on BraveWords Records   [BraveWords Records]
-rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The Darkness Part II on BraveWords Records |
 
-## À confirmer (9219 vidéos, 1618 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (10507 vidéos, 1771 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # THE OCEAN (78 vidéos) :
@@ -625,10 +625,15 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    125028  United States  Thrash/Power Metal  [Split-up, 1989-?]
 #    67058  United States  Progressive/Power Metal  [Split-up, 2003-?]
 #    67062  France  Heavy Metal  [Active, 1996-1997 (as Blaster), 1997-2000 (as Polaris), 2001-2011 (as Polaris), 2012-present]
+# ORDEN OGAN (50 vidéos) :
+#    4667  Germany  Power Metal  [Active, 1996-present]
 # Secrets (50 vidéos) :
 #    3540538803  Sweden  Black Metal  [Active, N/A]
 # Transit (48 vidéos) :
 #    3540457459  Ukraine  Heavy Metal/Hard Rock  [Active, 1986-? (as Транзит), 2016-present]
+# U.D.O. (46 vidéos) :
+#    342  Germany  Heavy Metal  [Active, 1987-1991, 1996-present]
+#    3540570819  Unknown  Raw Black Metal/Punk  [Active, N/A]
 # Inglorious (43 vidéos) :
 #    120580  Poland  Black Metal  [Active, 2002-present]
 # Slaves (43 vidéos) :
@@ -649,6 +654,8 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    1496  United States  Thrash Metal  [Active, 1984-1988, 2017-present]
 #    74964  Spain  Thrash/Death Metal  [Unknown, 2000-?]
 #    3540495103  France  Melodic Heavy Metal  [Split-up, N/A]
+# Shakra (36 vidéos) :
+#    3540297148  Costa Rica  Melodic Death Metal/Metalcore  [Split-up, 2004-2013]
 # Attila (35 vidéos) :
 #    2474  Netherlands  Heavy/Power Metal  [Active, ?-1983 (as Wells Fargo), 1983-present]
 #    13732  United States  Heavy Metal  [Split-up, 1983-1986]
@@ -669,12 +676,18 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    3540471009  Italy  Gothic/Black Metal  [Unknown, 2016-?]
 #    3540388132  United States  Doom/Stoner Metal/Rock  [Split-up, 2012-2015]
 #    3540473519  United States  Black Metal  [Split-up, ?-2020]
+# LEAVES' EYES (31 vidéos) :
+#    26706  Germany  Symphonic Metal  [Active, 2003-present]
 # TOMBS (31 vidéos) :
 #    3540372249  United States  Black/Post-Metal  [Active, 2007-present]
 # CRIPPLE BASTARDS (30 vidéos) :
 #    3540391015  Italy  Noisecore (early); Grindcore (later)  [Active, 1987-1988 (as Grimcorpses), 1988-present]
+# RHAPSODY OF FIRE (29 vidéos) :
+#    32  Italy  Symphonic Power Metal  [Active, 1993-1995 (as Thundercross), 1995-2006 (as Rhapsody), 2006-present]
 # KADAVAR (29 vidéos) :
 #    100171  Italy  Death Metal  [Split-up, 2004-2007 (as Bleeding Eyes), 2007-2009]
+# Iron Savior (28 vidéos) :
+#    329  Germany  Speed/Power Metal  [Active, 1996-present]
 # LIONHEART (28 vidéos) :
 #    106145  New Zealand  Heavy Metal  [Split-up, N/A]
 #    3540288224  Russia  Melodic Power Metal  [Split-up, 2006-2009]
@@ -683,12 +696,16 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # FM (28 vidéos) :
 #    3540522314  Colombia  Black Metal  [Active, 2004-present, 2004-present]
 #    3540539198  Germany  Heavy Metal  [Active, 1994-1998, 2013-present]
+# EKTOMORF (28 vidéos) :
+#    3540481693  Hungary  Nu-Metal, Groove Metal/Hardcore  [Active, 1993-present]
 # THE PROPHECY 23 (27 vidéos) :
 #    85158  Germany  Thrash Metal  [Active, 2001-present]
 # Vulvodynia (27 vidéos) :
 #    3540381723  South Africa  Deathcore/Brutal Death Metal  [Active, 2014-present]
 # TESSERACT (27 vidéos) :
 #    9432  Ukraine  Death Metal  [Split-up, 1991-1996, 1999-2007]
+# BLOODBOUND (26 vidéos) :
+#    54764  Sweden  Heavy/Power Metal  [Active, 2004-present]
 # MONUMENTS (26 vidéos) :
 #    3540376876  Netherlands  Black/Doom Metal  [Changed name, 2012-2015, 2015-2019 (as Apotelesma), 2020-present (as Apotelesma)]
 # VEXED (26 vidéos) :
@@ -698,6 +715,13 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    43656  Spain  Heavy Metal  [Split-up, 2002-2005]
 # BEAR (25 vidéos) :
 #    3540548125  Poland  Black Metal  [Active, N/A]
+# FIREWIND (25 vidéos) :
+#    2025  Greece  Heavy/Power Metal  [Active, 1998-present]
+#    3540475979  Sweden  Heavy Metal  [Split-up, N/A]
+# EVERGREY (25 vidéos) :
+#    1388  Sweden  Progressive/Power Metal  [Active, 1993-present]
+# GUS G. (25 vidéos) :
+#    73525  Greece  Heavy Metal/Hard Rock/Shred  [Active, 2001, 2013-present]
 # Forevermore (25 vidéos) :
 #    3540399112  Belgium  Power/Heavy Metal  [Active, 2009-present]
 # Oceana (25 vidéos) :
@@ -745,12 +769,31 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    3540576621  Unknown  Melodic Death Metal  [Split-up, N/A]
 # After The Burial (23 vidéos) :
 #    101594  United States  Progressive Metalcore/Deathcore/Djent  [Active, 2004-present]
+# BRAINSTORM (23 vidéos) :
+#    9670  Brazil  Progressive Power/Thrash Metal  [Changed name, 1993-2001, 2001-present (as Overmind)]
+#    7021  Bulgaria  Death Metal  [Split-up, 1994-2000, 2000-2001 (as Brainstorm Project)]
+#    3540259954  Chile  Black/Thrash Metal  [Split-up, 1992-?]
+#    1822  Germany  Heavy Metal  [Split-up, N/A]
+#    313  Germany  Heavy/Power Metal  [Active, ? (as Memorialbrain), 1989-present]
+#    128461  Greece  Speed/Thrash Metal  [Split-up, N/A]
+#    111399  Italy  Heavy Metal  [Split-up, N/A]
+#    3540282960  Serbia  Thrash Metal/Crust Punk  [Split-up, 1988-?]
+#    3540423149  Switzerland  Heavy/Thrash Metal  [Split-up, N/A]
+#    45088  Ukraine  Avant-garde Death Metal  [Changed name, 1992 (as Temptation), 1992-1997, 1997-? (as Graal)]
+#    19388  United States  Death/Thrash Metal  [Split-up, 1990-?]
+#    3540527041  Japan  Metalcore  [Changed name, 1997-2001, 2001-2004 (as Days of Oblivion)]
 # Gamma Ray (22 vidéos) :
 #    221  Germany  Power/Speed Metal  [Active, 1989-present]
 # MANEGARM (22 vidéos) :
 #    985  Sweden  Black/Folk/Viking Metal  [Active, 1995 (as Antikrist), 1995-present]
+# SERIOUS BLACK (22 vidéos) :
+#    3540391171  International  Power Metal  [Active, 2014-present]
 # LOCRIAN (22 vidéos) :
 #    3540506710  United States  Progressive Thrash Metal  [Changed name, 2002-2004, 2004-2016 (as Vektor), 2020-present (as Vektor)]
+# ELVENKING (22 vidéos) :
+#    387  Italy  Melodic Power/Folk Metal  [Active, 1997-present]
+# MORS PRINCIPIUM EST (22 vidéos) :
+#    6494  Finland  Melodic Death Metal  [Active, 1999-present]
 # Cannibal Corpse (22 vidéos) :
 #    186  United States  Death Metal  [Active, 1988-present]
 # The Kindred (22 vidéos) :
@@ -805,6 +848,8 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    78107  United States  Technical Death/Thrash Metal  [Active, 2000-2006 (as Cryptic Warning), 2006-present]
 #    3540272650  United Kingdom  Death Metal  [Changed name, 2006-2012, 2012-2013 (as Proskynesis)]
 #    104158  Sweden  Melodic/Atmospheric Death Metal  [Split-up, 1995-1998, 1998-? (as Revokation)]
+# EDEN'S CURSE (20 vidéos) :
+#    102073  United Kingdom  Melodic Heavy/Power Metal/Hard Rock  [Active, 2006-2019, 2021-present]
 # PEELINGFLESH (19 vidéos) :
 #    3540493982  United States  Slam/Brutal Death Metal/Hardcore  [Active, 2021-present]
 # GRAVEYARD (19 vidéos) :
@@ -851,10 +896,19 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    3540445276  France  Death Metal  [Active, N/A]
 #    3540491271  United Kingdom  Progressive Death Metal/Deathcore  [Active, 2016-present]
 #    9238  International  Death Metal  [On hold, 1999-present]
+# METALITE (18 vidéos) :
+#    3540433113  Sweden  Heavy/Power Metal, Hard Rock  [Active, 2015-present]
 # One Desire (18 vidéos) :
 #    59097  Spain  Melodic Death Metal  [Split-up, 1999-2002, 2006]
 # GAEREA (18 vidéos) :
 #    3540418247  Portugal  Black Metal (early); Post-Black/Alternative Metal (later)  [Active, 2016-present]
+# DESTRUCTION (18 vidéos) :
+#    155  Germany  Thrash Metal  [Active, 1983 (as Knight of Demon), 1983-present]
+#    3540436277  Argentina  Heavy/Thrash Metal  [Active, 1997-present]
+#    3540495654  Canada  Raw Black Metal  [Split-up, 2017-2018]
+#    62417  Lebanon  Black/Death/War Metal  [Split-up, 2004-2006]
+# LORDI (18 vidéos) :
+#    2976  Finland  Heavy Metal/Hard Rock  [Active, 1992-present]
 # Deadlights (18 vidéos) :
 #    3540262392  Greece  Thrash/Death Metal  [Split-up, 1999-?]
 # SONS OF APOLLO (18 vidéos) :
@@ -918,6 +972,9 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    3540372105  Russia  Folk/Pagan Metal  [Active, 1998-present]
 # RED FANG (16 vidéos) :
 #    96000  United States  Stoner Metal/Rock  [Active, 2005-present]
+# Bonfire (16 vidéos) :
+#    3540438386  Colombia  Black/Thrash Metal  [Active, 2015-present]
+#    3540449483  Germany  Melodic Heavy Metal/Hard Rock  [Active, 1972-1986 (as Cacumen), 1986-present]
 # IGNITE (16 vidéos) :
 #    5683  Australia  Power Metal  [Changed name, 1993-1997, 1997-present (as Draxsen)]
 # Alkaloid (16 vidéos) :
@@ -937,6 +994,9 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    51865  Germany  Thrash Metal/Crossover  [Split-up, 1987-1990 (as Atrocity), 1990-?]
 #    28063  Denmark  Thrash Metal  [Changed name, 1987-?, ?-1994 (as Pixie Killers)]
 #    92148  United States  Death/Thrash Metal  [Split-up, 1986-1990]
+# MANIMAL (16 vidéos) :
+#    27850  France  Death/Thrash Metal  [Split-up, 2003-2012]
+#    8696  Sweden  Power/Heavy Metal  [Active, 2001-present]
 # HAMMERFALL (16 vidéos) :
 #    201  Sweden  Heavy/Power Metal  [Active, 1993-present]
 # LACUNA COIL (16 vidéos) :
@@ -951,8 +1011,12 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # Decayer (15 vidéos) :
 #    3540344509  Sweden  Black Metal  [Split-up, 2010-2013]
 #    55478  Ireland  Death/Doom Metal  [Split-up, 2001-2011]
+# KRYPTOS (15 vidéos) :
+#    11936  India  Heavy/Thrash Metal  [Active, 1996-1998 (as 8 on the Richter), 1998-present]
 # THICK (15 vidéos) :
 #    3540525183  United States  Death Metal  [Active, N/A]
+# Regarde Les Hommes Tomber (15 vidéos) :
+#    3540361855  France  Sludge/Post-Black Metal  [Active, 2011-present]
 # THE MACHINIST (15 vidéos) :
 #    3540478191  United Kingdom  Industrial Black/Death Metal  [Active, 2004-2017 (as NekroDrako), 2020-present]
 # Empty (15 vidéos) :
@@ -966,6 +1030,15 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # AS I LAY DYING (15 vidéos) :
 #    75866  Austria  Melodic Doom/Death Metal  [Split-up, 1991-1995 (as Visceral Evisceration), 1995-1996]
 #    20825  United States  Metalcore  [Active, 1998-2000 (as Against the Mark), 2000 (as Life Once Lost), 2000-2014, 2017-present]
+# SINNER (15 vidéos) :
+#    3540287006  Argentina  Thrash Metal  [Split-up, N/A]
+#    3540476739  Bulgaria  Black Metal  [Active, 2019-present]
+#    3540505530  Germany  Black Metal/Crust  [Active, N/A]
+#    909  Germany  Heavy Metal  [Active, 1981-1989, 1989-1991 (as Mat Sinner), 1991-present]
+#    3540478052  Netherlands  Heavy Metal  [Split-up, N/A]
+#    71307  Poland  Death Metal  [Split-up, 1992-?]
+#    3540321898  United States  Heavy Metal/Hard Rock  [Split-up, N/A]
+#    1854  Germany  Heavy Metal  [Split-up, 1981-1983 (as Sinner), 1983-1989]
 # SABATON (15 vidéos) :
 #    484  Sweden  Power Metal  [Active, 1999 (as Aeon), 1999-present]
 #    459  Spain  Heavy Metal  [Split-up, 1995-2006, 2008-2016, 2017]
@@ -981,6 +1054,9 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    10433  Italy  Technical/Brutal Death Metal  [Active, 1999-present]
 # Der Weg einer Freiheit (14 vidéos) :
 #    3540275159  Germany  Black Metal  [Active, 2009-present]
+# Masterplan (14 vidéos) :
+#    3540318181  Brazil  Progressive/Power Metal  [Split-up, 1998-?]
+#    1510  Germany  Power Metal  [Active, 2001-present]
 # FORCED TO BLEED (14 vidéos) :
 #    3540577468  United States  Technical Deathcore  [Active, N/A]
 # SENNA (14 vidéos) :
@@ -1007,6 +1083,8 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    3540319595  Greece  Sludge/Stoner Metal  [Unknown, 2009-?]
 # STEPFATHER FRED (14 vidéos) :
 #    124941  Germany  Heavy Metal  [Active, 2006-present]
+# FLOTSAM AND JETSAM (14 vidéos) :
+#    621  United States  Power/Thrash Metal  [Active, 1981-1982 (as Paradox), 1982-1983 (as Dredlox), 1983-1984 (as Dogz), 1984-present]
 # Wowod (14 vidéos) :
 #    3540436863  Russia  Blackened Hardcore/Post-Metal  [Active, 2016-present]
 # COLD (14 vidéos) :
@@ -1044,8 +1122,19 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    1068  Italy  Progressive Power Metal  [Active, 1990-1993 (as Morbid Vision), 1993-1994 (as Vision), 1994-present]
 # DIMINISH THE GODS (13 vidéos) :
 #    3540401595  Australia  Technical/Melodic Deathcore  [Active, 2012-present]
+# AVATARIUM (13 vidéos) :
+#    3540369803  Sweden  Doom Metal/Rock  [Active, 2013-present]
+# BROTHERS OF METAL (13 vidéos) :
+#    3540425155  Sweden  Heavy/Power Metal  [Active, 2012-present]
+# DYNAZTY (13 vidéos) :
+#    3540329863  Sweden  Heavy/Power Metal, Hard Rock  [Active, 2007-present]
 # Bleeding Through (13 vidéos) :
 #    3106  United States  Metalcore  [Active, 1998-1999 (as Breakneck), 1999-2014, 2016, 2017-present]
+# BOREALIS (13 vidéos) :
+#    119861  Austria  Melodic Death Metal  [Split-up, N/A]
+#    3540416530  Belarus  Progressive Metal  [Active, 2005-present]
+#    80754  Canada  Melodic Power Metal  [Active, 2005-present]
+#    3540292074  United States  Death/Thrash Metal  [Split-up, 2004-2009 (as Frozen Embers), 2009-2017]
 # Amon Amarth (13 vidéos) :
 #    150  Sweden  Melodic Death Metal  [Active, 1988-1992 (as Scum), 1992-present]
 # Chapel (13 vidéos) :
@@ -1073,6 +1162,8 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    3540524419  United States  Black Metal  [On hold, 2010-2012 (as Korpvs Noktvrnvs), 2023-2024]
 # The Living End (13 vidéos) :
 #    94125  United States  Heavy Metal  [Split-up, N/A]
+# DORO (13 vidéos) :
+#    4220  United States  Heavy Metal  [Active, 1989-present]
 # AMOR (13 vidéos) :
 #    3540556674  Indonesia  Raw Black Metal  [Active, N/A]
 # CALL OF THE VOID (13 vidéos) :
@@ -1138,11 +1229,6 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    2309  Israel  Doom/Death/Middle Eastern Folk Metal (early); Middle Eastern Folk/Progressive Metal (later)  [Active, 1991-1992 (as Resurrection), 1992-1997, 2001-present]
 # POWERWOLF (12 vidéos) :
 #    34543  Germany  Power Metal  [Active, 2004-present]
-# DESTRUCTION (12 vidéos) :
-#    155  Germany  Thrash Metal  [Active, 1983 (as Knight of Demon), 1983-present]
-#    3540436277  Argentina  Heavy/Thrash Metal  [Active, 1997-present]
-#    3540495654  Canada  Raw Black Metal  [Split-up, 2017-2018]
-#    62417  Lebanon  Black/Death/War Metal  [Split-up, 2004-2006]
 # Cruelty (12 vidéos) :
 #    3540395788  Australia  Thrash Metal  [Split-up, 1989-1992]
 #    3540540608  Australia  Avant-garde Black/Death Metal  [Unknown, N/A]
@@ -1160,6 +1246,10 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # ZAIUS (12 vidéos) :
 #    25040  United States  Stoner Metal  [Active, 1999-present]
 #    3540493939  United Kingdom  NWOBHM/Heavy Metal/Hard Rock  [Split-up, 1979-1981, 1985]
+# THE NEW BLACK (12 vidéos) :
+#    3540273112  Germany  Southern/Groove Metal  [Active, 2008-present]
+# KISSIN' DYNAMITE (12 vidéos) :
+#    3540258296  Germany  Heavy Metal/Hard Rock  [Active, 2001-2007 (as Blues Kids), 2007-present]
 # Zodiac (12 vidéos) :
 #    3540360142  Australia  Doom Metal  [Split-up, 2010-?]
 #    3540272937  Austria  Melodic Death Metal  [Changed name, 2006 (as Nothing But All), 2006-2011, 2011-2013 (as Blasphemist)]
@@ -1196,6 +1286,13 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # Diamond Dogs (11 vidéos) :
 #    29412  Brazil  Heavy Metal  [Split-up, N/A]
 #    3540401751  United States  Heavy/Speed Metal  [Split-up, N/A]
+# ARION (11 vidéos) :
+#    3540523159  Argentina  Power Metal  [Active, 2010-present]
+#    3540384434  Finland  Symphonic Power Metal  [Active, 2011-present]
+#    3540396448  International  Heavy/Power Metal  [Unknown, N/A]
+#    49378  Spain  Heavy Metal  [Split-up, 2003-2013]
+#    109311  United States  Progressive Metal  [Split-up, N/A]
+#    3540285395  Argentina  Heavy Metal  [Active, 2001-present]
 # Magnum (11 vidéos) :
 #    3540487954  Colombia  Thrash Metal  [Unknown, 2010-?]
 #    3540520008  Cuba  Heavy/Groove Metal/Hard Rock  [Split-up, 2002-?]
@@ -1237,8 +1334,6 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    3540560852  United Kingdom  Post-Black/Sludge Metal  [Active, 2018-2024 (as Fatalist), 2024-present]
 # The CNK (11 vidéos) :
 #    10677  France  Symphonic/Electronic Metal  [Active, 1996-1999 (as Count Nosferatu), 2002-present]
-# GUS G (11 vidéos) :
-#    73525  Greece  Heavy Metal/Hard Rock/Shred  [Active, 2001, 2013-present]
 # Rancid (11 vidéos) :
 #    3540508486  Netherlands  Heavy Metal  [Split-up, ?-1984 (as Highway), 1984-?]
 #    3540479583  United States  Death Metal/Goregrind  [Changed name, 2013-2015, 2015-2016 (as Bone Shard), 2016-present (as Mental Dissonance)]
@@ -1293,6 +1388,8 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    76498  Switzerland  Heavy/Thrash Metal  [Split-up, 1996-1998]
 # BEHOLD THE SLITTED CARCASS (10 vidéos) :
 #    3540471241  United States  Slam/Brutal Death Metal  [Active, 2018-present]
+# ALL FOR METAL (10 vidéos) :
+#    3540509742  International  Heavy Metal  [Active, 2022-present]
 # PESTILECTOMY (10 vidéos) :
 #    3540465103  International  Slam/Brutal Death Metal  [Split-up, 2013-2017 (as Pestilent), 2017-2025]
 # BLUTGOTT (10 vidéos) :
@@ -1302,12 +1399,41 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    69128  United States  Heavy/Power Metal  [Split-up, N/A]
 # POST MORTAL POSSESSION (10 vidéos) :
 #    3540388505  United States  Brutal Death Metal  [Active, 2013-present]
+# NIGHTMARE (10 vidéos) :
+#    108538  Brazil  Thrash/Death Metal  [Split-up, 1987-1988]
+#    3540389084  Brazil  Speed Metal  [Active, 2008-present]
+#    129149  Bulgaria  Death Metal  [Split-up, 1989-1991, 1993-1995]
+#    3540327213  Bulgaria  Death/Thrash Metal  [Active, 2000-present]
+#    3540342958  Chile  Speed/Black/Thrash Metal  [Split-up, 2010-2014]
+#    28263  Colombia  Heavy/Speed Metal  [Active, 1999-present]
+#    3540552503  Ecuador  Thrash Metal  [Changed name, 2017-?, ?-present (as Arkillator)]
+#    2727  France  Heavy/Power Metal  [Active, 1979-1988, 1999-present]
+#    3540554904  Germany  Heavy Metal/Hard Rock  [Split-up, N/A]
+#    3540259689  Greece  Thrash/Doom Metal  [Changed name, 1987-1988, 1988-1990 (as Asfyx), 1990-? (as Andromedas Accent)]
+#    98804  Greece  Black Metal  [Split-up, 1994-?]
+#    41833  Italy  Heavy Metal  [Changed name, 1983-?, ?-? (as Nightlife)]
+#    48268  Malaysia  Black Metal  [Changed name, 1997-1998 (as Syaitir), 1998-2011, 2011-present (as Funeral Nightmare)]
+#    3540568887  Myanmar  Groove Metal/Metalcore  [Active, 2004-present]
+#    50775  Poland  Thrash/Speed Metal (early); Thrash/Death Metal (later)  [Split-up, 1987-1988 (as Uzurpator), 1988-1997, 2010]
+#    3540425567  United States  Speed Metal  [Active, N/A]
+#    3540524356  United States  Heavy Metal  [Split-up, N/A]
+#    120215  Australia  Power/Thrash Metal  [Changed name, 2005-2018, 2018-present (as Great Leap Skyward)]
+#    3540449030  Bangladesh  Heavy Metal/Hard Rock  [Split-up, 1994-2010]
+#    3540455834  Sweden  Heavy Metal  [Active, 2017-present]
+#    2062  Canada  Thrash Metal  [Unknown, 1991-?]
+#    40192  United States  Heavy Metal (early); Heavy Metal/Hard Rock (later)  [Split-up, 1985-?]
+#    2690  Germany  Heavy Metal  [Split-up, 1982-1983 (as Nightmare), 1984-1989]
+#    107434  China  Progressive Metal  [Unknown, 2000-2004, 2005-?]
+#    101279  Greece  Heavy/Thrash Metal (early); Power/Speed Metal (later)  [Changed name, 1994-1995 (as Εφιάλτης), 1995-2000, 2000-? (as Everdome)]
+#    3540369135  China  Thrash Metal (early); Melodic Death Metal (later)  [Unknown, 1996-1998 (as 灵魂), 1998-2000 (as 腐烂), 2000-2008 (as 梦魇), 2008-?]
 # Foscor (10 vidéos) :
 #    15277  Spain  Black Metal (early); Progressive Post-Metal/Rock (later)  [Active, 1997-present]
 # AEOLIAN (10 vidéos) :
 #    3540444956  Spain  Melodic Death Metal  [Active, 2016-present]
 # SONS OF SOUNDS (10 vidéos) :
 #    3540283260  Germany  Progressive Metal  [Active, 2006-present]
+# The Great Old Ones (10 vidéos) :
+#    3540343608  France  Post-Black Metal  [Active, 2009-present]
 # ATLAS (10 vidéos) :
 #    3540529202  Italy  Progressive Metal  [Unknown, N/A]
 #    3540495155  Mexico  Heavy Metal  [Active, 2018-present]
@@ -1317,6 +1443,13 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    3540491389  United States  Melodic Black Metal  [Active, N/A]
 # FRED (10 vidéos) :
 #    3540471327  United States  Doom/Stoner Metal/Rock  [Active, 2017-present]
+# ONSLAUGHT (10 vidéos) :
+#    782  United Kingdom  Hardcore Punk (early); Thrash Metal (later)  [Active, 1982-1991, 2004-present]
+#    3540385069  United States  Thrash Metal  [Changed name, 1993-1996, 2001-2002, 2013-present (as Exist in Sin)]
+#    3540484135  United States  Thrash Metal  [Changed name, 1985-1986 (as Grand Jury), 1986-1987, 1987-1988 (as Syrys), 1988-1996 (as Dementia)]
+#    3540516836  United States  Heavy/Power Metal  [Split-up, N/A]
+#    75327  United States  Heavy/Power/Thrash Metal  [Split-up, 1981-1985, 2007-?]
+#    1767  Australia  Black/Death/Thrash Metal  [Split-up, 1985 (as Onslaught), 1985-1987, 1988-?]
 # MYRKUR (10 vidéos) :
 #    23612  United Kingdom  Atmospheric Black/Doom Metal/Ambient, Electronic  [Split-up, 1997-2005]
 #    3540386032  United States  Atmospheric Black/Post-Metal/Folk  [Active, 2013-present]
@@ -1342,6 +1475,10 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    3540572757  United States  Heavy Metal  [Split-up, N/A]
 # EARTH EATER (10 vidéos) :
 #    3540425758  Sweden  Stoner/Doom Metal  [Active, 2014-? (as Dr. Acetone), ?-present]
+# IRON MASK (10 vidéos) :
+#    7566  Belgium  Power Metal  [Active, 2002-present]
+# ROSS THE BOSS (10 vidéos) :
+#    3540261258  Germany  Heavy/Power Metal  [Split-up, 2006-2011, 2015-2026]
 # FLESHGOD APOCALYPSE (10 vidéos) :
 #    113185  Italy  Symphonic/Technical Death Metal  [Active, 2007-present]
 # Accuser (10 vidéos) :
@@ -1353,12 +1490,16 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # WARBRINGER (10 vidéos) :
 #    30481  Italy  Epic Heavy Metal  [Changed name, 2003-2011, 2011-present (as Bringer of War)]
 #    53989  United States  Thrash Metal  [Active, 2004 (as Onslaught), 2004-present]
+# PYOGENESIS (10 vidéos) :
+#    1149  Germany  Doom/Death Metal (early); Gothic Metal, Alternative Rock/Punk (later)  [Active, 1989-1991 (as Immortal Hate), 1991-2007, 2014-present]
 # Wolf Jaw (10 vidéos) :
 #    3540511356  Norway  Sludge Metal  [Active, 2017-present]
 # Defeater (10 vidéos) :
 #    3540426167  Chile  Speed Metal  [Split-up, 2016-?]
 # KORPIKLAANI (10 vidéos) :
 #    17431  Finland  Folk Metal  [Active, 1993-1997 (as Shamaani Duo), 1997-2000 (as Shaman), 2001-2003 (as Shaman), 2003-present]
+# SUIDAKRA (10 vidéos) :
+#    487  Germany  Melodic Black/Death/Folk Metal  [Active, 1994 (as Gloryfication), 1994-present]
 # MACHINE HEAD (10 vidéos) :
 #    111442  Italy  Heavy Metal/Hard Rock  [Split-up, 1985-1989]
 #    57610  Spain  Thrash Metal  [Split-up, 1991-?, ?-? (as Mother Under)]
@@ -1457,145 +1598,10 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 #    3540427108  United Kingdom  Black Metal  [Active, N/A]
 # Within Destruction (9 vidéos) :
 #    3540351327  Slovenia  Deathcore (early); Nu-Metal/Metalcore (later)  [Active, 2010-present]
-# COLPOCLEISIS (9 vidéos) :
-#    3540400519  United Kingdom  Slam/Brutal Death Metal  [On hold, 2014-present]
-# MURDERED (9 vidéos) :
-#    3540444672  Argentina  Death Metal/Grindcore  [Active, 2014-present]
-#    3540439310  United States  Brutal Death Metal  [Active, 2014-present]
-# TRASH PANDA (9 vidéos) :
-#    3540499677  United States  Brutal Death Metal/Deathcore  [Active, 2021-present]
-# THRESHOLD (9 vidéos) :
-#    114944  Australia  Death Metal  [Changed name, 1990-1997, 1997-1999 (as Rancor)]
-#    3540355194  Australia  Heavy Metal  [Split-up, 1995-1999]
-#    3540507971  Australia  Thrash/Groove Metal  [Split-up, N/A]
-#    3573  France  Progressive Thrash Metal  [Split-up, 1988-?]
-#    1114  United Kingdom  Progressive Metal  [Active, 1988-present]
-#    3540274990  United States  Progressive Metal  [Split-up, N/A]
-#    3540410797  United States  Heavy Metal  [Split-up, ?-1991]
-#    3540450647  United States  Melodic Heavy Metal  [Split-up, N/A]
-#    3540568104  United States  Thrash/Speed Metal  [Split-up, N/A]
-#    3540445319  Chile  Death Metal  [Active, 1999-present]
-#    3540507250  United States  Heavy Metal/Hard Rock  [Changed name, ? (as Threshold)]
-# CANDY (9 vidéos) :
-#    3540590070  Malaysia  Heavy Metal/Alternative Rock, Hard/Pop Rock  [Active, 1996-present]
-# Rivers of Nihil (9 vidéos) :
-#    3540301156  United States  Progressive/Technical Death Metal  [Active, 2009-present]
-# GODSFARM (9 vidéos) :
-#    3540444708  Netherlands  Brutal Death Metal/Deathcore  [Active, 2015-present]
-# NASTY (9 vidéos) :
-#    3540372850  United States  Power/Heavy Metal  [Split-up, 1990-2006]
-#    3540388936  Germany  Thrash Metal  [Split-up, ?-1988 (as Nasty Blutschande), 1988-?]
-#    3540351221  Russia  Black Metal  [Split-up, 2008-2012, 2015-2019]
-# ARBITRATOR (9 vidéos) :
-#    45703  Australia  Black/Death Metal  [Split-up, 1998-?]
-#    3540335449  Canada  Progressive Death Metal  [Active, 2010-present]
-#    3540480953  International  Symphonic/Melodic Deathcore  [Active, N/A]
-#    16623  Russia  Thrash Metal  [Active, 1994-present]
-#    3540413147  United States  Death Metal  [Changed name, 2005-2012, 2012-present (as Galaxy Crusher)]
-#    3540492905  United States  Heavy/Power Metal  [Split-up, N/A]
-#    2471  United Kingdom  Thrash Metal  [Split-up, 1986-1993]
-# KRAANIUM (9 vidéos) :
-#    34297  Norway  Slam/Brutal Death Metal  [Active, 2001-2002, 2006-present]
-# STILLBIRTH (9 vidéos) :
-#    114423  Germany  Death Metal/Grindcore  [Changed name, ?-2004, 2004-? (as Inkompetent)]
-#    40706  Germany  Brutal Death Metal/Deathcore  [Active, 1999-2004, 2006-present]
-#    18293  Italy  Death Metal  [Split-up, 1997-2009]
-#    69449  Spain  Melodic Doom/Death Metal  [Split-up, 2000-?]
-# AN AUTUMN FOR CRIPPLED CHILDREN (9 vidéos) :
-#    3540302963  Netherlands  Post-Black Metal, Shoegaze  [Active, 2009-2024 (as An Autumn for Crippled Children), 2024-present]
-# MALICE DIVINE (9 vidéos) :
-#    3540482959  Canada  Melodic Black/Death Metal  [Active, 2019-present]
-# FATUOUS RUMP (9 vidéos) :
-#    3540427638  Taiwan  Slam/Brutal Death Metal  [Active, 2017-present]
-# NECROLORD (9 vidéos) :
-#    39672  Germany  Death Metal  [Split-up, N/A]
-#    11782  United States  Death Metal  [Active, 1992-present]
-#    3540492389  United States  Depressive Black Metal  [Active, 2021-present]
-# MOLOCH (9 vidéos) :
-#    3540341285  Brazil  Black Metal  [Active, 2004-present]
-#    3540504193  Canada  Progressive Metal/Grunge  [Split-up, N/A]
-#    3540292836  France  Death Metal/Grindcore  [Split-up, 1992-1994]
-#    3540492645  Germany  Death Metal  [Active, 2005-2011, 2021-present]
-#    3540443470  Greece  Death Metal  [Changed name, 2002-2003, 2003-present (as Helgast)]
-#    61688  Netherlands  Death Metal  [Split-up, 1995-?]
-#    3540300889  Norway  Black Metal  [Split-up, 1998-? (as Sanzia), ?-1999 (as Interfectum), 1999-?]
-#    3540512315  Poland  Death Metal  [Split-up, 1992-1994]
-#    46506  Poland  Black Metal  [Split-up, N/A]
-#    3540262923  Sweden  Black Metal  [Split-up, N/A]
-#    87192  Ukraine  Black Metal, Ambient  [Active, 2002-present]
-#    108927  United Kingdom  Sludge/Doom Metal  [Active, 2007-present]
-#    103486  United States  Death Metal  [Split-up, 2005-2007]
-#    23220  United States  Black Metal  [Split-up, 2000-?]
-#    3540390990  United States  Black Metal  [Split-up, 2010-2017]
-#    3540421115  United States  Technical/Brutal Death Metal  [Active, 2012-present]
-#    124738  Poland  Black/Death Metal  [Active, 2003-2005 (as Moloch), 2005-present]
-#    3540387305  Chile  Groove/Thrash/Death Metal  [Active, N/A]
-#    3540556656  Argentina  Black Metal  [Active, 2024-present]
-#    3540522991  Mexico  Death Metal  [Active, 2021-present]
-#    3540332822  Denmark  Black Metal  [Active, 2007-present]
-# SOILWORK (9 vidéos) :
-#    26  Sweden  Melodic Death/Groove Metal (early); Metalcore/Melodic Groove Metal (later)  [Active, 1995-1996 (as Inferior Breed), 1996-present]
-# THE MERCILESS CONCEPT (9 vidéos) :
-#    3540479926  United States  Deathcore (early); Brutal Death Metal (later)  [Active, 2010-present]
-# METHWITCH (9 vidéos) :
-#    3540397896  United States  Brutal Death Metal/Deathcore/Hardcore  [Active, 2014-present]
-# Intronaut (9 vidéos) :
-#    36723  United States  Progressive/Post-Metal  [Active, 2004-present]
-# HELLYEAH (9 vidéos) :
-#    90772  United States  Groove/Nu-Metal  [Split-up, 2006-2021]
-# Daemusinem (9 vidéos) :
-#    5460  Italy  Melodic Black/Death Metal (early); Death Metal (later)  [Active, 1999-present]
-# ABERRANT CONSTRUCT (9 vidéos) :
-#    3540427273  United States  Brutal Death Metal/Deathcore  [Split-up, 2017-2021]
-# BEHEMOTH (9 vidéos) :
-#    11763  Brazil  Black/Death Metal  [Changed name, 1990-1992 (as Above Christ), 1992-1994, 1994-? (as Archangellus)]
-#    3540334880  Greece  Black Metal  [Changed name, 1992-1993, 1993-1997 (as Invocation)]
-#    263  Poland  Black Metal (early); Black/Death Metal (later)  [Active, 1991 (as Baphomet), 1991-present]
-#    3540324481  Singapore  Black Metal  [Split-up, 1991-?]
-#    57614  Spain  Death Metal  [Split-up, 1993-1996]
-#    23939  Sweden  Heavy Metal  [Changed name, 1982-?, 2009-present (as Deathwings)]
-#    75868  Sweden  Black/Death Metal  [Changed name, 1992-1994, 1994-present (as In Aeternum)]
-#    3540505606  United States  Thrash/Death Metal  [Split-up, N/A]
-# DYING FETUS (9 vidéos) :
-#    45  United States  Brutal Death Metal/Grindcore  [Active, 1991-present]
-# THY ART IS MURDER (9 vidéos) :
-#    3540316559  Australia  Deathcore  [Active, 2006-present]
-# ACCEPT (9 vidéos) :
-#    198  Germany  Heavy Metal  [Active, 1968-1969 (as Band X), 1969-1989, 1992-1997, 2005, 2009-present]
-# Sister (9 vidéos) :
-#    3540492095  United Kingdom  NWOBHM/Heavy Metal  [Split-up, 1979-?]
-#    3540284042  United States  Hard Rock/Heavy Metal  [Changed name, 1976-1979, 1979-1981 (as Circus Circus)]
-# VATTNET VISKAR (9 vidéos) :
-#    3540342948  United States  Atmospheric Post-Black Metal (early); Post-Rock/Post-Hardcore (later)  [Split-up, 2010-2016 (as Vattnet Viskar), 2016-2018]
-# Shining (9 vidéos) :
-#    3540520629  China  Neoclassical/Gothic/Black Metal  [Active, N/A]
-#    2256  Sweden  Black Metal  [Active, 1996 (as Voorhees), 1996-2004, 2004-2023, 2025-present]
-# RUIN RISING (8 vidéos) :
-#    3540548414  Austria  Symphonic Deathcore  [Active, 2023-present]
-# Gregorian (8 vidéos) :
-#    3540297075  United States  Death Metal/Grindcore  [Unknown, N/A]
-# DEADWOOD (8 vidéos) :
-#    3540265733  Germany  Post-Black Metal  [Active, 2004-present]
-# FOR ALL TO BEHOLD (8 vidéos) :
-#    3540545765  United States  Brutal Death Metal  [Active, N/A]
-# ORBITAL GATE (8 vidéos) :
-#    3540528072  United States  Slam/Brutal Death Metal  [Active, 2023-present]
-# ELYSION (8 vidéos) :
-#    3540448086  Japan  Heavy Metal  [Active, 2006-present]
-# VILE REFLUX (8 vidéos) :
-#    3540488201  Philippines  Brutal Death Metal  [Active, N/A]
-# .357 HOMICIDE (8 vidéos) :
-#    3540475735  United Kingdom  Slam/Brutal Death Metal  [Active, 2020-present]
-# Nita Strauss (8 vidéos) :
-#    3540447394  United States  Progressive Metal/Shred  [Active, 2017-present]
-# DRILL (8 vidéos) :
-#    3540452670  Japan  Thrash/Speed Metal  [Split-up, N/A]
-#    3540576458  Russia  Depressive Black Metal  [Active, 2025-present]
-#    3540352475  Chile  Death Metal  [Active, 2010-present]
 
-## Vidéos confirmées par chanson : 21230
+## Vidéos confirmées par chanson : 21753
 
-## Groupes introuvables sur Metal Archives (1364) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (1443) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Dance Gavin Dance (353 vidéos)
 # August Burns Red (169 vidéos)
 # I See Stars (143 vidéos)
@@ -1706,12 +1712,14 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # THE DILLINGER ESCAPE PLAN (38 vidéos)
 # CAPSTAN (37 vidéos)
 # The Ongoing Concept (37 vidéos)
+# WE BUTTER THE BREAD WITH BUTTER (37 vidéos)
 # Emmure (37 vidéos)
 # Tiger Army (37 vidéos)
 # Breathe Carolina (37 vidéos)
 # Winona Fighter (36 vidéos)
 # Teenage Wrist (36 vidéos)
 # The Plot In You (36 vidéos)
+# EMIL BULLS (36 vidéos)
 # Mestis (36 vidéos)
 # Thomas Giles (36 vidéos)
 # Eva Under Fire (35 vidéos)
@@ -1723,6 +1731,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # ERRA (35 vidéos)
 # Silverstein (35 vidéos)
 # American Me (35 vidéos)
+# THUNDERMOTHER (34 vidéos)
 # Crown Magnetar (34 vidéos)
 # Alkaline Trio (34 vidéos)
 # LANDMVRKS (34 vidéos)
@@ -1780,7 +1789,6 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # The Garden (28 vidéos)
 # NOVELISTS (28 vidéos)
 # ELECTRIC CALLBOY (28 vidéos)
-# WE BUTTER THE BREAD WITH BUTTER (28 vidéos)
 # Kublai Khan TX (27 vidéos)
 # Dååth (27 vidéos)
 # Kingsmen (27 vidéos)
@@ -1846,6 +1854,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # The Distillers (23 vidéos)
 # John Diva & The Rockets Of Love (23 vidéos)
 # Acres (23 vidéos)
+# SCHATTENMANN (23 vidéos)
 # Electric Mob (23 vidéos)
 # Ye Banished Privateers (23 vidéos)
 # Perfect Plan (23 vidéos)
@@ -1874,12 +1883,14 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # Creye (21 vidéos)
 # Impure Wilhelmina (21 vidéos)
 # SPACE OF VARIATIONS (21 vidéos)
+# J.B.O. (21 vidéos)
 # OUR HOLLOW, OUR HOME (21 vidéos)
 # Oceano (21 vidéos)
 # Sylvaine (21 vidéos)
 # Revolution Saints (21 vidéos)
 # Heart Of Gold (21 vidéos)
 # OF COLOURS (21 vidéos)
+# STAHLMANN (21 vidéos)
 # Black Peaks (21 vidéos)
 # The Bouncing Souls (21 vidéos)
 # My Enemies & I (21 vidéos)
@@ -1939,6 +1950,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # Lifesick (18 vidéos)
 # Miles Ross (18 vidéos)
 # ACCVSED (18 vidéos)
+# CORELEONI (18 vidéos)
 # Plain White T's (18 vidéos)
 # The Alan Parsons Symphonic Project (18 vidéos)
 # OH HIROSHIMA (18 vidéos)
@@ -1976,6 +1988,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # The Linda Lindas (17 vidéos)
 # Danny Worsnop (17 vidéos)
 # The Treatment (17 vidéos)
+# VOODOO CIRCLE (17 vidéos)
 # HEART OF A COWARD (17 vidéos)
 # Monasteries (17 vidéos)
 # Sweet & Lynch (17 vidéos)
@@ -1989,18 +2002,14 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # Sworn In (17 vidéos)
 # Punk Goes 90s Vol. 2 (17 vidéos)
 # ††† (Crosses) (17 vidéos)
-# Drop Dead, Gorgeous (17 vidéos)
-# Jim Peterik & World Stage (16 vidéos)
-# Chiodos (16 vidéos)
-# TURMION KÄTILÖT (16 vidéos)
-# Yellowcard (16 vidéos)
-# TOXPACK (16 vidéos)
-# AWAKE THE DREAMER (16 vidéos)
 
-## Vidéos ignorées automatiquement (38674) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (40873) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# album complet Misotheist - Caerimonia Nidrosiæ Live, MMXXVI (Full Album)   [Black Metal Promotion]  5GwXSgyN_Bw
+# short         Symphonic Deathcore fan? Ruin Rising - Father of Lies out now!   [The Circle Pit]  BoJ3q9Hfrts
 # teaser        BLOOD INCANTATION | TEASER   [Century Media Records]  odj_57ZIegk
 # short         Night Ranger - "Feliz Navidad" (YT Shorts)   [Frontiers Music srl]  8PrjcxiKYBQ
 # short         AWAKE CONSCIOUSNESS – Fight Your Inner Demons 🔥 Get Kusali Chöd #shorts   [Art Gates Records]  YwB-siUon1s
+# short         Bound to the trees. Suspended Between Worlds.   [IATT Official]  U3xX3n5oobg
 # short         Vypera - "Somebody's Calling" (YT Shorts)   [Frontiers Music srl]  t3ryhvSUQW4
 # short         Happy birthday to Joshua Lopez, bassist of power-prog metal act Immortal Guardian! #ImmortalGuardian   [M-Theory Audio]  4YBGEtWgKLc
 # short         ANOINTING OF THE SICK "GOD MONEY" OUT NOW!   [SLAM WORLDWIDE]  -yyy0Etor60
@@ -2022,6 +2031,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         Król Nieumarły już dostępny!   [Via Nocturna]  58cZBf57meQ
 # short         Give your holiday playlist a heavier upgrade 🤘🎄   [Better Noise Music]  40LfWnzr56E
 # short         SECRET RULE - (LIVE CONCERT) #modernmetal #live #youtubeshorts #shorts   [ROCKSHOTS Records]  D8lRGErkpo4
+# short         Etiqueta a quien siempre acaba en primera fila. #AstralExperience #ModernMetal #Metalcore   [Astral Experience]  dwqjmULYHf0
 # short         MY PALE COMRADE is pouring now, in cans and on draft at all Burghers locations.   [GWAR]  po8DoXfOylE
 # album complet Umbra Conscientia - The Shine of Thagirion (Full Album)   [Black Metal Promotion]  TxA2ffEtKik
 # short         HARLEKIN "EVIL NEVER DIES" OUT NOW!   [SLAM WORLDWIDE]  UXmTkdqk2FA
@@ -2037,6 +2047,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         when heavy music makes you lose control of your face 😡   [The Circle Pit]  Qd1ZPEqf5vs
 # short         MY PALE COMRADE, Burghers Brewing x GWAR. Fresh cans and draft at all Burghers locations tomorrow   [GWAR]  uvCIP9dZEGI
 # short         FOR YOUR CONSIDERATION: BLACK METAL ALBUM OF THE YEAR #BlackMetal #PaganMetal #PolandMetal #Varmia   [M-Theory Audio]  755Wjxoz1MU
+# teaser        Night Demon Heavy Metal Podcast Episode #332 Teaser Clip   [Night Demon]  csmK87wAjmI
 # short         ​@ArchersTV keeping us fed with “The Dirt” (Reimagined)⚰️   [Fearless Records]  pZ7K-Tewd0c
 # short         VIOLET ETERNAL - Singularity vertical  #PowerMetal  #JapaneseMetal #youtubeshorts #shorts   [ROCKSHOTS Records]  mtg10RmkNc4
 # album complet Harakiri For The Sky - Reliving The Trauma - Live at Theater Akzent Vienna (Full Album)   [AOP Records]  W0LRYTE4rXs
@@ -2081,6 +2092,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         Silveroller - "Silver Sun" (YT Shorts)   [Frontiers Music srl]  eeLD0K4XPx4
 # album complet Ruadh - Rising (Full Album Premiere)   [Black Metal Promotion]  blWpAwcemm4
 # short         FOR YOUR CONSIDERATION: HEAVY METAL ALBUM OF THE YEAR #HeavyMetal #SeattleMetal #Vanishment   [M-Theory Audio]  sdDvi_H17pg
+# short         Astral Experience - Versus (Tráiler) | Videoclip completo en Art Gates Records   [Astral Experience]  VJ99yOY0w4E
 # short         Tis the season to TURN IT UP‼️ Search Better Noise Music wherever you listen.   [Better Noise Music]  P2MnfffOQEQ
 # short         WORMURMUR "VALKENBERG'S KEY" OUT NOW!   [SLAM WORLDWIDE]  5pjzRJjM-LQ
 # short         FOR YOUR CONSIDERATION: HARDCORE EP OF THE YEAR #Hardcore #LAHardcore #Cutthroat #CutthroatLA   [M-Theory Audio]  Ff8yKuEjZDA
@@ -2089,6 +2101,8 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         BERIEDIR - Snakesinger #progressivemetal  #alternativemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  FJFglLbb69s
 # short         👀   [SUMERIAN]  lgj__DqpTcg
 # short         FOR YOUR CONSIDERATION: PROG-POWER METAL ALBUM OF THE YEAR #PowerProg #PowerProgMetal #Novareign   [M-Theory Audio]  adYYKbCDF1k
+# short         Drudensang - Rabid Worship of Devil & Death | Schwarze Mette MMXXVI   [Drudensang]  sNbtuKyg_Xs
+# short         Vienna tonight, and here comes your daily message from the Night Flight Tour Control! ✈️   [The Night Flight Orchestra]  4H5bUDldA8c
 # short         No one does it like we do it🔥 ‘Hits Like Home’ - BONESUK   [SUMERIAN]  o4ATh3Tiw00
 # album complet DISTANT – Into Despair (Full Album Stream)   [Century Media Records]  lWZLi7S38t8
 # album complet DISTANT | INTO DESPAIR | FULL ALBUM VISUALIZER   [Century Media Records]  W3Fh2OEZqiA
@@ -2102,15 +2116,18 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         WATCH "IT COMES IN III'S" TODAY! #shorts #lyricnoel #cagefightldn #judgeandjury   [Judge & Jury]  EZ6I5EYgeXM
 # short         @StormOrchestra will be playing their first ever headline shows around Europe this upcoming April!   [Mascot Records]  xbY4ZxN-t00
 # short         final brain cell trying to process how heavy this is 🥴   [The Circle Pit]  fYawOCksckI
+# short         🤘🏽ZLIVE ON TOUR🤘🏽   [BLOODHUNTER]  TETDB1k9Alk
 # short         METATRONE - Il Mio Dolore #powermetal #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  2TowHx6WuKE
 # short         ARCTORA – The Hour of Storms ⚡ | Melodic Death Metal #shorts   [Art Gates Records]  fxf916lrly4
 # short         MACERATION - Mercy to the Miserable | Rave Reviews! #DeathMetal #Shorts #ExtremeMetal #DanishMetal   [Emanzipation Productions]  vCuIZl3rd0Y
 # short         CASUAL CRUELTY "REGICIDE" OUT NOW!   [SLAM WORLDWIDE]  7lRg66ncZlY
+# short         Todavía no podéis escuchar Versus. Ellos sí. .#AstralExperience #ModernMetal #Metalcore #Djent   [Astral Experience]  14JEFvVww48
 # short         StonedJesus - Psuedo Silk Kimono (Marillion Cover) #prog #marillion #metal #stoner #doom #doomgaze   [Season of Mist]  bHh9SaGt4Ns
 # album complet Necronautical - The Second Death (Full Album Premiere)   [Black Metal Promotion]  _Ig8UDi5qqY
 # short         THOSE VOCALS!! 🔥 Noa Gruman | DELAIN – We Are Fire   [Delain Official]  i7maOuetJHk
 # short         From hell into the dark! #outnow #metalmusic   [Scarlet Records]  O7bX5zL2R6s
 # short         Who would you not let date your sister? #powermetal #metal #metalhead #metalfans   [DragonForce]  2e6cb6UkN8A
+# short         A little Swedish lesson from the Night Flight tour control. ✈️#thenightflightorchestra   [The Night Flight Orchestra]  QSv5mAjzGe8
 # short         Gargoyl signs to Metal Blade! | First single/rendition of Nirvana's "Heart-Shaped Box" now playing!   [Metal Blade Records]  dGuNN-24TII
 # short         Say "Happy Birthday!" to Caio D'Angelo #Claustrofobia #DeathThrash #GrooveMetal #BrazilMetal   [M-Theory Audio]  v4cepJLwXt0
 # short         check our new release now! #marillion #stonedjesus   [Stoned Jesus]  buzWChEV1v4
@@ -2158,6 +2175,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         I heard you want that Death Metal   [The Circle Pit]  FaeBQRV2KZU
 # short         'Crestfallen' - Imminence for the GRAMMYs #GlobalSpin Editorial Series⚔️🔥   [SUMERIAN]  vJIXJjCZ-qg
 # short         TERRORDACTYL "INDOMINUS" OUT NOW!   [SLAM WORLDWIDE]  VO00xmd9wEk
+# short         Leipzig, the city of Bach! Enjoy the show tonight and good luck guys! 👯‍♂️ 🪩 #aor #leipzig   [The Night Flight Orchestra]  S6I6-k680AY
 # short         Entombed inside a forgotten moment. 'Death will follow me' - Boundaries   [SUMERIAN]  X-N_JKWrJI8
 # short         PHIL SOUSSAN COSMO FIGHTER PART ONE is OUT NOW on all digital services!   [BraveWords Records]  jsPK2BooZIQ
 # short         $5 CASSETTES! (sale now through Cyber Monday) #BlackFriday #CyberMonday #Thrash #DeathMetal   [M-Theory Audio]  oWfaBbA3MHk
@@ -2165,6 +2183,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         ARCH ENEMY LIVE IN LATIN AMERICA 2027   [Arch Enemy]  m28tBE-O_eA
 # short         Up to 50% off storewide. free stickers and free keychains. Our Black Friday sale 11/27–11/30!   [SharpTone Records]  DoEhbRcYfmM
 # short         R.O.T. "BROLY" OUT NOW!   [SLAM WORLDWIDE]  Fy7grt5SL6Q
+# direct        Q & A about the new album "Slave Machine"   [NERVOSA]  D87u-vzPWCU
 # short         BERIEDIR - Snakesinger #progressivemetal  #alternativemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  lbHI_h08mAQ
 # short         'Half Gone' by @revnoir_ taken from their new album 'Sometimes I feel you, sometimes I don't' 🖤   [Arising Empire]  hdzgwS9wEtc
 # album complet Abadir - Ænei (Full Album)   [Black Metal Promotion]  1xaWq8B3RE8
@@ -2176,10 +2195,14 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         CDs AS LOW AS $1! (sale now through Cyber Monday) #BlackFriday #CyberMonday #Hardcore #BlackMetal   [M-Theory Audio]  clozg-wrRiE
 # short         I SHARPENED THE BLADES YOU DROVE THROUGH MY SPINE! #shorts #lyricnoel #cagefightldn   [Judge & Jury]  TIuDJ5IKbkA
 # short         VIONANT "MOTHER EARTH" (FEAT. STEN GOVERS OF SUN EATER) OUT NOW!   [SLAM WORLDWIDE]  CKypPrrOpW4
+# short         Who will start the conga line for us tonight? 👯#thenightflightorchestra #theaeromanticas   [The Night Flight Orchestra]  9axZJr1BKGM
 # album complet ROSETTA - Temporal Lapse (Full Album Stream)   [Pelagic Records]  sIAJ1QF_8nM
 # short         TICKETS ON SALE NOW!   [Paradise Lost]  l5_kyHCUHI8
+# teaser        Night Demon Heavy Metal Podcast Episode #331 Teaser Clip   [Night Demon]  i8Aame7p7xY
 # short         DISSOCIATED "A THOUSAND VOICES" OUT NOW!   [SLAM WORLDWIDE]  LdGQQ2Pfjk0
+# short         USA and Canada! We are arriving soon with our new tour Slave Machine. Buy your tickets now 🤘🏻   [NERVOSA]  6_5kpL24rW8
 # short         LACHRYMAE "KARMAVORE" OUT NOW!   [SLAM WORLDWIDE]  QL5OAEZYizo
+# short         Un primer fragmento de Versus.3 de Diciembre .#AstralExperience #Metalcore #ModernMetal   [Astral Experience]  wZCbFO7lkts
 # short         Can you believe musicians?   [DragonForce]  qgJ1H0Vy4wY
 # short         KINGCROWN - Back To The 80's #powermetal  #heavymetal #youtubeshorts #shorts   [ROCKSHOTS Records]  G5AsbRno8nU
 # album complet Withered Land - Piesni Vietru (Full Album Stream)   [Immortal Frost Productions]  A6L2BfeynIw
@@ -2200,11 +2223,14 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         BEYOND SUFFERING "SPEAKING IN TONGUES" OUT NOW!   [SLAM WORLDWIDE]  t-0SouqMY-Y
 # short         New vinyl variant for @TheFuneralPortrait’s Greetings From Suffocate City is out now! Link in bio.   [Better Noise Music]  YnzkuWD16H0
 # short         NEKOMATA - Functional Beauty #metalcore #powercore #youtubeshorts #shorts   [ROCKSHOTS Records]  PWX7AUsU3wc
+# short         25 ноября 2026 г.   [Extermination Dismemberment]  MRhjrDudXVs
 # short         Happy birthday to Martin Söderqvist! #SmashAtoms #SwedishRock #Grunge   [M-Theory Audio]  SUHjovEfHOM
 # short         RESTOCKED FOR THE HOLIDAYS‼️🥃   [Machine Head]  jr4kp4O1XoQ
 # album complet Oakenthrone - Ad Silvam (Full Album Premiere)   [Black Metal Promotion]  u4fK75jvWps
 # short         STMN "CHAINSCRIPT.BRK" OUT NOW!   [SLAM WORLDWIDE]  vzvXVDRhPzw
 # short         Stream "Homicide Stage" Everywhere Today! #shorts #morninginmay #theredjumpsuitapparatus   [Judge & Jury]  aHOcHHn4GWI
+# short         🪩🕺 #thenightflightorchestra #theAeromanticas   [The Night Flight Orchestra]  3iMdA5HNA18
+# short         One of the best feelings is being on stage with a passionate crowd. #nervosa #thrashmetal   [NERVOSA]  f__kcuCE9nc
 # short         Stryper - "Reason for the Season" (YT Shorts)   [Frontiers Music srl]  yYkd_P6Vnjk
 # short         SUBHUMAN SCUUUUUUUM! Prep those stank-faces because this one's nasty. New Celestial Sanctuary!   [Metal Blade Records]  oNJoZNMTnC4
 # album complet Astral Lore - Astral Lore II (Full Album)   [Black Metal Promotion]  xzAjM08Htyw
@@ -2220,6 +2246,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         who put this on? #deathmetal   [The Circle Pit]  ba2hIxSR8A8
 # short         Carnifex + Chaney Crabb = magic🔥 | 'The Process Of Pain' - Carnifex (ft. Chaney Crabb of ETHEOS)   [SUMERIAN]  jsvDDpYLwak
 # short         Happy birthday to Riverton Alves! #Abstracted #BrazilMetal #ProgressiveMetal #ProgressiveDeathMetal   [M-Theory Audio]  wAenRtF1jT8
+# short         24 ноября 2026 г.   [Extermination Dismemberment]  ZNVAdrZfNRw
 # short         Elnorah - Bleeding Past out now!   [The Circle Pit]  x4TpsUZAwZE
 # short         FLAMESTRIKE - Enslaved By The Steel #epicmetal #powermetal #youtubeshorts #shorts   [ROCKSHOTS Records]  i0_gzZnyfa4
 # short         A PARTICULAR PROCLIVITY FOR PAIN 🥀🎩The new track from @chiodos is out now on all platforms.   [SharpTone Records]  -t9T3K7VXfc
@@ -2234,6 +2261,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         MANNTRA x IN EXTREMO - Name The Liar   [Napalm Records]  QVXLPqIILE0
 # short         @TheHara - "Every Part Of Me" is OUT NOW! 🔥   [Mascot Records]  cb03ZNYCJLk
 # short         THEY DON’T KNOW WHAT THE FUCK THEY’RE DOING  🎬 Watch: https://youtu.be/RTCkNhzsjws   [sevenkingdoms1]  Lx8F3oPpqtw
+# short         The kitchen's been HOT this weekend. 🔥 We've been cooking up new riffs   [IATT Official]  UxeaVrXAFkQ
 # short         'The Hell I Overcame' - Bad Omens was released on this day 8 years ago! 🖤   [SUMERIAN]  DYTgZFwrRv8
 # short         Nothing hits like home 🖤 'Hits Like Home' - BONESUK   [SUMERIAN]  CIShz-OP1oY
 # short         GTA 6 Lets You Play in a Band   [DragonForce]  ZW23gjNm-E0
@@ -2243,6 +2271,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         how Tech Death do you like your riffs? 🤔   [The Circle Pit]  m05V6i6hxjc
 # short         "... You Know I'm Not A Savior"   [Machine Head]  af8SzWGinO4
 # album complet Kalt Vindur - The Void of Time (Full Album Premiere)   [Black Metal Promotion]  nh2Y2Qdiy1A
+# short         23 ноября 2026 г.   [Extermination Dismemberment]  jab_D-tQoa0
 # short         BERIEDIR - Diva #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  YK9wsdvij7M
 # short         CHIRONEX "LINDWYRM" OUT NOW!   [SLAM WORLDWIDE]  6lukFXepZIk
 # short         Vertigo - "Straight To Your Heart" (YT Shorts)   [Frontiers Music srl]  S-E_ftgLV1g
@@ -2258,6 +2287,7 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         KNIFEBACK "PHANTOMS" OUT NOW!   [SLAM WORLDWIDE]  nSXEQPMcRn4
 # short         Listen to metal all day?   [The Circle Pit]  k1wLMLWAGRc
 # short         ALETHEYA - Shame   [ROCKSHOTS Records]  TgIaLwD-Yj0
+# short         Versus · pre-save ya disponible · Astral Experience   [Astral Experience]  ddiwt9XUz3s
 # short         Letzte Show mit Arnd in Hamburg ! #metal   [Darkness Thrash]  qm2eHXRm1hI
 # short         DISGRACEFUL LIFE "TERMINAL PSYCHOTIC STATE" OUT NOW!   [SLAM WORLDWIDE]  jSkK_X27Xwg
 # short         Hearts on fire! Burning, burning with desire! ❤️‍🔥#hammerfall #heavymetal #heartsonfire   [HammerFall]  QEbtt_Aj_gc
@@ -2272,29 +2302,5 @@ rzVr9kXZ28A |  | Jack Starr “Rise Up” Official Music Video from Out Of The D
 # short         Technical Death Metal vs School Band Director   [The Circle Pit]  WSpOsxZNBNE
 # short         INANIMATE "ARMAGEDDON//REVELATION" OUT NOW!   [SLAM WORLDWIDE]  INWtW0g6H6Q
 # short         NEW BURNING CREATION ALBUM OUT NOW!   [Via Nocturna]  2zNDrrCq3wU
+# coulisses     Behind the Scenes: IT BEGAN AS A VISION and DESCENDED INTO A NIGHTMARE   [IATT Official]  PpXflTpgrow
 # short         Mythraeum invoke melodic black metal to northern san diego #MelodicBlackMetal #SanDiegoMetal   [M-Theory Audio]  2LECQKKhZj8
-# album complet Primitiae Dormientium - Spear of Destiny (Full Album Premiere)   [Black Metal Promotion]  Xdi6fPl08rc
-# short         The Official Video for It Comes In III’s by Lyric Noel x Cage fight Out now! #shorts #lyricnoel   [Judge & Jury]  kbGKGsPhNBo
-# album complet Weedeater - ...and Justice for Y'all (Official Album Stream)   [Season of Mist]  GGW5SE5rgBg
-# album complet Weedeater - Sixteen Tons (Official Album Stream)   [Season of Mist]  40Mao-JDd7Q
-# short         FRONTLINE LIVIN' 🔥 New single out now from @OhSleeperOfficial #metal   [Solid State Records]  VEYRKJW0I9k
-# short         CHEMICALOLOGY "VAPOROUS REPTILIAN TRANSMUTATION" OUT NOW!   [SLAM WORLDWIDE]  g5O4n0vHbu0
-# short         Channing Tatum, Gemma Chan & introducing Mason Reeves in JOSEPHINE. In select theaters now.   [SUMERIAN]  esMsU5a9o8o
-# short         big angry chugs 😤   [The Circle Pit]  dQxPN0bMCJU
-# trailer       JUPITER CYCLOPS - One Eye Opens (ALBUM TRAILER) #heavymetal #nwothm #youtubeshorts #shorts   [ROCKSHOTS Records]  WS4OSKZJ12w
-# short         Don't miss your chance to own the exclusive 'Empty Hands' variant w/ alternate artwork!   [SUMERIAN]  28J3wGPWliU
-# album complet Attalû - Inner Chasm (Full Album)   [Black Metal Promotion]  2C2ZL2MUQzU
-# short         SUICIDE SILENCE | GRACELESS | OUT NOW   [Century Media Records]  3KGF5yLyoNc
-# short         JOSEPHINE Original Motion Picture Score is now streaming. Pre-order vinyl at sumerianrecords.com 🔗   [SUMERIAN]  dSiFoDhjiO4
-# short         You’re just a lie... #shorts #homicidestage #morninginmay #theredjumpsuitapparatus #judgeandjury   [Judge & Jury]  YfPoDmvBLv8
-# short         WRAITHBEARER "THE WITHERING RITUAL" (FT. RYAN VAIL & ERIC ELLIS) OUT NOW!   [SLAM WORLDWIDE]  -i5oVYKVL5g
-# short         OUT NOW❗#EndlessChain #MelodicDeathMetal #FinlandMetal #GothicMetal   [M-Theory Audio]  KFVngOVEFpk
-# short         Fast… faster… “Speed Of Light”. 🤘 #Stratovarius #Powermetal #Metal   [Stratovarius Official]  6_nr98xrprI
-# short         ‘Confidant’ - Palaye Royale is out NOW! 🖤 Grab your exclusive 7” vinyl at sumerianrecords.com 🔥   [SUMERIAN]  WAEVYfqVCdE
-# short         Girish And The Chronicles - "Mindhole" (YT Shorts)   [Frontiers Music srl]  IXZ9hMYHQNM
-# short         The day is finally here! 👀 'Until We Disappear', the second album from @AnyGivenSin is OUT NOW!   [Mascot Records]  nBjx0geF5fo
-# short         OUT NOW: GOTHIC LIVE AT ROADBURN 10th ANNIVERSARY EDITION   [Paradise Lost]  F7ziVTbOUn0
-# album complet Miško Boba - Paneriai (Full Album Premiere)   [Black Metal Promotion]  Fnn-RmQH-gg
-# short         THUNDERMOTHER - “Time Is Never Wasted (When You’re Wasted All The Time   [Napalm Records]  YHfHuPLpBnQ
-# short         Gojira’s masterpiece "From Mars To Sirius" on double gatefold zoetrope picture disc #Gojira  #metal   [LISTENABLE RECORDS]  NlidPgGDF0U
-# short         Grey Sky Bleed - Dust Thou Art ⚫️ // OUT NOW!   [Art Gates Records]  cUVVxHF0hFU
