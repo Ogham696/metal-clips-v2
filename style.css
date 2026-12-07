@@ -449,3 +449,14 @@ body.pl-drag iframe{pointer-events:none}
 .bvids{padding:5px 12px;font-size:13px}
 @media(max-width:560px){.bcard{grid-template-columns:64px 1fr}.blogo{width:64px;height:64px;font-size:26px}}
 .bnalt{font-size:12px;margin-right:auto}
+
+/* bouton « remonter en haut » */
+.totop{position:fixed;right:22px;bottom:22px;z-index:14;width:56px;height:56px;border-radius:50%;border:1px solid var(--line);background:var(--accent);color:#fff;font-size:28px;font-weight:700;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.45);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{filter:brightness(1.15)}
+body.has-player .totop{right:calc(var(--plw,clamp(400px,44vw,860px)) + 22px)}
+@media(max-width:1100px){
+  .totop{width:50px;height:50px;right:16px;bottom:16px}
+  body.has-player .totop{right:16px;bottom:calc(62vh + 14px)}
+  body.has-player.pl-fold .totop{bottom:64px}
+}

@@ -90,5 +90,14 @@
 <script src="views.js"></script>
 <script src="player.js"></script>
   <script src="song.js"></script>
+  <button id="totop" type="button" class="totop" aria-label="Remonter en haut de la page" title="Remonter en haut">↑</button>
+  <script>
+    (function () {
+      var b = document.getElementById("totop");
+      var upd = function () { b.classList.toggle("show", (window.scrollY || document.documentElement.scrollTop) > 500); };
+      window.addEventListener("scroll", upd, { passive: true }); upd();
+      b.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+    })();
+  </script>
 </body>
 </html>
