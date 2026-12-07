@@ -26,7 +26,7 @@ button.g{background:transparent;color:var(--fg);border:1px solid var(--line);bor
 const $=(s,e=document)=>e.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let S=null,tab="todo",editing=null,found={};
-const TABS=[["todo","À confirmer"],["nogroup","Sans groupe"],["titles","Titres illisibles"],["decided","Choix manuels"],["inspect","Chercher un groupe"],["extra","Fiches hors Metal Archives"],["ignored","Vidéos ignorées"]];
+const TABS=[["todo","À confirmer"],["nogroup","Sans groupe"],["titles","Titres illisibles"],["decided","Choix manuels"],["inspect","Chercher un groupe"],["extra","Fiches hors Metal Archives"],["channels","Chaînes à vérifier"],["ignored","Vidéos ignorées"]];
 function toast(t,bad){const e=$("#toast");e.textContent=t;e.style.display="block";e.style.borderColor=bad?"var(--bad)":"var(--ok)";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",bad?5000:1800)}
 async function post(url,data){const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json","X-MC":"1"},body:JSON.stringify(data)});const j=await r.json();if(!j.ok){toast(j.error||"Erreur",true);throw new Error(j.error)}return j.result}
 async function load(){S=await (await fetch("/api/state")).json();render()}
@@ -34,7 +34,7 @@ const thumb=id=>`<a href="https://www.youtube.com/watch?v=${id}" target="_blank"
 const maLink=id=>/^\d+$/.test(id)?`<a href="https://www.metal-archives.com/bands/_/${id}" target="_blank">fiche ↗</a>`:"";
 function vids(list){return list.map(v=>`<div class="vid">${thumb(v.id)}<span>${esc(v.title)}</span></div>`).join("")}
 function render(){
-  $("#nav").innerHTML=TABS.map(([k,l])=>`<button class="${k==tab?"on":""}" onclick="tab='${k}';editing=null;render()">${l}${S[k]?" ("+S[k].length+")":""}</button>`).join("")+
+  $("#nav").innerHTML=TABS.map(([k,l])=>`<button class="${k==tab?"on":""}" onclick="tab='${k}';editing=null;render()">${l}${k=="channels"?(S.channels.filter(c=>c.status=="review").length?" ("+S.channels.filter(c=>c.status=="review").length+")":""):S[k]?" ("+S[k].length+")":""}</button>`).join("")+
    `<button class="g" onclick="doRebuild()">Mettre à jour to_review.txt</button>`;
   const m=$("#main");
   if(tab=="todo")m.innerHTML=`<p class="mut">Le groupe existe sur Metal Archives mais la chanson n'y a pas été retrouvée : <b>aucun lien n'est fait tant que tu n'as pas confirmé</b>. Coche les vidéos, puis choisis le bon groupe. (${S.counts.todo} vidéos)</p>`+(S.todo.length?S.todo.map((b,i)=>groupCard(b,i,"todo")).join(""):"<p>Rien à confirmer 🎉</p>");
@@ -42,9 +42,20 @@ function render(){
   else if(tab=="decided")m.innerHTML=`<p class="mut">Liens que tu as faits à la main. « Annuler » remet les vidéos en vérification.</p>`+S.decided.map((b,i)=>groupCard(b,i,"decided")).join("");
   else if(tab=="inspect")m.innerHTML=inspectView();
   else if(tab=="titles")m.innerHTML=S.titles.length?S.titles.map(titleCard).join(""):"<p>Tous les titres sont lisibles 🎉</p>";
+  else if(tab=="channels")m.innerHTML=channelsView();
   else if(tab=="ignored")m.innerHTML=`<p class="mut">Ignorées automatiquement (trailer, interview, Short…). « Garder » remet la vidéo en jeu.</p>`+S.ignored.map(ignCard).join("");
   else m.innerHTML=extraView();
 }
+function channelsView(){
+  const todo=S.channels.filter(c=>c.status=="review"),no=S.channels.filter(c=>c.status=="refused");
+  const card=c=>`<div class="card"><div class="row"><div style="flex:1"><b>${esc(c.name)}</b> ${maLink(c.id)}<br>
+    <a href="${esc(c.url)}" target="_blank">${esc(c.title||c.url)} ↗</a> <span class="mut">${esc(c.url)}</span>${c.note?`<br><span class="mut">${esc(c.note)}</span>`:""}</div>
+    ${c.status=="review"?`<button class="b" onclick="decideChan('${esc(c.id)}','ok')">Suivre cette chaîne</button><button class="g" onclick="decideChan('${esc(c.id)}','refused')">Refuser</button>`
+      :`<button class="g" onclick="decideChan('${esc(c.id)}','review')">Remettre à vérifier</button>`}</div></div>`;
+  return `<p class="mut">Chaînes YouTube proposées par Metal Archives dont l'adresse ou le nom ne contient pas le nom du groupe (chaîne d'un label, d'un fan, d'un homonyme…). Elles ne sont suivies qu'après ton accord ; une chaîne refusée n'est plus jamais reproposée (sauf si son adresse change). Les chaînes saisies dans une fiche manuelle ne sont pas contrôlées.</p>`+
+   (todo.length?todo.map(card).join(""):"<p>Rien à vérifier 🎉</p>")+(no.length?`<h3 class="mut">Refusées (${no.length})</h3>`+no.map(card).join(""):"");
+}
+async function decideChan(id,how){await post("/api/bchan",{id,decision:how});toast(how=="ok"?"Chaîne suivie : ses vidéos arriveront au prochain update_all":how=="refused"?"Chaîne refusée":"Remise à vérifier");load()}
 const mk=(kind,i)=>kind+i;
 function checkedIds(id){return [...document.querySelectorAll(".ck"+id+":checked")].map(e=>e.value)}
 function skippedIds(id){return [...document.querySelectorAll(".ck"+id+":not(:checked)")].map(e=>e.value)}

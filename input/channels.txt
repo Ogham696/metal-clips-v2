@@ -12,17 +12,22 @@
 # on ajoute « | groupe » (le nom du groupe = le nom de la chaîne) ou « | groupe=Nom exact » :
 #   @Metallica | groupe
 #   @gojiraofficial | groupe=Gojira
+https://www.youtube.com/@afmrecords
 https://www.youtube.com/@AOPRecords
 https://www.youtube.com/@ApostasyRecords
 https://www.youtube.com/arisingempire
 https://www.youtube.com/@ArteryRecordings
 https://www.youtube.com/@ArtGatesRecords
 https://www.youtube.com/@BetterNoiseMusic
+https://www.youtube.com/@blacklinerecords.official
 https://www.youtube.com/@BlackLionRecordsTV
+https://www.youtube.com/@BlackMarketActivities
 https://www.youtube.com/@BLKIIBLK
 https://www.youtube.com/@bmpromotion
 https://www.youtube.com/@BravewordsRecords
 https://www.youtube.com/@BVTV
+https://www.youtube.com/@cacophonous8756
+https://www.youtube.com/@candlelightrecs
 https://www.youtube.com/@centurymedia
 https://www.youtube.com/@churchroadrecords5124
 https://www.youtube.com/@corpsepaintrecords9151
@@ -46,6 +51,7 @@ https://www.youtube.com/@ImmortalFrostprod
 https://www.youtube.com/@ImperativePR
 https://www.youtube.com/@insideoutmusic
 https://www.youtube.com/@JudgeandJury
+https://www.youtube.com/@Ladloprods
 https://www.youtube.com/@Listenablerecs
 https://www.youtube.com/@mascotrecords
 https://www.youtube.com/@massacrerecords
