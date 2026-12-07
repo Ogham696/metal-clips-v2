@@ -195,7 +195,11 @@
       // les plus vues de tous les temps
       const topAll = (dH ? state.data.clips.rows : []).map((r) => ({ r, v: A().rowViews(r) })).filter((x) => x.v !== null)
         .sort((a, b) => b.v - a.v).slice(0, CONFIG.topCount || 9).map((x) => x.r);
-      const refs = { L: items.map((x) => x.r), T: topItems, A: topAll };
+      // même chose sur les 7 derniers jours
+      const weekMs = Date.now() - (CONFIG.topDaysShort || 7) * 864e5;
+      const topWeek = (dH ? state.data.clips.rows : []).map((r) => ({ r, t: sortNum(clean(r[dH])), v: A().rowViews(r) }))
+        .filter((x) => x.v !== null && x.t !== null && x.t >= weekMs).sort((a, b) => b.v - a.v).slice(0, CONFIG.topCount || 10).map((x) => x.r);
+      const refs = { L: items.map((x) => x.r), T: topItems, A: topAll, W: topWeek };
       const card = (r, ref, cls = "") => {
         const url = uH ? clean(r[uH]) : "", id = ytId(url), band = clean(r[bH]);
         const kind = clean(r[H("VIDEO'S TYPE")] || ""), dur = durH ? clean(r[durH]) : "";
@@ -220,6 +224,7 @@
       };
       const topCards = topItems.map((r, i) => rankRow(r, "T" + i, i + 1)).join("");
       const allCards = topAll.map((r, i) => rankRow(r, "A" + i, i + 1)).join("");
+      const weekCards = topWeek.map((r, i) => rankRow(r, "W" + i, i + 1)).join("");
 
       const clipCards = items.map(({ r }, i) => card(r, "L" + i, i >= shownAtStart ? " vmore" : "")).join("");
       
@@ -253,7 +258,8 @@
         </section>
 
         ${`<div class="rail-head"><h2 class="section-title">🏆 Les plus vues</h2>
-          <div class="toptabs" role="tablist"><button class="on" data-toptab="30" role="tab">Sorties des ${CONFIG.topDays || 30} derniers jours</button><button data-toptab="all" role="tab">De tous les temps</button></div></div>
+          <div class="toptabs" role="tablist"><button data-toptab="7" role="tab">Sorties : ${CONFIG.topDaysShort || 7} jours</button><button class="on" data-toptab="30" role="tab">Sorties : ${CONFIG.topDays || 30} jours</button><button data-toptab="all" role="tab">De tous les temps</button></div></div>
+          <div class="toplist hidden" id="top7">${weekCards || '<p class="muted">Aucune vidéo sortie ces derniers jours avec des vues récupérées (lance update_all, ou update_views.py).</p>'}</div>
           <div class="toplist" id="top30">${topCards || '<p class="muted">Aucune vidéo sortie ces derniers jours avec des vues récupérées (lance update_all, ou update_views.py).</p>'}</div>
           <div class="toplist hidden" id="topall">${allCards || '<p class="muted">Pas encore de vues récupérées (lance update_all, ou update_views.py).</p>'}</div>`}
 
@@ -296,6 +302,7 @@
         const tt = e.target.closest("[data-toptab]");
         if (tt) {
           el.querySelectorAll("[data-toptab]").forEach((x) => x.classList.toggle("on", x === tt));
+          $("#top7").classList.toggle("hidden", tt.dataset.toptab !== "7");
           $("#top30").classList.toggle("hidden", tt.dataset.toptab !== "30");
           $("#topall").classList.toggle("hidden", tt.dataset.toptab !== "all");
           return;

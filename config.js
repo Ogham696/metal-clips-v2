@@ -94,6 +94,7 @@ const CONFIG = {
   homeMore: 9,             // clips ajoutés à chaque clic sur « Voir plus »
   homeMax: 60,             // nombre maximum de clips récents proposés sur l'accueil
   topCount: 10,            // vidéos dans « Les plus vues » de l'accueil
+  topDaysShort: 7,         // période du court top (onglet « Sorties : 7 jours »)
   topDays: 30,             // … publiées ces N derniers jours
   discoverCount: 8,        // groupes « À découvrir » sur l'accueil
   // infos Metal Archives récupérées par tools/update_ma_cache.py (laisse vide pour tout désactiver)

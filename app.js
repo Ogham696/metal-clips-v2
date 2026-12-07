@@ -506,7 +506,7 @@
     $("#blist").classList.toggle("hidden", !asBands);
     syncSortBar();
     if (asCards) return renderCards();
-    if (asBands) return renderBandCards();
+    if (asBands) { syncDateBar(); return renderBandCards(); }   // la barre de dates ne sert que dans Vidéos : elle se cache ici
     const rows = filtered(), headers = visibleHeaders();
     const size = CONFIG.pageSize, pages = Math.max(1, Math.ceil(rows.length / size));
     state.page = Math.min(state.page, pages);
