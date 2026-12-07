@@ -48,10 +48,23 @@ def nk(s):
     return re.sub(r"[^a-z0-9]", "", "".join(c for c in t if not unicodedata.combining(c)).lower())
 
 
+RESERVED = {"watch", "playlist", "results", "feed", "embed", "shorts", "live", "hashtag", "channel", "user", "c", "post", "about", "premium",
+            "gaming", "music", "podcasts", "redirect", "attribution_link", "oembed", "s", "t", "v", "clip", "playables", "intl", "tv",
+            "movies", "channels", "account", "reporthistory", "howyoutubeworks", "t", "kids", "yt", "supported_browsers"}
+OLD_URL = re.compile(r"^https?://(?:www\.|m\.)?youtube\.com/([A-Za-z0-9._-]{3,100})/?(?:[?#].*)?$", re.I)      # ancienne adresse : youtube.com/nom
+
+
 def channel_url(raw):
-    """Adresse normalisée d'une chaîne, ou None si ce n'est pas une adresse de chaîne."""
-    m = CHANNEL_URL.match((raw or "").strip())
-    return "https://www.youtube.com/" + m.group(1) if m else None
+    """Adresse normalisée d'une chaîne, ou None si ce n'est pas une adresse de chaîne.
+    youtube.com/nom (ancien format sans /@ ni /c/) est accepté et devient youtube.com/c/nom."""
+    raw = (raw or "").strip()
+    m = CHANNEL_URL.match(raw)
+    if m:
+        return "https://www.youtube.com/" + m.group(1)
+    m = OLD_URL.match(raw)
+    if m and m.group(1).lower() not in RESERVED:
+        return "https://www.youtube.com/c/" + m.group(1)
+    return None
 
 
 def handle_of(url):
@@ -120,11 +133,33 @@ def candidates():
 
 
 # ---------------------------------------------------------------- une chaîne
+def resolve(url, api):
+    """Identifiant UC… de la chaîne. Pour /c/nom (et youtube.com/nom) : l'API ne sait pas lire ces adresses ;
+    on essaie le @nom (le même nom est souvent devenu son @), puis l'ancien nom d'utilisateur, puis la page web."""
+    m = re.search(r"/c/([^/?#\s]+)", url)
+    if api and m:
+        for by in ({"forHandle": "@" + m.group(1)}, {"forUsername": m.group(1)}):
+            try:
+                info = api.channel(**by)
+            except F.ApiError:
+                info = None
+            if info:
+                return info
+        try:
+            return F.web_resolve(url)
+        except F.ApiError:
+            return None
+    try:
+        return F.resolve_channel({"raw": url}, api)
+    except F.ApiError:
+        return None
+
+
 def decide(bid, cand, api, state):
     """Résout la chaîne (identifiant UC…) et décide : ok / review. Met à jour state[bid]. Renvoie False si introuvable."""
     st = state.setdefault(bid, {})
     st.update({"name": cand["name"], "url": cand["url"], "source": cand["source"]})
-    info = F.resolve_channel({"raw": cand["url"]}, api)
+    info = resolve(cand["url"], api)
     if not info:
         st.update({"status": "error", "note": "chaîne introuvable", "checked": C.today()})
         return False
@@ -275,8 +310,10 @@ def main():
                     st["videos"] = st.get("videos", 0) + len(new)
                 prog.finish_item(c["name"], len(new))
             except F.ApiError as err:
-                prog.log(f"[{c['name']}] erreur : {err}", err=True)
+                why = " ".join(str(err).split())[:120]
+                prog.log(f"[{c['name']}] erreur : {why}", err=True)
                 problems += 1
+                state[bid]["last_run"], state[bid]["error"] = C.today(), why          # pas de nouvel essai avant demain
                 prog.finish_item(c["name"])
             since_save += 1
             if since_save >= SAVE_EVERY:

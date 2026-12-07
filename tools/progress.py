@@ -23,6 +23,29 @@ def _enable_ansi():
         os.system("")          # active les séquences ANSI de la console Windows 10+
 
 
+class _Tee:
+    """Enveloppe de sys.stdout / sys.stderr : tout texte écrit pendant que la barre est affichée
+    efface d'abord le bloc, s'écrit, puis le bloc est redessiné en dessous (rien ne s'empile)."""
+
+    def __init__(self, prog, real):
+        self._prog, self._real = prog, real
+
+    def write(self, s):
+        if not s:
+            return 0
+        self._prog.clear()
+        n = self._real.write(s)
+        if s.endswith("\n"):
+            self._prog.draw()
+        return n
+
+    def flush(self):
+        self._real.flush()
+
+    def __getattr__(self, name):
+        return getattr(self._real, name)
+
+
 class Progress:
     def __init__(self, label, total, keep=KEEP, stream=None):
         self.label, self.total, self.keep = label, max(0, total), keep
@@ -30,8 +53,12 @@ class Progress:
         self.done, self.current, self.recent, self.drawn = 0, "", [], 0
         self.live = bool(getattr(self.out, "isatty", lambda: False)()) and os.environ.get("TERM") != "dumb"
         self._next_mark = 10
+        self._saved = None
         if self.live:
             _enable_ansi()
+            if stream is None:
+                self._saved = (sys.stdout, sys.stderr)
+                sys.stdout, sys.stderr = _Tee(self, sys.stdout), _Tee(self, sys.stderr)
         self.draw()
 
     # ---- rendu
@@ -89,12 +116,13 @@ class Progress:
 
     def log(self, msg, err=False):
         """Message à toujours garder visible (erreur, alerte)."""
-        self.clear()
-        print(msg, file=sys.stderr if err else self.out, flush=True)
-        self.draw()
+        print(msg, file=sys.stderr if err else sys.stdout, flush=True)
 
     def close(self, summary=""):
         self.clear()
+        if self._saved:
+            sys.stdout, sys.stderr = self._saved
+            self._saved = None
         if self.live:
             self.current = ""
             self.out.write("\n".join(self._lines()[:1]) + "\n")
