@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (4223)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (4236)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # VLMV Live on Wiped | COMMUNITY NOISE   [Pelagic Records]
 mr2N8WJyS3Y |  | VLMV Live on Wiped |
 # Havukruunu: Tavastland live at Saarihelvetti 2026 (Official Visualiser)   [The Svart Records Channel]
@@ -603,14 +603,14 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s Everybody’s Live with John Mulaney 🤩   [Epitaph Records]
 Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s Everybody’s Live with John Mulaney |
 
-## À confirmer (12552 vidéos, 2329 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (12797 vidéos, 2408 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
 #    3540454407  Germany  Heavy/Thrash Metal/Punk/Oi!  [Active, 1982-present]
 # THE OCEAN (78 vidéos) :
 #    25189  Germany  Progressive/Atmospheric Sludge/Post-Metal  [Active, 2000-2018 (as The Ocean), 2018-present]
-# Imminence (73 vidéos) :
+# Imminence (77 vidéos) :
 #    3540322193  Germany  Black Metal  [On hold, 2009-2013]
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
@@ -839,6 +839,8 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 #    75070  Germany  Thrash Metal  [Split-up, 1987-?]
 # The Dark Alamorte (21 vidéos) :
 #    3540481605  United States  Atmospheric Black/Death Metal/Deathcore  [Active, 2018-present]
+# DREAM THEATER (21 vidéos) :
+#    37  United States  Progressive Metal  [Active, 1985-1988 (as Majesty), 1988-present]
 # THE HELL (21 vidéos) :
 #    3540395795  Serbia  Death Metal  [Active, 2013-present]
 # Hardline (20 vidéos) :
@@ -1111,8 +1113,6 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 #    3540385494  Mexico  Hardcore Punk (early); Speed/Thrash Metal/Hardcore Punk (later)  [Active, 2003-present]
 # Lifelong (14 vidéos) :
 #    3540464476  Netherlands  Doom/Sludge Metal  [Active, N/A]
-# DREAM THEATER (14 vidéos) :
-#    37  United States  Progressive Metal  [Active, 1985-1988 (as Majesty), 1988-present]
 # NORTHWARD (14 vidéos) :
 #    3540304670  Netherlands  Black Metal  [Split-up, ?-2013]
 # SAVE US (13 vidéos) :
@@ -1553,22 +1553,19 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # DEVIL INSIDE (10 vidéos) :
 #    83087  Spain  Thrash/Death Metal  [Split-up, 2005-2012]
 #    3540296165  France  Heavy/Thrash Metal  [Split-up, 2003-2010]
+# 3 INCHES OF BLOOD (10 vidéos) :
+#    8571  Canada  Power/Heavy Metal  [Active, 1999-2015, 2023-present]
 # Recon (10 vidéos) :
 #    1655  United States  Progressive Heavy/Power Metal  [Split-up, 1987-1990, 2001, 2002-2007]
 # BLOODLETTING PRINCE (9 vidéos) :
 #    3540510832  Italy  Symphonic Deathcore  [Active, 2021-present]
 # Blut Aus Nord (9 vidéos) :
 #    2371  France  Atmospheric Black Metal, Avant-garde/Black/Industrial Metal/Dark Ambient  [Active, 1993-1994 (as Vlad), 1994-present]
-# ALLOCER (9 vidéos) :
-#    3540527178  Australia  Melodic Death Metal/Deathcore  [Active, N/A]
-#    3540501995  Canada  Black Metal  [Active, 2020-present]
-#    3540412482  United States  Black/Thrash Metal  [Changed name, 2016-2018, 2018-2019 (as Purgatorial Blue Flame)]
 
-## Vidéos confirmées par chanson : 23346
+## Vidéos confirmées par chanson : 23815
 
-## Groupes introuvables sur Metal Archives (2148) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (2290) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Dance Gavin Dance (353 vidéos)
-# August Burns Red (169 vidéos)
 # I See Stars (143 vidéos)
 # Asking Alexandria (142 vidéos)
 # OF MICE & MEN (140 vidéos)
@@ -1579,8 +1576,8 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # Periphery (107 vidéos)
 # Wolves At The Gate (100 vidéos)
 # Memphis May Fire (100 vidéos)
+# The Devil Wears Prada (99 vidéos)
 # Mayday Parade (99 vidéos)
-# The Devil Wears Prada (98 vidéos)
 # Papa Roach (96 vidéos)
 # Bad Omens (94 vidéos)
 # Palaye Royale (93 vidéos)
@@ -1652,6 +1649,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # ANNISOKAY (44 vidéos)
 # 156/Silence (44 vidéos)
 # JUAKIA (44 vidéos)
+# Roadrunner United (44 vidéos)
 # Demon Hunter (44 vidéos)
 # Cane Hill (44 vidéos)
 # I, The Breather (44 vidéos)
@@ -1762,13 +1760,14 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # Lower Than Atlantis (29 vidéos)
 # Big Big Train (28 vidéos)
 # OUR MIRAGE (28 vidéos)
+# Dååth (28 vidéos)
 # Crazy Lixx (28 vidéos)
 # DEAFNESS BY NOISE (28 vidéos)
+# Kvelertak (28 vidéos)
 # The Garden (28 vidéos)
 # NOVELISTS (28 vidéos)
 # ELECTRIC CALLBOY (28 vidéos)
 # Kublai Khan TX (27 vidéos)
-# Dååth (27 vidéos)
 # Kingsmen (27 vidéos)
 # Danny Elfman (27 vidéos)
 # BLACK STAR RIDERS (27 vidéos)
@@ -1776,6 +1775,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # Northlane (27 vidéos)
 # Structures (27 vidéos)
 # Justice For The Damned (26 vidéos)
+# WEDNESDAY 13 (26 vidéos)
 # VENUES (26 vidéos)
 # Joyce Manor (26 vidéos)
 # PUPIL SLICER (26 vidéos)
@@ -1792,7 +1792,6 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # Oh, Sleeper (25 vidéos)
 # REIGNING TV (25 vidéos)
 # Story Of The Year (25 vidéos)
-# WEDNESDAY 13 (25 vidéos)
 # The HU (25 vidéos)
 # Haste The Day (25 vidéos)
 # LONG DISTANCE CALLING (25 vidéos)
@@ -1836,6 +1835,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # Acres (23 vidéos)
 # SCHATTENMANN (23 vidéos)
 # Electric Mob (23 vidéos)
+# Biohazard (23 vidéos)
 # Ye Banished Privateers (23 vidéos)
 # Perfect Plan (23 vidéos)
 # Seventh Crystal (23 vidéos)
@@ -1844,6 +1844,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # TIM BOWNESS (23 vidéos)
 # Gone Is Gone (23 vidéos)
 # Wildways (23 vidéos)
+# Nickelback (23 vidéos)
 # SHAM 69 (23 vidéos)
 # Lifesick (22 vidéos)
 # Shiraz Lane (22 vidéos)
@@ -1870,7 +1871,6 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # SPACE OF VARIATIONS (21 vidéos)
 # J.B.O. (21 vidéos)
 # DEEZ NUTS (21 vidéos)
-# Biohazard (21 vidéos)
 # OUR HOLLOW, OUR HOME (21 vidéos)
 # Thotcrime (21 vidéos)
 # Oceano (21 vidéos)
@@ -1934,6 +1934,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # PHIILOSOPHER (19 vidéos)
 # Monte Pittman (19 vidéos)
 # Forever The Sickest Kids (19 vidéos)
+# Stone Sour (19 vidéos)
 # Dead Silence Hides My Cries (19 vidéos)
 # Misser (19 vidéos)
 # Miles Ross (18 vidéos)
@@ -1951,7 +1952,6 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # W.E.T. (18 vidéos)
 # ONE MORNING LEFT (18 vidéos)
 # Timelost (18 vidéos)
-# Kvelertak (18 vidéos)
 # Martin Rubashov (18 vidéos)
 # CELLAR DARLING (18 vidéos)
 # La Dispute (18 vidéos)
@@ -1965,10 +1965,8 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # Punk Goes Pop Vol. 6 (18 vidéos)
 # City In the Sea (18 vidéos)
 # Circle of Contempt (18 vidéos)
-# In Aviate (18 vidéos)
-# SHY, LOW (17 vidéos)
 
-## Vidéos ignorées automatiquement (50534) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (53079) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         Put back the fractures and build a better shell. 'Reflection' - Holding Absence   [SUMERIAN]  b9RTJCJzOqg
 # short         FORGOTTEN TALES - Pessimus Inimicus #melodicpowermetal #symphonicpowermetal #youtubeshorts #shorts   [ROCKSHOTS Records]  lVA-DH--rHE
 # short         Dance to the Grave tour merch reveal 👁️   [GREEN LUNG]  kAdzn-bRG2k
@@ -1983,6 +1981,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # coulisses     Graham Bonnet Band ft. Bruce Dickinson - The Making Of "The Fifth Force of Nature"   [Frontiers Music srl]  2ZvJkVFCL-k
 # short         Powell-Payne - "Save Me" (YT Shorts)   [Frontiers Music srl]  3qX4F6d3vyg
 # short         F.O.A.D. Records’ December 2026 releases   [F.O.A.D. Records]  2xSHaD9I4OE
+# short         Typical Black Metal vocalist 😁 love this buddy / #metalmemes #blackmetal #atmosphericblackmetal   [Withered Land & Olga Kann]  gp5uBzjBfBA
 # short         RITUAL KILLER "BLOOD & CLAY" (FT. NATE LOWERY OF BACKSLIDE) OUT NOW!   [SLAM WORLDWIDE]  _bjheQ9IuxA
 # short         these riffs have me ready to go on a mf quest 🧙‍♂️   [The Circle Pit]  apTwYLh6DQY
 # short         Meridian Veil - The Last Garden   [Season of Mist]  jjwbgm1Z6_8
@@ -2005,6 +2004,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         Happy birthday to Joshua Lopez, bassist of power-prog metal act Immortal Guardian! #ImmortalGuardian   [M-Theory Audio]  4YBGEtWgKLc
 # short         ANOINTING OF THE SICK "GOD MONEY" OUT NOW!   [SLAM WORLDWIDE]  -yyy0Etor60
 # short         Hans Kanonenfieber playing Panzerhenker   [Kanonenfieber]  SoLLxGf3TGg
+# short         Fans of Medieval Black Metal? Algorithm thinks you will like it #blackmetal #acousticguitar   [Withered Land & Olga Kann]  3drz0BbJ0OQ
 # short         I cause system malfunction powered by a doom wake desire ⚙️  #IndustrialMetal #MetalMusic #Metal   [Fear Factory]  Ny4xUApe_Cg
 # short         not sure if metal vocals or...   [The Circle Pit]  cJEXiRgY7j8
 # short         keeping the torch lit   [Ritual Servant]  DHaMEzB3dYM
@@ -2017,6 +2017,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         Keep it nonchalant. | ‘Confidant’ - Palaye Royale   [SUMERIAN]  vdTNISFxHIw
 # short         This Christmas with Tommy Johansson! (Day 6/25)   [Majestica]  4oQxZsTF97s
 # short         NECROTTED Unexpected Hobbies Off Stage - Philipp (Darts)   [NECROTTED]  Z7V8teKOTIQ
+# short         My art exhibition at Black Metal gig & merch for Withered Land #metalmerch #metalhead #blackmetal   [Withered Land & Olga Kann]  -pUju7CtZ2A
 # short         Der Schrei!  #konzert #liebe #apokalypse #schreinachten #dieapokalyptischenreiter   [DIE APOKALYPTISCHEN REITER]  7G4eU8ZdU8g
 # short         Plague Over Japan 2027! #livemetal #metal #shorts #blackmetal #deathmetal   [Aegror]  3QM5VQYpHxA
 # short         JOSEPHINE will leave you asking what would you do in this situation? See JOSEPHINE in theaters now.   [SUMERIAN]  q8WtlaNWuSs
@@ -2034,8 +2035,11 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         HARLEKIN "EVIL NEVER DIES" OUT NOW!   [SLAM WORLDWIDE]  UXmTkdqk2FA
 # short         Have you checked out the new Bitter Breath EP yet?? 🔥   [SUMERIAN]  45hLGr8HtCI
 # coulisses     A look back at the making of Avenge the Fallen! 🔥 #heavymetal #metalmusic #metalstudio #musicstudio   [HammerFall]  itarQAh5xvw
+# short         ‘Mechanism Of Loss’ 💚🤘#thehaloeffect #deathmetal #melodicdeathmetal #metalmusic #gothenburgmetal   [The Halo Effect]  IRs5Ex65pdg
 # short         Ghost of Christmas Past, let’s go! (Day 5/25)   [Majestica]  muKd2lT_Slk
 # short         FOR YOUR CONSIDERATION: SLUDGE METAL ALBUM OF THE YEAR #SludgeMetal #FinlandMetal #BlackRoyalBand   [M-Theory Audio]  pUXVqsZI_9U
+# short         Are you a fan of EPIC BLACK METAL? #blackmetal #atmosphericblackmetal #epicblackmetal   [Withered Land & Olga Kann]  4pUfg_hXM1M
+# short         The world becomes more beautiful with Atmospheric Black Metal, agree? #atmosphericblackmetal   [Withered Land & Olga Kann]  sTpJqugO1Wo
 # short         #Vocals Warmups for #singing #metal #powermetal #heavymetal #singer   [DragonForce]  62IEUyGI1tY
 # short         ASYNCRITUS "SAVAGE LEVIATHAN" OUT NOW!   [SLAM WORLDWIDE]  NMQV3WQ9tW0
 # short         @Parkwaydriveofficial’s live album ‘HOME live at the Sydney Opera House’ is out now 🎻   [Epitaph Records]  UeUqIVyyD-0
@@ -2047,6 +2051,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         FOR YOUR CONSIDERATION: BLACK METAL ALBUM OF THE YEAR #BlackMetal #PaganMetal #PolandMetal #Varmia   [M-Theory Audio]  755Wjxoz1MU
 # teaser        Night Demon Heavy Metal Podcast Episode #332 Teaser Clip   [Night Demon]  csmK87wAjmI
 # short         ​@ArchersTV keeping us fed with “The Dirt” (Reimagined)⚰️   [Fearless Records]  pZ7K-Tewd0c
+# short         Aephanemer - Antigone   [Aephanemer]  KCwPzImGHKk
 # short         VIOLET ETERNAL - Singularity vertical  #PowerMetal  #JapaneseMetal #youtubeshorts #shorts   [ROCKSHOTS Records]  mtg10RmkNc4
 # album complet Harakiri For The Sky - Reliving The Trauma - Live at Theater Akzent Vienna (Full Album)   [AOP Records]  W0LRYTE4rXs
 # short         FOR YOUR CONSIDERATION: POWER-THRASH METAL ALBUM OF THE YEAR #PowerThrash #PowerMetal #AnubisBand   [M-Theory Audio]  d9GDZAsURZY
@@ -2060,6 +2065,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         A must watch for parents. JOSEPHINE is only in theaters now.   [SUMERIAN]  _PtVICwavhg
 # short         Raimund Ennenga - 15 Years of Apostasy Records   [Apostasy Records]  _1jBWsFoIRo
 # short         Ruins of Perception - "Nameless Deceiver" #metal #deathcore #heavymetalsongs   [Seek & Strike]  kUpm6MaaXGI
+# short         Ce samedi 5 décembre, on joue Chemical Poetry   [Avaland Official]  4issRg-Um5c
 # short         ‘Bounce (featuring Fred Durst)’ - Ando San is out NOW! NEW album, ‘I Wish You Would’ is out 3.19.27!   [SUMERIAN]  LPeH2L4n-68
 # short         “Lost” by @CurrentsCT is out now! OUR FATES LIE IN TANDEM (out 2/12/27)   [riserecords]  5WJjmBN0MlQ
 # short         Our album ‘A Christmas Carol’ turns 6 today! (Day 4/25)   [Majestica]  IKLZOl63A2U
@@ -2067,6 +2073,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         FOR YOUR CONSIDERATION: PROG-DEATH METAL ALBUM OF THE YEAR #ProgressiveDeathMetal #Abstracted   [M-Theory Audio]  Rc2rfPU9u9A
 # album complet Amenhotep - Utterances for the Dead (Full Album Premiere)   [Black Metal Promotion]  vxM_yzaz3N8
 # short         NORDIC DATES 2027   [Meshuggah]  8sed-pG63s0
+# short         EPIC BLACK METAL you've been looking for for so long... Right? #blackmetal #epicblackmetal #metal   [Withered Land & Olga Kann]  IqWvtc28e_g
 # short         VREID x The Norwegian National Opera & Ballet | Tons of Rock 2027   [Vreid]  7DDoAPTuGZY
 # album complet Arctora - Dressed In Golden Sunlight (Full Album)   [Art Gates Records]  kwtX0Pl25Nk
 # short         if this riff was an energy drink... 😬   [The Circle Pit]  YvHnno5CUUE
@@ -2080,7 +2087,9 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         December 3, 2026   [Drift Into Black]  zDAWWaoOhCM
 # album complet STAGNANT CESSPOOL - EYE FOR AN EYE [OFFICIAL ALBUM STREAM] (2026) SW EXCLUSIVE   [SLAM WORLDWIDE]  mxeeBOXxMm8
 # short         STAGNANT CESSPOOL "EYE FOR AN EYE" OUT NOW!   [SLAM WORLDWIDE]  LCB6tmwhCBU
+# short         Republicans are going to fix Medicare??   [Zeke Sky]  fX7Jay9bDXU
 # short         FOR YOUR CONSIDERATION: MELODIC BLACK METAL ALBUM OF THE YEAR #MelodicBlackMetal #OldMoon   [M-Theory Audio]  cBV19wd3h1Y
+# short         I am going to miss maga   [Zeke Sky]  UZYGZMKXk5Y
 # short         Seven Spires - Drowner Of Worlds (2020)   [Seven Spires]  y-e1nrGnjUg
 # direct        Is clear a color? 👀 @ChanningTatum. JOSEPHINE in theaters tomorrow, watch the full Q&A now!   [SUMERIAN]  ebR75Yc1XC4
 # short         This got personal quickly! #passingthephonechallenge #passingthephone #metal   [DragonForce]  Zp0x14XrPdg
@@ -2096,27 +2105,39 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         Astral Experience - Versus 🆚 // YA DISPONIBLE   [Art Gates Records]  7HYKfIzdgic
 # short         Anyone want to climb up every mountain on the moon with us? #allhailblacksabbath #ozzyforever   [Mastodon]  WQaj-vGSi00
 # short         Bounce. Tomorrow. Ando San featuring... who do you think?   [SUMERIAN]  TX5m5JAzCl0
+# short         Jensen admits it   [Zeke Sky]  n_vt-Q8Xz5A
 # short         DYER'S GATE "WOMB OF ABSENCE" OUT NOW!   [SLAM WORLDWIDE]  IWQMYaSVOQ4
 # direct        Josephine (2026) | Premiere Q&A (Channing Tatum, Gemma Chan, Mason Reeves, Beth De Araujo)   [SUMERIAN]  TSbfsLhMz5w
+# short         The love for Jensen is insane   [Zeke Sky]  h0iv9fvvsCw
+# short         What’s your favorite track on the new album?   [Avaland Official]  Ltty4-Q-B7s
 # short         Sumerian Records proudly welcomes Bitter Breath to the family! 🖤   [SUMERIAN]  QwEfdM2Euzg
 # short         GWAR WILL BE DOMINATING @RIOT_FEST NEXT YEAR. OUR FIRST TIME THERE. TIX @ GWAR.NET   [GWAR]  FxbqQuwzuEw
 # short         From the vaults of 1992. Pity The Sadness, lost in the Shades of God.   [Paradise Lost]  M93iIA1qYis
+# short         The US military is a mercenary force   [Zeke Sky]  Diz9YhtF9NY
 # short         Jaded Heart - "Helldriver" (YT Shorts)   [Frontiers Music srl]  MyrM84X78l0
+# short         The mediocrity of conservative podcasters   [Zeke Sky]  Kno6dyRT-fw
 # short         Christmas themed guitar & bass duel! 🎸  Day 3/25   [Majestica]  JKjoBrFiz54
 # short         Silveroller - "Silver Sun" (YT Shorts)   [Frontiers Music srl]  eeLD0K4XPx4
+# short         Republicans are a horror show   [Zeke Sky]  s7SP3SOzHOU
+# short         The US is now a state sponsor   [Zeke Sky]  T3RmTYbFdaA
 # short         happy four years to 'dancing in the dark' 🥀   [beyondtheblack_official]  CcNgWUGeOeE
 # album complet Ruadh - Rising (Full Album Premiere)   [Black Metal Promotion]  blWpAwcemm4
 # short         FOR YOUR CONSIDERATION: HEAVY METAL ALBUM OF THE YEAR #HeavyMetal #SeattleMetal #Vanishment   [M-Theory Audio]  sdDvi_H17pg
+# short         The republicans going communist was predictable   [Zeke Sky]  1ekRIosrq_0
 # short         Astral Experience - Versus (Tráiler) | Videoclip completo en Art Gates Records   [Astral Experience]  VJ99yOY0w4E
+# short         Algorithm believes you like EPIC BLACK METAL. Is it true? #blackmetal #atmosphericblackmetal   [Withered Land & Olga Kann]  PV-stPDpSHI
 # direct        Toundra Live Stream   [Toundra Official]  8UBB9MXPYeA
 # short         Tis the season to TURN IT UP‼️ Search Better Noise Music wherever you listen.   [Better Noise Music]  P2MnfffOQEQ
 # short         WORMURMUR "VALKENBERG'S KEY" OUT NOW!   [SLAM WORLDWIDE]  5pjzRJjM-LQ
 # short         FOR YOUR CONSIDERATION: HARDCORE EP OF THE YEAR #Hardcore #LAHardcore #Cutthroat #CutthroatLA   [M-Theory Audio]  Ff8yKuEjZDA
+# short         If only Lindsey Graham was here   [Zeke Sky]  HpgV-npLzLY
+# short         Metal merch for you / WITHERED LAND - Atmospheric Black Metal #atmosphericblackmetal #blackmetal   [Withered Land & Olga Kann]  L9gIk3iwRUk
 # short         Drowning so it seems, your mouth is full of poison. ‘Mouthful Of Poison XXV’ - Kittie   [SUMERIAN]  46s1v0WZIDE
 # short         “Hymns in Dissonance” live from Toronto, ON   [Whitechapel]  Ml1m4HIfNi0
 # short         BERIEDIR - Snakesinger #progressivemetal  #alternativemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  FJFglLbb69s
 # short         👀   [SUMERIAN]  lgj__DqpTcg
 # short         𝐒𝐄𝐑𝐏𝐄𝐍𝐓 𝐎𝐅 𝐓𝐈𝐌𝐄 out now #melodicdeathmetal  #deathmetal  #metalmusic  #thrashmetal  #LeachSweden   [LEACH]  F65xPqIIFZw
+# short         It is over.   [Zeke Sky]  aR0j676IKdQ
 # short         Bloodbath 🩸 (2012)   [SUICIDAL ANGELS]  KyVKmApmEjY
 # short         FOR YOUR CONSIDERATION: PROG-POWER METAL ALBUM OF THE YEAR #PowerProg #PowerProgMetal #Novareign   [M-Theory Audio]  adYYKbCDF1k
 # short         Drudensang - Rabid Worship of Devil & Death | Schwarze Mette MMXXVI   [Drudensang]  sNbtuKyg_Xs
@@ -2127,9 +2148,12 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # album complet DISTANT | INTO DESPAIR | FULL ALBUM VISUALIZER   [Century Media Records]  W3Fh2OEZqiA
 # short         BVRIED "TRVE VIOLENCE" OUT NOW!   [SLAM WORLDWIDE]  y6S6QdPWLu0
 # short         System Shock - Lester 🎭 // OUT NOW!   [Art Gates Records]  zcWlqxlUZLg
+# short         Mechanism of Loss, tomorrow. #thehaloeffect   [The Halo Effect]  BrikFIA45_c
 # interview     Neal Morse & The Resonance - River of Light (Band Interview Pt.4)   [InsideOutMusicTV]  Acso55J7bNI
 # short         “SELF AFFIRMATIONS” by @winonafighter  is out now   [riserecords]  c-sjoYUSsg0
+# short         Did Jensen just call Trump a traitor??   [Zeke Sky]  IerHp_w3nyw
 # short         Joel hitting those Christmas drums! (Day2/25)   [Majestica]  Jd01LJ5XoFg
+# short         Take Trump’s name off everything   [Zeke Sky]  9NAnr07MIgw
 # short         “ASCENSION” is OUT! And the NEW ALBUM ⚡️   [Apotheus]  FfKzBChgGsA
 # short         Defecto - "Event Horizon" (YT Shorts)   [Frontiers Music srl]  mwJ325ch1G8
 # short         FOR YOUR CONSIDERATION: SYMPHONIC BLACK METAL ALBUM OF THE YEAR #SymphonicBlackMetal   [M-Theory Audio]  S3w3K3hdQyk
@@ -2141,11 +2165,13 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         it never died...   [Ritual Servant]  wd8lLph9gmc
 # short         final brain cell trying to process how heavy this is 🥴   [The Circle Pit]  fYawOCksckI
 # short         🤘🏽ZLIVE ON TOUR🤘🏽   [BLOODHUNTER]  TETDB1k9Alk
+# short         Any fans of Epic Medieval Black Metal with atmospheric keys? #blackmetal #metalband #medieval   [Withered Land & Olga Kann]  I_vhQke5p9U
 # short         METATRONE - Il Mio Dolore #powermetal #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  2TowHx6WuKE
 # short         ARCTORA – The Hour of Storms ⚡ | Melodic Death Metal #shorts   [Art Gates Records]  fxf916lrly4
 # short         MACERATION - Mercy to the Miserable | Rave Reviews! #DeathMetal #Shorts #ExtremeMetal #DanishMetal   [Emanzipation Productions]  vCuIZl3rd0Y
 # short         Dec 5th we'll be joining ELEINE album release, together with Eastern High🤘See you Mejeriet in Lund 🔥   [Liv Sin Official]  r9BvT15z_gw
 # short         December 1, 2026   [Death Angel]  Arv8DAYwvPk
+# short         Should we bring Panta Rhei back into our setlist in 2027? 🤔😏   [Aephanemer]  BDIm1aRYPxc
 # short         CASUAL CRUELTY "REGICIDE" OUT NOW!   [SLAM WORLDWIDE]  7lRg66ncZlY
 # short         Todavía no podéis escuchar Versus. Ellos sí. .#AstralExperience #ModernMetal #Metalcore #Djent   [Astral Experience]  14JEFvVww48
 # short         StonedJesus - Psuedo Silk Kimono (Marillion Cover) #prog #marillion #metal #stoner #doom #doomgaze   [Season of Mist]  bHh9SaGt4Ns
@@ -2154,6 +2180,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         From hell into the dark! #outnow #metalmusic   [Scarlet Records]  O7bX5zL2R6s
 # short         Who would you not let date your sister? #powermetal #metal #metalhead #metalfans   [DragonForce]  2e6cb6UkN8A
 # short         A little Swedish lesson from the Night Flight tour control. ✈️#thenightflightorchestra   [The Night Flight Orchestra]  QSv5mAjzGe8
+# short         💚#thehaloeffect   [The Halo Effect]  EAQKttNBTXQ
 # short         Gargoyl signs to Metal Blade! | First single/rendition of Nirvana's "Heart-Shaped Box" now playing!   [Metal Blade Records]  dGuNN-24TII
 # short         Hear the bells of Christmas celebrations! Day 1/25   [Majestica]  -JovXPZ0TH0
 # short         Say "Happy Birthday!" to Caio D'Angelo #Claustrofobia #DeathThrash #GrooveMetal #BrazilMetal   [M-Theory Audio]  v4cepJLwXt0
@@ -2163,6 +2190,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         HEATHEN - Goddess of the Light   [Napalm Records]  BxZZiHA3i80
 # short         Oddland - "Soar" Acoustic (YT Shorts)   [Frontiers Music srl]  ks_JfZvkYHg
 # short         Highlights from the JOSEPHINE premiere. See it nationwide December 4 🤍   [SUMERIAN]  sYEmqIWug2I
+# short         Pagan Black Metal with epic orchestrations and ethnic instruments #paganblackmetal #pagan   [Withered Land & Olga Kann]  F_aFTb3Hmm0
 # short         ON BORROWED WINGS Chorus Sing-through #melodicdeathmetal #cleanvocals   [Words of Farewell]  80PQUisvEAQ
 # short         𝐎𝐍𝐄 𝐁𝐄𝐀𝐓 𝐅𝐑𝐎𝐌 𝐂𝐀𝐋𝐌, 𝐎𝐍𝐄 𝐂𝐑𝐀𝐂𝐊 𝐅𝐑𝐎𝐌 𝐖𝐈𝐃𝐄 out now #MelodicDeathMetal #DeathMetal #MetalMusic   [LEACH]  JiaSoLaj5zo
 # short         Some solos become part of a musician's identity. Which solo lives rent-free in your head?   [Stratovarius Official]  NfekroUQcWo
@@ -2185,6 +2213,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         BLOOD INCANTATION | STARSPAWN (10TH ANNIVERSARY EDITION)   [Century Media Records]  UoKMXmK2CCU
 # short         GOLIAS "DEATHLIFT" OUT NOW!   [SLAM WORLDWIDE]  Sa6ofzmv2jg
 # short         Seven Spires - Succumb (2019)   [Seven Spires]  s7ABeMBFCvE
+# short         December 5th: we're bringing the album alive!   [Avaland Official]  GcuSuxrGNqM
 # short         ARCH ENEMY - TO THE LAST BREATH   [Arch Enemy]  I8ANdBS_o2E
 # short         StormWarning - "Shine and Shade" (YT Shorts)   [Frontiers Music srl]  qRlxx9bgWJw
 # short         Available now.@thrownband black/black edition limited run.EU shop only.   [Arising Empire]  _9H_O5qeZI0
@@ -2202,6 +2231,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         VINYL AS LOW AS $10! (sale now through Cyber Monday) #BlackFriday #CyberMonday #HeavyMetal   [M-Theory Audio]  dqEQNjs6t0M
 # album complet Stygian Prism - Sins Beyond Redemption (Full Album Premiere)   [Black Metal Promotion]  aeCSufoa8Kw
 # short         Advent, Advent #metal #konzert #metalhead   [DIE APOKALYPTISCHEN REITER]  3FshhXLjVvI
+# short         This album will hypnotize you, won't it? Withered Land - Piesni Vietru #atmosphericblackmetal   [Withered Land & Olga Kann]  ST8822KGhMM
 # coulisses     From Hellfest to a hospital bed 🏥 New vlog up now on the channel   [Malevolence]  PIUXtDlSSNI
 # short         VICTORIA K - Incubus #gothicmetal #femalefrontedmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  hptS2t9h4Co
 # short         Vreid Newsletter - sign up now!   [Vreid]  3b7ikx3E4yI
@@ -2214,6 +2244,7 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         PHIL SOUSSAN COSMO FIGHTER PART ONE is OUT NOW on all digital services!   [BraveWords Records]  jsPK2BooZIQ
 # short         $5 CASSETTES! (sale now through Cyber Monday) #BlackFriday #CyberMonday #Thrash #DeathMetal   [M-Theory Audio]  oWfaBbA3MHk
 # short         Thanks so much for the insane feedback over Kevin's playthrough! Check It out in full on our channel   [Fleshgod Apocalypse]  5qXAnEJaGdk
+# short         Withered Land - "Pyl Daroh" from the new 3rd album 🎶 #melodicmetal #melodicblackmetal #blackmetal   [Withered Land & Olga Kann]  2uRbzJEkllw
 # short         Gammacide Black Friday Sale   [Gammacide]  Fyutj4yCc_k
 # short         you can't dance to metal music   [The Circle Pit]  CpDNcqZw6S8
 # short         ARCH ENEMY LIVE IN LATIN AMERICA 2027   [Arch Enemy]  m28tBE-O_eA
@@ -2236,36 +2267,3 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 # short         La risposta dopo l'annuncio di ieri è stata incredibile! Grazie infinite a tutti   [Fleshgod Apocalypse]  eyl7tMc3cP4
 # short         Who will start the conga line for us tonight? 👯#thenightflightorchestra #theaeromanticas   [The Night Flight Orchestra]  9axZJr1BKGM
 # short         New album out! Read the full description ⚡️   [Apotheus]  Nkd2jiwkt6A
-# album complet ROSETTA - Temporal Lapse (Full Album Stream)   [Pelagic Records]  sIAJ1QF_8nM
-# short         TICKETS ON SALE NOW!   [Paradise Lost]  l5_kyHCUHI8
-# teaser        Night Demon Heavy Metal Podcast Episode #331 Teaser Clip   [Night Demon]  i8Aame7p7xY
-# short         Beggar Of Scorn 🤘 (2011).   [SUICIDAL ANGELS]  hLH_zBKmYiM
-# short         DISSOCIATED "A THOUSAND VOICES" OUT NOW!   [SLAM WORLDWIDE]  LdGQQ2Pfjk0
-# short         USA and Canada! We are arriving soon with our new tour Slave Machine. Buy your tickets now 🤘🏻   [NERVOSA]  6_5kpL24rW8
-# short         LACHRYMAE "KARMAVORE" OUT NOW!   [SLAM WORLDWIDE]  QL5OAEZYizo
-# short         Un primer fragmento de Versus.3 de Diciembre .#AstralExperience #Metalcore #ModernMetal   [Astral Experience]  wZCbFO7lkts
-# short         Can you believe musicians?   [DragonForce]  qgJ1H0Vy4wY
-# short         𝐒𝐓𝐑𝐄𝐍𝐆𝐓𝐇 𝐓𝐎 𝐒𝐓𝐑𝐄𝐍𝐆𝐓𝐇 out now #melodicdeathmetal  #deathmetal  #metalmusic  #metalcore  #LeachSweden   [LEACH]  eXOJoLAObrE
-# short         KINGCROWN - Back To The 80's #powermetal  #heavymetal #youtubeshorts #shorts   [ROCKSHOTS Records]  G5AsbRno8nU
-# album complet Withered Land - Piesni Vietru (Full Album Stream)   [Immortal Frost Productions]  A6L2BfeynIw
-# short         I came here to pet cats and listen to Death Metal   [The Circle Pit]  Rw2guQ4Lv2o
-# short         On Borrowed Wings - Solo Playthrough (kudos Per Nilsson!)   [Words of Farewell]  mVMB8YQy43Y
-# short         Bleeding Holocaust (2010). 🩸   [SUICIDAL ANGELS]  GdB1ldvmdDY
-# short         Years have passed. The hunt never ended:  “Hunting High and Low” live in Tampere. ⚜️ #Powermetal   [Stratovarius Official]  TMZ5U0NWmqQ
-# short         KNIFE TALK "EXISTENCE DENIED" OUT NOW!   [SLAM WORLDWIDE]  mqxcjYPtQkE
-# short         “ASCENSION” out now! See related video 🤍   [Apotheus]  aeiK1f4o0gE
-# short         25% OFF on ALL CDs & Vinyls! Visit induction-shop.com 🔥⚔️#blackfriday #induction #powermetal   [INDUCTION]  55jfrk7f-Yk
-# short         KNOSIS ft. @lilxlotus — “GAREKI” out now! new album EXDEUS out Feb 19. #knosis #sharptonerecords   [SharpTone Records]  QStYBeGyLxI
-# short         Thankful for loud music & the fans who keep it alive. Celebrate with 30–40% off the ENTIRE BNM STORE   [Better Noise Music]  fmGVSUzXGCI
-# short         @DraggedUnder dropped 'Beautiful World' (feat. @pinkishnoise) two weeks ago! 🔥   [Mascot Records]  NvAD-hVOT5Q
-# short         VINYL AS LOW AS $10! (sale now through Cyber Monday) #BlackFriday #CyberMonday #BlackMetal   [M-Theory Audio]  ywZxdu5agMo
-# album complet Contrarian "Escaping Depravity" (Official Album Stream)   [Willowtip Records]  A2OzI4ohZ_k
-# annonce       LIV SIN  -  PRAISE THE WINNERS   [Liv Sin Official]  uhumIDK46I4
-# short         Ars Nova - Thanatos feat. Jessie Williams 🪽// YA DISPONIBLE   [Art Gates Records]  0Wmd4SjZDFk
-# short         Thulcandra - "In The Light Of Darkness" European Tour 2027   [Thulcandraofficial]  BN92Yr1jt30
-# album complet LEVIATHAN - Die To This (full album stream)   [Profound Lore Records]  nf0W_7uAFSU
-# short         DragonForce One Off Special Guests This Tour!   [DragonForce]  xin6B1QrDbE
-# short         "what are you thankful for?" blastbeats.   [The Circle Pit]  xmdRIm9ZO_U
-# short         $5 CASSETTES! (sale now through Cyber Monday) #BlackFriday #CyberMonday #Thrash #DeathMetal   [M-Theory Audio]  zojk8mCh194
-# short         BEYOND SUFFERING "SPEAKING IN TONGUES" OUT NOW!   [SLAM WORLDWIDE]  t-0SouqMY-Y
-# short         New vinyl variant for @TheFuneralPortrait’s Greetings From Suffocate City is out now! Link in bio.   [Better Noise Music]  YnzkuWD16H0
