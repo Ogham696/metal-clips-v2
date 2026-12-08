@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (4161)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (4223)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # VLMV Live on Wiped | COMMUNITY NOISE   [Pelagic Records]
 mr2N8WJyS3Y |  | VLMV Live on Wiped |
 # Havukruunu: Tavastland live at Saarihelvetti 2026 (Official Visualiser)   [The Svart Records Channel]
@@ -438,6 +438,8 @@ lWxJ_aHq-XY |  | CHEWED TO STUBS -☠ ☠ |
 ZsJOUtqWBfE |  | The Noise presents |
 # NARAKA- Blazing Sun (Official Music Video)   [Art Gates Records]
 tnDoAw3dajA |  | NARAKA- Blazing Sun |
+# BigZipem- Clone | In The Frame Performance   [Lawnchair Youth]
+bL_hlyQBiSU |  | BigZipem- Clone |
 # Check out our August, 2025 releases!   [Frontiers Music srl]
 LbQjr7GcdMI |  | Check out our August, 2025 releases! |
 # Kuolemankello: Haaskalintu (Official Video)   [The Svart Records Channel]
@@ -600,8 +602,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 etIIrFsYGgQ |  | THE NOISE Presents |
 # ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s Everybody’s Live with John Mulaney 🤩   [Epitaph Records]
 Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s Everybody’s Live with John Mulaney |
-# SHIZUOKA HARDCORE | Book   [F.O.A.D. Records]
-epyLKK4U4_M |  | SHIZUOKA HARDCORE |
 
 ## À confirmer (12283 vidéos, 2240 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
@@ -1848,6 +1848,7 @@ epyLKK4U4_M |  | SHIZUOKA HARDCORE |
 # INFECTED RAIN (22 vidéos)
 # Joel Hoekstra's 13 (22 vidéos)
 # Caskets (22 vidéos)
+# Bring Me The Horizon (22 vidéos)
 # THE TANGENT (22 vidéos)
 # BREATHE ATLANTIS (22 vidéos)
 # BLUES PILLS (22 vidéos)
@@ -1866,6 +1867,7 @@ epyLKK4U4_M |  | SHIZUOKA HARDCORE |
 # DEEZ NUTS (21 vidéos)
 # Biohazard (21 vidéos)
 # OUR HOLLOW, OUR HOME (21 vidéos)
+# Thotcrime (21 vidéos)
 # Oceano (21 vidéos)
 # Sylvaine (21 vidéos)
 # Revolution Saints (21 vidéos)
@@ -1874,7 +1876,6 @@ epyLKK4U4_M |  | SHIZUOKA HARDCORE |
 # STAHLMANN (21 vidéos)
 # Black Peaks (21 vidéos)
 # The Bouncing Souls (21 vidéos)
-# Bring Me The Horizon (21 vidéos)
 # My Enemies & I (21 vidéos)
 # TEXTURES (21 vidéos)
 # Dayshell (21 vidéos)
@@ -1888,7 +1889,6 @@ epyLKK4U4_M |  | SHIZUOKA HARDCORE |
 # Skarlett Riot (20 vidéos)
 # Diamond Construct (20 vidéos)
 # AMARANTHE (20 vidéos)
-# THOTCRIME (20 vidéos)
 # GOING OFF (20 vidéos)
 # Neal Morse (20 vidéos)
 # Dead Lakes (20 vidéos)
@@ -1968,7 +1968,8 @@ epyLKK4U4_M |  | SHIZUOKA HARDCORE |
 # QUEEN OF THE RING, AARON GILHUIS (17 vidéos)
 # Propagandhi (17 vidéos)
 
-## Vidéos ignorées automatiquement (48525) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (48883) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         Put back the fractures and build a better shell. 'Reflection' - Holding Absence   [SUMERIAN]  b9RTJCJzOqg
 # short         FORGOTTEN TALES - Pessimus Inimicus #melodicpowermetal #symphonicpowermetal #youtubeshorts #shorts   [ROCKSHOTS Records]  lVA-DH--rHE
 # short         Dance to the Grave tour merch reveal 👁️   [GREEN LUNG]  kAdzn-bRG2k
 # short         FLESHFORMED "DEMO MMXXIV" OUT NOW!   [SLAM WORLDWIDE]  V_lTl9-XPXw
@@ -2268,4 +2269,3 @@ epyLKK4U4_M |  | SHIZUOKA HARDCORE |
 # short         Happy birthday to Martin Söderqvist! #SmashAtoms #SwedishRock #Grunge   [M-Theory Audio]  SUHjovEfHOM
 # short         RESTOCKED FOR THE HOLIDAYS‼️🥃   [Machine Head]  jr4kp4O1XoQ
 # short         “ See you on the other side”….𝐊𝐞𝐲 𝐊𝐞𝐞𝐩𝐞𝐫 live. Thank you 🤍📸 @droplightcreative   [Apotheus]  Cj-fArpxyZU
-# album complet Oakenthrone - Ad Silvam (Full Album Premiere)   [Black Metal Promotion]  u4fK75jvWps
