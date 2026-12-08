@@ -134,6 +134,27 @@
       this.queue.push(it); this.save(); this.show(); this.renderQueue();
       this.toast(`Ajouté à la playlist (${this.queue.length})`);
     },
+    // ajoute à la suite les vidéos d'une liste (dans l'ordre), au plus `max` ; lance la première si rien ne joue
+    addMany(rows, max) {
+      const seen = new Set([this.cur && this.cur.id, ...this.queue.map((x) => x.id)]);
+      const items = [];
+      for (const r of rows) {
+        const it = this.item(r);
+        if (!it.id || seen.has(it.id)) continue;
+        seen.add(it.id); items.push(it);
+        if (items.length >= max) break;
+      }
+      if (!items.length) { this.toast("Rien à ajouter : ces vidéos sont déjà dans la playlist"); return 0; }
+      this.whenReady(() => {
+        const list = items.slice();
+        if (!this.cur) this.play(list.shift());
+        const room = MAXQ - this.queue.length, add = list.slice(0, Math.max(0, room));
+        this.queue.push(...add); this.save(); this.show(); this.renderQueue();
+        const n = add.length + (items.length - list.length);
+        this.toast(`${n} vidéo${n > 1 ? "s" : ""} ajoutée${n > 1 ? "s" : ""} à la playlist` + (rows.length > items.length ? ` (les premières sur ${rows.length.toLocaleString("fr-FR")} résultats)` : "") + (add.length < list.length ? " · playlist pleine" : ""));
+      });
+      return items.length;
+    },
     ask(on, it) {
       this.pending = on ? it : null;
       $("#pl-ask").classList.toggle("hidden", !on);

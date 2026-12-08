@@ -460,3 +460,9 @@ body.has-player .totop{right:calc(var(--plw,clamp(400px,44vw,860px)) + 22px)}
   body.has-player .totop{right:16px;bottom:calc(62vh + 14px)}
   body.has-player.pl-fold .totop{bottom:64px}
 }
+
+/* bouton « tout mettre en playlist » (en haut à droite des filtres) */
+.plist-all{margin-left:auto;background:var(--accent);color:#fff;border:1px solid var(--accent);border-radius:8px;padding:8px 16px;font-weight:600;cursor:pointer}
+.plist-all:hover{filter:brightness(1.15)}
+.plist-all:disabled{opacity:.45;cursor:default;filter:none}
+.plist-all.hidden{display:none}

@@ -214,6 +214,10 @@
     let t; $("#search").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.search = e.target.value; state.page = 1; render(); }, 150); });
     $("#show-alts").addEventListener("change", (e) => { state.showAlts = e.target.checked; state.page = 1; render(); });
     $("#only-fav").addEventListener("change", (e) => { state.onlyFav = e.target.checked; state.page = 1; render(); });
+    $("#plist-all").addEventListener("click", () => {
+      const max = CONFIG.playlistBatch || 50;
+      if (window.PLAYER) window.PLAYER.addMany(filtered(), max);
+    });
     $("#reset").addEventListener("click", () => { state.search = ""; state.filters = {}; state.onlyFav = false; state.sort = defaultSort(state.tab); $("#search").value = ""; $("#only-fav").checked = false; state.showAlts = false; $("#show-alts").checked = false; state.dateFrom = state.dateTo = ""; state.bandKey = ""; buildFilters(); state.page = 1; render(); });
     bindDateBar();
     $("#modal-close").addEventListener("click", closeModal);
@@ -263,6 +267,7 @@
   function syncDateBar() {
     const bar = $("#datebar"), on = state.tab === "clips" && !!col(state.data.clips.headers, CONFIG.clips.dateCol);
     bar.classList.toggle("hidden", !on);
+    $("#plist-all").classList.toggle("hidden", state.tab !== "clips");
     $("#date-from").value = state.dateFrom; $("#date-to").value = state.dateTo;
     bar.querySelectorAll("#date-quick button").forEach((b) => {
       const [f, t] = presetRange(b);
@@ -598,6 +603,11 @@
     state.page = Math.min(state.page, pages);
     const slice = rows.slice((state.page - 1) * size, state.page * size);
     syncDateBar();
+    {
+      const max = CONFIG.playlistBatch || 50, n = Math.min(max, rows.length), b = $("#plist-all");
+      b.textContent = `▶ Playlist (${n})`; b.disabled = !n;
+      b.title = `Ajoute à la playlist les ${n} premières vidéos de la liste, dans l'ordre affiché (${max} au maximum)`;
+    }
     const totC = (state.data.clips.all || state.data.clips.rows).length;
     $("#status").textContent = `${rows.length.toLocaleString("fr-FR")} résultat${rows.length > 1 ? "s" : ""}` + (rows.length < totC ? ` (sur ${totC.toLocaleString("fr-FR")} vidéos au total)` : "");
     $("#clist").innerHTML = slice.length ? slice.map((r) => clipCard(r, rows.indexOf(r))).join("") : `<p class="muted">Aucun clip.</p>`;
