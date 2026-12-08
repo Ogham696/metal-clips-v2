@@ -1,7 +1,11 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (4154)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (4156)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+# Havukruunu: Tavastland live at Saarihelvetti 2026 (Official Visualiser)   [The Svart Records Channel]
+KTyW0omOcmg |  | Havukruunu: Tavastland live at Saarihelvetti 2026 |
+# Justifications- Sandpaper Official Music Video   [BlackMarketActivities]
+YfH6JG5HDSo |  | Justifications- Sandpaper |
 # Henrik Palm: I Wanna Be Your Dork (Official Video)   [The Svart Records Channel]
 c3JA3xWDMF8 |  | Henrik Palm: I Wanna Be Your Dork |
 # Josephine (2026) | Premiere Recap (Channing Tatum, Gemma Chan, Mason Reeves)   [SUMERIAN]
@@ -598,10 +602,6 @@ Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s 
 epyLKK4U4_M |  | SHIZUOKA HARDCORE |
 # Refused are F*cking Dead   [Epitaph Records]
 TD_MKcoCMkk |  | Refused are F*cking Dead |
-# FOETOREM 'Demo 2025' (Full EP Stream)   [Everlasting Spew Records]
-eIvs__ToPH4 |  | FOETOREM 'Demo 2025' |
-# February 2025 Releases!   [Frontiers Music srl]
-ldQEhKF6HE0 |  | February 2025 Releases! |
 
 ## À confirmer (11914 vidéos, 2121 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
@@ -1968,7 +1968,10 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # QUEEN OF THE RING, AARON GILHUIS (17 vidéos)
 # Propagandhi (17 vidéos)
 
-## Vidéos ignorées automatiquement (47111) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (47114) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         Powell-Payne - "Save Me" (YT Shorts)   [Frontiers Music srl]  3qX4F6d3vyg
+# short         F.O.A.D. Records’ December 2026 releases   [F.O.A.D. Records]  2xSHaD9I4OE
+# short         RITUAL KILLER "BLOOD & CLAY" (FT. NATE LOWERY OF BACKSLIDE) OUT NOW!   [SLAM WORLDWIDE]  _bjheQ9IuxA
 # short         these riffs have me ready to go on a mf quest 🧙‍♂️   [The Circle Pit]  apTwYLh6DQY
 # short         Meridian Veil - The Last Garden   [Season of Mist]  jjwbgm1Z6_8
 # short         @starsetonline | [r e v e l a t 1 0 n s] | 0ut n0w   [Fearless Records]  Q9b7cofNDOg
@@ -2266,6 +2269,3 @@ ldQEhKF6HE0 |  | February 2025 Releases! |
 # short         Fleshgod Apocalypse - NEW DRUMMER REVEALED!   [Fleshgod Apocalypse]  wy2ancTXa78
 # short         @TheHara - "Every Part Of Me" is OUT NOW! 🔥   [Mascot Records]  cb03ZNYCJLk
 # short         THEY DON’T KNOW WHAT THE FUCK THEY’RE DOING  🎬 Watch: https://youtu.be/RTCkNhzsjws   [sevenkingdoms1]  Lx8F3oPpqtw
-# short         The kitchen's been HOT this weekend. 🔥 We've been cooking up new riffs   [IATT Official]  UxeaVrXAFkQ
-# short         'The Hell I Overcame' - Bad Omens was released on this day 8 years ago! 🖤   [SUMERIAN]  DYTgZFwrRv8
-# short         Nothing hits like home 🖤 'Hits Like Home' - BONESUK   [SUMERIAN]  CIShz-OP1oY
