@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (4237)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (4238)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # 10 Questions With The Crimson Armada    [Lawnchair Youth]
 cDGc5ENXavE |  | 10 Questions With The Crimson Armada |
 # VLMV Live on Wiped | COMMUNITY NOISE   [Pelagic Records]
@@ -603,7 +603,7 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # THE NOISE Presents | NOTHING MORE  -  CARNAL Deluxe Feature Album   [Better Noise Music]
 etIIrFsYGgQ |  | THE NOISE Presents |
 
-## À confirmer (13542 vidéos, 2680 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (13864 vidéos, 2810 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -1562,9 +1562,9 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # BLOODLETTING PRINCE (9 vidéos) :
 #    3540510832  Italy  Symphonic Deathcore  [Active, 2021-present]
 
-## Vidéos confirmées par chanson : 24342
+## Vidéos confirmées par chanson : 24727
 
-## Groupes introuvables sur Metal Archives (2496) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (2605) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Dance Gavin Dance (353 vidéos)
 # I See Stars (143 vidéos)
 # Asking Alexandria (142 vidéos)
@@ -1966,7 +1966,7 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # City In the Sea (18 vidéos)
 # Circle of Contempt (18 vidéos)
 
-## Vidéos ignorées automatiquement (58348) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (60080) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # documentaire  Season of Mist - 30 Years of Chaos & Commitment [official documentary]   [Season of Mist]  I4jOFFBotFM
 # short         FLY AWAY LESBIAN SEAGULL "C*CAINE BEAR VS. M*TH CAT" (FEAT. PHELIAC) OUT NOW!   [SLAM WORLDWIDE]  riGMmzWJ_b4
 # short         ICYMI: Gargoyl dropped an absolute heater of a rendition for Nirvana's "Heart-Shaped Box" last week!   [Metal Blade Records]  xFhQXSctq5g
@@ -1975,6 +1975,7 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # short         What's your favorite song off the new Carnifex album, 'More Than Misery' ? 🔥   [SUMERIAN]  f9LqwDF8gkA
 # album complet Seid - Dystopolis (Full Album Premiere)   [Black Metal Promotion]  pv5sooZO9_M
 # short         @NeoviseBand - 'Stay' official video out now 🖤   [Arising Empire]  FfHr97m66ck
+# short         Explain Grailknights badly   [Grailknights Official]  E3H0Ke9N5aM
 # short         So, you’ve definitely heard “Templars”, but have you heard our latest single “Berserker”? 😉   [Sabaton]  7oN1v4k25kI
 # short         Streetlight - "Up From The Ashes" (YT Shorts)   [Frontiers Music srl]  3LnS_1qwthM
 # coulisses     What is “Dissonance” really about? SEVEN KINGDOMS - Behind The Scenes   [Reigning Phoenix Music]  I4_MGcqW0Wk
@@ -1993,6 +1994,7 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # short         Dance to the Grave tour merch reveal 👁️   [GREEN LUNG]  kAdzn-bRG2k
 # short         FLESHFORMED "DEMO MMXXIV" OUT NOW!   [SLAM WORLDWIDE]  V_lTl9-XPXw
 # short         BLOOD INCANTATION | METICULOUS SOUL DEVOURMENT MUSIC VIDEO | OUT NOW   [Century Media Records]  BElbcz4Q9n8
+# short         From Hero to zero   [Grailknights Official]  jvXTi_y7smk
 # réaction      my honest reaction.. #withintemptation #throughfireandashes #livemusic #tour   [Within Temptation]  u8om7YR5Blo
 # short         ARS NOVA – Thanatos (feat. Jessie Williams) #shorts   [Art Gates Records]  IQCYwcrCBUI
 # short         Void Sector Zero - Dead Space Enigma Out Now   [Season of Mist]  uT20cCd5Xa4
@@ -2024,6 +2026,7 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # short         A few days since the release of 'The Shadows We Buried'. 🌑 The official music video is out now.   [Crownshift Official]  An1C5nWcC78
 # short         AWAKE CONSCIOUSNESS – Fight Your Inner Demons 🔥 Get Kusali Chöd #shorts   [Art Gates Records]  YwB-siUon1s
 # short         Craig discusses the Roli Seaboard Rise 2 which is very prominent on the new Drift into Black album   [Drift Into Black]  0EOJ7iu6L0A
+# short         www.lapintarock.com   [Black Sun Official]  jMIK6_qZdbA
 # short         Bound to the trees. Suspended Between Worlds.   [IATT Official]  U3xX3n5oobg
 # short         An epic bass slide into a chrous! Ghost of Christmas Present. (Day 7/25)   [Majestica]  TXzERP65w5M
 # short         Vypera - "Somebody's Calling" (YT Shorts)   [Frontiers Music srl]  t3ryhvSUQW4
@@ -2031,6 +2034,7 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # short         ANOINTING OF THE SICK "GOD MONEY" OUT NOW!   [SLAM WORLDWIDE]  -yyy0Etor60
 # short         Hans Kanonenfieber playing Panzerhenker   [Kanonenfieber]  SoLLxGf3TGg
 # short         Fans of Medieval Black Metal? Algorithm thinks you will like it #blackmetal #acousticguitar   [Withered Land & Olga Kann]  3drz0BbJ0OQ
+# short         DESTROY THE BOREDOM 2026 -EXTRA- at Shinyokohama NEW  SIDE BEACH!! (2026.12.6)   [ANTHEM OFFICIAL Channel]  mchxJOKeFmM
 # short         I cause system malfunction powered by a doom wake desire ⚙️  #IndustrialMetal #MetalMusic #Metal   [Fear Factory]  Ny4xUApe_Cg
 # short         not sure if metal vocals or...   [The Circle Pit]  cJEXiRgY7j8
 # short         keeping the torch lit   [Ritual Servant]  DHaMEzB3dYM
@@ -2145,6 +2149,8 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # short         Bounce. Tomorrow. Ando San featuring... who do you think?   [SUMERIAN]  TX5m5JAzCl0
 # short         Jensen admits it   [Zeke Sky]  n_vt-Q8Xz5A
 # short         DYER'S GATE "WOMB OF ABSENCE" OUT NOW!   [SLAM WORLDWIDE]  IWQMYaSVOQ4
+# short         Caption this throwback to Nexus Nerd Rock in one word! 👉   [Grailknights Official]  msTgp9auqYo
+# short         🤘 #lambofgod #metal #metalmusic   [Lamb of God]  T92VDRshRp0
 # direct        Josephine (2026) | Premiere Q&A (Channing Tatum, Gemma Chan, Mason Reeves, Beth De Araujo)   [SUMERIAN]  TSbfsLhMz5w
 # short         The love for Jensen is insane   [Zeke Sky]  h0iv9fvvsCw
 # short         What’s your favorite track on the new album?   [Avaland Official]  Ltty4-Q-B7s
@@ -2192,6 +2198,7 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # album complet DISTANT | INTO DESPAIR | FULL ALBUM VISUALIZER   [Century Media Records]  W3Fh2OEZqiA
 # short         BVRIED "TRVE VIOLENCE" OUT NOW!   [SLAM WORLDWIDE]  y6S6QdPWLu0
 # short         System Shock - Lester 🎭 // OUT NOW!   [Art Gates Records]  zcWlqxlUZLg
+# short         Throwback to our summer. First stop: lucca comics and games 🔥   [Grailknights Official]  aaqjpMsP5QA
 # short         Mechanism of Loss, tomorrow. #thehaloeffect   [The Halo Effect]  BrikFIA45_c
 # interview     Neal Morse & The Resonance - River of Light (Band Interview Pt.4)   [InsideOutMusicTV]  Acso55J7bNI
 # short         “SELF AFFIRMATIONS” by @winonafighter  is out now   [riserecords]  c-sjoYUSsg0
@@ -2215,6 +2222,7 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # short         final brain cell trying to process how heavy this is 🥴   [The Circle Pit]  fYawOCksckI
 # short         🤘🏽ZLIVE ON TOUR🤘🏽   [BLOODHUNTER]  TETDB1k9Alk
 # short         Any fans of Epic Medieval Black Metal with atmospheric keys? #blackmetal #metalband #medieval   [Withered Land & Olga Kann]  I_vhQke5p9U
+# short         😤 #lambofgod #metal #metalmusic   [Lamb of God]  TqtQoK8mDno
 # short         METATRONE - Il Mio Dolore #powermetal #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  2TowHx6WuKE
 # short         ARCTORA – The Hour of Storms ⚡ | Melodic Death Metal #shorts   [Art Gates Records]  fxf916lrly4
 # short         MACERATION - Mercy to the Miserable | Rave Reviews! #DeathMetal #Shorts #ExtremeMetal #DanishMetal   [Emanzipation Productions]  vCuIZl3rd0Y
@@ -2259,11 +2267,3 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # album complet The Promise Ring - "My Firetower Flame" (Full Album Stream)   [Epitaph Records]  APGy0PZk8Eg
 # album complet The Promise Ring - "Scenes From France" (Full Album Stream)   [Epitaph Records]  _S3Xxsn8LaE
 # album complet The Promise Ring - "Heart Of A Broken Story" (Full Album Stream)   [Epitaph Records]  e4eWurQag1M
-# album complet The Promise Ring - "Saturday (bonus)" (Full Album Stream)   [Epitaph Records]  iPSCeS92Ffk
-# album complet The Promise Ring - "Red Paint" (Full Album Stream)   [Epitaph Records]  pg_Zob_YXSM
-# album complet The Promise Ring - "We Don't Like Romance" (Full Album Stream)   [Epitaph Records]  q_x5rkuCO_4
-# short         A summer day, a little bookshop and a forgotten legend from the Italian Dolomites… out on Dec 4th!   [Alterium]  h-KP0mh6dyc
-# album complet Sarnath Eternal - Hymns of the Darker Paths (Full Album Premiere)   [Black Metal Promotion]  PFyu6k2rIUI
-# short         Get your tickets with the exclusive pre-sale access through https://wt.hq.fan/2027tour 🤟🏼   [Within Temptation]  L4uYHf_wo80
-# short         PYROCLAST - Prisoner Game #powermetal #youtubeshorts #shorts   [ROCKSHOTS Records]  sXFbnRGewzY
-# short         BLOOD INCANTATION | STARSPAWN (10TH ANNIVERSARY EDITION)   [Century Media Records]  UoKMXmK2CCU
