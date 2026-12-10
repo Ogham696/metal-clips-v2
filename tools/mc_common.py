@@ -130,6 +130,13 @@ def parse_corrections():
 
 
 # ---------------------------------------------------------------- fusion : base de vidéos + titres + corrections
+def base_summary(videos):
+    """« 118 830 en base (dont 21 000 Shorts et vidéos ignorées) » : ce que contient videos.json, pour les messages du terminal."""
+    n = len(videos)
+    out = sum(1 for v in videos.values() if v.get("short") or v.get("ignore"))
+    return f"{n} en base" + (f" (dont {out} Shorts ou vidéos ignorées, non affichées)" if out else "")
+
+
 def records():
     """Toutes les vidéos de la base avec groupe / titre / ID Metal Archives décidés, les plus récentes d'abord."""
     videos = load_json(VIDEOS_FILE)

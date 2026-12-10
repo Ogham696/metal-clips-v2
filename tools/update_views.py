@@ -62,7 +62,7 @@ def main():
     today = C.today()
     todo = due_list(videos, views, today)
     n_new = sum(1 for vid in todo if vid not in views)
-    print(f"{len(todo)} vidéo(s) à relever ({n_new} jamais relevées), {len(videos)} en base.")
+    print(f"{len(todo)} vidéo(s) à relever ({n_new} jamais relevées), {C.base_summary(videos)}.")
     todo = todo[: args.max_calls * 50]
     calls = (len(todo) + 49) // 50
     print(f"Ce lancement : {len(todo)} vidéo(s) = {calls} appel(s) = {calls} unité(s) de quota.")

@@ -352,7 +352,7 @@ def main():
         if v.get("manual") is not None and vid not in manual:
             v.pop("manual")
 
-    print(f"\nTotal : {added_total} vidéo(s) ajoutée(s), {len(videos)} en base." + (f" {problems} problème(s)." if problems else ""))
+    print(f"\nTotal : {added_total} vidéo(s) ajoutée(s), {C.base_summary(videos)}." + (f" {problems} problème(s)." if problems else ""))
     if args.dry_run:
         print("(essai : rien n'a été écrit)")
         return 0
