@@ -1,7 +1,11 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (4238)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (4240)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+# VOIDSPIRE 'Sjelens Svikt' (Track Premiere from the album 'The Endless Loss')   [Everlasting Spew Records]
+Us1pVXBrt4c |  | VOIDSPIRE 'Sjelens Svikt' |
+# Burn Eternal LIVE | The Band Talks New Album 'Burn Eternal'   [Metal Blade Records]
+tbej5Xitc0A |  | Burn Eternal LIVE |
 # 10 Questions With The Crimson Armada    [Lawnchair Youth]
 cDGc5ENXavE |  | 10 Questions With The Crimson Armada |
 # VLMV Live on Wiped | COMMUNITY NOISE   [Pelagic Records]
@@ -598,12 +602,8 @@ GPI19m61q-4 |  | Cleaning Women: 1984 |
 5ZPhO8dtnJI |  | ESCARNIUM 'Revulsion Of Carbon' |
 # Veljessurma: Debut album “Haltioissaan” is coming in May!   [NATURMACHT]
 baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
-# THE NOISE Presents | April 2025 Edition   [Better Noise Music]
-7iu77h5VD80 |  | THE NOISE Presents |
-# THE NOISE Presents | NOTHING MORE  -  CARNAL Deluxe Feature Album   [Better Noise Music]
-etIIrFsYGgQ |  | THE NOISE Presents |
 
-## À confirmer (16194 vidéos, 3964 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (20689 vidéos, 7882 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -960,6 +960,9 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 #    78375  Greece  Death Metal  [Split-up, 2000-2013]
 #    87966  Switzerland  Doom/Technical Thrash Metal  [Split-up, N/A]
 #    3540567691  Unknown  Heavy/Death Metal  [Unknown, N/A]
+# Decayer (16 vidéos) :
+#    3540344509  Sweden  Black Metal  [Split-up, 2010-2013]
+#    55478  Ireland  Death/Doom Metal  [Split-up, 2001-2011]
 # FEUERSCHWANZ (16 vidéos) :
 #    3540470153  Germany  Medieval Folk (early); Folk Metal/Rock (later)  [Active, 2004-present]
 # ORTHODOX (16 vidéos) :
@@ -1016,9 +1019,6 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # Greyhaven (15 vidéos) :
 #    608  United States  Progressive Rock/Metal  [Split-up, 1996-?]
 #    3540262806  Greece  Progressive Metal  [Split-up, 1992-?]
-# Decayer (15 vidéos) :
-#    3540344509  Sweden  Black Metal  [Split-up, 2010-2013]
-#    55478  Ireland  Death/Doom Metal  [Split-up, 2001-2011]
 # FAÜLEN (15 vidéos) :
 #    3540299713  Germany  Black Metal  [Split-up, 2009-2013]
 # KRYPTOS (15 vidéos) :
@@ -1124,6 +1124,8 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 #    3540509693  United States  Thrash Metal/Crossover  [Split-up, N/A]
 # NORTHWARD (14 vidéos) :
 #    3540304670  Netherlands  Black Metal  [Split-up, ?-2013]
+# DEVINE DEFILEMENT (13 vidéos) :
+#    3540452963  Iceland  Death Metal/Deathcore  [Active, 2016-present]
 # SAVE US (13 vidéos) :
 #    3540263133  Spain  Melodic Heavy Metal  [Unknown, 2000-2008, 2009-?]
 # MENTAL CRUELTY (13 vidéos) :
@@ -1203,8 +1205,6 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 #    3540372664  Mexico  Black Metal  [Split-up, 2010-2012 (as Thänatos 616), 2012 (as Thänatos), 2012-2021]
 # DRAGONCORPSE (12 vidéos) :
 #    3540507059  International  Symphonic Metalcore/Power Metal  [Active, 2021-present]
-# DEVINE DEFILEMENT (12 vidéos) :
-#    3540452963  Iceland  Death Metal/Deathcore  [Active, 2016-present]
 # AT THE GATES (12 vidéos) :
 #    43  Sweden  Melodic Death Metal  [Active, 1990 (as The Dwellers at the Gates of Silent Memory), 1990-1996, 2007-2008, 2010-present]
 # VISIONS OF DISFIGUREMENT (12 vidéos) :
@@ -1364,6 +1364,21 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 #    45228  United States  Death/Thrash Metal  [Active, 2005-present]
 # INTO ETERNITY (11 vidéos) :
 #    613  Canada  Progressive/Melodic Death Metal  [Active, 1997-present]
+# Nightfall (10 vidéos) :
+#    3540330988  Canada  Black Metal  [Active, 2007-present]
+#    3540508814  France  Heavy/Progressive Metal  [Changed name, 1990-1993, 1993-1997 (as Fateful Dream)]
+#    3540505250  Germany  Power/Heavy Metal  [Split-up, N/A]
+#    1050  Greece  Melodic Black/Death/Doom Metal, Gothic Metal  [Active, 1991-present]
+#    3540428560  Norway  Death/Doom Metal  [Split-up, 1990-1992]
+#    37553  United Kingdom  Doom/Death Metal  [Split-up, 1989-1991 (as Asylum), 1991-1992]
+#    86967  United States  Melodic Death/Thrash Metal  [Unknown, 2004-2006 (as Blood Moon), 2006-?]
+#    97484  Italy  Progressive Metal  [Unknown, 2003-?]
+#    95195  Serbia  Symphonic Power/Progressive/Speed Metal  [Unknown, 2004-2010, 2016-?]
+#    3540433920  Sweden  Heavy/Thrash Metal  [Split-up, N/A]
+#    26960  United States  Heavy/Doom Metal  [Split-up, 1982-1985 (as Severe Warning), 1987-1990 (as Severe Warning), 1990-1994, 1995]
+#    1504  Sweden  Melodic Progressive Rock/Metal  [Active, 1994-2010, 2012-present]
+#    50591  Germany  Melodic Power Metal  [Split-up, 1999-?]
+#    3540359687  United States  Melodic Death/Folk Metal  [Split-up, 2007-2017]
 # FATHOM (10 vidéos) :
 #    37946  Canada  Heavy Metal  [Changed name, ?-?, ?-? (as Legions of Chaos)]
 #    3540541536  Netherlands  Doom/Sludge Metal  [Split-up, 2002-2005]
@@ -1501,6 +1516,8 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 #    3540377619  United States  Progressive/Technical Death Metal  [Active, 2013-present]
 # ABYSMAL DAWN (10 vidéos) :
 #    27821  United States  Death Metal  [Active, 2003-present]
+# Sepultura (10 vidéos) :
+#    78  Brazil  Death/Thrash Metal (early); Nu-Metal, Groove/Thrash Metal (later)  [Split-up, 1984-2026]
 # TEMPERANCE (10 vidéos) :
 #    3540377979  Italy  Melodic Heavy/Power Metal  [Active, 2013-present]
 #    4768  Sweden  Doom/Death/Thrash Metal  [Split-up, 1988-1991 (as No Remorse), 1991-?]
@@ -1530,6 +1547,8 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 #    3540426167  Chile  Speed Metal  [Split-up, 2016-?]
 # KORPIKLAANI (10 vidéos) :
 #    17431  Finland  Folk Metal  [Active, 1993-1997 (as Shamaani Duo), 1997-2000 (as Shaman), 2001-2003 (as Shaman), 2003-present]
+# JORN (10 vidéos) :
+#    3100  Norway  Heavy Metal/Hard Rock  [Active, 2000-present]
 # SUIDAKRA (10 vidéos) :
 #    487  Germany  Melodic Black/Death/Folk Metal  [Active, 1994 (as Gloryfication), 1994-present]
 # MACHINE HEAD (10 vidéos) :
@@ -1555,16 +1574,10 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # DEVIL INSIDE (10 vidéos) :
 #    83087  Spain  Thrash/Death Metal  [Split-up, 2005-2012]
 #    3540296165  France  Heavy/Thrash Metal  [Split-up, 2003-2010]
-# 3 INCHES OF BLOOD (10 vidéos) :
-#    8571  Canada  Power/Heavy Metal  [Active, 1999-2015, 2023-present]
-# Recon (10 vidéos) :
-#    1655  United States  Progressive Heavy/Power Metal  [Split-up, 1987-1990, 2001, 2002-2007]
-# BLOODLETTING PRINCE (9 vidéos) :
-#    3540510832  Italy  Symphonic Deathcore  [Active, 2021-present]
 
-## Vidéos confirmées par chanson : 26132
+## Vidéos confirmées par chanson : 27573
 
-## Groupes introuvables sur Metal Archives (3687) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (6902) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Dance Gavin Dance (353 vidéos)
 # I See Stars (143 vidéos)
 # Asking Alexandria (142 vidéos)
@@ -1662,6 +1675,7 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # Between The Buried And Me (42 vidéos)
 # Through Fire (42 vidéos)
 # Earth Groans (42 vidéos)
+# In This Moment (41 vidéos)
 # NERORGASMO (41 vidéos)
 # Eat Your Heart Out (41 vidéos)
 # Converge (40 vidéos)
@@ -1741,7 +1755,6 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # Before Their Eyes (31 vidéos)
 # THE FLOWER KINGS (30 vidéos)
 # Nytt Land (30 vidéos)
-# In This Moment (30 vidéos)
 # AVRALIZE (30 vidéos)
 # Nad Sylvan (30 vidéos)
 # House of Lords (30 vidéos)
@@ -1767,6 +1780,7 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # The Garden (28 vidéos)
 # NOVELISTS (28 vidéos)
 # ELECTRIC CALLBOY (28 vidéos)
+# VENUES (27 vidéos)
 # Kublai Khan TX (27 vidéos)
 # Kingsmen (27 vidéos)
 # Danny Elfman (27 vidéos)
@@ -1776,7 +1790,6 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # Structures (27 vidéos)
 # Justice For The Damned (26 vidéos)
 # WEDNESDAY 13 (26 vidéos)
-# VENUES (26 vidéos)
 # Joyce Manor (26 vidéos)
 # PUPIL SLICER (26 vidéos)
 # HUNNY (26 vidéos)
@@ -1913,6 +1926,7 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # Tides Of Man (20 vidéos)
 # Clarity Process (20 vidéos)
 # I Set My Friends On Fire (20 vidéos)
+# ACCVSED (19 vidéos)
 # Crossbone Skully (19 vidéos)
 # The Hate Project (19 vidéos)
 # THROATCUT. (19 vidéos)
@@ -1938,7 +1952,6 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # Dead Silence Hides My Cries (19 vidéos)
 # Misser (19 vidéos)
 # Miles Ross (18 vidéos)
-# ACCVSED (18 vidéos)
 # CORELEONI (18 vidéos)
 # Plain White T's (18 vidéos)
 # The Alan Parsons Symphonic Project (18 vidéos)
@@ -1966,7 +1979,24 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # City In the Sea (18 vidéos)
 # Circle of Contempt (18 vidéos)
 
-## Vidéos ignorées automatiquement (62157) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (63379) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         DISSOCIATED "SELF-TITLED" OUT NOW!   [SLAM WORLDWIDE]  gREtT6piVnE
+# album complet DISSOCIATED - SELF-TITLED [OFFICIAL ALBUM STREAM] (2026) SW EXCLUSIVE   [SLAM WORLDWIDE]  3BXNj5NGISk
+# short         STORM FORCE share the story behind the song I Wasn’t Finished Loving You.   [BraveWords Records]  EF3mxqQG3iY
+# short         CARNIVXROUS "FALL CREEK" OUT NOW!   [SLAM WORLDWIDE]  Cx2n8J9X3_g
+# short         Migliaia di App… ma il METRONOMO? 🎸 Il Mindset del Chitarrista #Shorts   [Pier Gonella Jam]  TJFIySmOpok
+# teaser        Mar de Grises - Source of Will (Teaser)   [Season of Mist]  Du8CGbhkZbE
+# short         The JOSEPHINE family at the LA Premiere. Only in theaters now, tickets on sale. 🤍   [SUMERIAN]  Jl6Y8lJrWNQ
+# short         Bold and blinding like the sun. 🕯️'I Hope Your Light is Bleak' - Bitter Breath   [SUMERIAN]  L1BbYL7QNA0
+# teaser        SUNVERSE - (ALBUM TEASER) #progrock #progmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  0o2hq_nJ70Q
+# short         Another behind-the-scenes look at Tanith in the studio recording their upcoming record, "Worldview".   [Metal Blade Records]  vftOb3s4QyI
+# album complet The Monolith Man - Beyond the Dead Bound (Full Album Premiere)   [Black Metal Promotion]  YjeQBpJXtHI
+# short         Full video of ‘End of You’ w/ Poppy, Amy Lee & Courtney LaPlante - now on YouTube! 🔥   [SUMERIAN]  lfTCadTzTZ8
+# short         GIVE US THIS DAY "OUTCAST" OUT NOW!   [SLAM WORLDWIDE]  To56U2a4Pyo
+# short         5yrs ago today, Bad Omens released dual single, ‘What do you want from me?’ & ‘ARTIFICIAL SUICIDE’🖤   [SUMERIAN]  EmG0phIm4eY
+# short         Care Of Night - "Holding On To This Feeling" (YT Shorts)   [Frontiers Music srl]  Zh6TRL73SxQ
+# album complet Heilung - Sagas (Official Album Stream)   [Season of Mist]  KdjtDBgG1M8
+# short         Secret Sphere - "Lost Land Of Lyonesse" (YT Shorts)   [Frontiers Music srl]  BQCutbtoW78
 # short         I Legion - No Way Back 💀👻 // OUT NOW!   [Art Gates Records]  vMwQH7s62CQ
 # short         🔥 IS IGNORANCE REALLY BLISS? …   [Crystal Ball]  M357aKPC1-8
 # short         VULVARINE - Cosmic Coven Pre-Order Start   [Napalm Records]  wAFuRitMLp8
@@ -1993,6 +2023,7 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # short         OFFICIAL MUSIC VIDEO FOR "BREAK FREE" BY #GORODA, #THEREDJUMSUITAPPARATUS AND #SALIVA IS HERE!   [Judge & Jury]  LxsbM7cI3rE
 # short         Cruzada - Muerte 💀// YA DISPONIBLE   [Art Gates Records]  HYJNFzq-bUc
 # short         the search for undiscovered death metal bands   [The Circle Pit]  kG8_QIul9kc
+# short         BIGBANG - GiiiRIP | METAL VERSION #bigbang #kpop #kpopcover   [Arsafes]  kzsP10P6Zzo
 # short         Put back the fractures and build a better shell. 'Reflection' - Holding Absence   [SUMERIAN]  b9RTJCJzOqg
 # short         We Are Symbolical short part 1 #deathmetal #extrememetal #metalhead #polishmetal #symbolical   [Symbolical Band]  XmnHqkX9qEI
 # short         Nevermore x Blue Medusa   [NEVERMORE Official ]  hneE3Gxa5nI
@@ -2242,28 +2273,10 @@ etIIrFsYGgQ |  | THE NOISE Presents |
 # short         Ticket sale has started! Go to www.within-temptation.com/tour for yours! ❤️‍🔥 #tour #livemusic   [Within Temptation]  _cRW-ap_3jg
 # short         New album “The Complex Permutation” Private Release Party (Full  👉🏻 Related video)   [Apotheus]  tANrA54mK-0
 # short         it never died...   [Ritual Servant]  wd8lLph9gmc
+# short         Beautiful Melodic Guitar Solo 🎸 | Emotional Lead Guitar LIVE Mastercastle | Princess of Love #Shorts   [Pier Gonella Jam]  k1Ui0FAoZ98
 # short         While it’s getting  colder and darker outside, a special light from Italy is shining ever brighter.   [Alterium]  uBnyRgg4k_8
 # short         final brain cell trying to process how heavy this is 🥴   [The Circle Pit]  fYawOCksckI
 # short         🤘🏽ZLIVE ON TOUR🤘🏽   [BLOODHUNTER]  TETDB1k9Alk
 # short         Any fans of Epic Medieval Black Metal with atmospheric keys? #blackmetal #metalband #medieval   [Withered Land & Olga Kann]  I_vhQke5p9U
 # short         😤 #lambofgod #metal #metalmusic   [Lamb of God]  TqtQoK8mDno
 # short         METATRONE - Il Mio Dolore #powermetal #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  2TowHx6WuKE
-# short         ARCTORA – The Hour of Storms ⚡ | Melodic Death Metal #shorts   [Art Gates Records]  fxf916lrly4
-# short         MACERATION - Mercy to the Miserable | Rave Reviews! #DeathMetal #Shorts #ExtremeMetal #DanishMetal   [Emanzipation Productions]  vCuIZl3rd0Y
-# short         Dec 5th we'll be joining ELEINE album release, together with Eastern High🤘See you Mejeriet in Lund 🔥   [Liv Sin Official]  r9BvT15z_gw
-# short         MR ILL BLOOD SPEAKS !!!   [TERROR]  kQBaPYwaKbQ
-# short         STRAIGHT OOGA BOOGA BREEE #deathcore #deathmetal #metalmusic #heavymetal   [Of The Fallen]  ngpqVG54b2k
-# short         December 1, 2026   [Death Angel]  Arv8DAYwvPk
-# short         Should we bring Panta Rhei back into our setlist in 2027? 🤔😏   [Aephanemer]  BDIm1aRYPxc
-# short         CASUAL CRUELTY "REGICIDE" OUT NOW!   [SLAM WORLDWIDE]  7lRg66ncZlY
-# short         Todavía no podéis escuchar Versus. Ellos sí. .#AstralExperience #ModernMetal #Metalcore #Djent   [Astral Experience]  14JEFvVww48
-# short         StonedJesus - Psuedo Silk Kimono (Marillion Cover) #prog #marillion #metal #stoner #doom #doomgaze   [Season of Mist]  bHh9SaGt4Ns
-# album complet Necronautical - The Second Death (Full Album Premiere)   [Black Metal Promotion]  _Ig8UDi5qqY
-# short         THOSE VOCALS!! 🔥 Noa Gruman | DELAIN – We Are Fire   [Delain Official]  i7maOuetJHk
-# short         From hell into the dark! #outnow #metalmusic   [Scarlet Records]  O7bX5zL2R6s
-# short         Who would you not let date your sister? #powermetal #metal #metalhead #metalfans   [DragonForce]  2e6cb6UkN8A
-# short         A little Swedish lesson from the Night Flight tour control. ✈️#thenightflightorchestra   [The Night Flight Orchestra]  QSv5mAjzGe8
-# short         Latin America, the tour starts this week. 🔥 #dimmuborgir   [Dimmu Borgir]  rbzY8k3sZ4Y
-# short         💚#thehaloeffect   [The Halo Effect]  EAQKttNBTXQ
-# short         Gargoyl signs to Metal Blade! | First single/rendition of Nirvana's "Heart-Shaped Box" now playing!   [Metal Blade Records]  dGuNN-24TII
-# short         Hear the bells of Christmas celebrations! Day 1/25   [Majestica]  -JovXPZ0TH0
