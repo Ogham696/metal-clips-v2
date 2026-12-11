@@ -212,7 +212,12 @@
   function bindEvents() {
     document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.tab)));
     let t; $("#search").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.search = e.target.value; state.page = 1; render(); }, 150); });
+    $("#show-alts").checked = state.showAlts;   // le navigateur restaure parfois la case cochée après un rechargement : on force l'état par défaut
     $("#show-alts").addEventListener("change", (e) => { state.showAlts = e.target.checked; state.page = 1; render(); });
+    $("#status").addEventListener("click", (e) => {      // lien du message de résultats : bascule « Autres versions »
+      if (!e.target.closest("[data-toggle-alts]")) return;
+      state.showAlts = !state.showAlts; $("#show-alts").checked = state.showAlts; state.page = 1; render();
+    });
     $("#only-fav").addEventListener("change", (e) => { state.onlyFav = e.target.checked; state.page = 1; render(); });
     $("#plist-all").addEventListener("click", () => {
       const max = CONFIG.playlistBatch || 50;
@@ -250,7 +255,7 @@
     closeModal();
     switchTab("clips");
     state.bandKey = bandKey || "";
-    state.showAlts = !!bandKey; $("#show-alts").checked = state.showAlts;
+    state.showAlts = false; $("#show-alts").checked = false;
     buildFilters(); render();
     window.scrollTo(0, 0);
   }
@@ -553,7 +558,7 @@
     box.innerHTML = row.__alts.map((a, j) => {
       const id = ytId(g(a, CONFIG.clips.urlCol)), t = g(a, "VIDEO'S TYPE");
       return `<div class="calt"><div class="cthumb calt-th" data-altplay="${j}" role="button">${id ? window.__thumbHTML(id) : ""}<span class="vplay">▶</span></div>
-        <div class="calt-body"><span class="cc ctype ${kindClass(t)}">${esc(t)}</span> ${esc(g(a, "CHANNEL"))} <span class="muted">· ${esc(g(a, CONFIG.clips.dateCol))}</span> ${viewsChip(a)}</div>
+        <div class="calt-body"><span class="cc ctype ${kindClass(t)}">${esc(t)}</span>${g(a, "CHANNEL") ? `<span class="cc cchan">🏷 ${esc(g(a, "CHANNEL"))}</span>` : ""}${g(a, CONFIG.clips.dateCol) ? `<span class="cc cdate">📅 ${esc(g(a, CONFIG.clips.dateCol))}</span>` : ""}${viewsChip(a)}</div>
         <button class="qbtn" data-altq="${j}" title="Ajouter à la playlist">＋</button></div>`;
     }).join("");
   }
@@ -566,7 +571,7 @@
     const nv = nbAll(r), nalt = nv - nbVids(r), sc = /active/i.test(status) && !/split|changed/i.test(status) ? "k-off" : /split/i.test(status) ? "k-live" : /on hold|unknown|changed/i.test(status) ? "k-lyr" : "k-oth";
     const chip = (cls, t, pre = "") => (t ? `<span class="cc ${cls}">${pre}${esc(t)}</span>` : "");
     return `<article class="bcard" data-i="${i}">
-      <div class="blogo">${isHttp(logo) ? `<img src="${esc(logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.textContent=this.alt">` : esc(name.slice(0, 1).toUpperCase())}</div>
+      <div class="blogo">${isHttp(logo) ? `<img src="${esc(logo)}" alt="" data-l="${esc(name.slice(0, 1).toUpperCase())}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.textContent=this.dataset.l">` : esc(name.slice(0, 1).toUpperCase())}</div>
       <div class="bmain">
         <h3><button class="link-btn" data-band="${esc(r.__k)}">${esc(name)}</button></h3>
         <div class="bl1">${country ? `<span class="cc ccountry">${typeof flagImg === "function" ? flagImg(country) : ""}${esc(country)}</span>` : ""}${loc ? `<span class="bloc">📍 ${esc(loc)}</span>` : ""}</div>
@@ -609,7 +614,18 @@
       b.title = `Ajoute à la playlist les ${n} premières vidéos de la liste, dans l'ordre affiché (${max} au maximum)`;
     }
     const totC = (state.data.clips.all || state.data.clips.rows).length;
-    $("#status").textContent = `${rows.length.toLocaleString("fr-FR")} résultat${rows.length > 1 ? "s" : ""}` + (rows.length < totC ? ` (sur ${totC.toLocaleString("fr-FR")} vidéos au total)` : "");
+    {
+      const nf = (n) => n.toLocaleString("fr-FR"), nAlt = (state.data.clips.alts || []).length;
+      let t = `${nf(rows.length)} résultat${rows.length > 1 ? "s" : ""}`;
+      if (rows.length < totC || nAlt) t += ` (sur ${nf(totC)} vidéos au total${nAlt && !state.showAlts ? `, dont ${nf(nAlt)} autres versions` : ""})`;
+      const st = $("#status"); st.textContent = t;
+      if (nAlt) {
+        const b = document.createElement("button");
+        b.className = "link-btn status-alts"; b.dataset.toggleAlts = "1";
+        b.textContent = state.showAlts ? "Cliquez ici pour regrouper les autres versions sous une seule ligne par vidéo" : "Cliquez ici pour afficher une ligne par vidéo, autres versions comprises";
+        st.append(" — ", b);
+      }
+    }
     $("#clist").innerHTML = slice.length ? slice.map((r) => clipCard(r, rows.indexOf(r))).join("") : `<p class="muted">Aucun clip.</p>`;
     $("#pager").innerHTML = `<button ${state.page <= 1 ? "disabled" : ""} data-p="-1">←</button><span>Page ${state.page} / ${pages}</span><button ${state.page >= pages ? "disabled" : ""} data-p="1">→</button>`;
     $("#clist").onclick = (e) => {
