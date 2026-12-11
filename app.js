@@ -503,7 +503,7 @@
           <span class="csep">—</span>${r.__k ? `<button class="link-btn" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span>${esc(band)}</span>`}
           ${isFav(r) ? '<span class="star">★</span>' : ""}${play ? "" : " " + searchLink(r)}</div>
         <div class="cl2">${chip("ctype " + kindClass(type), type)}${country ? `<span class="cc ccountry">${typeof flagImg === "function" ? flagImg(country) : ""}${esc(country)}</span>` : ""}${chip("cstyle", style, "🎸 ")}${chip("cchan", g("CHANNEL"), "🏷 ")}${chip("cdate", g(c.dateCol), "📅 ")}${viewsChip(r)}${extra}</div>
-        ${r.__alts ? `<button class="calt-btn" data-alts="${i}">▾ ${r.__alts.length} autre${r.__alts.length > 1 ? "s" : ""} version${r.__alts.length > 1 ? "s" : ""}</button><div class="calts hidden" id="alts${i}"></div>` : ""}
+        ${r.__alts && !state.showAlts ? `<button class="calt-btn" data-alts="${i}">▾ ${r.__alts.length} autre${r.__alts.length > 1 ? "s" : ""} version${r.__alts.length > 1 ? "s" : ""}</button><div class="calts hidden" id="alts${i}"></div>` : ""}
         ${r.__altOf ? `<div class="cl3">Autre version de « ${esc(clean(r.__altOf[col(h, c.titleCol)]))} »</div>` : ""}
         ${g("EXTRA INFO") ? `<div class="cl3">${esc(g("EXTRA INFO"))}</div>` : ""}
       </div></article>`;
@@ -617,7 +617,7 @@
     {
       const nf = (n) => n.toLocaleString("fr-FR"), nAlt = (state.data.clips.alts || []).length;
       let t = `${nf(rows.length)} résultat${rows.length > 1 ? "s" : ""}`;
-      if (rows.length < totC || nAlt) t += ` (sur ${nf(totC)} vidéos au total${nAlt && !state.showAlts ? `, dont ${nf(nAlt)} autres versions` : ""})`;
+      if (rows.length < totC || nAlt) t += ` (sur ${nf(totC)} vidéos au total)`;
       const st = $("#status"); st.textContent = t;
       if (nAlt) {
         const b = document.createElement("button");
