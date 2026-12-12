@@ -603,7 +603,7 @@ Lx3gQMuwDqc |  | 12th April Releases |
 # Göden: In the Vale of the Fallen (official audio)   [The Svart Records Channel]
 iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 
-## À confirmer (23561 vidéos, 10593 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (23562 vidéos, 10593 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -1591,7 +1591,7 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 
 ## Vidéos confirmées par chanson : 29032
 
-## Groupes introuvables sur Metal Archives (11397) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (11398) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Dance Gavin Dance (354 vidéos)
 # I See Stars (143 vidéos)
 # Asking Alexandria (142 vidéos)
@@ -1993,7 +1993,8 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # BUCKCHERRY (18 vidéos)
 # Valleyheart (18 vidéos)
 
-## Vidéos ignorées automatiquement (77841) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (77842) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         THE SUPER SLOPPY SLIME OFF/XKWIZTE "DIMMADOME ISLAND" OUT NOW!   [SLAM WORLDWIDE]  kMv8nfVEU-Y
 # short         VICTORIA K - Incubus #gothicmetal #femalefrontedmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  faLnckUumkc
 # album complet Night - Disciple of Chaos (Full Album Premiere)   [Black Metal Promotion]  knhDJY0jvhQ
 # short         Eat the dirt!!! 'Pray' - Vana   [SUMERIAN]  ha-nSufYRK8
@@ -2293,4 +2294,3 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # short         #Vocals Warmups for #singing #metal #powermetal #heavymetal #singer   [DragonForce]  62IEUyGI1tY
 # short         ASYNCRITUS "SAVAGE LEVIATHAN" OUT NOW!   [SLAM WORLDWIDE]  NMQV3WQ9tW0
 # short         Working in the studio with Producer Nick Raskulinecz (foo fighters, rush)   [Skid Row]  _yvo0FI85wU
-# short         @Parkwaydriveofficial’s live album ‘HOME live at the Sydney Opera House’ is out now 🎻   [Epitaph Records]  UeUqIVyyD-0
