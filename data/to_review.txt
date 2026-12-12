@@ -1,25 +1,19 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (4240)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
-# VOIDSPIRE 'Sjelens Svikt' (Track Premiere from the album 'The Endless Loss')   [Everlasting Spew Records]
-Us1pVXBrt4c |  | VOIDSPIRE 'Sjelens Svikt' |
-# Burn Eternal LIVE | The Band Talks New Album 'Burn Eternal'   [Metal Blade Records]
-tbej5Xitc0A |  | Burn Eternal LIVE |
+## Titres que je n'ai pas su lire (3237)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+# Brake Plays with Russell Crowe in Australia   [Better Noise Music]
+IBxYaG4Kjww |  | Brake Plays with Russell Crowe in Australia |
+# Terveet Kädet: Ötökkä (Official Video)   [The Svart Records Channel]
+g6m0RRKQgac |  | Terveet Kädet: Ötökkä |
 # 10 Questions With The Crimson Armada    [Lawnchair Youth]
 cDGc5ENXavE |  | 10 Questions With The Crimson Armada |
-# VLMV Live on Wiped | COMMUNITY NOISE   [Pelagic Records]
-mr2N8WJyS3Y |  | VLMV Live on Wiped |
 # Havukruunu: Tavastland live at Saarihelvetti 2026 (Official Visualiser)   [The Svart Records Channel]
 KTyW0omOcmg |  | Havukruunu: Tavastland live at Saarihelvetti 2026 |
 # Justifications- Sandpaper Official Music Video   [BlackMarketActivities]
 YfH6JG5HDSo |  | Justifications- Sandpaper |
 # Henrik Palm: I Wanna Be Your Dork (Official Video)   [The Svart Records Channel]
 c3JA3xWDMF8 |  | Henrik Palm: I Wanna Be Your Dork |
-# Josephine (2026) | Premiere Recap (Channing Tatum, Gemma Chan, Mason Reeves)   [SUMERIAN]
-rYEpRKAhXH8 |  | Josephine |
-# LAGO 'Fodder' (Full band Playthrough')   [Everlasting Spew Records]
-RWFpXEcmHvE |  | LAGO 'Fodder' |
 # Disguised Malignance: The Essence (Official Visualiser)   [The Svart Records Channel]
 TSX4aC_rFE0 |  | Disguised Malignance: The Essence |
 # Episode 9: Ronnie Romero: A Life at Full Volume   [Frontiers Music srl]
@@ -28,14 +22,8 @@ fVuaRi-xEIk |  | Episode 9: Ronnie Romero: A Life at Full Volume |
 cZdrhZTsZfw |  | @carliehanson is back and better than ever listen to “Root” on all platforms |
 # Covanje- Nameless One (Lyric Video)   [WormHoleDeathLabel]
 4q21NSFk7Gc |  | Covanje- Nameless One |
-# WARWOLF | Deep Level Shelter | Official Music Video   [Metalapolis Records]
-Dp2dLZ7ty-0 |  | WARWOLF |
-# VOIDSPIRE 'Swallowed By The Jaws Of The Abyss' (Track Premiere from the album 'The Endless Loss')   [Everlasting Spew Records]
-Lhh-fFTpqVA |  | VOIDSPIRE 'Swallowed By The Jaws Of The Abyss' |
 # MACERATION live at Obscene Extreme Fest 2026   [Emanzipation Productions]
 TkH5R4DzM3U |  | MACERATION live at Obscene Extreme Fest 2026 |
-# Heaven's Edge LIVE: The Band Talks 'Philadelphia' | Signed   [Frontiers Music srl]
-xqAp9t6vpg0 |  | Heaven's Edge LIVE: The Band Talks 'Philadelphia' |
 # Throat: Balance (Official Video)   [The Svart Records Channel]
 rBfYvozA3xA |  | Throat: Balance |
 # Lord Vicar: Open (Official Video)   [The Svart Records Channel]
@@ -44,38 +32,18 @@ rBfYvozA3xA |  | Throat: Balance |
 7675mwJi6Ws |  | Onsetcold -The Gates of Hell Are In Heaven |
 # Spiritus Mortis: Thuggee (Official Video)   [The Svart Records Channel]
 yQLLGCEuwFU |  | Spiritus Mortis: Thuggee |
-# Hatebreed | Fatal Paradox | Signed Vinyl & CDs   [BLKIIBLK]
-SF9_DHXYOAw |  | Hatebreed |
-# CHANTS 'Veritas' (Official Lyric Video from the album 'Echoes')   [Everlasting Spew Records]
-6KAf_u3QB24 |  | CHANTS 'Veritas' |
 # PHIL SOUSSAN “THE MORE YOU TAKE” the Second Single from Cosmo Fighter Part One, BraveWords Records   [BraveWords Records]
 XEE8F1Lohnk |  | PHIL SOUSSAN “THE MORE YOU TAKE” the Second Single from Cosmo Fighter Part One, BraveWords Records |
 # HAPPY 75TH BIRTHDAY TO K.K. DOWNING   [Napalm Records]
 38UJ7uZ0UF4 |  | HAPPY 75TH BIRTHDAY TO K.K. DOWNING |
-# ASIA | Indigo | Signed   [Frontiers Music srl]
-Mfk9Dawf1Qo |  | ASIA |
-# WARWOLF | CEASEFIRE | The First Single from THE DARK THRONE   [Metalapolis Records]
-VKavi-moR-4 |  | WARWOLF |
 # Burn Eternal signs to Metal Blade Records   [Metal Blade Records]
 6BMRydiysz8 |  | Burn Eternal signs to Metal Blade Records |
-# SERGEANT STEEL | Hold Your Fire | Official Music Video 4K   [Metalapolis Records]
-R1MqGNg-hI4 |  | SERGEANT STEEL |
 # Terveet Kädet: Nylkijä (Official Video)   [The Svart Records Channel]
 bluEhTsjdC0 |  | Terveet Kädet: Nylkijä |
-# CHANTS 'Chants' (Official Lyric Video from the album 'Echoes')   [Everlasting Spew Records]
-XUZBqMm-igk |  | CHANTS 'Chants' |
 # Pekka Laine: Willow Tree (feat. Nightbird) (Official Video)   [The Svart Records Channel]
 ut9VFo73MjM |  | Pekka Laine: Willow Tree |
-# DEFENDER | Titans Of Fire | Official Music Video 4K   [Metalapolis Records]
-qweIq1x8UAQ |  | DEFENDER |
-# SERGEANT STEEL | Catch The Train | Official Music Video 4K   [Metalapolis Records]
-S35GDlW0e90 |  | SERGEANT STEEL |
 # GRAVE DIGGER -The Number (Official Lyric Video)   [Reaper Entertainment]
 Mt1F-BS_Xng |  | GRAVE DIGGER -The Number |
-# INTERCORPSE 'Intercorpse' (Full EP Stream)   [Everlasting Spew Records]
-8IvNnzDHhlA |  | INTERCORPSE 'Intercorpse' |
-# CHANTS 'Echoes' (Official Lyric Video from the album 'Echoes')   [Everlasting Spew Records]
-Zc-LyG3Y-sk |  | CHANTS 'Echoes' |
 # JATAO: Skeleton (Official Video)   [The Svart Records Channel]
 Cu4w8vNm7DM |  | JATAO: Skeleton |
 # DAVID REECE & ROB ROBBINS “Restless Breed” Audio Track from REMEMBERING RHETT FORRESTER   [BraveWords Records]
@@ -88,8 +56,6 @@ L6xTRzL_EbY |  | Episode 7: Inside the Music: A Conversation with Harry Hess of 
 -eurtvMbWvU |  | Sisar: Liekki |
 # The Screams That Come (Official Visualiser)   [Spinefarm]
 qn2HOSDqBTg |  | The Screams That Come |
-# BÖLLVERK | Life Keeps Moving | Official Music Video   [Metalapolis Records]
-5apv2exH3r0 |  | BÖLLVERK |
 # Op:l Bastards: Everyday Love (Official Audio)   [The Svart Records Channel]
 QHqemXdetW4 |  | Op:l Bastards: Everyday Love |
 # BLIND ILLUSION Performing New Song Sunbreaker at LAGUNITAS BREWING BATTLE of the METAL BANDS   [BraveWords Records]
@@ -98,86 +64,42 @@ QHqemXdetW4 |  | Op:l Bastards: Everyday Love |
 OLdXC9fVOUg |  | Ville Leinonen |
 # Vulvodynia -Twin Tyrants (Official Video)   [Unique Leader Records]
 Ih1eV02h6zo |  | Vulvodynia -Twin Tyrants |
-# KICKHUNTER feat. Markus Großkopf | Don't Stop My Rhythm | Official Music Video   [Metalapolis Records]
-4qbnOX7f8vc |  | KICKHUNTER |
 # Spiritus Mortis: The Hairy Tree (Official Video)   [The Svart Records Channel]
 YrG0rUkI8bY |  | Spiritus Mortis: The Hairy Tree |
-# SERGEANT STEEL | Wireless | Official Music Video 4K   [Metalapolis Records]
-zJhTwaLeQCY |  | SERGEANT STEEL |
 # Pekka Laine: The Last Daredevil (Official Video)   [The Svart Records Channel]
 FU4ougWhzZg |  | Pekka Laine: The Last Daredevil |
 # Frontiers Music Releases for August 2026!   [Frontiers Music srl]
 zQ7YkhkAPFs |  | Frontiers Music Releases for August 2026! |
-# INTERCORPSE 'Intercorpse' (Track Premiere from the self-titled EP 'Intercorpse')   [Everlasting Spew Records]
-dJZYcvCByZ0 |  | INTERCORPSE 'Intercorpse' |
 # Stråle -"Out Of The Loop" - Official Music Video   [Frontiers Music srl]
 PUcNaRUzlX8 |  | Stråle -"Out Of The Loop" |
-# DEFENDER | Don't Play With Evil | Official Music Video   [Metalapolis Records]
-Fh-9f36rQ8Q |  | DEFENDER |
-# IMPACT / EU'S ARSE | Split 12"   [F.O.A.D. Records]
-W9cUk8NcHts |  | IMPACT / EU'S ARSE |
 # Caroline Breitler feat. Mark Fox (Shakra) & Ivan Keller (Jelusick)- If Nobody Loves You (2026)   [El Puerto Records]
 bSVwoYVcxgU |  | Caroline Breitler & Ivan Keller (Jelusick)- If Nobody Loves You |
-# PHIL SOUSSAN “FADING OUT” Official Music Video, BraveWords Records   [BraveWords Records]
-2rEoB0y8Fco |  | PHIL SOUSSAN “FADING OUT” Official Music Video, BraveWords Records |
-# CARTILAGE 'S.C.D. (Sudden Cardiac Death)' (Official Videoclip from the album 'Operating Altar')   [Everlasting Spew Records]
-Wli7jBKDabM |  | CARTILAGE 'S.C.D. (Sudden Cardiac Death)' |
 # ROCKIN' WITH ROXX AREA 312 AFTERWINTER CD REVIEW   [Roxx Records]
 Km6I_dk-C24 |  | ROCKIN' WITH ROXX AREA 312 AFTERWINTER CD REVIEW |
-# BANGALORE CHOIR “Prisoner” from the New Album RAPID FIRE SUCCESSION On Target Part II   [BraveWords Records]
-PpR7kmwJv0U |  | BANGALORE CHOIR “Prisoner” from the New Album RAPID FIRE SUCCESSION On Target Part II |
 # BANGALORE CHOIR “DRIVER’S SEAT” Live Mörlenbach, Germany 2025   [BraveWords Records]
 PBTQDSgXpCg |  | BANGALORE CHOIR “DRIVER’S SEAT” Live Mörlenbach, Germany 2025 |
 # Episode 6: Greywind: When the World Finally Catches Up to Your Vision   [Frontiers Music srl]
 Gzge3A7RCek |  | Episode 6: Greywind: When the World Finally Catches Up to Your Vision |
 # Mary Ann Hawkins: Lucky Bubble (Official Video)   [The Svart Records Channel]
 YWxXG4ItG5c |  | Mary Ann Hawkins: Lucky Bubble |
-# SERGEANT STEEL | Back On The Track | Official Music Video 4K   [Metalapolis Records]
-z9pyzeCP39k |  | SERGEANT STEEL |
 # Jess By The Lake: Sister (Official Video)   [The Svart Records Channel]
 _hFizLokEh0 |  | Jess By The Lake: Sister |
 # Frontiers Music Releases: July, 2026   [Frontiers Music srl]
 EdnKm1iQxRQ |  | Frontiers Music Releases: July, 2026 |
-# CARTILAGE 'The Sanguine Fiend' (Track Premiere from the album 'Operating Altar')   [Everlasting Spew Records]
-f6KDeEl_5-0 |  | CARTILAGE 'The Sanguine Fiend' |
 # Chez Kane -"Bad Girl" - Official Music Video   [Frontiers Music srl]
 9YcNYGpsQKU |  | Chez Kane -"Bad Girl" |
 # ➤ CONGEALED FLESH -☠(Full Demo 2026)☠   [ExtremeundergrounD SongS PremierE]
 4n_3z9IXlWM |  | CONGEALED FLESH -☠ ☠ |
-# RUYNOR | Metal Punk Commando | Official Music Video 4K   [Metalapolis Records]
-FbXUe-37dBc |  | RUYNOR |
-# BÖLLVERK | In Chaos We Fall | Official Music Video   [Metalapolis Records]
-rxgZzd5-lyE |  | BÖLLVERK |
 # Royal Sorrow "Survival Complex" One-Take Drum Playthrough   [InsideOutMusicTV]
 h2T27zwtazY |  | Royal Sorrow "Survival Complex" One-Take Drum Playthrough |
-# DEFENDER | Follow the Flame | Official Music Video 4K   [Metalapolis Records]
-q0XBAq0Xp3Q |  | DEFENDER |
-# DARK SKY | Gone With The Wind | Official Music Video 4K   [Metalapolis Records]
-Pg8SL6y1hIY |  | DARK SKY |
 # ➤ MIDIR -☠(MIDIR FULL EP 𝟮𝟬𝟮𝟲)☠ @MIDIRnoise   [ExtremeundergrounD SongS PremierE]
 hxbEuEy-ouQ |  | MIDIR -☠ ☠ @MIDIRnoise |
 # Infected Disarray -Promulgation of Infected Innards-Twitch of the Death Nerve cover(Official Stream)   [Unique Leader Records]
 dlF7Dgb33aI |  | Infected Disarray -Promulgation of Infected Innards-Twitch of the Death Nerve cover |
-# CARTILAGE 'The Operating Altar' (Track Premiere from the album 'Operating Altar')   [Everlasting Spew Records]
-TDUZLOoBSx4 |  | CARTILAGE 'The Operating Altar' |
-# NOTHINGNESS 'Vanquishing Providence' (Track Premiere from the album 'Godslaughter')   [Everlasting Spew Records]
-pPFQ4rDMZsQ |  | NOTHINGNESS 'Vanquishing Providence' |
 # ➤ PSYCHOTIC BEATING- Murder Is the Final Language-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟮𝟬𝟮𝟲)☠ @PsychoticBeating   [ExtremeundergrounD SongS PremierE]
 rb4hNPx3bm8 |  | PSYCHOTIC BEATING- Murder Is the Final Language-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟮𝟬𝟮𝟲)☠ @PsychoticBeating |
-# KICKHUNTER | ON A WIRE | Official Music Video   [Metalapolis Records]
-dAbP9aPdTEs |  | KICKHUNTER |
 # GREG FRASER “O Canada” Guitar Instrumental from STORM FORCE & BRIGHTON ROCK   [BraveWords Records]
 Rb_uWmT2Wnw |  | GREG FRASER “O Canada” Guitar Instrumental from STORM FORCE & BRIGHTON ROCK |
-# MAVERICK | We Can Rise | Official Music Video 4K   [Metalapolis Records]
-RZ80Ssg3v3U |  | MAVERICK |
-# RUYNOR | 10 Years | Official Music Video   [Metalapolis Records]
-RCvyTbAP6IU |  | RUYNOR |
-# NOTHINGNESS 'Trenchant Glunch' (Track Premiere from the album 'Godslaughter')   [Everlasting Spew Records]
-9i0vG4ZBx_U |  | NOTHINGNESS 'Trenchant Glunch' |
-# DEEP PURPLE talk about their new album SPLAT!   [earMUSIC]
-nkrk9LdKYL8 |  | DEEP PURPLE talk about their new album SPLAT! |
-# SICK SINUS SYNDROME / EAT THE DECAY | Split LP   [F.O.A.D. Records]
-HHeaLNn2w1A |  | SICK SINUS SYNDROME / EAT THE DECAY |
 # Harju: Ananael Neeriel (Official Video)   [The Svart Records Channel]
 1kifKtrhYbI |  | Harju: Ananael Neeriel |
 # Frontiers Music: May 2026 Releases   [Frontiers Music srl]
@@ -186,12 +108,6 @@ OW_PPeMsanA |  | Frontiers Music: May 2026 Releases |
 Vzvp4gim4MM |  | Warning’s Rituals of Shame: A film by Geert Braekers |
 # Jess By The Lake: Jaleihou (Official Video)   [The Svart Records Channel]
 vvKt02qqAY8 |  | Jess By The Lake: Jaleihou |
-# MODUS BLACK | From the Basement | Official Music Video 4K   [Metalapolis Records]
-S0Exg4OliQQ |  | MODUS BLACK |
-# NOTHINGNESS 'Skull Evulsion' (Official Videoclip from the album 'Godslaughter')   [Everlasting Spew Records]
-HaRdF9mVBeo |  | NOTHINGNESS 'Skull Evulsion' |
-# SCORDATURA 'Begging To Die' (Track Premiere from the album 'Led Into Oblivion')   [Everlasting Spew Records]
-_cTMNXU_X7s |  | SCORDATURA 'Begging To Die' |
 # Sisar: Nälkä (Official Visualiser)   [The Svart Records Channel]
 dYpd-lAxBzQ |  | Sisar: Nälkä |
 # Royal Sorrow "Release Your Shadow" One-Take Drum Playthrough   [InsideOutMusicTV]
@@ -200,40 +116,20 @@ dYpd-lAxBzQ |  | Sisar: Nälkä |
 5-FTaBAAInc |  | SUN DONT SHINE 'ALL YOU WASTED" |
 # Episode 4: Keeping Hard Rock Alive with Hannes Kett from the band Shiraz Lane   [Frontiers Music srl]
 _q1XRIBYlEw |  | Episode 4: Keeping Hard Rock Alive with Hannes Kett from the band Shiraz Lane |
-# SCORDATURA 'When The Red Moon Hangs Low' (Official Videoclip from the album 'Led Into Oblivion')   [Everlasting Spew Records]
-clPg-ar6ZOY |  | SCORDATURA 'When The Red Moon Hangs Low' |
-# D'OR | Disarming Elegance | Official Music Video 4K   [Metalapolis Records]
-YLXb_aiOzow |  | D'OR |
 # Split Chain -"Scatterbrain"   [Epitaph Records]
 EOexnzWDq5U |  | Split Chain -"Scatterbrain" |
-# I Can't Make This Alone | WHITE SKIES | Official Video   [Metalapolis Records]
-sV1xVTKzvp0 |  | I Can't Make This Alone |
 # "Grew up by the ocean"🌊   [Better Noise Music]
 EraMuwaywGg |  | Grew up by the ocean |
 # Kätyrlauma: Sika-Kyösti (Official Video)   [The Svart Records Channel]
 eRuDs5fJmO8 |  | Kätyrlauma: Sika-Kyösti |
-# SCORDATURA 'Led Into Oblivion' (Official Videoclip from the album 'Led Into Oblivion')   [Everlasting Spew Records]
-VSmFRtu9TlA |  | SCORDATURA 'Led Into Oblivion' |
-# GALVANIZER / MORBIFIC 'Split' (Full EP Stream)   [Everlasting Spew Records]
-z3gN0NYw-A0 |  | GALVANIZER / MORBIFIC 'Split' |
-# LAGO 'In A House Of Ill Repute' (Track Premiere from the album 'Vigil')   [Everlasting Spew Records]
-fR_MiW35LmE |  | LAGO 'In A House Of Ill Repute' |
 # Episode 3: All Things Music with Phil X   [Frontiers Music srl]
 XYuuQH49pE8 |  | Episode 3: All Things Music with Phil X |
 # Serafino Perugino's speech from the Frontiers Music 30th Anniversary Event   [Frontiers Music srl]
 6T61Rw0aIKE |  | Serafino Perugino's speech from the Frontiers Music 30th Anniversary Event |
-# Mile End Karaoke | Mile End Kicks (Only In Theaters April 17th) (Barbie Ferreira, Devon Bostick)   [SUMERIAN]
-pPBspVYI_50 |  | Mile End Karaoke |
 # Magyar Posse: Intercontinental Hustle (Official Visualiser)   [The Svart Records Channel]
 aDcz2xf_zTo |  | Magyar Posse: Intercontinental Hustle |
 # Kid Bookie's 30th Anniversary Message   [Frontiers Music srl]
 7UIAWRvUoCs |  | Kid Bookie's 30th Anniversary Message |
-# LAGO 'Initiation Rite' (Track Premiere from the album 'Vigil')   [Everlasting Spew Records]
-tPTZLuu3MpM |  | LAGO 'Initiation Rite' |
-# Another Time | DARK SKY Official Music Video   [Metalapolis Records]
-XL2ai1WhpKs |  | Another Time |
-# David Reece’s BANGALORE CHOIR “I Never Meant To” Official Music Video on BraveWords Records   [BraveWords Records]
-9SC5R9xd0ws |  | David Reece’s BANGALORE CHOIR “I Never Meant To” Official Music Video on BraveWords Records |
 # Doodswens: The Black Flame (Official Video) [UNCENSORED VERSION]   [The Svart Records Channel]
 ph_YfC3LmCI |  | Doodswens: The Black Flame |
 # Stratovarius Deep Unknown   [StratovariusOfficial]
@@ -246,14 +142,10 @@ F_8aXVcC-uo |  | Key highlights from our Frontiers Music 30th Anniversary Celebr
 JIcXH4QPfL0 |  | Doodswens: The Black Flame |
 # Kaleidobolt:  Rock Alley Live   [The Svart Records Channel]
 CTOu-WiDmyo |  | Kaleidobolt: Rock Alley Live |
-# LAGO 'Fodder' (Track Premiere from the album 'Vigil')   [Everlasting Spew Records]
-qX_9-Ai0wqk |  | LAGO 'Fodder' |
 # Malevich 'Under a Gilded Sun' Release Show August 23 2025 @ The Earl in Atlanta   [Church Road Records]
 -NGcdAtucKE |  | Malevich 'Under a Gilded Sun' Release Show August 23 2025 @ The Earl in Atlanta |
 # Kuolemankello: Olkipukki (Official Video)   [The Svart Records Channel]
 mQLdc6KOyUY |  | Kuolemankello: Olkipukki |
-# FOETOREM 'Rebirth In Morbid Disgust' (Track Premiere from 'Incongruous Forms Of Evergrowing Rot')   [Everlasting Spew Records]
-WAAjzafzZWo |  | FOETOREM 'Rebirth In Morbid Disgust' |
 # Frontiers Music February 2026 Releases   [Frontiers Music srl]
 eLDjSQtuuk8 |  | Frontiers Music February 2026 Releases |
 # Serafino's Speech from Frontiers Music's 30th Anniversary Celebration   [Frontiers Music srl]
@@ -264,8 +156,6 @@ _KIrCEEQ_DQ |  | Serafino's Speech from Frontiers Music's 30th Anniversary Celeb
 OYoAJ9LTVyw |  | Meet The Ghoulstars |
 # Sweatmaster: Scream Out Loud For Love (Live)   [The Svart Records Channel]
 1o_4kxP-4Pw |  | Sweatmaster: Scream Out Loud For Love |
-# HOLLYWOOD VAMPIRES | School's Out (Live in Rio)   [earMUSIC]
-oEvE_MRJ89U |  | HOLLYWOOD VAMPIRES |
 # Unearthly Rites: Ignis Fatuus (Official Visualiser)   [The Svart Records Channel]
 FUNYMVHfv9c |  | Unearthly Rites: Ignis Fatuus |
 # Naturmacht Compilation 2025   [NATURMACHT]
@@ -278,44 +168,26 @@ ruz20uillLY |  | Sörnäinen: En pelkää että kuolen |
 -cTCxtueVfc |  | PREDATORY VOID |
 # Kissa: I Hate Music (Official Video)   [The Svart Records Channel]
 aN3RFhgpNDo |  | Kissa: I Hate Music |
-# FOETOREM 'Mors Viaturis-The Death Traveler' (Premiere from 'Incongruous Forms Of Evergrowing Rot')   [Everlasting Spew Records]
-MEYk6Jx7JFs |  | FOETOREM 'Mors Viaturis-The Death Traveler' |
 # GANGRENECTOMY/DECOMPOSITION OF ENTRAILS/DEPRECATION/EMBRYONIC DEFILEMENT [SPLIT STREAM](2026)SW EXCL   [SLAM WORLDWIDE]
 RPgYLercLZw |  | GANGRENECTOMY/DECOMPOSITION OF ENTRAILS/DEPRECATION/EMBRYONIC DEFILEMENT SW EXCL |
 # Doodswens: Driven by Death (Official Video)   [The Svart Records Channel]
 V_kUkQijHxU |  | Doodswens: Driven by Death |
-# Kaleidobolt: Astro Boy / Ochanomizu (Official Visualiser)   [The Svart Records Channel]
-1idv_m0_mUA |  | Kaleidobolt: Astro Boy / Ochanomizu |
 # Nick D'Virgilio shows off the formats for the new Big Big Train album 'Woodcut'.   [InsideOutMusicTV]
 0aDzLDmpa_c |  | Nick D'Virgilio shows off the formats for the new Big Big Train album 'Woodcut'. |
-# FOSSILIZATION 'Servo' (Track Premiere fromthe album  'Advent Of Wounds')   [Everlasting Spew Records]
-rF2HNFXop8M |  | FOSSILIZATION 'Servo' |
 # Unearthly Rites: Solstice (Official Visualiser)   [The Svart Records Channel]
 hCQq44JZnno |  | Unearthly Rites: Solstice |
-# FOETOREM 'Escalating Rot' (Track Premiere from the album 'Incongruous Forms Of Evergrowing Rot')   [Everlasting Spew Records]
-ftHQfu1XAS8 |  | FOETOREM 'Escalating Rot' |
 # BANGALORE CHOIR “BULLET TRAIN” Live Mörlenbach, Germany 2025   [BraveWords Records]
 k4JwgrJpMNw |  | BANGALORE CHOIR “BULLET TRAIN” Live Mörlenbach, Germany 2025 |
 # Läjä Äijälä & Albert Witchfinder: Suburbian Sex Biennale (Official Video)   [The Svart Records Channel]
 5PmNPIUV570 |  | Läjä Äijälä & Albert Witchfinder: Suburbian Sex Biennale |
 # Kissa: Yö laskeutuu (Official Video)   [The Svart Records Channel]
 8qcZKjYMWWo |  | Kissa: Yö laskeutuu |
-# Sumerian Records | 2025 Official Encore   [SUMERIAN]
-KGC52d9gb7k |  | Sumerian Records |
-# FOSSILIZATION 'Disentombed And Reassembled By The Ages' (Track Premiere from 'Advent Of Wounds')   [Everlasting Spew Records]
-Hjv6JfSLqAs |  | FOSSILIZATION 'Disentombed And Reassembled By The Ages' |
 # KISSIN' BLACK 🎼 Remain (Official Music Video)   [Metalapolis Records]
 Nq9zVfVVlTk |  | KISSIN' BLACK Remain |
-# THE WOLF, THE FOX & THE LEOPARD (2026) | Lost in the Wild (Full Scene)   [SUMERIAN]
-ejaD205u6NA |  | THE WOLF, THE FOX & THE LEOPARD |
 # DEATHRAISER- Primitive Medicine (Official Video-Clip) [2026]   [XtreemMusic]
 prM8sI8i1Jw |  | DEATHRAISER- Primitive Medicine |
 # Conductor of Lightning: Majestic Symphony (Official Video)   [The Svart Records Channel]
 rx18iRcPxd8 |  | Conductor of Lightning: Majestic Symphony |
-# ECTOVOID 'In Unreality's Coffin' (Track Premiere from the album 'In Unreality's Coffin')   [Everlasting Spew Records]
-AfZmZNQc55I |  | ECTOVOID 'In Unreality's Coffin' |
-# THE NOISE Presents | The Best Of 2025 Edition   [Better Noise Music]
-oLqMpo4Qbzk |  | THE NOISE Presents |
 # Sörnäinen: Lumi peittää polun (Official Video)   [The Svart Records Channel]
 MNZoKaly_Zk |  | Sörnäinen: Lumi peittää polun |
 # BANGALORE CHOIR with GILES LAVERY Singing ACCEPT’s “HELLHAMMER” Live Mörlenbach, Germany 2025   [BraveWords Records]
@@ -328,140 +200,86 @@ Kh-WHvmQA60 |  | "Escape from the Asylum |
 84XkljGSVk4 |  | Krypta: Muuttuva labyrintti |
 # Inside Howard Benson’s Favorite Records #behindthemix #shorts #hardrock   [Judge & Jury]
 7058uXjMVM0 |  | Inside Howard Benson’s Favorite Records #behindthemix #shorts #hardrock |
-# FOSSILIZATION 'Cremation Of A Seraph' (Track Premiere from the album 'Advent Of Wounds')   [Everlasting Spew Records]
-4-QzMU8tiQs |  | FOSSILIZATION 'Cremation Of A Seraph' |
-# ECTOVOID 'Irradiated Self' (Track Premiere from the album 'In Unreality's Coffin')   [Everlasting Spew Records]
-dkXJ8DQ6I4M |  | ECTOVOID 'Irradiated Self' |
 # Kaleidobolt: Coping (Official Visualiser)   [The Svart Records Channel]
 _0S967bSScA |  | Kaleidobolt: Coping |
-# THE NOISE Presents | December 2025 Edition   [Better Noise Music]
-nfNCI9Ln1CY |  | THE NOISE Presents |
 # Kissa: Pilvet putoo (Official Visualiser)   [The Svart Records Channel]
 j6z8Up6eHEE |  | Kissa: Pilvet putoo |
 # Dome Runner: Android Hybrids Immortal (Official Video)   [The Svart Records Channel]
 9Jhj5EZ1S-E |  | Dome Runner: Android Hybrids Immortal |
 # FIREBORN- Point Of No Return (2025) // official Clip // El-Puerto-Records   [El Puerto Records]
-kdIXINnSuKE |  | FIREBORN- Point Of No Return // official Clip // El-Puerto-Records |
+kdIXINnSuKE |  | FIREBORN- Point Of No Return // |
 # The Epitaph Story, a short film about our early days as a label, is up now 🤘   [Epitaph Records]
 tqUAUX0oISU |  | The Epitaph Story, a short film about our early days as a label, is up now |
 # The Epitaph Story (Punk O Rama DVD, 2003)   [Epitaph Records]
 b7ayxcTPScs |  | The Epitaph Story |
 # PRINCIPLED KIDZ   THE SARCOPHAGUS OFFICIAL VISUALIZER 2025 SW EXCLUSIVE   [SLAM WORLDWIDE]
-DoGj6thWymA |  | PRINCIPLED KIDZ THE SARCOPHAGUS OFFICIAL VISUALIZER 2025 SW EXCLUSIVE |
-# ECTOVOID 'Collapsing Spiritual Nebula' (Track Premiere from the album 'In Unreality's Coffin')   [Everlasting Spew Records]
-ZR_YDrHnSsw |  | ECTOVOID 'Collapsing Spiritual Nebula' |
+DoGj6thWymA |  | PRINCIPLED KIDZ THE SARCOPHAGUS |
 # Pekka Laine: Landola (Official Video)   [The Svart Records Channel]
 5T7JpiAz_zg |  | Pekka Laine: Landola |
 # Sweatmaster: More! (Official Video)   [The Svart Records Channel]
 pN9TdoF8fw8 |  | Sweatmaster: More! |
-# THE NOISE Presents | Finger Eleven  - Last Night On Earth Feature Album   [Better Noise Music]
-f4zY2T1-FNY |  | THE NOISE Presents |
 # Rust (Pre-Production Demo 2025)   [InsideOutMusicTV]
 iAnJYMadK6Q |  | Rust |
 # Turntail (Pre-Production Demo 2025)   [InsideOutMusicTV]
 YanTE1oqoNs |  | Turntail |
-# ALCATRAZZ “STAND AND WAIT YOUR TURN” from the Album PRIOR CONVICTIONS on BraveWords Records   [BraveWords Records]
-x1mJnQwPvw0 |  | ALCATRAZZ “STAND AND WAIT YOUR TURN” from the Album PRIOR CONVICTIONS on BraveWords Records |
 # Aftermovie: Houle @ Motocultor 2025   [Les Acteurs de l'Ombre Productions]
 JsQW-ppLJlM |  | Aftermovie: Houle @ Motocultor 2025 |
 # Joni Ekman: Ostoksilla (Official Video)   [The Svart Records Channel]
 jxpI58U3x6o |  | Joni Ekman: Ostoksilla |
 # Kuolemankello: Paarmojen herra (Official Video)   [The Svart Records Channel]
 zBvPElo4y4k |  | Kuolemankello: Paarmojen herra |
-# THE NOISE Presents | November 2025 Edition   [Better Noise Music]
-ZsWYwY2zSGs |  | THE NOISE Presents |
-# THE NOISE Presents | Solence - Angels Calling Feature Album   [Better Noise Music]
-6Pohu0iqWJY |  | THE NOISE Presents |
-# THE NOISE presents | The Red Jumpsuit Apparatus  - X's For Eyes Feature Album   [Better Noise Music]
-fbut0Bw54OI |  | THE NOISE presents |
-# Coming Soon...   [InsideOutMusicTV]
-2RiSMDvKqHs |  | Coming Soon... |
+# Mike Tramp -"If My Mind Is Evil" - Official Lyric Video (HALLOWEEN EDITION)   [Frontiers Music srl]
+DROvHX6_Zw8 |  | Mike Tramp -"If My Mind Is Evil" |
 # Insidius -The Perfect Slave (Official Music Video) 2025 | Black Lion Records   [Black Lion Records TV]
 E6FQQGkguf8 |  | Insidius -The Perfect Slave 2025 |
-# LUNA / LA STRADA | LP+7"   [F.O.A.D. Records]
-LFVc2A1BPMY |  | LUNA / LA STRADA |
-# PARHELYON FEAT. MICHELLE DARKNESS | Luminus | The Battle Between Light and Dark   [Metalapolis Records]
-FIf2tVsxka4 |  | PARHELYON |
 # BEHÖLDER  -Tower Of The Broken God  (Official Single Stream) | Black Lion Records   [Black Lion Records TV]
 jYJH_HWtSRU |  | BEHÖLDER -Tower Of The Broken God |
 # Dome Runner: Salvation Access (Official Visualiser)   [The Svart Records Channel]
 mveOZ1_0Ho0 |  | Dome Runner: Salvation Access |
-# THE NOISE presents | Five Finger Death Punch - Best Of Vol 1 & Vol 2 Feature Album   [Better Noise Music]
-Ms-yAthV0o4 |  | THE NOISE presents |
-# SHORES OF NULL 'An Easy Way' (Track Premiere from the Split w/ CONVOCATION 'Latitudes Of Sorrow')   [Everlasting Spew Records]
-uGf-jUJwZDE |  | SHORES OF NULL 'An Easy Way' |
-# FERAL FORMS 'Under The Banner Of Hell' (Live at Frantic Fest '25)   [Everlasting Spew Records]
-r89MfVpTpng |  | FERAL FORMS 'Under The Banner Of Hell' |
-# THE NOISE presents | SABATON - LEGENDS Feature Album   [Better Noise Music]
-stzKxWIZbko |  | THE NOISE presents |
 # Devangelic "Sirius Draconis Capricornus" live @ Frantic Fest 2025   [Willowtip Records]
 LAd7fB2rwQU |  | Devangelic "Sirius Draconis Capricornus" live @ Frantic Fest 2025 |
 # The highly anticipated LEGENDS Boxset is almost here. Glory awaits! ⚔️  #Sabaton #LEGENDS   [Better Noise Music]
 934Lst969RE |  | The highly anticipated LEGENDS Boxset is almost here. Glory awaits! ⚔ #Sabaton #LEGENDS |
 # Kaleidobolt: Tinkerbell (Official Video)   [The Svart Records Channel]
 QrzhHMwa3B8 |  | Kaleidobolt: Tinkerbell |
-# THE NOISE presents | Yellowcard - Better Days Feature Album   [Better Noise Music]
--FKFgGRgo5c |  | THE NOISE presents |
 # Kissa: Rock Alley Live   [The Svart Records Channel]
 kjPLqAZhIK4 |  | Kissa: Rock Alley Live |
 # MICHAEL SCHENKER: DON'T SELL YOUR SOUL   [earMUSIC]
 gBK5__aDUTs |  | MICHAEL SCHENKER: DON'T SELL YOUR SOUL |
 # The Snake: Sometimes (Official Video)   [The Svart Records Channel]
 dC7qyKvhEWo |  | The Snake: Sometimes |
-# THE NOISE presents | Cory Marks - Sorry For Nothing Vol.2 Feature Album   [Better Noise Music]
-Sg9IXXytTBc |  | THE NOISE presents |
 # Louder Than Life 2025 | Sumerian Records Recap   [SUMERIAN]
 wD8fRb-HuuI |  | Louder Than Life 2025 |
 # Rokets: Rock Alley Live   [The Svart Records Channel]
 qlrdwA4VBgc |  | Rokets: Rock Alley Live |
-# CONVOCATION 'Empty Room' (Track Premiere from the Split w/ SHORES OF NULL 'Latitudes Of Sorrow')   [Everlasting Spew Records]
-TTWpB0_I1Ds |  | CONVOCATION 'Empty Room' |
-# THE NOISE Presents | October 2025 Edition   [Better Noise Music]
-4uyfrHEUybo |  | THE NOISE Presents |
 # ORPHAN PLAYGROUND SNIPER-138 PETABYTES OF P*RN(BIG DATA FOR BIG D*CKS)[OFFICIAL VIDEO](2025)SW EXCL   [SLAM WORLDWIDE]
 Dsfbq3DQIfM |  | ORPHAN PLAYGROUND SNIPER-138 PETABYTES OF P*RN(BIG DATA FOR BIG D*CKS) SW EXCL |
-# David Reece’s BANGALORE CHOIR “Driver’s Seat” Official Music Video on BraveWords Records   [BraveWords Records]
-Fs5sRRYuWSg |  | David Reece’s BANGALORE CHOIR “Driver’s Seat” Official Music Video on BraveWords Records |
 # Bygone: Take Me Home (Official Visualiser)   [The Svart Records Channel]
 E2CG7QN4LMA |  | Bygone: Take Me Home |
 # Joni Ekman & Koira: Rock Alley Live   [The Svart Records Channel]
 EBAfzM5edL8 |  | Joni Ekman & Koira: Rock Alley Live |
 # The Lunar Effect: Settle Down (Official Video)   [The Svart Records Channel]
 I_EqeI-nVSE |  | The Lunar Effect: Settle Down |
-# THE NOISE presents | Bad Wolves -Die About It (Deluxe) Feature Album   [Better Noise Music]
-8rA-PQI4Nn0 |  | THE NOISE presents |
 # Sweatmaster: Destroyer (Official Video)   [The Svart Records Channel]
 pjQyKAt5tmU |  | Sweatmaster: Destroyer |
-# ALCATRAZZ “HIROSHIMA MON AMOUR (2025)” from the Album PRIOR CONVICTIONS on BraveWords Records   [BraveWords Records]
-rG8EgGfCeXs |  | ALCATRAZZ “HIROSHIMA MON AMOUR ” from the Album PRIOR CONVICTIONS on BraveWords Records |
-# OCCULSED 'Haze Of Morbid Slicing' (Track Premiere from the album 'Antegnosis')   [Everlasting Spew Records]
-13jTcrejeLo |  | OCCULSED 'Haze Of Morbid Slicing' |
 # ➤ CHEWED TO STUBS -☠(FULL DEMO 𝟐𝟎𝟐𝟓)☠   [ExtremeundergrounD SongS PremierE]
 lWxJ_aHq-XY |  | CHEWED TO STUBS -☠ ☠ |
 # Maestitium -Throne of Shadows ((Official single) 2025 Black Lion Records   [Black Lion Records TV]
 4xk6TbyNHeA |  | Maestitium -Throne of Shadows ( 2025 Black Lion Records |
-# The Noise presents | The Rasmus - WEIRDO Feature Album   [Better Noise Music]
-ZsJOUtqWBfE |  | The Noise presents |
 # NARAKA- Blazing Sun (Official Music Video)   [Art Gates Records]
 tnDoAw3dajA |  | NARAKA- Blazing Sun |
-# BigZipem- Clone | In The Frame Performance   [Lawnchair Youth]
-bL_hlyQBiSU |  | BigZipem- Clone |
 # Check out our August, 2025 releases!   [Frontiers Music srl]
 LbQjr7GcdMI |  | Check out our August, 2025 releases! |
 # Kuolemankello: Haaskalintu (Official Video)   [The Svart Records Channel]
 2eeucoTQPtI |  | Kuolemankello: Haaskalintu |
 # BLISS OF FLESH -The Awakening Official Music Video) | 2025  Black Lion Records   [Black Lion Records TV]
-yacIiYsnHZ8 |  | BLISS OF FLESH -The Awakening Official Music Video) |
+yacIiYsnHZ8 |  | BLISS OF FLESH -The Awakening |
 # FATAL PORTRAIT  -Winter And My Cries (Official Lyric Video) 2025 | Black Lion Records   [Black Lion Records TV]
 Qf4dQ6nXIBo |  | FATAL PORTRAIT -Winter And My Cries 2025 |
-# THE NOISE Presents | September 2025 Edition   [Better Noise Music]
-vODTjo1W0WQ |  | THE NOISE Presents |
 # SOLE SYNDICATE -The Way That You Are (2025) // official Clip // El-Puerto-Records   [El Puerto Records]
-FhK3FvRnN94 |  | SOLE SYNDICATE -The Way That You Are // official Clip // El-Puerto-Records |
+FhK3FvRnN94 |  | SOLE SYNDICATE -The Way That You Are // |
 # GENOCIDE NIPPON "Black Sanctuary" LP and "The Ritual Days 1983-1984" LP   [F.O.A.D. Records]
 fI8t1kT9eYg |  | GENOCIDE NIPPON "Black Sanctuary" LP and "The Ritual Days 1983-1984" LP |
-# 200 Stab Wounds | Steve Buhl | Rig Rundown   [Metal Blade Records]
-gHzJi5cQ_jY |  | 200 Stab Wounds |
 # Avkrvst reveal details behind "The Trauma" song and video #reactionvideo   [InsideOutMusicTV]
 eQ-v8ahhtyc |  | Avkrvst reveal details behind "The Trauma" song and video #reaction |
 # Sunniva: Valovaltimo (Official Video)   [The Svart Records Channel]
@@ -476,96 +294,42 @@ qh0o4PrNzE0 |  | Gearing up for Summer Breeze 2025 |
 _Mxipd44IuU |  | From Post-Rock Staples to a Custom Baritone Jazzmaster: Diving into Hiroe Guitarist Brian's Gear |
 # Check out our releases from July!   [Frontiers Music srl]
 bjExWnFDAj4 |  | Check out our releases from July! |
-# David Reece’s BANGALORE CHOIR “Bullet Train” Official Music Video on BraveWords Records   [BraveWords Records]
-jM4emhtgwUY |  | David Reece’s BANGALORE CHOIR “Bullet Train” Official Music Video on BraveWords Records |
 # The Lunar Effect: Feed the Hand (Official Video)   [The Svart Records Channel]
 MdZGUEpFsFw |  | The Lunar Effect: Feed the Hand |
 # ➤  DIFUNTOR- Come the Curse Upon Him-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟐𝟎𝟐𝟓)☠   [ExtremeundergrounD SongS PremierE]
 Vy5MWjIAzNA |  | DIFUNTOR- Come the Curse Upon Him-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟐𝟎𝟐𝟓)☠ |
-# IMPERISHABLE 'Spewing Retribution' (Track from 'Revelation In Purity')   [Everlasting Spew Records]
-b5YlVf26H0E |  | IMPERISHABLE 'Spewing Retribution' (Track from 'Revelation In Purity') |
-# ALCATRAZZ “JET TO JET” from the Album PRIOR CONVICTIONS on BraveWords Records   [BraveWords Records]
-ZTnVAeOCKXM |  | ALCATRAZZ “JET TO JET” from the Album PRIOR CONVICTIONS on BraveWords Records |
 # Avkrvst reveal details behind "The Malevolent" song and video #reactionvideo   [InsideOutMusicTV]
 zhvdqRz2PO0 |  | Avkrvst reveal details behind "The Malevolent" song and video #reaction |
-# THE NOISE Presents | August 2025 Edition   [Better Noise Music]
-ERQCkdQ-YSE |  | THE NOISE Presents |
 # XDOGSHITXBALLLICKERX"CAUGHT YOU STARING AT MY LIPSTICK…AND NOW YOU SCOOBY DOODONE FCKED UP" OUT NOW!   [SLAM WORLDWIDE]
 FLIPqV-5vuY |  | XDOGSHITXBALLLICKERX"CAUGHT YOU STARING AT MY LIPSTICK…AND NOW YOU SCOOBY DOODONE FCKED UP" OUT NOW! |
-# OCCULSED 'Heinous Pulse' (Track Premiere from 'Antegnosis')   [Everlasting Spew Records]
-c5mHeNfoDbA |  | OCCULSED 'Heinous Pulse' |
-# BANGALORE CHOIR “BULLET TRAIN” from the Album RAPID FIRE SUCCESSION: On Target Part II   [BraveWords Records]
-5AzC2vwz1Qo |  | BANGALORE CHOIR “BULLET TRAIN” from the Album RAPID FIRE SUCCESSION: On Target Part II |
-# Experience The Revenge of Alice Cooper | Live Event   [earMUSIC]
-E67MRVHR-aI |  | Experience The Revenge of Alice Cooper |
-# PROFANCER / PROFANATION Split | LP+CD   [F.O.A.D. Records]
-s45oov0FlDs |  | PROFANCER / PROFANATION Split |
 # AVKRVST talking about the title track" from 'Waving at the Sky'   [InsideOutMusicTV]
-9Yq71LMntlQ |  | AVKRVST talking about the title track" from 'Waving at the Sky' |
-# AVKRVST talking about "Ghosts of Yesteryear" from 'Waving at the Sky'   [InsideOutMusicTV]
-ISM_zUNg48Y |  | AVKRVST talking about "Ghosts of Yesteryear" from 'Waving at the Sky' |
+9Yq71LMntlQ |  | AVKRVST talking about the title track" |
 # @poolkidsband breaks down the drums in the pre-chorus on the track ‘Easier Said Than Done’ #shorts   [Epitaph Records]
 Bqnpk0ZjvnE |  | @poolkidsband breaks down the drums in the pre-chorus on the track ‘Easier Said Than Done’ #shorts |
-# IMPERISHABLE 'Revelation In Purity' (Official Lyric Video from 'Revelation In Purity')   [Everlasting Spew Records]
-tLvIf3d40bE |  | IMPERISHABLE 'Revelation In Purity' |
 # F.O.A.D. Attacks Yokohama Vol.2   [F.O.A.D. Records]
 0iPHKqmt1EI |  | F.O.A.D. Attacks Yokohama Vol.2 |
 # dead7 Album Release Party   [SharpTone Records]
 Pua65NJaRq8 |  | dead7 Album Release Party |
-# AVKRVST talking about "The Malevolent" from 'Waving at the Sky'   [InsideOutMusicTV]
-tb_D89A6T3w |  | AVKRVST talking about "The Malevolent" from 'Waving at the Sky' |
 # SERGEANT STEEL Celebrating 10 Years with Happy Time   [Metalapolis Records]
 maeQ2AaWxwA |  | SERGEANT STEEL Celebrating 10 Years with Happy Time |
-# AVKRVST talking about "Conflating Memories" from 'Waving at the Sky'   [InsideOutMusicTV]
-dDshu0KgV7I |  | AVKRVST talking about "Conflating Memories" from 'Waving at the Sky' |
-# AVKRVST talking about  "Families Are Forever" from 'Waving at the Sky'   [InsideOutMusicTV]
-au59chtET1w |  | AVKRVST talking about "Families Are Forever" from 'Waving at the Sky' |
-# AVKRVST talking about "The Trauma" from 'Waving at the Sky'   [InsideOutMusicTV]
-Izpo18kneMU |  | AVKRVST talking about "The Trauma" from 'Waving at the Sky' |
-# AVKRVST talking about  "Preceding" from 'Waving at the Sky'   [InsideOutMusicTV]
-jWQW19_BHPU |  | AVKRVST talking about "Preceding" from 'Waving at the Sky' |
-# IMPERISHABLE 'Oath Of Disgust' (Official Lyric Video from 'Revelation In Purity')   [Everlasting Spew Records]
-Qz8fWGq1Bhw |  | IMPERISHABLE 'Oath Of Disgust' |
-# THE NOISE Presents | JULY 2025 Edition   [Better Noise Music]
-NMrg2KaAYjY |  | THE NOISE Presents |
-# Tom Angelripper / Sodom on the sound and recording of "The Arsonist" #sodom #thrashmetal #metal   [Steamhammer]
-0Ia4vYhADTk |  | Tom Angelripper / Sodom on the sound and recording of "The Arsonist" #sodom #thrashmetal #metal |
-# DISEMBODIMENT 'Infected To Rot' (Track Premiere from 'Spiral Crypts')   [Everlasting Spew Records]
-pzTtCdwe-ZM |  | DISEMBODIMENT 'Infected To Rot' |
-# THE NOISE presents | The Funeral Portrait - Greetings From Suffocate City Deluxe Feature Album   [Better Noise Music]
-x46RljoxpWQ |  | THE NOISE presents |
 # BraveWords Records Radio Special Brought to You By Doc Rock of Metal Shop 101   [BraveWords Records]
 hjjOm5eWc8k |  | BraveWords Records Radio Special Brought to You By Doc Rock of Metal Shop 101 |
 # Nad Sylvan on the meaning of 'Monumentata', the title track from the new solo album   [InsideOutMusicTV]
 m-mQPvhwpJo |  | Nad Sylvan on the meaning of 'Monumentata', the title track from the new solo album |
-# Tom Angelripper on "Witchhunter" by Sodom🔥#thrashmetal #metal #newmusic #sodom   [Steamhammer]
-yZN01mAHmgI |  | Tom Angelripper on "Witchhunter" by Sodom#thrashmetal #metal #newmusic #sodom |
 # ALCATRAZZ Island In The Sun (Reopened 2025) BraveWords Records   [BraveWords Records]
 l2vuoTr3uU4 |  | ALCATRAZZ Island In The Sun BraveWords Records |
-# THE NOISE Presents | June 2025 Edition   [Better Noise Music]
-6T8_Z448rJ8 |  | THE NOISE Presents |
 # Album Releases For May, 2025!   [Frontiers Music srl]
 D4Lz0tUFzCM |  | Album Releases For May, 2025! |
-# DISEMBODIMENT 'Spiral Crypts' (Track Premiere from 'Spiral Crypts')   [Everlasting Spew Records]
-QhZ_fcdQaXE |  | DISEMBODIMENT 'Spiral Crypts' |
 # Inside HIROE's Post Rock Pedalboard & Aluminum Baritone Guitar Setup (Eric Kusanagi)   [Pelagic Records]
 _Rn8J9oqfjI |  | Inside HIROE's Post Rock Pedalboard & Aluminum Baritone Guitar Setup (Eric Kusanagi) |
-# FERAL FORMS 'Sadistic Inner Hate' (Official Videoclip from 'Through Demonic Spell')   [Everlasting Spew Records]
-BSxV2b5yqFs |  | FERAL FORMS 'Sadistic Inner Hate' |
 # Pekko Käppi & K:H:H:L: Oi dai, dai! (Official Video)   [The Svart Records Channel]
 c3DSedoAUrI |  | Pekko Käppi & K:H:H:L: Oi dai, dai! |
-# Spock’s Beard celebrate 20 years of ‘Octane’ with its first ever vinyl release!   [InsideOutMusicTV]
-ns4XuGQTXPc |  | Spock’s Beard celebrate 20 years of ‘Octane’ with its first ever vinyl release! |
 # Sunniva: Mercurial Bloodstreams (Official Video)   [The Svart Records Channel]
 CdO6rFl0IXM |  | Sunniva: Mercurial Bloodstreams |
-# GOLEM OF GORE 'Regurgitated Entrails With Intense Mortification' (Track Premiere)   [Everlasting Spew Records]
-K_f6FXuMuKw |  | GOLEM OF GORE 'Regurgitated Entrails With Intense Mortification' |
 # Astral Experience   El Rincón del Miedo (Vídeo Oficial)   [Art Gates Records]
 YtnCqbn9QDs |  | Astral Experience El Rincón del Miedo (Vídeo Oficial) |
 # ➤ DELIRIOUS COMPULSION -☠(Promo 𝟐𝟎𝟐𝟓)☠   [ExtremeundergrounD SongS PremierE]
 TIkwYJIIgik |  | DELIRIOUS COMPULSION -☠(Promo 𝟐𝟎𝟐𝟓)☠ |
-# DISEMBODIMENT 'Stygian Overture' (Track Premiere from 'Spiral Crypts')   [Everlasting Spew Records]
-dkCZ03jfPQo |  | DISEMBODIMENT 'Stygian Overture' |
 # Jack Starr giving his new album Out Of The Darkness Part II the car stereo test.   [BraveWords Records]
 RkQRJlpyWyQ |  | Jack Starr giving his new album Out Of The Darkness Part II the car stereo test. |
 # CRYSTAL VIPER "The Cult" live (OFFICIAL VIDEO)   [LISTENABLE RECORDS]
@@ -574,16 +338,12 @@ oFJTehNsj_s |  | CRYSTAL VIPER "The Cult" live |
 h61wchQC5Hc |  | NHLFAN90 "MFD |
 # April 2025 Releases!   [Frontiers Music srl]
 NLaIulcxQ_E |  | April 2025 Releases! |
-# THE NOISE Presents | May 2025 Edition   [Better Noise Music]
-8MNhH0C5uVE |  | THE NOISE Presents |
 # WEDNESDAY 13 Chats Mid Death Crisis, Taime Downe Collab, and Scaring Parents | Napalm Records   [Napalm Records]
 cBkYuGGA0Yg |  | WEDNESDAY 13 Chats Mid Death Crisis, Taime Downe Collab, and Scaring Parents |
 # Spiritus Mortis: Great Live out now!   [The Svart Records Channel]
 6o77iudLCb4 |  | Spiritus Mortis: Great Live out now! |
 # Krypta: Lasipalatsi (Official Video)   [The Svart Records Channel]
 Q454bLT7zd0 |  | Krypta: Lasipalatsi |
-# ESCARNIUM 'Cancerous Abyss' (Track Premiere from 'Inexorable Entropy')   [Everlasting Spew Records]
-Y_xCbK8stqk |  | ESCARNIUM 'Cancerous Abyss' |
 # THUS SPOKE ZARATHUSTRA -SANTOSHA FEAT CAMERON ARGON (OFFICIAL VISUALIZER)   [Prosthetic Records]
 WQgEglAvUT8 |  | THUS SPOKE ZARATHUSTRA -SANTOSHA |
 # Rokets: Overload (Official Video)   [The Svart Records Channel]
@@ -598,12 +358,252 @@ XuiIQSedokg |  | GOLEM OF GORE 'Chronic Obstructive Caustic Vomit' w/ Tom/Haggus
 GPI19m61q-4 |  | Cleaning Women: 1984 |
 # ➤ UNWILLING MEDICAL PROCEDURE- Pipe of Perdition (I'd Rather Be Dead)-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟐𝟎𝟐𝟓)☠   [ExtremeundergrounD SongS PremierE]
 3up44iUyrUI |  | UNWILLING MEDICAL PROCEDURE- Pipe of Perdition (I'd Rather Be Dead)-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟐𝟎𝟐𝟓)☠ |
-# ESCARNIUM 'Revulsion Of Carbon' (Track Premiere from 'Inexorable Entropy')   [Everlasting Spew Records]
-5ZPhO8dtnJI |  | ESCARNIUM 'Revulsion Of Carbon' |
 # Veljessurma: Debut album “Haltioissaan” is coming in May!   [NATURMACHT]
 baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
+# ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s Everybody’s Live with John Mulaney 🤩   [Epitaph Records]
+Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s Everybody’s Live with John Mulaney |
+# Refused are F*cking Dead   [Epitaph Records]
+TD_MKcoCMkk |  | Refused are F*cking Dead |
+# February 2025 Releases!   [Frontiers Music srl]
+ldQEhKF6HE0 |  | February 2025 Releases! |
+# Rituel Noir : un avant-goût   [Les Acteurs de l'Ombre Productions]
+ub23xW3Ms0Y |  | Rituel Noir : un avant-goût |
+# Kovaa Rasvaa: Nokkakolari (Official Visualiser)   [The Svart Records Channel]
+es8xmIYRvmM |  | Kovaa Rasvaa: Nokkakolari |
+# Ghost World: Making Coffee   [The Svart Records Channel]
+h175ZxaMRyg |  | Ghost World: Making Coffee |
+# Spiritus Mortis: Feast Of The Lord (Official The Great Live Promo Video)   [The Svart Records Channel]
+7RCPJAPhvUo |  | Spiritus Mortis: Feast Of The Lord |
+# 🎤🔥 NEW SIGNING ALERT: WELCOME MEGADETH TO BLKIIBLK!   [BLKIIBLK]
+WmPK3eNi2cY |  | NEW SIGNING ALERT: WELCOME MEGADETH TO BLKIIBLK! |
+# Kissa: Kasvot maitopurkin kyljessä (Official Video)   [The Svart Records Channel]
+1lFVWkeiF9M |  | Kissa: Kasvot maitopurkin kyljessä |
+# Maestrick -"Agbara" (feat. Jim Grey) - Official Lyric Video   [Frontiers Music srl]
+I8oTLY2o_j0 |  | Maestrick -"Agbara" |
+# BRUIT ≤  DATA - MUSIC VIDEO -   [Pelagic Records]
+bD-gV13OnE0 |  | BRUIT ≤ DATA |
+# Ghost World: Making Coffee (Official Video)   [The Svart Records Channel]
+wjYndCRA5mM |  | Ghost World: Making Coffee |
+# Friendly men Chat   [Corpse Paint Records]
+6-wBTiMk9lg |  | Friendly men Chat |
+# Cleaning Women: Clean Up Your Body (2001)   [The Svart Records Channel]
+uKsWsiIz_sc |  | Cleaning Women: Clean Up Your Body |
+# Rokets: Bad Choices (Official Visualiser)   [The Svart Records Channel]
+7MYE5SFf8HU |  | Rokets: Bad Choices |
+# Apocalypse Orchestra release party   [Despotz Records]
+H1II-jKpIQQ |  | Apocalypse Orchestra release party |
+# Mary Ann Hawkins feat. Marko Haavisto: Yöjuna (Official Video)   [The Svart Records Channel]
+koJSq_yCrrA |  | Mary Ann Hawkins |
+# Cleaning Women: Ricewestern (2001)   [The Svart Records Channel]
+ut8mo246loU |  | Cleaning Women: Ricewestern |
+# The Snake: To Be Alone (Official Visualiser)   [The Svart Records Channel]
+r3stvc5PBnA |  | The Snake: To Be Alone |
+# January, 2025 Releases!   [Frontiers Music srl]
+6aHHqhvpK3I |  | January, 2025 Releases! |
+# Klaw- Swell (2025) // official Clip // El-Puerto-Records   [El Puerto Records]
+YIshkOldxZU |  | Klaw- Swell // |
+# Ontborg -Thorns Of Crimson Death (Dissection cover)   [Black Lion Records TV]
+rRJoOv31gj8 |  | Ontborg -Thorns Of Crimson Death (Dissection cover) |
+# BRUIT ≤ EPHEMERAL - MUSIC VIDEO -   [Pelagic Records]
+AIrb5oTlj0I |  | BRUIT ≤ EPHEMERAL |
+# Havukruunu: Havukruunu ja Talvenvarjo (Official Visualiser)   [The Svart Records Channel]
+XuB94zpEptU |  | Havukruunu: Havukruunu ja Talvenvarjo |
+# if Metal Genres had Football Teams   [The Circle Pit]
+J_OeGBMTwYc |  | if Metal Genres had Football Teams |
+# Kissa: Wayne's World (Official Video)   [The Svart Records Channel]
+Mzjkv_4vN0M |  | Kissa: Wayne's World |
+# The Snake: Sometimes (Official Visualiser)   [The Svart Records Channel]
+oHvCpE45Ts4 |  | The Snake: Sometimes |
+# if Metal Genres were Knights   [The Circle Pit]
+AVnmAopP4RY |  | if Metal Genres were Knights |
+# ELLIMIST Presents: Alien Civilizations! (A Short Film) Progressive Death Metal   [The Circle Pit]
+x7MsovGsdN4 |  | ELLIMIST Presents: Alien Civilizations! (A Short Film) Progressive Death Metal |
+# Sun Dont Shine “The Promise Song “ ad   [Corpse Paint Records]
+wXEk-oBiMaE |  | Sun Dont Shine “The Promise Song “ ad |
+# 10 Questions With withpaperwings | LCY Media   [Lawnchair Youth]
+V65W9slz1-E |  | 10 Questions With withpaperwings |
+# Bjørkø feat. Addi Tryggvason: Awakening / Vaka Loka (Official Video)   [The Svart Records Channel]
+A2Tz41iEOY4 |  | Bjørkø |
+# SUN DONT SHINE Hangs #kirkwindstein #kennyhickey #johnnykelly #toddstrange #typeonegative #crowbar   [Corpse Paint Records]
+SN3P10FAIzI |  | SUN DONT SHINE Hangs #kirkwindstein #kennyhickey #johnnykelly #toddstrange #typeonegative #crowbar |
+# Havukruunu: Tavastland (Official Video)   [The Svart Records Channel]
+bLVJ5SdGCes |  | Havukruunu: Tavastland |
+# NykyPost: Bicycle Day (Official Video)   [The Svart Records Channel]
+tJUrbt9XgbA |  | NykyPost: Bicycle Day |
+# 10 Questions With FEAR OF LOSS | LCY Media   [Lawnchair Youth]
+16Lk5fVG8FE |  | 10 Questions With FEAR OF LOSS |
+# April Art @Turock, Essen 🤘   [Reaper Entertainment]
+Gf5TwI7AMYs |  | April Art @Turock, Essen |
+# ONHEIL- My Evil Side (Official Music Video) 2024 | Black Lion Records   [Black Lion Records TV]
+B948yxZNaus |  | ONHEIL- My Evil Side 2024 |
+# KISSIN' BLACK 🌟 Spotlight feat. Matteo vDiva Fabbiani (Official Music Video 4K) 2024   [Metalapolis Records]
+zpbGflvEzAY |  | KISSIN' BLACK Spotlight 2024 |
+# Kissa: Jokainen maaliviiva (Official Visualizer)   [The Svart Records Channel]
+XnOYOh4Q6Ls |  | Kissa: Jokainen maaliviiva |
+# 10 Questions With CELL | LCY Media   [Lawnchair Youth]
+S1yrKlMueUk |  | 10 Questions With CELL |
+# DYNAZTY- Game of Faces (OFFICIAL MUSIC VIDEO)   [Nuclear Blast Records]
+f1UnL4OOsNY |  | DYNAZTY- Game of Faces |
+# Mary Ann Hawkins: Helsinki Surf City (Official Video)   [The Svart Records Channel]
+aHSjwzdoLek |  | Mary Ann Hawkins: Helsinki Surf City |
+# DISTANT- Acolytes Of Damnation (Feat. Alex Erian of Despised Icon) (OFFICIAL VIDEO)   [Century Media Records]
+FIKsflzqKw0 |  | DISTANT- Acolytes Of Damnation |
+# Rhett Forrester Dr. Dirty Live Red Deer, Canada 1992   [BraveWords Records]
+evIUaFbJ-pA |  | Rhett Forrester Dr. Dirty Live Red Deer, Canada 1992 |
+# 10 Questions With Frail Body | LCY Media   [Lawnchair Youth]
+_nMe_FEczJ0 |  | 10 Questions With Frail Body |
+# Your backstage pass to #NothingMore is here 🤘🎬 Don’t miss this Behind The Noise episode!   [Better Noise Music]
+a_lBeoQmcUk |  | Your backstage pass to #NothingMore is here Don’t miss this Behind The Noise episode! |
+# MAMMOTH GRINDER (Full Set Live at Underground Arts) September 8, 2024   [RelapseRecords]
+oZl8gUmAGzM |  | MAMMOTH GRINDER September 8, 2024 |
+# Zangoma: Chimbilimbili (Official Video)   [The Svart Records Channel]
+IhkptFMzG6U |  | Zangoma: Chimbilimbili |
+# ➤ STRIXSKOG (Slaughtered - Full EP)☠   [ExtremeundergrounD SongS PremierE]
+JDyc7SMKI8k |  | STRIXSKOG ☠ |
+# Neal Morse & The Resonance work on orchestral theme   [InsideOutMusicTV]
+kKabvz5sHow |  | Neal Morse & The Resonance work on orchestral theme |
+# October 2024 Releases: Fans Of The Dark, House Of Lords, CLEANBREAK, Radioactive, and more!   [Frontiers Music srl]
+Hme7CwF8cBA |  | October 2024 Releases: Fans Of The Dark, House Of Lords, CLEANBREAK, Radioactive, and more! |
+# 10 Questions With Delta Hate | LCY Media   [Lawnchair Youth]
+1ydTGMnnst0 |  | 10 Questions With Delta Hate |
+# WRAITH  = HORSES AND HOUNDS (LIVE AT REGGIES)   [Prosthetic Records]
+rNmzHAyo0QM |  | WRAITH = HORSES AND HOUNDS |
+# 10 Questions With Gimmick. | LCY Media   [Lawnchair Youth]
+VDVB8hfjyNo |  | 10 Questions With Gimmick. |
+# The Gates of Slumber: Embrace the Lie (Official Video)   [The Svart Records Channel]
+Y3c_e_ltrsA |  | The Gates of Slumber: Embrace the Lie |
+# Ingurgitating Oblivion "Uncreation’s whirring loom you ply with crippled fingers" Drums Playthrough   [Willowtip Records]
+1lwV9C_-dYA |  | Ingurgitating Oblivion "Uncreation’s whirring loom you ply with crippled fingers" Drums Playthrough |
+# Opium Warlords: Amazing Race (Official Video)   [The Svart Records Channel]
+BkJq6ds5JwI |  | Opium Warlords: Amazing Race |
+# September Releases including Stryper, Find Me, The Nail, SteelCity, Sinner's Blood, and Eclipse! 🔥   [Frontiers Music srl]
+OW624rgskCg |  | September Releases including Stryper, Find Me, The Nail, SteelCity, Sinner's Blood, and Eclipse! |
+# Zangoma: Party Freak (Official Visualiser)   [The Svart Records Channel]
+BB9MVBrn9Vg |  | Zangoma: Party Freak |
+# 10 Questions With Heavy//Hitter | LCY Media   [Lawnchair Youth]
+_VqGJnCO2fo |  | 10 Questions With Heavy//Hitter |
+# Video   [Sound Pollution Distribution]
+seXz6ue8mOE |  |  |
+# Prophets Of Addiction Superhero Out Now on BraveWords Records   [BraveWords Records]
+d_NcK00CVnc |  | Prophets Of Addiction Superhero Out Now on BraveWords Records |
+# 10 Questions With Corpse Pile | LCY Media   [Lawnchair Youth]
+O8pjJfk4f64 |  | 10 Questions With Corpse Pile |
+# Frontiers Rock Festival (Coming April 2025)!   [Frontiers Music srl]
+d_mYhUMADFY |  | Frontiers Rock Festival ! |
+# 10 Questions With Two-Piece | LCY Media   [Lawnchair Youth]
+5fXHguLlRzk |  | 10 Questions With Two-Piece |
+# 10 Questions With PeelingFlesh | LCY Media   [Lawnchair Youth]
+W56FlizbNR4 |  | 10 Questions With PeelingFlesh |
+# Rhett Forrester & Rob Robbins Hold On Out Now on BraveWords Records   [BraveWords Records]
+cL3PNKw8HL4 |  | Rhett Forrester & Rob Robbins Hold On Out Now on BraveWords Records |
+# Paul Di’Anno’s Warhorse Here Comes The Night Out Now on BraveWords Records   [BraveWords Records]
+OixdGp9sIW8 |  | Paul Di’Anno’s Warhorse Here Comes The Night Out Now on BraveWords Records |
+# 10 Questions With Torture | LCY Media   [Lawnchair Youth]
+2ddbjeKAez8 |  | 10 Questions With Torture |
+# IMPERIAL TRIUMPHANT- Eye Of Mars (OFFICIAL VIDEO)   [Century Media Records]
+58IvVWKjKZQ |  | IMPERIAL TRIUMPHANT- Eye Of Mars |
+# Opium Warlords: It Never Happened (Official Video)   [The Svart Records Channel]
+SZdJS4Rijcg |  | Opium Warlords: It Never Happened |
+# August releases including Jon Anderson, Mike Tramp,  Paralydium, Blue Oyster Cult, & Jim Peterik   [Frontiers Music srl]
+riOy4lc4UCg |  | August releases including Jon Anderson, Mike Tramp, Paralydium, Blue Oyster Cult, & Jim Peterik |
+# ANCIENT CURSE -Tunnel Vision (G-LOC Part 1) (2024) // official Clip // El-Puerto-Records   [El Puerto Records]
+67in1VNVplc |  | ANCIENT CURSE -Tunnel Vision (G-LOC Part 1) // |
+# Vulvodynia -The Randlord (Official Video)   [Unique Leader Records]
+AdCzPWP6-Us |  | Vulvodynia -The Randlord |
+# Ephialtes- Homo Deus (Official audio) 2024 | Black Lion Records   [Black Lion Records TV]
+AqLmu9FMIk4 |  | Ephialtes- Homo Deus 2024 |
+# Rhett Forrester & Rob Robbins Hold On Official Video - "The Complete Dr. Dirty Sessions 1992-1993"   [BraveWords Records]
+Sfm-Vl8do5o |  | Rhett Forrester & Rob Robbins Hold On |
+# Pekka Laine: Sorrow And Pain (feat. Jay Nemor) (Official Video)   [The Svart Records Channel]
+QpwMSzWtDlE |  | Pekka Laine: Sorrow And Pain |
+# Imperial Crystalline Entombment live at Hellfest Festival 2024   [Debemur Morti Productions]
+3PyiM8KSGdw |  | Imperial Crystalline Entombment live at Hellfest Festival 2024 |
+# Ceremony Of Silence "Perennial Incantation" Guitar Playthrough   [Willowtip Records]
+uYCahdPYjyc |  | Ceremony Of Silence "Perennial Incantation" Guitar Playthrough |
+# Opium Warlords: Feel The Strength (Official Video)   [The Svart Records Channel]
+i4DbVpCmQHY |  | Opium Warlords: Feel The Strength |
+# July releases including Mr. Big, Spektra, Palace, & Nikolo Kotsev's Nostradamus.   [Frontiers Music srl]
+cbYg4L9GJYU |  | July releases including Mr. Big, Spektra, Palace, & Nikolo Kotsev's Nostradamus. |
+# Lowen The Seed That Dreamed Of Its Own Creation   [Church Road Records]
+ZsNpA0Yohv4 |  | Lowen The Seed That Dreamed Of Its Own Creation |
+# It's the anniversary of one of our all-time favorite records 🥹🎂 #shorts   [Fearless Records]
+WXJCd0uk1PU |  | It's the anniversary of one of our all-time favorite records #shorts |
+# 12th July Releases ft Mr Big, Spektra and Palace   [Frontiers Music srl]
+sXWCmVrgM-Q |  | 12th July Releases |
+# Kissin' Dynamite Warehouse Stream   [Napalm Records]
+q1IkM53jIWA |  | Kissin' Dynamite Warehouse Stream |
+# Akem Manah -Dreich (Official Lyric Video) 2024 | Black Lion Records   [Black Lion Records TV]
+MAY6hRl-uf8 |  | Akem Manah -Dreich 2024 |
+# June Releases ft. Seven Spires, New Horizon, Issa, Sunbomb & Xeneris   [Frontiers Music srl]
+kcKWqdXVZ_8 |  | June Releases |
+# Drift into Black -The Great Machine Official Video | Black Lion Records   [Black Lion Records TV]
+NunL-hQM_TA |  | Drift into Black -The Great Machine |
+# CRIMSON GLORY Vocalist Travis Wills Offers a Sing Through of Some of the Band’s Classics.   [BraveWords Records]
+FzdAJaIigTM |  | CRIMSON GLORY Vocalist Travis Wills Offers a Sing Through of Some of the Band’s Classics. |
+# MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Jinjer, Poppy, ABR, Kittie + more!   [SUMERIAN]
+lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Jinjer, Poppy, ABR, Kittie + more! |
+# Aino & Hajonneet: Sid & Nancy (Official Video)   [The Svart Records Channel]
+-lb7GsXRHf0 |  | Aino & Hajonneet: Sid & Nancy |
+# Obnoxious Youth: Burning Savage (Official Video)   [The Svart Records Channel]
+lEk1T-Ik-xw |  | Obnoxious Youth: Burning Savage |
+# OU Dialogues Series Intro   [InsideOutMusicTV]
+eTUOm2eMEBg |  | OU Dialogues Series Intro |
+# DAWN OF EXISTENCE  -Marble Garden (Official Video) 2024 | Black Lion Records   [Black Lion Records TV]
+HtzL-SgRp_k |  | DAWN OF EXISTENCE -Marble Garden 2024 |
+# Another Nail For Your Coffin (Feat. Kublai Khan TX & Malevolence)   [lambofgodVEVO]
+dpY_1vZQd_g |  | Another Nail For Your Coffin |
+# Drift into Black -December (Official Video) Feat  ALYXX | Black Lion Records   [Black Lion Records TV]
+kfbbL8uRpsw |  | Drift into Black -December |
+# May Releases featuring Marty Friedman, Demon, FM, The Treatment and Anette Olzon   [Frontiers Music srl]
+PPCgVUKJv-M |  | May Releases |
+# Bonecarver -- Walking the Wire (ft. Kris Xenopoulos of Vulvodynia) (Official Video)   [Unique Leader Records]
+wITtNvJR7A4 |  | Bonecarver -- Walking the Wire |
+# Bonecarver -- Annihilation´s Creed [ft. David Simonich of Signs Of The Swarm] (Official Stream)   [Unique Leader Records]
+HvBZYA2l7Lg |  | Bonecarver -- Annihilation´s Creed |
+# Bonecarver -- Shadows Of Existence [ft Tyler Beam of TLTSOL] (Official Stream)   [Unique Leader Records]
+NQY8m_noFGU |  | Bonecarver -- Shadows Of Existence |
+# PEELINGFLESH -12 Gauge Autopsy [feat Ty Kill from CELL] (Official Stream)   [Unique Leader Records]
+af1ju8Q3LKU |  | PEELINGFLESH -12 Gauge Autopsy |
+# Kvaen | Inspirational Records   [Metal Blade Records]
+tpC4nkF5ygA |  | Kvaen |
+# 💥10% OFF 💥 *ALL ITEMS 💥 CODE IN VIDEO 💥NAPALM RECORDS 💥SHOP NOW! | Napalm Records   [Napalm Records]
+nF9oEUz3NnI |  | 10% OFF *ALL ITEMS CODE IN VIDEO NAPALM RECORDS SHOP NOW! |
+# Göden: Urania (Official Video)   [The Svart Records Channel]
+kLhefnb1kgc |  | Göden: Urania |
+# Aino & Hajonneet: Viimeiseen iltaan (Official Lyric Video)   [The Svart Records Channel]
+tMLSSo-S4AM |  | Aino & Hajonneet: Viimeiseen iltaan |
+# Missiles: Living In A Nuclear Town (Official Video)   [The Svart Records Channel]
+34f-90fkFhI |  | Missiles: Living In A Nuclear Town |
+# Listen to @ArchetypesCollide discuss how they joined the Fearless family 🖤   [Fearless Records]
+SoIVfhAwMwY |  | Listen to @ArchetypesCollide discuss how they joined the Fearless family |
+# Black Totem: The Witch (Official Video)   [The Svart Records Channel]
+OOLLjz5VtPM |  | Black Totem: The Witch |
+# Kozoria -Division (Official Video) 2024 | Black Lion Records   [Black Lion Records TV]
+pPGKX5w4uXc |  | Kozoria -Division 2024 |
+# April Releases ft. Blue Oyster Cult, Eclipse, About Us, Praying Mantis, Vanden Plas, King Zebra   [Frontiers Music srl]
+jrpW_9fcKX4 |  | April Releases |
+# CHVE 'Kalvarie' Mini Docu   [RelapseRecords]
+gdVj-hwrvUA |  | CHVE 'Kalvarie' Mini Docu |
+# Liam of @Windwakerofficial shares his favorite Fearless artists...which are yours? #Fearless30   [Fearless Records]
+PKNdgu-GsbE |  | Liam of @Windwakerofficial shares his favorite Fearless artists...which are yours? #Fearless30 |
+# Malevolent Creation   Demo 1989   [XtreemMusic]
+rUpyEwzxjXU |  | Malevolent Creation Demo 1989 |
+# FARGO: The Early Years (1979-1982)   [Steamhammer]
+j7ncEwHsTjw |  | FARGO: The Early Years |
+# Disloyal -The Black Pope (Official Video) 2024 | Black Lion Records   [Black Lion Records TV]
+kQl49Zhi2WA |  | Disloyal -The Black Pope 2024 |
+# LA Guns  "Over The Edge (Acoustic Mix) - Official Visualizer   [Frontiers Music srl]
+36I4p9OfUmg |  | LA Guns "Over The Edge (Acoustic Mix) |
+# Bonecarver -- Purgatory's Embrace (ft. Alan Grnja of Distant) [Official Video]   [Unique Leader Records]
+Vu0GFLZDklA |  | Bonecarver -- Purgatory's Embrace |
+# Introducing the Necrofier Echo Drive Guitar Pedal   [Season of Mist]
+Snuo3yiAG34 |  | Introducing the Necrofier Echo Drive Guitar Pedal |
+# 12th April Releases ft. Blue Öyster Cult, About Us, King Zebra   [Frontiers Music srl]
+Lx3gQMuwDqc |  | 12th April Releases |
+# Göden: In the Vale of the Fallen (official audio)   [The Svart Records Channel]
+iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 
-## À confirmer (20689 vidéos, 7882 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (23396 vidéos, 10559 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -616,7 +616,7 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
 #    49884  Malta  Death Metal/Crossover  [Split-up, 1999-2025]
-# Tarja (54 vidéos) :
+# Tarja (55 vidéos) :
 #    110710  Finland  Symphonic Metal/Rock, Neoclassical  [Active, 2004-present]
 # Polaris (51 vidéos) :
 #    3540348379  Brazil  Speed Metal  [Active, 2009-present]
@@ -636,8 +636,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # U.D.O. (46 vidéos) :
 #    342  Germany  Heavy Metal  [Active, 1987-1991, 1996-present]
 #    3540570819  Unknown  Raw Black Metal/Punk  [Active, N/A]
-# Inglorious (43 vidéos) :
-#    120580  Poland  Black Metal  [Active, 2002-present]
 # Slaves (43 vidéos) :
 #    3540507999  Canada  Thrash Metal  [Unknown, N/A]
 #    3540354927  Italy  Thrash Metal  [Changed name, 2000-2002, 2002-2005 (as Insane)]
@@ -649,6 +647,8 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    5227  Finland  Gothic Metal  [Split-up, 2000-2004]
 # Ildjarn (41 vidéos) :
 #    382  Norway  Black Metal/Ambient  [Split-up, 1991-2005]
+# Inglorious (40 vidéos) :
+#    120580  Poland  Black Metal  [Active, 2002-present]
 # Sharks (39 vidéos) :
 #    42062  Italy  Heavy Metal  [Split-up, 1982-1984]
 #    3540430901  Madagascar  Thrash Metal  [Unknown, 2006-?]
@@ -658,6 +658,8 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    3540495103  France  Melodic Heavy Metal  [Split-up, N/A]
 # Shakra (36 vidéos) :
 #    3540297148  Costa Rica  Melodic Death Metal/Metalcore  [Split-up, 2004-2013]
+# Gamma Ray (36 vidéos) :
+#    221  Germany  Power/Speed Metal  [Active, 1989-present]
 # Attila (35 vidéos) :
 #    2474  Netherlands  Heavy/Power Metal  [Active, ?-1983 (as Wells Fargo), 1983-present]
 #    13732  United States  Heavy Metal  [Split-up, 1983-1986]
@@ -784,8 +786,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    45088  Ukraine  Avant-garde Death Metal  [Changed name, 1992 (as Temptation), 1992-1997, 1997-? (as Graal)]
 #    19388  United States  Death/Thrash Metal  [Split-up, 1990-?]
 #    3540527041  Japan  Metalcore  [Changed name, 1997-2001, 2001-2004 (as Days of Oblivion)]
-# Gamma Ray (22 vidéos) :
-#    221  Germany  Power/Speed Metal  [Active, 1989-present]
 # MANEGARM (22 vidéos) :
 #    985  Sweden  Black/Folk/Viking Metal  [Active, 1995 (as Antikrist), 1995-present]
 # SERIOUS BLACK (22 vidéos) :
@@ -820,6 +820,10 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    77788  Germany  Heavy/Power Metal  [Split-up, 1986-?]
 # ZOMBI (21 vidéos) :
 #    3540530454  Belarus  Thrash Metal  [Unknown, 1986-?]
+# Revocation (21 vidéos) :
+#    78107  United States  Technical Death/Thrash Metal  [Active, 2000-2006 (as Cryptic Warning), 2006-present]
+#    3540272650  United Kingdom  Death Metal  [Changed name, 2006-2012, 2012-2013 (as Proskynesis)]
+#    104158  Sweden  Melodic/Atmospheric Death Metal  [Split-up, 1995-1998, 1998-? (as Revokation)]
 # MAYHEM (21 vidéos) :
 #    3540416842  Argentina  Heavy/Thrash Metal  [Split-up, 1988-1996]
 #    69786  Brazil  Thrash/Death Metal  [Changed name, 1986-1989, 1989-1997 (as The Mist), 2018-present (as The Mist)]
@@ -839,8 +843,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    75070  Germany  Thrash Metal  [Split-up, 1987-?]
 # The Dark Alamorte (21 vidéos) :
 #    3540481605  United States  Atmospheric Black/Death Metal/Deathcore  [Active, 2018-present]
-# DREAM THEATER (21 vidéos) :
-#    37  United States  Progressive Metal  [Active, 1985-1988 (as Majesty), 1988-present]
 # THE HELL (21 vidéos) :
 #    3540395795  Serbia  Death Metal  [Active, 2013-present]
 # Hardline (20 vidéos) :
@@ -848,10 +850,8 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    2591  Norway  Heavy Metal  [On hold, 1982-1983 (as Lipservice), 1983-2011]
 # Gravemind (20 vidéos) :
 #    3540265022  United Kingdom  Thrash Metal  [Split-up, 2007-?]
-# Revocation (20 vidéos) :
-#    78107  United States  Technical Death/Thrash Metal  [Active, 2000-2006 (as Cryptic Warning), 2006-present]
-#    3540272650  United Kingdom  Death Metal  [Changed name, 2006-2012, 2012-2013 (as Proskynesis)]
-#    104158  Sweden  Melodic/Atmospheric Death Metal  [Split-up, 1995-1998, 1998-? (as Revokation)]
+# DREAM THEATER (20 vidéos) :
+#    37  United States  Progressive Metal  [Active, 1985-1988 (as Majesty), 1988-present]
 # EDEN'S CURSE (20 vidéos) :
 #    102073  United Kingdom  Melodic Heavy/Power Metal/Hard Rock  [Active, 2006-2019, 2021-present]
 # PEELINGFLESH (19 vidéos) :
@@ -942,6 +942,8 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    35085  United Kingdom  Death Metal  [Split-up, 1998-2002]
 # EYES WIDE OPEN (17 vidéos) :
 #    3540392911  United States  Heavy Metal  [Split-up, 1991-2001]
+# IGNITE (17 vidéos) :
+#    5683  Australia  Power Metal  [Changed name, 1993-1997, 1997-present (as Draxsen)]
 # AENIMUS (17 vidéos) :
 #    3540364480  Sweden  Heavy/Thrash Metal  [Active, 2009-present]
 # THE AGONIST (17 vidéos) :
@@ -984,8 +986,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    3540449483  Germany  Melodic Heavy Metal/Hard Rock  [Active, 1972-1986 (as Cacumen), 1986-present]
 # TANKARD (16 vidéos) :
 #    535  Germany  Thrash Metal  [Active, 1982 (as Avenger), 1982-1983 (as Vortex), 1983-present]
-# IGNITE (16 vidéos) :
-#    5683  Australia  Power Metal  [Changed name, 1993-1997, 1997-present (as Draxsen)]
 # Alkaloid (16 vidéos) :
 #    3540392807  Germany  Progressive Death Metal  [Active, 2013-present]
 #    117874  Japan  Heavy Metal  [Split-up, 1984-1987, 2001]
@@ -1008,8 +1008,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    8696  Sweden  Power/Heavy Metal  [Active, 2001-present]
 # HAMMERFALL (16 vidéos) :
 #    201  Sweden  Heavy/Power Metal  [Active, 1993-present]
-# LACUNA COIL (16 vidéos) :
-#    124  Italy  Gothic Metal/Rock (early); Alternative Rock/Metal (later)  [Active, 1994-1995 (as Sleep of Right), 1995-1997 (as Ethereal), 1997-present]
 # CHILDREN OF BODOM (16 vidéos) :
 #    22  Finland  Melodic Death/Power Metal  [Active, 1993-1997 (as Inearthed), 1997-2019, 2025-present]
 # WALLS OF JERICHO (16 vidéos) :
@@ -1041,6 +1039,10 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    3540350792  United States  Melodic Death Metal  [Active, N/A]
 #    3540504966  Mexico  Depressive Black Metal  [Active, N/A]
 #    40500  United States  Death Metal  [Split-up, ?-? (as Empty), ?-?]
+# Lifelong (15 vidéos) :
+#    3540464476  Netherlands  Doom/Sludge Metal  [Active, N/A]
+# LACUNA COIL (15 vidéos) :
+#    124  Italy  Gothic Metal/Rock (early); Alternative Rock/Metal (later)  [Active, 1994-1995 (as Sleep of Right), 1995-1997 (as Ethereal), 1997-present]
 # AS I LAY DYING (15 vidéos) :
 #    75866  Austria  Melodic Doom/Death Metal  [Split-up, 1991-1995 (as Visceral Evisceration), 1995-1996]
 #    20825  United States  Metalcore  [Active, 1998-2000 (as Against the Mark), 2000 (as Life Once Lost), 2000-2014, 2017-present]
@@ -1115,8 +1117,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    3540572421  United States  Depressive Black Metal  [Active, 2023-present]
 # ACIDEZ (14 vidéos) :
 #    3540385494  Mexico  Hardcore Punk (early); Speed/Thrash Metal/Hardcore Punk (later)  [Active, 2003-present]
-# Lifelong (14 vidéos) :
-#    3540464476  Netherlands  Doom/Sludge Metal  [Active, N/A]
 # RANCID (14 vidéos) :
 #    3540508486  Netherlands  Heavy Metal  [Split-up, ?-1984 (as Highway), 1984-?]
 #    3540479583  United States  Death Metal/Goregrind  [Changed name, 2013-2015, 2015-2016 (as Bone Shard), 2016-present (as Mental Dissonance)]
@@ -1187,8 +1187,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    3540524419  United States  Black Metal  [On hold, 2010-2012 (as Korpvs Noktvrnvs), 2023-2024]
 # The Living End (13 vidéos) :
 #    94125  United States  Heavy Metal  [Split-up, N/A]
-# DORO (13 vidéos) :
-#    4220  United States  Heavy Metal  [Active, 1989-present]
 # AMOR (13 vidéos) :
 #    3540556674  Indonesia  Raw Black Metal  [Active, N/A]
 # CALL OF THE VOID (13 vidéos) :
@@ -1266,6 +1264,8 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Memoriam (12 vidéos) :
 #    3540419777  Cyprus  Melodic Death Metal  [Active, 2012-present]
 #    3540412502  United Kingdom  Death Metal  [Active, 2015-present]
+# DORO (12 vidéos) :
+#    4220  United States  Heavy Metal  [Active, 1989-present]
 # ZAIUS (12 vidéos) :
 #    25040  United States  Stoner Metal  [Active, 1999-present]
 #    3540493939  United Kingdom  NWOBHM/Heavy Metal/Hard Rock  [Split-up, 1979-1981, 1985]
@@ -1360,6 +1360,8 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # FINAL PRAYER (11 vidéos) :
 #    11805  United States  Death/Thrash Metal  [Split-up, N/A]
 #    3540495917  United States  Heavy Metal  [Split-up, N/A]
+# Recon (11 vidéos) :
+#    1655  United States  Progressive Heavy/Power Metal  [Split-up, 1987-1990, 2001, 2002-2007]
 # SWASHBUCKLE (11 vidéos) :
 #    45228  United States  Death/Thrash Metal  [Active, 2005-present]
 # INTO ETERNITY (11 vidéos) :
@@ -1400,10 +1402,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 #    3540364788  United States  Death/Doom Metal  [Active, 2013-present]
 # 9 DEAD (10 vidéos) :
 #    3540475947  United States  Brutal Death Metal/Deathcore  [Active, 2020-present]
-# TESTAMENT (10 vidéos) :
-#    3540520394  Czechia  Heavy/Groove Metal/RAC  [Split-up, 2002]
-#    3540491119  United Kingdom  Heavy Metal  [Split-up, 1982-1987]
-#    70  United States  Thrash Metal  [Active, 1983-1987 (as Legacy), 1987-present]
 # Hate Within (10 vidéos) :
 #    3540548268  International  Symphonic Deathcore  [Active, 2024-present]
 #    3540266435  Spain  Death/Thrash Metal  [Split-up, N/A]
@@ -1567,18 +1565,18 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # LOST SOCIETY (10 vidéos) :
 #    48751  Canada  Thrash Metal  [Split-up, 1989-?]
 #    3540341228  Finland  Thrash Metal (early); Groove/Nu-Metal/Metalcore (later)  [Active, 2010-present]
-# NAPALM DEATH (10 vidéos) :
-#    219  United Kingdom  Hardcore Punk (early); Grindcore/Death Metal (later)  [Active, 1981 (as Political Unrest), 1981 (as Civil Defence), 1981-present]
 # Beneath The Massacre (10 vidéos) :
 #    35773  Canada  Technical Death Metal/Deathcore  [Active, 2004-present]
 # DEVIL INSIDE (10 vidéos) :
 #    83087  Spain  Thrash/Death Metal  [Split-up, 2005-2012]
 #    3540296165  France  Heavy/Thrash Metal  [Split-up, 2003-2010]
+# 3 INCHES OF BLOOD (10 vidéos) :
+#    8571  Canada  Power/Heavy Metal  [Active, 1999-2015, 2023-present]
 
-## Vidéos confirmées par chanson : 27573
+## Vidéos confirmées par chanson : 28579
 
-## Groupes introuvables sur Metal Archives (6902) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
-# Dance Gavin Dance (353 vidéos)
+## Groupes introuvables sur Metal Archives (11214) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+# Dance Gavin Dance (354 vidéos)
 # I See Stars (143 vidéos)
 # Asking Alexandria (142 vidéos)
 # OF MICE & MEN (140 vidéos)
@@ -1589,8 +1587,8 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Periphery (107 vidéos)
 # Wolves At The Gate (100 vidéos)
 # Memphis May Fire (100 vidéos)
+# Mayday Parade (100 vidéos)
 # The Devil Wears Prada (99 vidéos)
-# Mayday Parade (99 vidéos)
 # Papa Roach (96 vidéos)
 # Bad Omens (94 vidéos)
 # Palaye Royale (93 vidéos)
@@ -1602,6 +1600,7 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Sleeping With Sirens (84 vidéos)
 # Oceans Ate Alaska (81 vidéos)
 # LORD OF THE LOST (80 vidéos)
+# Carlisle Jones (80 vidéos)
 # PUNISHABLE ACT (78 vidéos)
 # The Word Alive (76 vidéos)
 # TO THE GRAVE (75 vidéos)
@@ -1609,21 +1608,20 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Currents (74 vidéos)
 # Holding Absence (73 vidéos)
 # Stick To Your Guns (73 vidéos)
-# Carlisle Jones (73 vidéos)
 # Palisades (71 vidéos)
 # MARATHONMANN (67 vidéos)
 # STEVE HACKETT (66 vidéos)
 # Eidola (66 vidéos)
 # FOR THE FALLEN DREAMS (65 vidéos)
+# Fit For A King (64 vidéos)
 # Like Moths To Flames (64 vidéos)
 # We Came As Romans (63 vidéos)
-# Fit For A King (63 vidéos)
 # Wage War (63 vidéos)
+# As It Is (63 vidéos)
 # The Color Morale (63 vidéos)
 # Motion City Soundtrack (62 vidéos)
 # Ice Nine Kills (62 vidéos)
 # The Ghost Inside (62 vidéos)
-# As It Is (62 vidéos)
 # Starbenders (61 vidéos)
 # Touché Amoré (61 vidéos)
 # Cory Marks (61 vidéos)
@@ -1632,21 +1630,22 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Pierce the Veil (57 vidéos)
 # Silent Planet (57 vidéos)
 # Sixx:A.M. (57 vidéos)
-# DON BROCO (55 vidéos)
+# DON BROCO (56 vidéos)
 # JINJER (55 vidéos)
 # Chelsea Grin (55 vidéos)
 # The Summer Set (55 vidéos)
 # The Funeral Portrait (54 vidéos)
+# STATUS QUO (54 vidéos)
 # The World is a Beautiful Place & I am No Longer Afraid to Die (54 vidéos)
 # ANY GIVEN DAY (52 vidéos)
-# Night Riots (52 vidéos)
 # Knuckle Puck (51 vidéos)
 # Fire From The Gods (51 vidéos)
-# Circa Survive (50 vidéos)
+# Circa Survive (51 vidéos)
 # POLAR (49 vidéos)
 # Emarosa (49 vidéos)
 # Chon (49 vidéos)
 # OF VIRTUE (48 vidéos)
+# Night Riots (48 vidéos)
 # Man Overboard (48 vidéos)
 # Slimeball Mk (47 vidéos)
 # Hands Like Houses (47 vidéos)
@@ -1658,6 +1657,7 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Dave Hause (45 vidéos)
 # Eths (45 vidéos)
 # Dirty Heads (44 vidéos)
+# Foreigner (44 vidéos)
 # Varials (44 vidéos)
 # ANNISOKAY (44 vidéos)
 # 156/Silence (44 vidéos)
@@ -1674,13 +1674,16 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Falling In Reverse (42 vidéos)
 # Between The Buried And Me (42 vidéos)
 # Through Fire (42 vidéos)
-# Earth Groans (42 vidéos)
+# Eva Under Fire (41 vidéos)
 # In This Moment (41 vidéos)
+# THE NOISE Presents (41 vidéos)
+# Movements (41 vidéos)
 # NERORGASMO (41 vidéos)
+# Earth Groans (41 vidéos)
 # Eat Your Heart Out (41 vidéos)
 # Converge (40 vidéos)
 # ANCHORS & HEARTS (40 vidéos)
-# Movements (40 vidéos)
+# The NOISE (40 vidéos)
 # The Menzingers (40 vidéos)
 # ALEX MOFA GANG (40 vidéos)
 # The Jealous Sound (40 vidéos)
@@ -1688,7 +1691,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Norma Jean (39 vidéos)
 # Phinehas (39 vidéos)
 # The Early November (39 vidéos)
-# STATUS QUO (38 vidéos)
 # Tilian (38 vidéos)
 # Get Scared (38 vidéos)
 # THE DILLINGER ESCAPE PLAN (38 vidéos)
@@ -1706,11 +1708,9 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Mestis (36 vidéos)
 # Thomas Giles (36 vidéos)
 # ANTICOPS (36 vidéos)
-# Eva Under Fire (35 vidéos)
 # Exist Immortal (35 vidéos)
 # Spiritbox (35 vidéos)
 # Bound in Fear (35 vidéos)
-# PURE REASON REVOLUTION (35 vidéos)
 # Black Veil Brides (35 vidéos)
 # ERRA (35 vidéos)
 # Silverstein (35 vidéos)
@@ -1726,13 +1726,12 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # PORT NOIR (33 vidéos)
 # The Last Ten Seconds of Life (33 vidéos)
 # GOTTHARD (33 vidéos)
+# PURE REASON REVOLUTION (33 vidéos)
 # THE OKLAHOMA KID (33 vidéos)
 # ENGST (33 vidéos)
 # Pattern-Seeking Animals (33 vidéos)
 # Volumes (33 vidéos)
 # Des Rocs (32 vidéos)
-# Foreigner (32 vidéos)
-# The NOISE (32 vidéos)
 # Sevendust (32 vidéos)
 # Real Friends (32 vidéos)
 # From First To Last (32 vidéos)
@@ -1746,6 +1745,7 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Architects (31 vidéos)
 # Lonely Robot (31 vidéos)
 # Cold Collective (31 vidéos)
+# Set It Off (31 vidéos)
 # Parkway Drive (31 vidéos)
 # PVRIS (31 vidéos)
 # ABANDON ALL SHIPS (31 vidéos)
@@ -1753,7 +1753,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Sirens & Sailors (31 vidéos)
 # iwrestledabearonce (31 vidéos)
 # Before Their Eyes (31 vidéos)
-# THE FLOWER KINGS (30 vidéos)
 # Nytt Land (30 vidéos)
 # AVRALIZE (30 vidéos)
 # Nad Sylvan (30 vidéos)
@@ -1762,7 +1761,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Blue Öyster Cult (30 vidéos)
 # Too Close To Touch (30 vidéos)
 # Jonathan Davis (30 vidéos)
-# Set It Off (30 vidéos)
 # KEN mode (30 vidéos)
 # THE HEADLINES (30 vidéos)
 # Kingdom Of Giants (29 vidéos)
@@ -1771,6 +1769,7 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # My Ticket Home (29 vidéos)
 # Troopers DVD: Rücksichtslos & Geisteskrank (29 vidéos)
 # Lower Than Atlantis (29 vidéos)
+# THE FLOWER KINGS (28 vidéos)
 # Big Big Train (28 vidéos)
 # OUR MIRAGE (28 vidéos)
 # Dååth (28 vidéos)
@@ -1781,6 +1780,7 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # NOVELISTS (28 vidéos)
 # ELECTRIC CALLBOY (28 vidéos)
 # VENUES (27 vidéos)
+# LONG DISTANCE CALLING (27 vidéos)
 # Kublai Khan TX (27 vidéos)
 # Kingsmen (27 vidéos)
 # Danny Elfman (27 vidéos)
@@ -1797,17 +1797,20 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # THECITYISOURS (26 vidéos)
 # Justin Courtney Pierre (26 vidéos)
 # The Frights (26 vidéos)
+# Lisa Stansfield (26 vidéos)
 # In Hearts Wake (26 vidéos)
 # Tribute to Dead Can Dance (26 vidéos)
 # Peggio Punx (26 vidéos)
 # Frank Turner (26 vidéos)
+# Alice Cooper (25 vidéos)
 # BLACKTOOTHED (25 vidéos)
 # Oh, Sleeper (25 vidéos)
 # REIGNING TV (25 vidéos)
 # Story Of The Year (25 vidéos)
 # The HU (25 vidéos)
 # Haste The Day (25 vidéos)
-# LONG DISTANCE CALLING (25 vidéos)
+# H.E.A.T (25 vidéos)
+# The Damned (25 vidéos)
 # SUBWAY TO SALLY (25 vidéos)
 # DREGG (25 vidéos)
 # PROFILER (25 vidéos)
@@ -1829,6 +1832,7 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Poppy (24 vidéos)
 # Windwaker (24 vidéos)
 # AVIANA (24 vidéos)
+# Perfect Plan (24 vidéos)
 # LiL Lotus (24 vidéos)
 # Black Orchid Empire (24 vidéos)
 # Royal Thunder (24 vidéos)
@@ -1850,7 +1854,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Electric Mob (23 vidéos)
 # Biohazard (23 vidéos)
 # Ye Banished Privateers (23 vidéos)
-# Perfect Plan (23 vidéos)
 # Seventh Crystal (23 vidéos)
 # FOUR STROKE BARON (23 vidéos)
 # Kill The Lights (23 vidéos)
@@ -1866,6 +1869,7 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # INFECTED RAIN (22 vidéos)
 # Joel Hoekstra's 13 (22 vidéos)
 # Caskets (22 vidéos)
+# Thotcrime (22 vidéos)
 # Bring Me The Horizon (22 vidéos)
 # THE TANGENT (22 vidéos)
 # E-AYE (22 vidéos)
@@ -1876,8 +1880,10 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # THE PARIAH (22 vidéos)
 # Celebrating Jon Lord (22 vidéos)
 # MAVIS (21 vidéos)
+# Chez Kane (21 vidéos)
 # HALF ME (21 vidéos)
 # MATRIARCHS (21 vidéos)
+# Issa (21 vidéos)
 # VICIOUS RAIN (21 vidéos)
 # Creye (21 vidéos)
 # Impure Wilhelmina (21 vidéos)
@@ -1885,7 +1891,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # J.B.O. (21 vidéos)
 # DEEZ NUTS (21 vidéos)
 # OUR HOLLOW, OUR HOME (21 vidéos)
-# Thotcrime (21 vidéos)
 # Oceano (21 vidéos)
 # Sylvaine (21 vidéos)
 # Revolution Saints (21 vidéos)
@@ -1901,8 +1906,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # Burden of a Day (21 vidéos)
 # Harem Scarem (20 vidéos)
 # Watch Out Stampede (20 vidéos)
-# Chez Kane (20 vidéos)
-# Issa (20 vidéos)
 # Adult Mom (20 vidéos)
 # Skarlett Riot (20 vidéos)
 # Diamond Construct (20 vidéos)
@@ -1916,7 +1919,6 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # The Drowned God (20 vidéos)
 # Plague Vendor (20 vidéos)
 # SNOW BURIAL (20 vidéos)
-# Lisa Stansfield (20 vidéos)
 # Obey The Brave (20 vidéos)
 # Every Avenue (20 vidéos)
 # Teenage Time Killers (20 vidéos)
@@ -1948,21 +1950,23 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # PHIILOSOPHER (19 vidéos)
 # Monte Pittman (19 vidéos)
 # Forever The Sickest Kids (19 vidéos)
+# City In the Sea (19 vidéos)
 # Stone Sour (19 vidéos)
 # Dead Silence Hides My Cries (19 vidéos)
 # Misser (19 vidéos)
+# Jim Peterik & World Stage (18 vidéos)
 # Miles Ross (18 vidéos)
 # CORELEONI (18 vidéos)
 # Plain White T's (18 vidéos)
 # The Alan Parsons Symphonic Project (18 vidéos)
 # OH HIROSHIMA (18 vidéos)
-# H.E.A.T (18 vidéos)
 # HERIOT (18 vidéos)
 # Keith Wallen (18 vidéos)
 # LLNN (18 vidéos)
 # GÖSTA BERLINGS SAGA (18 vidéos)
 # Satan Takes A Holiday (18 vidéos)
 # W.E.T. (18 vidéos)
+# The Treatment (18 vidéos)
 # ONE MORNING LEFT (18 vidéos)
 # Timelost (18 vidéos)
 # Martin Rubashov (18 vidéos)
@@ -1972,16 +1976,35 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # BUCKCHERRY (18 vidéos)
 # Valleyheart (18 vidéos)
 # Milestones (18 vidéos)
-# Dead Letter Circus (18 vidéos)
-# ALL FOR NOTHING (18 vidéos)
-# At The Drive In (18 vidéos)
-# Punk Goes Pop Vol. 6 (18 vidéos)
-# City In the Sea (18 vidéos)
-# Circle of Contempt (18 vidéos)
 
-## Vidéos ignorées automatiquement (63379) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (66984) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         how epic do you want this music video to be?   [The Circle Pit]  K2D8onmWJPU
+# album complet AETHER REALM - Season of Bloodshed (Full Album Stream)  | Napalm Records   [Napalm Records]  7oVgXeoSIYc
+# short         TUMMY HURTS "TOPPING OR SIDE" OUT NOW!   [SLAM WORLDWIDE]  JgIuaC_xLq4
+# short         THEIGNS & THRALLS – Songs To Get Drunk To (Acoustic EP) #folkmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  qaD7zRmrvxw
+# short         @icesealedeyes - 'Comfort=)' taken from their new EP 'Tape II: Beyond Wounds' I OUT NOW 🗡️   [Arising Empire]  eTZOVf_BopA
+# short         Which name is your favorite? Rent or buy BUTTHOLE SURFERS: THE HOLE TRUTH AND NOTHING BUTT now. 🎸   [SUMERIAN]  v25sOUotOMY
+# short         @VENUESofficial - 'SHEEN' OUT NOW 🔥   [Arising Empire]  6aypuheeiX8
+# short         METATRONE - Fuori Dal Tempio #powermetal #christianmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  1IYrgBTbzE8
+# interview     Salma Hayek Pinault interviews Beth de Araújo, writer and director of JOSEPHINE—only in theaters now   [SUMERIAN]  TT5OXY-bbik
+# coulisses     The mood of the song. On screen 🔥SEVEN KINGDOMS - Behind The Scenes   [Reigning Phoenix Music]  T1rKWUt93Kc
+# short         What a magical night at CLUB SUPERNOVA! 🪩⭐️ New Diamante album SUPERNOVA - Jan 8th💙✨   [SUMERIAN]  t1GI7-6bJfs
+# interview     Josephine (2026) | Salma Hayek Pinault Interviews Director Beth de Araújo   [SUMERIAN]  qkYbjFJnx0U
+# short         @ACCVSED - 'Hollow Spine' OUT NOW ❌   [Arising Empire]  RFcwPzRr4mM
+# short         MAVIS launched pre-orders for their new album CHRYSALIS! #metalcore #newalbum   [Arising Empire]  8B55Mq9_dfY
+# short         Alfonzetti - "Going For The Kill" (YT Shorts)   [Frontiers Music srl]  B-EN-Mp3-L0
+# short         Archon Angel - "Bloodline"  (YT Shorts)   [Frontiers Music srl]  TfZqD9XLzGs
+# coulisses     Dissonance, layer by layer 🎥 SEVEN KINGDOMS - Behind The Scenes   [Reigning Phoenix Music]  Of9JAI4dA3k
+# short         Dalton - "Rock Will Never Die" (YT Shorts)   [Frontiers Music srl]  mIDmTq5JoJY
+# short         Happy birthday to Marcus D'Angelo of Claustrofobia! #Claustrofobia #BrazilMetal #DeathThrash   [M-Theory Audio]  W7_A9lwErjE
+# short         .WHITEHOT. "CHARLATAN" OUT NOW!   [SLAM WORLDWIDE]  BZvs1SIsd9I
+# album complet Grafvitnir - Útgarðr (Full Album Premiere)   [Black Metal Promotion]  MDXuMqRgstg
+# short         The Number One Guitar Solo of the 21. Century   [earMUSIC]  ziEQJSCG858
+# short         Lotura - Nothing Pure ⚫️ // OUT NOW!   [Art Gates Records]  r3P1DLM0rE8
+# short         BLOOD INCANTATION | STARSPAWN (10TH ANNIVERSARY EDITION) | OUT NOW   [Century Media Records]  5bOzvm69IrA
 # short         DISSOCIATED "SELF-TITLED" OUT NOW!   [SLAM WORLDWIDE]  gREtT6piVnE
 # album complet DISSOCIATED - SELF-TITLED [OFFICIAL ALBUM STREAM] (2026) SW EXCLUSIVE   [SLAM WORLDWIDE]  3BXNj5NGISk
+# short         #metal #drums   [Sparrows Metal]  FxDAmaSP5FE
 # short         STORM FORCE share the story behind the song I Wasn’t Finished Loving You.   [BraveWords Records]  EF3mxqQG3iY
 # short         CARNIVXROUS "FALL CREEK" OUT NOW!   [SLAM WORLDWIDE]  Cx2n8J9X3_g
 # short         Migliaia di App… ma il METRONOMO? 🎸 Il Mindset del Chitarrista #Shorts   [Pier Gonella Jam]  TJFIySmOpok
@@ -2022,8 +2045,10 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # album complet Nordjevel - Damnous (Full Album Premiere)   [Black Metal Promotion]  FIVErMi_utc
 # short         OFFICIAL MUSIC VIDEO FOR "BREAK FREE" BY #GORODA, #THEREDJUMSUITAPPARATUS AND #SALIVA IS HERE!   [Judge & Jury]  LxsbM7cI3rE
 # short         Cruzada - Muerte 💀// YA DISPONIBLE   [Art Gates Records]  HYJNFzq-bUc
+# short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  VoPvCRpga74
 # short         the search for undiscovered death metal bands   [The Circle Pit]  kG8_QIul9kc
 # short         BIGBANG - GiiiRIP | METAL VERSION #bigbang #kpop #kpopcover   [Arsafes]  kzsP10P6Zzo
+# short         "Rock me Vienna" Guitar Experience 2027 #guitarlesson  #gitarrenunterricht #guitar #metalriffs   [Victor Smolski]  H9_LqGj0aQw
 # short         Put back the fractures and build a better shell. 'Reflection' - Holding Absence   [SUMERIAN]  b9RTJCJzOqg
 # short         We Are Symbolical short part 1 #deathmetal #extrememetal #metalhead #polishmetal #symbolical   [Symbolical Band]  XmnHqkX9qEI
 # short         Nevermore x Blue Medusa   [NEVERMORE Official ]  hneE3Gxa5nI
@@ -2047,6 +2072,8 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # short         F.O.A.D. Records’ December 2026 releases   [F.O.A.D. Records]  2xSHaD9I4OE
 # short         Typical Black Metal vocalist 😁 love this buddy / #metalmemes #blackmetal #atmosphericblackmetal   [Withered Land & Olga Kann]  gp5uBzjBfBA
 # short         RITUAL KILLER "BLOOD & CLAY" (FT. NATE LOWERY OF BACKSLIDE) OUT NOW!   [SLAM WORLDWIDE]  _bjheQ9IuxA
+# short         New stuff from the Lair #metal #drums   [Sparrows Metal]  S5aJjb74Lg8
+# short         #recap Playing our show in Kolding - DENMARK #europeantour Thanks to everyone   [Eshtadur ]  g4QP3foUIf8
 # short         these riffs have me ready to go on a mf quest 🧙‍♂️   [The Circle Pit]  apTwYLh6DQY
 # short         Meridian Veil - The Last Garden   [Season of Mist]  jjwbgm1Z6_8
 # short         @starsetonline | [r e v e l a t 1 0 n s] | 0ut n0w   [Fearless Records]  Q9b7cofNDOg
@@ -2125,6 +2152,7 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # short         @Parkwaydriveofficial’s live album ‘HOME live at the Sydney Opera House’ is out now 🎻   [Epitaph Records]  UeUqIVyyD-0
 # short         Move over, Mariah 🙂‍↕️🙂‍↕️   [Better Noise Music]  aUJEIeh-FL8
 # short         We’re getting in our feels with @IPrevailBand and their stripped version of “Annihilate Me”⛓️‍💥   [Fearless Records]  FaHGQNVeGBo
+# short         New stuff on the way #metal #drums   [Sparrows Metal]  UieoA9qu37A
 # short         The best gifts don’t fit under the tree🎄🖤   [Better Noise Music]  RtubbwgoluQ
 # short         when heavy music makes you lose control of your face 😡   [The Circle Pit]  Qd1ZPEqf5vs
 # short         MY PALE COMRADE, Burghers Brewing x GWAR. Fresh cans and draft at all Burghers locations tomorrow   [GWAR]  uvCIP9dZEGI
@@ -2165,6 +2193,7 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # short         EPIC BLACK METAL you've been looking for for so long... Right? #blackmetal #epicblackmetal #metal   [Withered Land & Olga Kann]  IqWvtc28e_g
 # short         VREID x The Norwegian National Opera & Ballet | Tons of Rock 2027   [Vreid]  7DDoAPTuGZY
 # album complet Arctora - Dressed In Golden Sunlight (Full Album)   [Art Gates Records]  kwtX0Pl25Nk
+# short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal #drums   [Sparrows Metal]  p9KrdvDkXLc
 # short         if this riff was an energy drink... 😬   [The Circle Pit]  YvHnno5CUUE
 # short         PRE-ORDER our new album When Ashes Remain out JAN 29th on CD and Digital via Black Lion Records   [Drift Into Black]  HS_Z5fWBrCo
 # short         PRE-ORDER our new album When Ashes Remain out JAN 29th on CD and Digital via Black Lion Records   [Drift Into Black]  GN5BOXHhCUU
@@ -2176,7 +2205,7 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # short         December 3, 2026   [Drift Into Black]  zDAWWaoOhCM
 # album complet STAGNANT CESSPOOL - EYE FOR AN EYE [OFFICIAL ALBUM STREAM] (2026) SW EXCLUSIVE   [SLAM WORLDWIDE]  mxeeBOXxMm8
 # short         STAGNANT CESSPOOL "EYE FOR AN EYE" OUT NOW!   [SLAM WORLDWIDE]  LCB6tmwhCBU
-# short         Cadaver plays “...In Pains” | Coming Soon   [Cadaver]  sAgKt3-Jopw
+# annonce       Cadaver plays “...In Pains” | Coming Soon   [Cadaver]  sAgKt3-Jopw
 # short         Republicans are going to fix Medicare??   [Zeke Sky]  fX7Jay9bDXU
 # short         “Evil Eyes” sets the stage for Evolution and lets you know exactly what you're in for 🎶   [Elegant Weapons Band]  PSmtw82R8XM
 # short         FOR YOUR CONSIDERATION: MELODIC BLACK METAL ALBUM OF THE YEAR #MelodicBlackMetal #OldMoon   [M-Theory Audio]  cBV19wd3h1Y
@@ -2226,11 +2255,13 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # short         Algorithm believes you like EPIC BLACK METAL. Is it true? #blackmetal #atmosphericblackmetal   [Withered Land & Olga Kann]  PV-stPDpSHI
 # short         ‘THE SHADOWS WE BURIED’ OUT NOW 🌑   [Crownshift Official]  PAj0OzPOcIc
 # direct        Toundra Live Stream   [Toundra Official]  8UBB9MXPYeA
+# annonce       New stuff coming soon! #metal #drums   [Sparrows Metal]  bON1-wrqcVo
 # short         We're not real, all four of us are ai and made up. If you've seen us live... No you didn't." 😅   [Of The Fallen]  1g6zMFgTB7o
 # short         Tis the season to TURN IT UP‼️ Search Better Noise Music wherever you listen.   [Better Noise Music]  P2MnfffOQEQ
 # short         WORMURMUR "VALKENBERG'S KEY" OUT NOW!   [SLAM WORLDWIDE]  5pjzRJjM-LQ
 # short         FOR YOUR CONSIDERATION: HARDCORE EP OF THE YEAR #Hardcore #LAHardcore #Cutthroat #CutthroatLA   [M-Theory Audio]  Ff8yKuEjZDA
 # short         If only Lindsey Graham was here   [Zeke Sky]  HpgV-npLzLY
+# short         "Crestfallen" Streaming on Spotify and all music platforms #metal   [Sparrows Metal]  JUajjhlwhpw
 # short         Metal merch for you / WITHERED LAND - Atmospheric Black Metal #atmosphericblackmetal #blackmetal   [Withered Land & Olga Kann]  L9gIk3iwRUk
 # short         Drowning so it seems, your mouth is full of poison. ‘Mouthful Of Poison XXV’ - Kittie   [SUMERIAN]  46s1v0WZIDE
 # short         “Hymns in Dissonance” live from Toronto, ON   [Whitechapel]  Ml1m4HIfNi0
@@ -2247,36 +2278,3 @@ baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # short         Vienna tonight, and here comes your daily message from the Night Flight Tour Control! ✈️   [The Night Flight Orchestra]  4H5bUDldA8c
 # short         No one does it like we do it🔥 ‘Hits Like Home’ - BONESUK   [SUMERIAN]  o4ATh3Tiw00
 # short         New Single Monkey Mind out on Dec 11th.   [DUST↯BOLT ]  NEAoY6eQWr0
-# album complet DISTANT – Into Despair (Full Album Stream)   [Century Media Records]  lWZLi7S38t8
-# album complet DISTANT | INTO DESPAIR | FULL ALBUM VISUALIZER   [Century Media Records]  W3Fh2OEZqiA
-# short         BVRIED "TRVE VIOLENCE" OUT NOW!   [SLAM WORLDWIDE]  y6S6QdPWLu0
-# short         System Shock - Lester 🎭 // OUT NOW!   [Art Gates Records]  zcWlqxlUZLg
-# short         Throwback to our summer. First stop: lucca comics and games 🔥   [Grailknights Official]  aaqjpMsP5QA
-# short         Mechanism of Loss, tomorrow. #thehaloeffect   [The Halo Effect]  BrikFIA45_c
-# interview     Neal Morse & The Resonance - River of Light (Band Interview Pt.4)   [InsideOutMusicTV]  Acso55J7bNI
-# short         “SELF AFFIRMATIONS” by @winonafighter  is out now   [riserecords]  c-sjoYUSsg0
-# short         Back in Bohemia, writing songs for Album V. #Shorts   [Disillusion]  zJpIrS70qT8
-# short         Did Jensen just call Trump a traitor??   [Zeke Sky]  IerHp_w3nyw
-# short         Joel hitting those Christmas drums! (Day2/25)   [Majestica]  Jd01LJ5XoFg
-# short         Take Trump’s name off everything   [Zeke Sky]  9NAnr07MIgw
-# short         Canadian Black Metal! Arctos Live 2026 #blackmetal #metal #canadianmetal   [Arctos]  QP7HcTiRChc
-# short         Full video out now on Defecto's YT. 🔥 #defecto #newmusic   [Nicklas Sonne]  Ba0NH59wSaY
-# short         “ASCENSION” is OUT! And the NEW ALBUM ⚡️   [Apotheus]  FfKzBChgGsA
-# short         Defecto - "Event Horizon" (YT Shorts)   [Frontiers Music srl]  mwJ325ch1G8
-# short         Tomorrow, 'The Shadows We Buried' will rise. Pre-save now 🌑   [Crownshift Official]  qzT2F6c8XeY
-# short         FOR YOUR CONSIDERATION: SYMPHONIC BLACK METAL ALBUM OF THE YEAR #SymphonicBlackMetal   [M-Theory Audio]  S3w3K3hdQyk
-# album complet Beltez - Beltez (Full Album premiere)   [Black Metal Promotion]  c4EsYzZ7Lr0
-# short         WATCH "IT COMES IN III'S" TODAY! #shorts #lyricnoel #cagefightldn #judgeandjury   [Judge & Jury]  EZ6I5EYgeXM
-# short         And now here we are.   [Atlas Pain]  YrKHM5okQgk
-# short         🇪🇸 Madrid, what an awesome night! Thank you so much!   [PAIN]  K_GrmcD8WpY
-# short         @StormOrchestra will be playing their first ever headline shows around Europe this upcoming April!   [Mascot Records]  xbY4ZxN-t00
-# short         Ticket sale has started! Go to www.within-temptation.com/tour for yours! ❤️‍🔥 #tour #livemusic   [Within Temptation]  _cRW-ap_3jg
-# short         New album “The Complex Permutation” Private Release Party (Full  👉🏻 Related video)   [Apotheus]  tANrA54mK-0
-# short         it never died...   [Ritual Servant]  wd8lLph9gmc
-# short         Beautiful Melodic Guitar Solo 🎸 | Emotional Lead Guitar LIVE Mastercastle | Princess of Love #Shorts   [Pier Gonella Jam]  k1Ui0FAoZ98
-# short         While it’s getting  colder and darker outside, a special light from Italy is shining ever brighter.   [Alterium]  uBnyRgg4k_8
-# short         final brain cell trying to process how heavy this is 🥴   [The Circle Pit]  fYawOCksckI
-# short         🤘🏽ZLIVE ON TOUR🤘🏽   [BLOODHUNTER]  TETDB1k9Alk
-# short         Any fans of Epic Medieval Black Metal with atmospheric keys? #blackmetal #metalband #medieval   [Withered Land & Olga Kann]  I_vhQke5p9U
-# short         😤 #lambofgod #metal #metalmusic   [Lamb of God]  TqtQoK8mDno
-# short         METATRONE - Il Mio Dolore #powermetal #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  2TowHx6WuKE
