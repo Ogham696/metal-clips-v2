@@ -11,6 +11,10 @@ BRACKETS = re.compile(r"[(\[{【（][^()\[\]{}【】（）]{0,80}[)\]}】）]")
 FEAT = re.compile(r"[(\[]?\b(?:feat\.?|ft\.?|featuring)\s+([^)\]\-–—|]+)[)\]]?", re.I)
 TRAIL = re.compile(r"[\s\-–—:|]*(?:official\s+)?(?:music\s+|lyric\s+|animated\s+)?(?:video|clip|visuali[sz]er|audio|lyrics?)\s*$", re.I)
 DASH = re.compile(r"\s+[-–—―]\s+")
+# « Groupe | Titre Official Video (Réalisateur…) » (ex. earMUSIC) : tout ce qui suit la mention « Official Video » n'est pas le titre
+VIDEO_TAIL = re.compile(r"\s*[|\-–—:]*\s*\b(?:official\s+(?:music\s+|lyric\s+|animated\s+|lyrics?\s+)?(?:video|clip|visuali[sz]er|audio)|lyric\s+video|music\s+video|visuali[sz]er|official\s+audio)\b.*$", re.I)
+# deuxième partie d'un titre « X | Y » qui est un label / une chaîne, pas un titre de chanson
+LABELISH = re.compile(r"\b(?:records?|recordings|label|entertainment|media|productions?|distribution|promotions?|agency|tv|channel|merch|store|shop|pre-?orders?|out now)\b|\bmusic$", re.I)
 QUOTED = re.compile(r"^(.+?)\s+[“\"‘«„](.+?)[”\"’»“]\s*$")
 
 # flèches / triangles « play » / émojis décoratifs de certains titres (ex. « ▶ Groupe ➤ Titre ») : pas de la ponctuation de nom de groupe
@@ -93,6 +97,12 @@ def analyze(title, channel="", band_channel=False, band_name=""):
     t = BRACKETS.sub(lambda mm: " " if NOISE.search(mm.group(0)) else mm.group(0), t)
     # « Titre | Label » : on garde la partie avant la barre verticale
     parts = [p for p in re.split(r"\s+[|｜]\s+", t) if squash(p)]
+    bar_band = bar_song = ""
+    if len(parts) >= 2 and not band_channel and not DASH.search(parts[0]) and not QUOTED.match(squash(parts[0])):
+        # « Groupe | Titre (| Official Video) » : barre verticale utilisée comme séparateur groupe / titre
+        cand = squash(TRAIL.sub("", squash(VIDEO_TAIL.sub("", squash(parts[1])))))
+        if cand and not LABELISH.search(cand):
+            bar_band, bar_song = squash(parts[0]), strip_quotes(cand)
     if parts:
         t = parts[0]
     t = squash(TRAIL.sub("", squash(t)))
@@ -115,7 +125,9 @@ def analyze(title, channel="", band_channel=False, band_name=""):
             band, song = squash(d[0]), strip_quotes(d[1])
         else:
             q = QUOTED.match(t)
-            if q:
+            if bar_band and bar_song:
+                band, song = bar_band, bar_song
+            elif q:
                 band, song = squash(q.group(1)), strip_quotes(q.group(2))
             else:
                 song = strip_quotes(t)
