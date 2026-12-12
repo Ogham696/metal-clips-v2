@@ -34,7 +34,7 @@ import fetch_channels as F
 import mc_common as C
 from progress import Progress
 
-CHANNEL_URL = re.compile(r"^https?://(?:www\.|m\.)?youtube\.com/(@[^/?#\s]+|channel/UC[\w-]{22}|c/[^/?#\s]+|user/[^/?#\s]+)(?:[/?#].*)?$", re.I)
+CHANNEL_URL = re.compile(r"^https?://(?:www\.|m\.|[a-z]{2}\.)?youtube\.com/(@[^/?#\s]+|channel/UC[\w-]{22}|c/[^/?#\s]+|user/[^/?#\s]+)(?:[/?#].*)?$", re.I)
 SUFFIXES = ("official", "band", "music", "metal", "tv", "yt", "channel", "tube", "topic", "vevo", "officiel", "oficial")
 MONTHLY_DAYS = 30           # un passage API de rattrapage par mois et par chaîne
 RETRY_ERROR_DAYS = 14       # chaîne introuvable : on réessaie après ce délai
@@ -51,7 +51,7 @@ def nk(s):
 RESERVED = {"watch", "playlist", "results", "feed", "embed", "shorts", "live", "hashtag", "channel", "user", "c", "post", "about", "premium",
             "gaming", "music", "podcasts", "redirect", "attribution_link", "oembed", "s", "t", "v", "clip", "playables", "intl", "tv",
             "movies", "channels", "account", "reporthistory", "howyoutubeworks", "t", "kids", "yt", "supported_browsers"}
-OLD_URL = re.compile(r"^https?://(?:www\.|m\.)?youtube\.com/([A-Za-z0-9._-]{3,100})/?(?:[?#].*)?$", re.I)      # ancienne adresse : youtube.com/nom
+OLD_URL = re.compile(r"^https?://(?:www\.|m\.|[a-z]{2}\.)?youtube\.com/([A-Za-z0-9._-]{3,100})/?(?:[?#].*)?$", re.I)      # ancienne adresse : youtube.com/nom
 
 
 def channel_url(raw):

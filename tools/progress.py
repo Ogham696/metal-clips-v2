@@ -88,7 +88,7 @@ class Progress:
 
     def clear(self):
         if self.live and self.drawn:
-            self.out.write(f"\x1b[{self.drawn}F\x1b[J")      # remonte au début du bloc et l'efface
+            self.out.write(f"\x1b[{self.drawn}A\r\x1b[J")      # remonte au début du bloc et l'efface
             self.drawn = 0
 
     # ---- événements
