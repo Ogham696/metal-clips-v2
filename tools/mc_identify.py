@@ -15,6 +15,7 @@ DASH = re.compile(r"\s+[-–—―]\s+")
 VIDEO_TAIL = re.compile(r"\s*[|\-–—:]*\s*\b(?:official\s+(?:music\s+|lyric\s+|animated\s+|lyrics?\s+)?(?:video|clip|visuali[sz]er|audio)|lyric\s+video|music\s+video|visuali[sz]er|official\s+audio)\b.*$", re.I)
 # deuxième partie d'un titre « X | Y » qui est un label / une chaîne, pas un titre de chanson
 LABELISH = re.compile(r"\b(?:records?|recordings|label|entertainment|media|productions?|distribution|promotions?|agency|tv|channel|merch|store|shop|pre-?orders?|out now)\b|\bmusic$", re.I)
+QUOTED_SQ = re.compile(r"^(.+?)\s+'(.+?)'\s*$")            # Groupe 'Titre' (apostrophes droites, seulement si séparées par des espaces)
 QUOTED = re.compile(r"^(.+?)\s+[“\"‘«„](.+?)[”\"’»“]\s*$")
 
 # flèches / triangles « play » / émojis décoratifs de certains titres (ex. « ▶ Groupe ➤ Titre ») : pas de la ponctuation de nom de groupe
@@ -65,6 +66,14 @@ def detect_ignore(low):
     return ""
 
 
+def quoted_without_tail(t):
+    """« Groupe "Titre" Official Music Video (Réalisateur) » : on retire ce qui suit le titre entre guillemets, puis on réessaie."""
+    u = VIDEO_TAIL.sub("", t)
+    u = re.sub(r"(?<=[”\"’»])\s*[(\[][^()\[\]]*[)\]]\s*$", "", u)
+    u = re.sub(r"[\s\-–—:|]+$", "", u)
+    return QUOTED.match(re.sub(r"\s+", " ", u).strip())
+
+
 def squash(s):
     return re.sub(r"\s+", " ", s or "").strip(" \t-–—:|·•")
 
@@ -106,6 +115,12 @@ def analyze(title, channel="", band_channel=False, band_name=""):
     if parts:
         t = parts[0]
     t = squash(TRAIL.sub("", squash(t)))
+    # « Groupe 'Titre' - Official Music Video (Réalisateur) » : tout ce qui suit « Official … Video » est retiré
+    m = VIDEO_TAIL.search(t)
+    if m and m.start() > 0 and re.search(r"official", m.group(0), re.I):
+        t = squash(t[: m.start()])
+    # « Groupe "Titre" from "Album" » : la mention de l'album est retirée
+    t = squash(re.sub(r"(?<=[”\"’»])\s+(?:taken\s+)?from\s+(?:the\s+)?(?:\w+\s+)?[“\"‘«„][^”\"’»]*[”\"’»]?\s*$", "", t, flags=re.I))
     # « PREMIERE - Groupe - Titre » : une étiquette de chaîne en tête de titre est retirée
     segs = DASH.split(t)
     if len(segs) >= 3 and re.fullmatch(r"(?:\W*(?:world |extreme |metal |exclusive |official |video )*(?:premiere|premiere!?|exclusive|stream|new song|new video)\W*)", segs[0].strip(), re.I):
@@ -124,9 +139,11 @@ def analyze(title, channel="", band_channel=False, band_name=""):
         if len(d) == 2 and squash(d[0]) and squash(d[1]):
             band, song = squash(d[0]), strip_quotes(d[1])
         else:
-            q = QUOTED.match(t)
+            q = QUOTED.match(t) or QUOTED_SQ.match(t)
             if bar_band and bar_song:
                 band, song = bar_band, bar_song
+            elif not q and (q2 := quoted_without_tail(t)):
+                band, song = squash(q2.group(1)), strip_quotes(q2.group(2))
             elif q:
                 band, song = squash(q.group(1)), strip_quotes(q.group(2))
             else:
