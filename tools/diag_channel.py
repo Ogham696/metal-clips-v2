@@ -4,6 +4,7 @@ Où sont passées les vidéos d'une chaîne ? Compare ce qui est en base avec ce
 
     python diag_channel.py earMUSIC                      # bilan de la chaîne dont le nom contient « earMUSIC »
     python diag_channel.py earMUSIC --find "once human"  # + liste des vidéos dont le titre contient ce texte, avec leur état
+    python diag_channel.py earMUSIC --review 60          # + liste des titres illisibles (pour trouver les formats à apprendre)
     python diag_channel.py earMUSIC --yt                 # + compare avec le total annoncé par YouTube (coûte 1 unité de quota)
 
 Ne modifie rien.
@@ -19,6 +20,7 @@ def main():
     ap = argparse.ArgumentParser(description="Bilan des vidéos d'une chaîne : en base, affichées, ignorées, à vérifier.")
     ap.add_argument("chaine", help="nom (ou partie du nom) de la chaîne YouTube, ou son identifiant UC…")
     ap.add_argument("--find", default="", help="liste les vidéos dont le titre contient ce texte")
+    ap.add_argument("--review", type=int, nargs="?", const=40, default=0, metavar="N", help="liste N titres illisibles de la chaîne (40 par défaut)")
     ap.add_argument("--yt", action="store_true", help="compare avec le total annoncé par YouTube (1 unité de quota)")
     a = ap.parse_args()
 
@@ -61,6 +63,13 @@ def main():
             r = recs.get(i, {})
             etat = {"ok": "affichée" + (f" → groupe {r.get('ma_id')}" if r.get("ma_id") else " (sans groupe)"), "review": "TITRE ILLISIBLE"}.get(r.get("status"), "ignorée : " + str(r.get("ignore")))
             print(f"  {v.get('published', '')[:10]}  {etat:38s} {v.get('title')}")
+
+    if a.review:
+        bad = [(i, v) for i, v in mine.items() if (recs.get(i) or {}).get("status") == "review"]
+        bad.sort(key=lambda x: x[1].get("published", ""), reverse=True)
+        print(f"\nTitres illisibles ({len(bad)} au total), les {min(a.review, len(bad))} plus récents :")
+        for i, v in bad[:a.review]:
+            print(f"  {v.get('published', '')[:10]}  {v.get('title')}")
 
     if a.yt:
         import fetch_channels as F
