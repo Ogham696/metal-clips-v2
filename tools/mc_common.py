@@ -150,7 +150,7 @@ def records():
             by_channel[bc["id"]] = {"band_channel": True, "band_name": bc.get("name", ""), "band_id": bid}
     out = []
     for vid, v in videos.items():
-        ch = by_channel.get(v.get("channel_id"), {})
+        ch = by_channel.get(v.get("channel_id")) or by_channel.get(v.get("via")) or {}      # via : publiée par une autre chaîne (VEVO…) mais listée par la chaîne suivie
         a = ident.analyze(v.get("title", ""), v.get("channel", ""), bool(ch.get("band_channel")), ch.get("band_name", ""))
         rec = {"id": vid, "title": v.get("title", ""), "channel": v.get("channel", ""), "published": v.get("published", ""),
                "duration": v.get("duration"), "embeddable": v.get("embeddable", True), "source": v.get("source", "channel"),

@@ -62,7 +62,7 @@ def main():
         for i, v in sorted(hits, key=lambda x: x[1].get("published", ""), reverse=True)[:60]:
             r = recs.get(i, {})
             etat = {"ok": "affichée" + (f" → groupe {r.get('ma_id')}" if r.get("ma_id") else " (sans groupe)"), "review": "TITRE ILLISIBLE"}.get(r.get("status"), "ignorée : " + str(r.get("ignore")))
-            print(f"  {v.get('published', '')[:10]}  {etat:38s} {v.get('title')}")
+            print(f"  {v.get('published', '')[:10]}  {etat:38s} {v.get('title')}  [{i} · {v.get('channel')}{' · via ' + v['via'] if v.get('via') else ''}]")
 
     if a.review:
         bad = [(i, v) for i, v in mine.items() if (recs.get(i) or {}).get("status") == "review"]

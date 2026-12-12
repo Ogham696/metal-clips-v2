@@ -200,10 +200,74 @@ def update(bid, st, api, videos, full=False):
         st["api_checked"] = C.today()
     else:
         new = poll_rss(st, api, videos)
+    for r in new:                                    # vidéo publiée par une autre chaîne (ex. KornVEVO) mais listée par la chaîne du groupe
+        if st.get("id") and r.get("channel_id") and r["channel_id"] != st["id"]:
+            r["via"] = st["id"]
     if api:
         st["full_done"] = True           # sans clé d'API, seul le flux RSS a été lu : l'historique reste à faire
     st["last_run"] = C.today()
     return new
+
+
+def repair_via(args):
+    """Relit la liste des vidéos de chaque chaîne suivie (sans détails : 1 unité par 50 vidéos) et marque `via`
+    sur les vidéos publiées par une AUTRE chaîne (ex. KornVEVO sur la chaîne officielle de Korn)."""
+    key = C.api_key()
+    if not key:
+        print("Il faut la clé d'API YouTube pour cette réparation.")
+        return 1
+    api = F.Api(key)
+    state = C.load_json(C.BAND_CHANNELS_FILE)
+    videos = C.load_json(C.VIDEOS_FILE)
+    todo = [b for b, st in state.items() if st.get("status") == "ok" and st.get("id") and not st.get("via_done")]
+    if args.only:
+        q = args.only.lower()
+        todo = [b for b in todo if q == b.lower() or q in (state[b].get("name") or "").lower()]
+    print(f"Réparation « via » : {len(todo)} chaîne(s) à relire (1 unité de quota par page de 50 vidéos).")
+    prog = Progress("Chaînes relues", len(todo))
+    tagged, since = 0, 0
+
+    def save():
+        C.save_json(C.BAND_CHANNELS_FILE, {**C.load_json(C.BAND_CHANNELS_FILE), **{b: state[b] for b in state if state[b].get("via_done")}})
+        if tagged:
+            C.save_json(C.VIDEOS_FILE, videos)
+
+    stopped = ""
+    try:
+        for bid in todo:
+            if args.max_units and api.units >= args.max_units:
+                stopped = f"limite de {args.max_units} unités atteinte : relance la même commande pour continuer."
+                break
+            st = state[bid]
+            prog.start(st.get("name") or bid)
+            n, token = 0, ""
+            try:
+                while True:
+                    ids, token = api.playlist_page("UU" + st["id"][2:], token)
+                    for i in ids:
+                        v = videos.get(i)
+                        if v and v.get("channel_id") and v["channel_id"] != st["id"] and not v.get("via"):
+                            v["via"] = st["id"]
+                            n += 1
+                    if not token:
+                        break
+                st["via_done"] = True
+            except F.ApiError as err:
+                prog.log(f"[{st.get('name')}] erreur : {' '.join(str(err).split())[:100]}", err=True)
+            tagged += n
+            prog.finish_item(st.get("name") or bid, n, "vidéo rattachée")
+            since += 1
+            if since >= SAVE_EVERY:
+                save()
+                since = 0
+    except SystemExit as e:
+        save()
+        prog.close()
+        print("Quota YouTube épuisé : relance la même commande demain pour continuer.", file=sys.stderr)
+        return e.code or 3
+    save()
+    prog.close(f"Terminé : {tagged} vidéo(s) rattachée(s) à la chaîne du groupe qui les liste. {stopped}")
+    return 0
 
 
 # ---------------------------------------------------------------- programme
@@ -213,7 +277,10 @@ def main():
     ap.add_argument("--limit", type=int, default=400, help="nouvelles chaînes (examen + historique complet) traitées au plus par lancement ; les relevés RSS quotidiens ne sont pas limités (0 = sans limite)")
     ap.add_argument("--max-units", type=int, default=600, help="quota YouTube utilisé au plus par lancement (1 appel = 1 unité)")
     ap.add_argument("--only", help="ne traite que le groupe (ID Metal Archives ou morceau du nom) correspondant")
+    ap.add_argument("--repair-via", action="store_true", help="réparation (une fois) : relie aux chaînes de groupes les vidéos publiées par une autre chaîne (VEVO…) ; coûte environ 1 unité par 50 vidéos")
     args = ap.parse_args()
+    if args.repair_via:
+        return repair_via(args)
 
     cands, bad = candidates()
     state = C.load_json(C.BAND_CHANNELS_FILE)
