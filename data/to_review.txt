@@ -603,7 +603,7 @@ Lx3gQMuwDqc |  | 12th April Releases |
 # Göden: In the Vale of the Fallen (official audio)   [The Svart Records Channel]
 iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 
-## À confirmer (23396 vidéos, 10559 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (23548 vidéos, 10589 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -643,7 +643,7 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    123292  Mexico  Melodic Death Metal  [Active, N/A]
 # Marty Friedman (42 vidéos) :
 #    1682  United States  Progressive Rock/Metal, Shred  [Active, 1987-present]
-# Grayscale (41 vidéos) :
+# Grayscale (42 vidéos) :
 #    5227  Finland  Gothic Metal  [Split-up, 2000-2004]
 # Ildjarn (41 vidéos) :
 #    382  Norway  Black Metal/Ambient  [Split-up, 1991-2005]
@@ -680,12 +680,16 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3540471009  Italy  Gothic/Black Metal  [Unknown, 2016-?]
 #    3540388132  United States  Doom/Stoner Metal/Rock  [Split-up, 2012-2015]
 #    3540473519  United States  Black Metal  [Split-up, ?-2020]
+# TOMBS (32 vidéos) :
+#    3540372249  United States  Black/Post-Metal  [Active, 2007-present]
 # LEAVES' EYES (31 vidéos) :
 #    26706  Germany  Symphonic Metal  [Active, 2003-present]
-# TOMBS (31 vidéos) :
-#    3540372249  United States  Black/Post-Metal  [Active, 2007-present]
 # CRIPPLE BASTARDS (30 vidéos) :
 #    3540391015  Italy  Noisecore (early); Grindcore (later)  [Active, 1987-1988 (as Grimcorpses), 1988-present]
+# The Kindred (30 vidéos) :
+#    4425  Australia  Melodic Death/Gothic Metal  [Split-up, ?-1993 (as Malleus Maleficarum), 1993-2000]
+#    3540507865  United Kingdom  Thrash/Speed/Death Metal  [Changed name, 1989-1990, 1990-1992 (as Salem Orchid), 1992-1993 (as Salem Orchid), 1995 (as Salem Orchid)]
+#    3540546958  United States  Thrash/Groove Metal  [Split-up, N/A]
 # RHAPSODY OF FIRE (29 vidéos) :
 #    32  Italy  Symphonic Power Metal  [Active, 1993-1995 (as Thundercross), 1995-2006 (as Rhapsody), 2006-present]
 # KADAVAR (29 vidéos) :
@@ -702,6 +706,8 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3540539198  Germany  Heavy Metal  [Active, 1994-1998, 2013-present]
 # EKTOMORF (28 vidéos) :
 #    3540481693  Hungary  Nu-Metal, Groove Metal/Hardcore  [Active, 1993-present]
+# DEEP PURPLE (27 vidéos) :
+#    1178  United Kingdom  Heavy Metal/Hard Rock  [Active, 1967-1968 (as Roundabout), 1968-1976, 1984-present]
 # THE PROPHECY 23 (27 vidéos) :
 #    85158  Germany  Thrash Metal  [Active, 2001-present]
 # Vulvodynia (27 vidéos) :
@@ -733,6 +739,8 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # Spite (24 vidéos) :
 #    3540348476  International  Black Metal/Punk  [Changed name, 2007-2019, 2019-present (as Τέλος)]
 #    3540366151  United States  Black Metal  [Active, 2010-present]
+# EDGE OF PARADISE (24 vidéos) :
+#    3540308172  Brazil  Progressive Metal  [Changed name, 2008-2013, 2013-2014 (as Innerfact)]
 # ARKONA (24 vidéos) :
 #    67894  Czechia  Heavy Metal/Hard Rock  [Unknown, 2004-?]
 #    3197  Poland  Black Metal  [Active, 1993-present]
@@ -754,12 +762,8 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3540471143  United Kingdom  NWOBHM/Heavy Metal/Hard Rock  [Changed name, 1981-1988, 1988-1993 (as St. Hellier)]
 #    7377  United States  Heavy/Power Metal  [Changed name, 1978-1985, 1985-1988 (as Tension), 2011-present (as Tension)]
 #    3540459513  Poland  Heavy Metal  [Active, 2018-2021 (as Deuce), 2021-present]
-# DEEP PURPLE (23 vidéos) :
-#    1178  United Kingdom  Heavy Metal/Hard Rock  [Active, 1967-1968 (as Roundabout), 1968-1976, 1984-present]
 # A-Z (23 vidéos) :
 #    1325  United Kingdom  NWOBHM/Heavy Metal  [Changed name, 1979-1982, 1982 (as Aurora)]
-# EDGE OF PARADISE (23 vidéos) :
-#    3540308172  Brazil  Progressive Metal  [Changed name, 2008-2013, 2013-2014 (as Innerfact)]
 # Benighted (23 vidéos) :
 #    7447  Croatia  Progressive Melodic Black Metal  [Split-up, 1997-2003]
 #    3752  France  Black/Death Metal (early); Brutal Death Metal/Grindcore (later)  [Active, 1998-present]
@@ -773,6 +777,8 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3540576621  Unknown  Melodic Death Metal  [Split-up, N/A]
 # After The Burial (23 vidéos) :
 #    101594  United States  Progressive Metalcore/Deathcore/Djent  [Active, 2004-present]
+# Cannibal Corpse (23 vidéos) :
+#    186  United States  Death Metal  [Active, 1988-present]
 # BRAINSTORM (23 vidéos) :
 #    9670  Brazil  Progressive Power/Thrash Metal  [Changed name, 1993-2001, 2001-present (as Overmind)]
 #    7021  Bulgaria  Death Metal  [Split-up, 1994-2000, 2000-2001 (as Brainstorm Project)]
@@ -796,12 +802,6 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    387  Italy  Melodic Power/Folk Metal  [Active, 1997-present]
 # MORS PRINCIPIUM EST (22 vidéos) :
 #    6494  Finland  Melodic Death Metal  [Active, 1999-present]
-# Cannibal Corpse (22 vidéos) :
-#    186  United States  Death Metal  [Active, 1988-present]
-# The Kindred (22 vidéos) :
-#    4425  Australia  Melodic Death/Gothic Metal  [Split-up, ?-1993 (as Malleus Maleficarum), 1993-2000]
-#    3540507865  United Kingdom  Thrash/Speed/Death Metal  [Changed name, 1989-1990, 1990-1992 (as Salem Orchid), 1992-1993 (as Salem Orchid), 1995 (as Salem Orchid)]
-#    3540546958  United States  Thrash/Groove Metal  [Split-up, N/A]
 # Legend (22 vidéos) :
 #    3540284564  France  Heavy Metal  [Split-up, N/A]
 #    46533  France  Heavy/Power Metal  [Active, 1986-1990, 2020-present]
@@ -885,6 +885,10 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # COLORBLIND (18 vidéos) :
 #    3540463454  France  Groove Metal  [Active, 2014-present]
 #    63275  Sweden  Power Metal  [Changed name, 1986-1989 (as Metal Mercy), 1989-1992 (as Anona), 1992-1994 (as Ten Feet Tall), 1994-2002, 2020-present (as Metal Mercy)]
+# SAGA (18 vidéos) :
+#    79693  Mexico  Progressive Metal  [Active, 2006-present]
+#    58837  Romania  Gothic/Black Metal  [Split-up, 1996-1998 (as Emptiness), 1998-?]
+#    3540425107  Russia  Melodic Heavy Metal  [On hold, 2014-present]
 # CABAL (18 vidéos) :
 #    3540481071  Ecuador  Metalcore  [Active, 2007-present]
 #    4711  Finland  Groove Metal  [On hold, 2000-present]
@@ -928,10 +932,6 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # Holy Grail (18 vidéos) :
 #    3540294870  United States  Heavy/Power Metal  [Split-up, 2008 (as Sorcerer), 2008-2022]
 #    3540419042  Russia  Melodic Heavy Metal  [Active, 2003-present]
-# SAGA (17 vidéos) :
-#    79693  Mexico  Progressive Metal  [Active, 2006-present]
-#    58837  Romania  Gothic/Black Metal  [Split-up, 1996-1998 (as Emptiness), 1998-?]
-#    3540425107  Russia  Melodic Heavy Metal  [On hold, 2014-present]
 # COSMOPHOBE (17 vidéos) :
 #    3540475701  United States  Technical/Progressive Death Metal/Deathcore  [Active, 2020-present]
 # Corroded (17 vidéos) :
@@ -1068,6 +1068,8 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3484  United States  Melodic Death Metal/Metalcore  [Active, 1995-present]
 # HOUR OF PENANCE (15 vidéos) :
 #    10433  Italy  Technical/Brutal Death Metal  [Active, 1999-present]
+# Extreme (14 vidéos) :
+#    12023  Czechia  Death Metal  [Active, 1988-1993, 1996-present]
 # Der Weg einer Freiheit (14 vidéos) :
 #    3540275159  Germany  Black Metal  [Active, 2009-present]
 # Masterplan (14 vidéos) :
@@ -1077,6 +1079,20 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3540577468  United States  Technical Deathcore  [Active, N/A]
 # SENNA (14 vidéos) :
 #    3540410979  Malaysia  Heavy Metal/Hard Rock  [Active, 1995-present]
+# THUNDER (14 vidéos) :
+#    102755  Brazil  Black Metal  [Active, 2004-present]
+#    50428  Czechia  Heavy Metal  [Split-up, 1999-?]
+#    102697  France  Heavy Metal/Hard Rock  [Split-up, 1984-1990]
+#    35899  France  Black Metal  [Split-up, ?-2003]
+#    3051  Germany  Heavy Metal  [Split-up, 1981-1985]
+#    41870  Italy  Heavy Metal  [Changed name, 1982-?, ?-? (as Schwartz)]
+#    42256  Poland  Pagan Black Metal  [Split-up, 1994-?]
+#    3540426260  Sweden  Melodic Heavy Metal/Hard Rock  [Split-up, 1987-1989]
+#    96100  United States  Heavy/Power Metal  [Split-up, 1986-1987 (as Cutthroat), 1987-?]
+#    3540458904  United Kingdom  Heavy/Stoner Metal  [Active, N/A]
+#    54077  Sweden  Power Metal  [Split-up, 1999-?]
+#    3540328564  Colombia  Heavy Metal  [Split-up, 2007-?, 2016-2022]
+#    107939  United States  Heavy Metal  [Split-up, 1978-1980]
 # Black Swan (14 vidéos) :
 #    8710  Finland  Melodic Black Metal  [On hold, 1995-present]
 #    121053  France  Heavy/Power Metal  [Split-up, 1988-?]
@@ -1085,6 +1101,8 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3540479564  Italy  Heavy/Power Metal  [Split-up, N/A]
 #    3540464202  Switzerland  Heavy Metal/Hard Rock  [Split-up, N/A]
 #    3540281294  Portugal  Melodic Death/Groove Metal  [Split-up, 2005-?]
+# Pincer+ (14 vidéos) :
+#    3540567505  United States  Thrash Metal  [Active, 2025-present]
 # Whitechapel (14 vidéos) :
 #    3540326030  France  Progressive Metal  [Changed name, 1982-2004 (as Amethyste), 2004-2012, 2012-present (as Ghost Opera)]
 #    3540565043  Sweden  Heavy Metal  [Changed name, 1999-2002 (as Twilight Throne), 2002-?, 2021-present (as Twilight Throne)]
@@ -1221,8 +1239,6 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3540555295  Germany  Symphonic Deathcore  [Active, N/A]
 # Drudkh (12 vidéos) :
 #    9344  Ukraine  Black Metal  [Active, 2002-present]
-# Pincer+ (12 vidéos) :
-#    3540567505  United States  Thrash Metal  [Active, 2025-present]
 # LEPROUS (12 vidéos) :
 #    3540280891  Brazil  Thrash/Death Metal  [Unknown, 1987-1993, 2009-?]
 #    106322  Norway  Progressive Metal/Rock  [Active, 2001-present]
@@ -1311,6 +1327,8 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # Diamond Dogs (11 vidéos) :
 #    29412  Brazil  Heavy Metal  [Split-up, N/A]
 #    3540401751  United States  Heavy/Speed Metal  [Split-up, N/A]
+# Harm's Way (11 vidéos) :
+#    49330  Sweden  Heavy/Stoner Metal  [Split-up, 2003-2009]
 # ARION (11 vidéos) :
 #    3540523159  Argentina  Power Metal  [Active, 2010-present]
 #    3540384434  Finland  Symphonic Power Metal  [Active, 2011-present]
@@ -1337,14 +1355,20 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3540416178  Chile  Death Metal  [Active, N/A]
 # INVIRULANT (11 vidéos) :
 #    3540511425  United States  Slam/Brutal Death Metal  [Split-up, 2019-2022 (as Necrambulant), 2022-2025]
+# Foscor (11 vidéos) :
+#    15277  Spain  Black Metal (early); Progressive Post-Metal/Rock (later)  [Active, 1997-present]
 # BlackRain (11 vidéos) :
 #    21769  France  Speed/Power Metal (early); Glam Metal/Hard Rock (later)  [Active, 2001-present]
+# OUTLANDERS (11 vidéos) :
+#    3540379306  Brazil  Heavy/Thrash Metal  [Active, 2009-2011 (as Hordes of Agression), 2011-present]
 # Rotting Christ (11 vidéos) :
 #    314  Greece  Melodic Black Metal, Gothic Metal  [Active, 1984-1987 (as Black Church), 1987-present]
 # GUTRECTOMY (11 vidéos) :
 #    3540378712  Germany  Slam/Brutal Death Metal (early); Brutal Deathcore (later)  [Active, 2011-present]
 # Merci (11 vidéos) :
 #    3540589627  France  Epic Black Metal  [Active, 2026-present]
+# ABYSMAL DAWN (11 vidéos) :
+#    27821  United States  Death Metal  [Active, 2003-present]
 # HORISONT (11 vidéos) :
 #    113636  Romania  Progressive Metal  [Split-up, N/A]
 # PARADISE LOST (11 vidéos) :
@@ -1416,8 +1440,6 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3540403668  Switzerland  Brutal Death Metal  [Active, 2013-present]
 # ANTI ANTI ANTI (10 vidéos) :
 #    3540465311  Germany  Thrash Metal/Crossover  [Active, 2018-present]
-# Harm's Way (10 vidéos) :
-#    49330  Sweden  Heavy/Stoner Metal  [Split-up, 2003-2009]
 # SIGNS OF THE SWARM (10 vidéos) :
 #    3540444626  United States  Deathcore  [Active, 2014-present]
 # SANDNESS (10 vidéos) :
@@ -1469,8 +1491,6 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    107434  China  Progressive Metal  [Unknown, 2000-2004, 2005-?]
 #    101279  Greece  Heavy/Thrash Metal (early); Power/Speed Metal (later)  [Changed name, 1994-1995 (as Εφιάλτης), 1995-2000, 2000-? (as Everdome)]
 #    3540369135  China  Thrash Metal (early); Melodic Death Metal (later)  [Unknown, 1996-1998 (as 灵魂), 1998-2000 (as 腐烂), 2000-2008 (as 梦魇), 2008-?]
-# Foscor (10 vidéos) :
-#    15277  Spain  Black Metal (early); Progressive Post-Metal/Rock (later)  [Active, 1997-present]
 # AEOLIAN (10 vidéos) :
 #    3540444956  Spain  Melodic Death Metal  [Active, 2016-present]
 # SONS OF SOUNDS (10 vidéos) :
@@ -1512,8 +1532,6 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3540353752  United States  Folk/Death Metal  [Active, 2010-present]
 # BURIAL IN THE SKY (10 vidéos) :
 #    3540377619  United States  Progressive/Technical Death Metal  [Active, 2013-present]
-# ABYSMAL DAWN (10 vidéos) :
-#    27821  United States  Death Metal  [Active, 2003-present]
 # Sepultura (10 vidéos) :
 #    78  Brazil  Death/Thrash Metal (early); Nu-Metal, Groove/Thrash Metal (later)  [Split-up, 1984-2026]
 # TEMPERANCE (10 vidéos) :
@@ -1562,20 +1580,13 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    16260  United States  Death/Thrash Metal  [Split-up, 1984-1986]
 # Departe (10 vidéos) :
 #    3540416599  Australia  Post-Black/Death Metal  [Unknown, 2011-2012 (as Ørannis), 2012-?]
-# LOST SOCIETY (10 vidéos) :
-#    48751  Canada  Thrash Metal  [Split-up, 1989-?]
-#    3540341228  Finland  Thrash Metal (early); Groove/Nu-Metal/Metalcore (later)  [Active, 2010-present]
-# Beneath The Massacre (10 vidéos) :
-#    35773  Canada  Technical Death Metal/Deathcore  [Active, 2004-present]
-# DEVIL INSIDE (10 vidéos) :
-#    83087  Spain  Thrash/Death Metal  [Split-up, 2005-2012]
-#    3540296165  France  Heavy/Thrash Metal  [Split-up, 2003-2010]
-# 3 INCHES OF BLOOD (10 vidéos) :
-#    8571  Canada  Power/Heavy Metal  [Active, 1999-2015, 2023-present]
+# Incognito (10 vidéos) :
+#    3540465452  Romania  Heavy Metal  [Active, 1991-present]
+#    3540514920  Croatia  Groove Metal  [Active, 2004-present]
 
-## Vidéos confirmées par chanson : 28579
+## Vidéos confirmées par chanson : 28886
 
-## Groupes introuvables sur Metal Archives (11214) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (11393) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Dance Gavin Dance (354 vidéos)
 # I See Stars (143 vidéos)
 # Asking Alexandria (142 vidéos)
@@ -1977,7 +1988,7 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # Valleyheart (18 vidéos)
 # Milestones (18 vidéos)
 
-## Vidéos ignorées automatiquement (66984) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (68325) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         how epic do you want this music video to be?   [The Circle Pit]  K2D8onmWJPU
 # album complet AETHER REALM - Season of Bloodshed (Full Album Stream)  | Napalm Records   [Napalm Records]  7oVgXeoSIYc
 # short         TUMMY HURTS "TOPPING OR SIDE" OUT NOW!   [SLAM WORLDWIDE]  JgIuaC_xLq4
@@ -1985,6 +1996,7 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # short         @icesealedeyes - 'Comfort=)' taken from their new EP 'Tape II: Beyond Wounds' I OUT NOW 🗡️   [Arising Empire]  eTZOVf_BopA
 # short         Which name is your favorite? Rent or buy BUTTHOLE SURFERS: THE HOLE TRUTH AND NOTHING BUTT now. 🎸   [SUMERIAN]  v25sOUotOMY
 # short         @VENUESofficial - 'SHEEN' OUT NOW 🔥   [Arising Empire]  6aypuheeiX8
+# short         Tickets for our North American Tour 2027 are on sale now. Let's get some cello-metal action! 😎   [Apocalyptica]  XA-efDHX17E
 # short         METATRONE - Fuori Dal Tempio #powermetal #christianmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  1IYrgBTbzE8
 # interview     Salma Hayek Pinault interviews Beth de Araújo, writer and director of JOSEPHINE—only in theaters now   [SUMERIAN]  TT5OXY-bbik
 # coulisses     The mood of the song. On screen 🔥SEVEN KINGDOMS - Behind The Scenes   [Reigning Phoenix Music]  T1rKWUt93Kc
@@ -2114,6 +2126,7 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # short         ARCH ENEMY LIVE IN LATIN AMERICA 2027   [Arch Enemy]  FQC-dn0eKiA
 # short         FROZEN SOUL X MACHINE HEAD LIVE   [Machine Head]  7tYOwWYo5h8
 # short         Something is coming...   [NEVERMORE Official ]  SPWMvejtmlg
+# short         Perttu Kivilaakso. A man of many instruments. #Apocalyptica #CelloMetal #Metal   [Apocalyptica]  OM-7B8aaQEI
 # album complet Nekyian - Impure Stargazing (Full Album)   [Black Metal Promotion]  Cbbm_-nZKzw
 # short         🇩🇪Oberhausen, thank you so much for a great night! 🎥 Sebastian Scherf   [PAIN]  e6V1jPaSP7Q
 # short         AXDXT "ROBO NEANT" OUT NOW!   [SLAM WORLDWIDE]  ra_9JNmUXHg
@@ -2276,5 +2289,3 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # short         Drudensang - Rabid Worship of Devil & Death | Schwarze Mette MMXXVI   [Drudensang]  sNbtuKyg_Xs
 # short         What a T Rex actually sounded like 😳         #deathcore #ofthefallen #heavyequipment #metal   [Of The Fallen]  j4n_aSVW-gc
 # short         Vienna tonight, and here comes your daily message from the Night Flight Tour Control! ✈️   [The Night Flight Orchestra]  4H5bUDldA8c
-# short         No one does it like we do it🔥 ‘Hits Like Home’ - BONESUK   [SUMERIAN]  o4ATh3Tiw00
-# short         New Single Monkey Mind out on Dec 11th.   [DUST↯BOLT ]  NEAoY6eQWr0
