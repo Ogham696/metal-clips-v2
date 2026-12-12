@@ -8,14 +8,14 @@ NOISE = re.compile(
     r"new song|new single|single|out now|\blive\b|album|play-?through|teaser|full |version|performance|session|"
     r"\bmv\b|animated|animation|vertical|out on|taken from|from the|pre-?order|available|\b(?:19|20)\d\d\b", re.I)
 BRACKETS = re.compile(r"[(\[{【（][^()\[\]{}【】（）]{0,80}[)\]}】）]")
-FEAT = re.compile(r"[(\[]?\b(?:feat\.?|ft\.?|featuring)\s+([^)\]\-–—|]+)[)\]]?", re.I)
+FEAT = re.compile(r"[(\[]?\b(?:feat\.?|ft\.?|featuring)\s+((?:(?!\s['‘])[^)\]\-–—|\"“”«»])+)[)\]]?", re.I)
 TRAIL = re.compile(r"[\s\-–—:|]*(?:official\s+)?(?:music\s+|lyric\s+|animated\s+)?(?:video|clip|visuali[sz]er|audio|lyrics?)\s*$", re.I)
 DASH = re.compile(r"\s+[-–—―]\s+")
 # « Groupe | Titre Official Video (Réalisateur…) » (ex. earMUSIC) : tout ce qui suit la mention « Official Video » n'est pas le titre
-VIDEO_TAIL = re.compile(r"\s*[|\-–—:]*\s*\b(?:official\s+(?:music\s+|lyric\s+|animated\s+|lyrics?\s+)?(?:video|clip|visuali[sz]er|audio)|lyric\s+video|music\s+video|visuali[sz]er|official\s+audio)\b.*$", re.I)
+VIDEO_TAIL = re.compile(r"\s*[|\-–—:]*\s*\b(?:official\s+(?:music\s+|lyric\s+|animated\s+|lyrics?\s+)?(?:video|clip|visuali[sz]er|audio|(?:song|album)\s+stream|(?:album\s+|cd\s*\d\s+)?pre-?listening)|lyric\s+video|music\s+video|visuali[sz]er|official\s+audio|song\s+stream)\b.*$", re.I)
 # deuxième partie d'un titre « X | Y » qui est un label / une chaîne, pas un titre de chanson
 LABELISH = re.compile(r"\b(?:records?|recordings|label|entertainment|media|productions?|distribution|promotions?|agency|tv|channel|merch|store|shop|pre-?orders?|out now)\b|\bmusic$", re.I)
-QUOTED_SQ = re.compile(r"^(.+?)\s+'(.+?)'\s*$")            # Groupe 'Titre' (apostrophes droites, seulement si séparées par des espaces)
+QUOTED_SQ = re.compile(r"^(.+?)\s+['‘](.+?)['’]\s*$")            # Groupe 'Titre' (apostrophes droites, seulement si séparées par des espaces)
 QUOTED = re.compile(r"^(.+?)\s+[“\"‘«„](.+?)[”\"’»“]\s*$")
 
 # flèches / triangles « play » / émojis décoratifs de certains titres (ex. « ▶ Groupe ➤ Titre ») : pas de la ponctuation de nom de groupe
@@ -32,12 +32,12 @@ def strip_symbols(t):
 
 
 IGNORE = [
-    ("trailer", r"\btrailers?\b"), ("teaser", r"\bteasers?\b"), ("interview", r"\binterviews?\b"),
+    ("trailer", r"\btrailers?\b"), ("teaser", r"\bteasers?\b"), ("interview", r"\binterviews?\b|\btalks? about\b|\breflects? on\b|in the record store with"),
     ("podcast", r"\bpodcasts?\b"), ("réaction", r"\breactions?\b|\breacts? to\b"), ("unboxing", r"unboxing"),
     ("album complet", r"full album|album stream|complete album"),
     ("coulisses", r"behind the scenes|making of|studio (?:diary|report|update|vlog|log)|tour (?:diary|vlog|update|report)|\bvlog\b"),
     ("direct", r"live ?stream|listening (?:party|session)|\bq ?& ?a\b"),
-    ("documentaire", r"documentary"), ("annonce", r"\bannounce(?:s|ment)?\b|\bgiveaway\b|\bcontest\b|\bwinners?\b"),
+    ("documentaire", r"documentary"), ("annonce", r"\bannounce(?:s|ment)?\b|\bgiveaway\b|\bcontest\b|\bwinners?\b|\bcoming soon\b|\bbox set\b"),
     ("extrait", r"\bsnippets?\b|\bpreview\b|\bsampler\b"),
 ]
 IGNORE = [(why, re.compile(rx, re.I)) for why, rx in IGNORE]
@@ -54,7 +54,7 @@ def detect_kind(low):
         return "Official Video"
     if re.search(r"\blive (?:at|in|from|@|video|session|performance)\b|\((?:live)\)|\[live\]", low):
         return "Live"
-    if re.search(r"official audio|\baudio\b|full song|single stream|song premiere|\bstream\b|new single|\bsingle\b", low):
+    if re.search(r"official audio|pre-?listening|\baudio\b|full song|single stream|song premiere|\bstream\b|new single|\bsingle\b", low):
         return "Audio"
     return "Video"
 
@@ -69,9 +69,12 @@ def detect_ignore(low):
 def quoted_without_tail(t):
     """« Groupe "Titre" Official Music Video (Réalisateur) » : on retire ce qui suit le titre entre guillemets, puis on réessaie."""
     u = VIDEO_TAIL.sub("", t)
-    u = re.sub(r"(?<=[”\"’»])\s*[(\[][^()\[\]]*[)\]]\s*$", "", u)
+    u = re.sub(r"(?<=[”\"’»'])\s*[(\[][^()\[\]]*[)\]]\s*$", "", u)
+    u = re.sub(r"(?<=[”\"’»'])\s+(?:with|from|taken\s+from|by)\s+.*$", "", u, flags=re.I)
+    u = re.sub(r"(?<=[”\"’»'])\s+(?:19|20)\d\d\b.*$", "", u)
     u = re.sub(r"[\s\-–—:|]+$", "", u)
-    return QUOTED.match(re.sub(r"\s+", " ", u).strip())
+    u = re.sub(r"\s+", " ", u).strip()
+    return QUOTED.match(u) or QUOTED_SQ.match(u)
 
 
 def squash(s):
@@ -117,10 +120,10 @@ def analyze(title, channel="", band_channel=False, band_name=""):
     t = squash(TRAIL.sub("", squash(t)))
     # « Groupe 'Titre' - Official Music Video (Réalisateur) » : tout ce qui suit « Official … Video » est retiré
     m = VIDEO_TAIL.search(t)
-    if m and m.start() > 0 and re.search(r"official", m.group(0), re.I):
+    if m and m.start() > 0 and re.search(r"official|song\s+stream", m.group(0), re.I):
         t = squash(t[: m.start()])
     # « Groupe "Titre" from "Album" » : la mention de l'album est retirée
-    t = squash(re.sub(r"(?<=[”\"’»])\s+(?:taken\s+)?from\s+(?:the\s+)?(?:\w+\s+)?[“\"‘«„][^”\"’»]*[”\"’»]?\s*$", "", t, flags=re.I))
+    t = squash(re.sub(r"(?<=[”\"’»'])\s+(?:taken\s+)?from\s+(?:the\s+)?(?:\w+\s+)?[“\"‘«„'][^”\"’»']*[”\"’»']?\s*$", "", t, flags=re.I))
     # « PREMIERE - Groupe - Titre » : une étiquette de chaîne en tête de titre est retirée
     segs = DASH.split(t)
     if len(segs) >= 3 and re.fullmatch(r"(?:\W*(?:world |extreme |metal |exclusive |official |video )*(?:premiere|premiere!?|exclusive|stream|new song|new video)\W*)", segs[0].strip(), re.I):
@@ -140,13 +143,17 @@ def analyze(title, channel="", band_channel=False, band_name=""):
             band, song = squash(d[0]), strip_quotes(d[1])
         else:
             q = QUOTED.match(t) or QUOTED_SQ.match(t)
+            sl = re.split(r"\s+/\s+", t) if not q else []
             if bar_band and bar_song:
                 band, song = bar_band, bar_song
             elif not q and (q2 := quoted_without_tail(t)):
                 band, song = squash(q2.group(1)), strip_quotes(q2.group(2))
+            elif len(sl) >= 2 and squash(sl[0]) and squash(sl[1]) and not q:
+                band, song = squash(sl[0]), strip_quotes(re.sub(r"[\s/'’‘\"\-–—]+$", "", squash(sl[1])))
             elif q:
                 band, song = squash(q.group(1)), strip_quotes(q.group(2))
             else:
                 song = strip_quotes(t)
+    band = re.sub(r"\s+(?:performs?|performing|plays?|playing)$", "", band, flags=re.I)
     status = "ignored" if ignore else ("ok" if band and song else "review")
     return {"band": band, "song": song, "feat": feat, "kind": kind, "ignore": ignore, "status": status}
