@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (3213)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (3387)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Brake Plays with Russell Crowe in Australia   [Better Noise Music]
 IBxYaG4Kjww |  | Brake Plays with Russell Crowe in Australia |
 # Terveet Kädet: Ötökkä (Official Video)   [The Svart Records Channel]
@@ -44,6 +44,8 @@ bluEhTsjdC0 |  | Terveet Kädet: Nylkijä |
 ut9VFo73MjM |  | Pekka Laine: Willow Tree |
 # GRAVE DIGGER -The Number (Official Lyric Video)   [Reaper Entertainment]
 Mt1F-BS_Xng |  | GRAVE DIGGER -The Number |
+# Into the Wyrd: Wyrdstaef on Lyrics, Rituals and Tribal Black Metal   [Apocalyptic Witchcraft]
+CQsu39n1by0 |  | Into the Wyrd: Wyrdstaef on Lyrics, Rituals and Tribal Black Metal |
 # JATAO: Skeleton (Official Video)   [The Svart Records Channel]
 Cu4w8vNm7DM |  | JATAO: Skeleton |
 # DAVID REECE & ROB ROBBINS “Restless Breed” Audio Track from REMEMBERING RHETT FORRESTER   [BraveWords Records]
@@ -66,6 +68,8 @@ OLdXC9fVOUg |  | Ville Leinonen |
 Ih1eV02h6zo |  | Vulvodynia -Twin Tyrants |
 # Spiritus Mortis: The Hairy Tree (Official Video)   [The Svart Records Channel]
 YrG0rUkI8bY |  | Spiritus Mortis: The Hairy Tree |
+# Wyrdstaef's Revenant Rig Rundown   [Apocalyptic Witchcraft]
+kU9VH3xH0ag |  | Wyrdstaef's Revenant Rig Rundown |
 # Pekka Laine: The Last Daredevil (Official Video)   [The Svart Records Channel]
 FU4ougWhzZg |  | Pekka Laine: The Last Daredevil |
 # Frontiers Music Releases for August 2026!   [Frontiers Music srl]
@@ -96,10 +100,16 @@ h2T27zwtazY |  | Royal Sorrow "Survival Complex" One-Take Drum Playthrough |
 hxbEuEy-ouQ |  | MIDIR -☠ ☠ @MIDIRnoise |
 # Infected Disarray -Promulgation of Infected Innards-Twitch of the Death Nerve cover(Official Stream)   [Unique Leader Records]
 dlF7Dgb33aI |  | Infected Disarray -Promulgation of Infected Innards-Twitch of the Death Nerve cover |
+# Stateside "All On Red" Live in Tokyo   [Pure Noise Records]
+karke8DHpTM |  | Stateside "All On Red" Live in Tokyo |
 # ➤ PSYCHOTIC BEATING- Murder Is the Final Language-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟮𝟬𝟮𝟲)☠ @PsychoticBeating   [ExtremeundergrounD SongS PremierE]
 rb4hNPx3bm8 |  | PSYCHOTIC BEATING- Murder Is the Final Language-☠(𝐓𝐑𝐀𝐂𝐊 𝐏𝐑𝐄𝐌𝐈𝐄𝐑𝐄 𝟮𝟬𝟮𝟲)☠ @PsychoticBeating |
 # GREG FRASER “O Canada” Guitar Instrumental from STORM FORCE & BRIGHTON ROCK   [BraveWords Records]
 Rb_uWmT2Wnw |  | GREG FRASER “O Canada” Guitar Instrumental from STORM FORCE & BRIGHTON ROCK |
+# Record Shopping with Jordan Pundik of New Found Glory at Grimey's in Nashville   [Pure Noise Records]
+BlfWTjp-IWQ |  | Record Shopping with Jordan Pundik of New Found Glory at Grimey's in Nashville |
+# Record Shopping with Alex Melton at Grimeys in Nashville   [Pure Noise Records]
+SfXKl0bvwq4 |  | Record Shopping with Alex Melton at Grimeys in Nashville |
 # Harju: Ananael Neeriel (Official Video)   [The Svart Records Channel]
 1kifKtrhYbI |  | Harju: Ananael Neeriel |
 # Frontiers Music: May 2026 Releases   [Frontiers Music srl]
@@ -118,6 +128,8 @@ dYpd-lAxBzQ |  | Sisar: Nälkä |
 _q1XRIBYlEw |  | Episode 4: Keeping Hard Rock Alive with Hannes Kett from the band Shiraz Lane |
 # Split Chain -"Scatterbrain"   [Epitaph Records]
 EOexnzWDq5U |  | Split Chain -"Scatterbrain" |
+# Record Shopping with Lexi Reyngoudt (Spaced) at Grimey's in Nashville   [Pure Noise Records]
+w8ioU9Rtx28 |  | Record Shopping with Lexi Reyngoudt (Spaced) at Grimey's in Nashville |
 # "Grew up by the ocean"🌊   [Better Noise Music]
 EraMuwaywGg |  | Grew up by the ocean |
 # Kätyrlauma: Sika-Kyösti (Official Video)   [The Svart Records Channel]
@@ -132,6 +144,8 @@ aDcz2xf_zTo |  | Magyar Posse: Intercontinental Hustle |
 7UIAWRvUoCs |  | Kid Bookie's 30th Anniversary Message |
 # Doodswens: The Black Flame (Official Video) [UNCENSORED VERSION]   [The Svart Records Channel]
 ph_YfC3LmCI |  | Doodswens: The Black Flame |
+# New Found Glory  "100%" (Live Acoustic) at Grimey's   [Pure Noise Records]
+114i6eUMJbw |  | New Found Glory "100%" at Grimey's |
 # Episode 2: In Conversation With Michael Sweet of Stryper   [Frontiers Music srl]
 7ff7BBKJuRk |  | Episode 2: In Conversation With Michael Sweet of Stryper |
 # Key highlights from our Frontiers Music 30th Anniversary Celebration   [Frontiers Music srl]
@@ -144,6 +158,8 @@ CTOu-WiDmyo |  | Kaleidobolt: Rock Alley Live |
 -NGcdAtucKE |  | Malevich 'Under a Gilded Sun' Release Show August 23 2025 @ The Earl in Atlanta |
 # Kuolemankello: Olkipukki (Official Video)   [The Svart Records Channel]
 mQLdc6KOyUY |  | Kuolemankello: Olkipukki |
+# Arm's Length "You Ominously End" LIVE in Chicago   [Pure Noise Records]
+vyzzYd-OzbI |  | Arm's Length "You Ominously End" LIVE in Chicago |
 # Frontiers Music February 2026 Releases   [Frontiers Music srl]
 eLDjSQtuuk8 |  | Frontiers Music February 2026 Releases |
 # Serafino's Speech from Frontiers Music's 30th Anniversary Celebration   [Frontiers Music srl]
@@ -220,6 +236,8 @@ pN9TdoF8fw8 |  | Sweatmaster: More! |
 iAnJYMadK6Q |  | Rust |
 # Turntail (Pre-Production Demo 2025)   [InsideOutMusicTV]
 YanTE1oqoNs |  | Turntail |
+# Spite House Live at Aux 33 Tours (Montreal, Quebec)   [Pure Noise Records]
+AfieT3tpJi4 |  | Spite House Live at Aux 33 Tours (Montreal, Quebec) |
 # Aftermovie: Houle @ Motocultor 2025   [Les Acteurs de l'Ombre Productions]
 JsQW-ppLJlM |  | Aftermovie: Houle @ Motocultor 2025 |
 # Joni Ekman: Ostoksilla (Official Video)   [The Svart Records Channel]
@@ -256,6 +274,8 @@ Dsfbq3DQIfM |  | ORPHAN PLAYGROUND SNIPER-138 PETABYTES OF P*RN(BIG DATA FOR BIG
 E2CG7QN4LMA |  | Bygone: Take Me Home |
 # Joni Ekman & Koira: Rock Alley Live   [The Svart Records Channel]
 EBAfzM5edL8 |  | Joni Ekman & Koira: Rock Alley Live |
+# Spite House "10 Days" Drum Playthrough (Marc Tremblay)   [Pure Noise Records]
+LLePQgzqZDE |  | Spite House "10 Days" Drum Playthrough (Marc Tremblay) |
 # The Lunar Effect: Settle Down (Official Video)   [The Svart Records Channel]
 I_EqeI-nVSE |  | The Lunar Effect: Settle Down |
 # Sweatmaster: Destroyer (Official Video)   [The Svart Records Channel]
@@ -278,6 +298,10 @@ Qf4dQ6nXIBo |  | FATAL PORTRAIT -Winter And My Cries 2025 |
 FhK3FvRnN94 |  | SOLE SYNDICATE -The Way That You Are // |
 # GENOCIDE NIPPON "Black Sanctuary" LP and "The Ritual Days 1983-1984" LP   [F.O.A.D. Records]
 fI8t1kT9eYg |  | GENOCIDE NIPPON "Black Sanctuary" LP and "The Ritual Days 1983-1984" LP |
+# Galactic Empire "Avengers" Theme   [Pure Noise Records]
+9KqZ6DHKNVY |  | Galactic Empire "Avengers" Theme |
+# Action/Adventure "URL (Official Music Video)   [Pure Noise Records]
+qMWAa2kqbRs |  | Action/Adventure "URL |
 # Avkrvst reveal details behind "The Trauma" song and video #reactionvideo   [InsideOutMusicTV]
 eQ-v8ahhtyc |  | Avkrvst reveal details behind "The Trauma" song and video #reaction |
 # Sunniva: Valovaltimo (Official Video)   [The Svart Records Channel]
@@ -306,10 +330,30 @@ FLIPqV-5vuY |  | XDOGSHITXBALLLICKERX"CAUGHT YOU STARING AT MY LIPSTICK…AND NO
 Bqnpk0ZjvnE |  | @poolkidsband breaks down the drums in the pre-chorus on the track ‘Easier Said Than Done’ #shorts |
 # F.O.A.D. Attacks Yokohama Vol.2   [F.O.A.D. Records]
 0iPHKqmt1EI |  | F.O.A.D. Attacks Yokohama Vol.2 |
+# Arm's Length "You Ominously End" Guitar Playthrough (Allen Steinberg)   [Pure Noise Records]
+sIPhGzryznY |  | Arm's Length "You Ominously End" Guitar Playthrough (Allen Steinberg) |
+# Arm's Length "You Ominously End" Drum Playthrough (Jeff Whyte)   [Pure Noise Records]
+BeFJOJy4AaU |  | Arm's Length "You Ominously End" Drum Playthrough (Jeff Whyte) |
 # dead7 Album Release Party   [SharpTone Records]
 Pua65NJaRq8 |  | dead7 Album Release Party |
 # SERGEANT STEEL Celebrating 10 Years with Happy Time   [Metalapolis Records]
 maeQ2AaWxwA |  | SERGEANT STEEL Celebrating 10 Years with Happy Time |
+# Arm's Length "The Weight" Drum Playthrough (Jeff Whyte)   [Pure Noise Records]
+PNL4VOayVK0 |  | Arm's Length "The Weight" Drum Playthrough (Jeff Whyte) |
+# Arm's Length "The Weight" Guitar Playthrough (Allen Steinberg)   [Pure Noise Records]
+BOeEa4dvsAA |  | Arm's Length "The Weight" Guitar Playthrough (Allen Steinberg) |
+# Arm's Length "Morning Person" Guitar Playthrough (Allen Steinberg)   [Pure Noise Records]
+jO7vKAyCEOY |  | Arm's Length "Morning Person" Guitar Playthrough (Allen Steinberg) |
+# Arm's Length "Morning Person" Drum Playthrough (Jeff Whyte)   [Pure Noise Records]
+ELQC7hH2nQs |  | Arm's Length "Morning Person" Drum Playthrough (Jeff Whyte) |
+# Arm's Length "Funny Face" Drum Playthrough (Jeff Whyte)   [Pure Noise Records]
+mJyGzjZqaAU |  | Arm's Length "Funny Face" Drum Playthrough (Jeff Whyte) |
+# Arm's Length "Funny Face" Guitar Playthrough (Allen Steinberg)   [Pure Noise Records]
+CFJnlHV8DMQ |  | Arm's Length "Funny Face" Guitar Playthrough (Allen Steinberg) |
+# Arm's Length "Fatal Flaw" Guitar Playthrough (Allen Steinberg)   [Pure Noise Records]
+VhpTKF91GlE |  | Arm's Length "Fatal Flaw" Guitar Playthrough (Allen Steinberg) |
+# Arm's Length "Fatal Flaw" Drum Playthrough (Jeff Whyte)   [Pure Noise Records]
+VmjfSZ1QB38 |  | Arm's Length "Fatal Flaw" Drum Playthrough (Jeff Whyte) |
 # BraveWords Records Radio Special Brought to You By Doc Rock of Metal Shop 101   [BraveWords Records]
 hjjOm5eWc8k |  | BraveWords Records Radio Special Brought to You By Doc Rock of Metal Shop 101 |
 # Nad Sylvan on the meaning of 'Monumentata', the title track from the new solo album   [InsideOutMusicTV]
@@ -330,8 +374,12 @@ YtnCqbn9QDs |  | Astral Experience El Rincón del Miedo (Vídeo Oficial) |
 TIkwYJIIgik |  | DELIRIOUS COMPULSION -☠(Promo 𝟐𝟎𝟐𝟓)☠ |
 # Jack Starr giving his new album Out Of The Darkness Part II the car stereo test.   [BraveWords Records]
 RkQRJlpyWyQ |  | Jack Starr giving his new album Out Of The Darkness Part II the car stereo test. |
+# Mugshot "Die In Fear" // "Afore A Waking Nightmare" In The Studio   [Pure Noise Records]
+WmC-30eYxa4 |  | Mugshot "Die In Fear" // "Afore A Waking Nightmare" In The Studio |
 # CRYSTAL VIPER "The Cult" live (OFFICIAL VIDEO)   [LISTENABLE RECORDS]
 oFJTehNsj_s |  | CRYSTAL VIPER "The Cult" live |
+# Record Shopping with Joey Chiaramonte (Koyo) at Grimeys in Nashville   [Pure Noise Records]
+w30_VmeX-3g |  | Record Shopping with Joey Chiaramonte (Koyo) at Grimeys in Nashville |
 # NHLFAN90 "MFD (FT. PAXTON GRIZZLE) | XVAPORX (FT. DONOVAN PARCHMENT)" OUT NOW!   [SLAM WORLDWIDE]
 h61wchQC5Hc |  | NHLFAN90 "MFD |
 # April 2025 Releases!   [Frontiers Music srl]
@@ -342,6 +390,8 @@ cBkYuGGA0Yg |  | WEDNESDAY 13 Chats Mid Death Crisis, Taime Downe Collab, and Sc
 6o77iudLCb4 |  | Spiritus Mortis: Great Live out now! |
 # Krypta: Lasipalatsi (Official Video)   [The Svart Records Channel]
 Q454bLT7zd0 |  | Krypta: Lasipalatsi |
+# Did you already read #KingSatan's book? #MetalLyrics #SatanicBible   [Noble Demon]
+frmE-iGFNhs |  | Did you already read #KingSatan's book? #MetalLyrics #SatanicBible |
 # THUS SPOKE ZARATHUSTRA -SANTOSHA FEAT CAMERON ARGON (OFFICIAL VISUALIZER)   [Prosthetic Records]
 WQgEglAvUT8 |  | THUS SPOKE ZARATHUSTRA -SANTOSHA |
 # Rokets: Overload (Official Video)   [The Svart Records Channel]
@@ -360,6 +410,8 @@ GPI19m61q-4 |  | Cleaning Women: 1984 |
 baaU9IXj3zs |  | Veljessurma: Debut album “Haltioissaan” is coming in May! |
 # ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s Everybody’s Live with John Mulaney 🤩   [Epitaph Records]
 Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s Everybody’s Live with John Mulaney |
+# The Warriors Shock & Awe   [Pure Noise Records]
+ewjTsu9gTS0 |  | The Warriors Shock & Awe |
 # Refused are F*cking Dead   [Epitaph Records]
 TD_MKcoCMkk |  | Refused are F*cking Dead |
 # February 2025 Releases!   [Frontiers Music srl]
@@ -550,60 +602,8 @@ eTUOm2eMEBg |  | OU Dialogues Series Intro |
 HtzL-SgRp_k |  | DAWN OF EXISTENCE -Marble Garden 2024 |
 # Drift into Black -December (Official Video) Feat  ALYXX | Black Lion Records   [Black Lion Records TV]
 kfbbL8uRpsw |  | Drift into Black -December |
-# May Releases featuring Marty Friedman, Demon, FM, The Treatment and Anette Olzon   [Frontiers Music srl]
-PPCgVUKJv-M |  | May Releases |
-# Bonecarver -- Walking the Wire (ft. Kris Xenopoulos of Vulvodynia) (Official Video)   [Unique Leader Records]
-wITtNvJR7A4 |  | Bonecarver -- Walking the Wire |
-# Bonecarver -- Annihilation´s Creed [ft. David Simonich of Signs Of The Swarm] (Official Stream)   [Unique Leader Records]
-HvBZYA2l7Lg |  | Bonecarver -- Annihilation´s Creed |
-# Bonecarver -- Shadows Of Existence [ft Tyler Beam of TLTSOL] (Official Stream)   [Unique Leader Records]
-NQY8m_noFGU |  | Bonecarver -- Shadows Of Existence |
-# PEELINGFLESH -12 Gauge Autopsy [feat Ty Kill from CELL] (Official Stream)   [Unique Leader Records]
-af1ju8Q3LKU |  | PEELINGFLESH -12 Gauge Autopsy |
-# Kvaen | Inspirational Records   [Metal Blade Records]
-tpC4nkF5ygA |  | Kvaen |
-# 💥10% OFF 💥 *ALL ITEMS 💥 CODE IN VIDEO 💥NAPALM RECORDS 💥SHOP NOW! | Napalm Records   [Napalm Records]
-nF9oEUz3NnI |  | 10% OFF *ALL ITEMS CODE IN VIDEO NAPALM RECORDS SHOP NOW! |
-# Göden: Urania (Official Video)   [The Svart Records Channel]
-kLhefnb1kgc |  | Göden: Urania |
-# Aino & Hajonneet: Viimeiseen iltaan (Official Lyric Video)   [The Svart Records Channel]
-tMLSSo-S4AM |  | Aino & Hajonneet: Viimeiseen iltaan |
-# Missiles: Living In A Nuclear Town (Official Video)   [The Svart Records Channel]
-34f-90fkFhI |  | Missiles: Living In A Nuclear Town |
-# Listen to @ArchetypesCollide discuss how they joined the Fearless family 🖤   [Fearless Records]
-SoIVfhAwMwY |  | Listen to @ArchetypesCollide discuss how they joined the Fearless family |
-# Black Totem: The Witch (Official Video)   [The Svart Records Channel]
-OOLLjz5VtPM |  | Black Totem: The Witch |
-# Kozoria -Division (Official Video) 2024 | Black Lion Records   [Black Lion Records TV]
-pPGKX5w4uXc |  | Kozoria -Division 2024 |
-# April Releases ft. Blue Oyster Cult, Eclipse, About Us, Praying Mantis, Vanden Plas, King Zebra   [Frontiers Music srl]
-jrpW_9fcKX4 |  | April Releases |
-# CHVE 'Kalvarie' Mini Docu   [RelapseRecords]
-gdVj-hwrvUA |  | CHVE 'Kalvarie' Mini Docu |
-# Liam of @Windwakerofficial shares his favorite Fearless artists...which are yours? #Fearless30   [Fearless Records]
-PKNdgu-GsbE |  | Liam of @Windwakerofficial shares his favorite Fearless artists...which are yours? #Fearless30 |
-# Malevolent Creation   Demo 1989   [XtreemMusic]
-rUpyEwzxjXU |  | Malevolent Creation Demo 1989 |
-# FARGO: The Early Years (1979-1982)   [Steamhammer]
-j7ncEwHsTjw |  | FARGO: The Early Years |
-# Disloyal -The Black Pope (Official Video) 2024 | Black Lion Records   [Black Lion Records TV]
-kQl49Zhi2WA |  | Disloyal -The Black Pope 2024 |
-# LA Guns  "Over The Edge (Acoustic Mix) - Official Visualizer   [Frontiers Music srl]
-36I4p9OfUmg |  | LA Guns "Over The Edge (Acoustic Mix) |
-# Bonecarver -- Purgatory's Embrace (ft. Alan Grnja of Distant) [Official Video]   [Unique Leader Records]
-Vu0GFLZDklA |  | Bonecarver -- Purgatory's Embrace |
-# Introducing the Necrofier Echo Drive Guitar Pedal   [Season of Mist]
-Snuo3yiAG34 |  | Introducing the Necrofier Echo Drive Guitar Pedal |
-# 12th April Releases ft. Blue Öyster Cult, About Us, King Zebra   [Frontiers Music srl]
-Lx3gQMuwDqc |  | 12th April Releases |
-# Göden: In the Vale of the Fallen (official audio)   [The Svart Records Channel]
-iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
-# Listen to Chris of @Windwakerofficial share the band's label signing story 🖤   [Fearless Records]
-YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label signing story |
-# The Coffinshakers: Wretches (Official Video)   [The Svart Records Channel]
--Z63N4sSt70 |  | The Coffinshakers: Wretches |
 
-## À confirmer (23476 vidéos, 10588 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (23976 vidéos, 10641 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -612,6 +612,8 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 #    25189  Germany  Progressive/Atmospheric Sludge/Post-Metal  [Active, 2000-2018 (as The Ocean), 2018-present]
 # Imminence (77 vidéos) :
 #    3540322193  Germany  Black Metal  [On hold, 2009-2013]
+# Counterparts (71 vidéos) :
+#    12738  Brazil  Melodic Heavy Metal  [Active, 1996-present]
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -631,11 +633,19 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 #    4667  Germany  Power Metal  [Active, 1996-present]
 # Secrets (50 vidéos) :
 #    3540538803  Sweden  Black Metal  [Active, N/A]
-# Transit (48 vidéos) :
+# Transit (50 vidéos) :
 #    3540457459  Ukraine  Heavy Metal/Hard Rock  [Active, 1986-? (as Транзит), 2016-present]
+# Chamber (47 vidéos) :
+#    3540356320  Germany  Black Metal  [Unknown, 2009-?]
+#    3540514895  United States  Stoner/Sludge/Doom Metal  [Unknown, N/A]
+#    7813  United States  Power/Thrash/Groove Metal  [Unknown, 1996-?]
+#    85125  United Kingdom  Extreme Gothic Metal  [Changed name, ? (as Chamber), 2005-2007]
 # U.D.O. (46 vidéos) :
 #    342  Germany  Heavy Metal  [Active, 1987-1991, 1996-present]
 #    3540570819  Unknown  Raw Black Metal/Punk  [Active, N/A]
+# Belmont (43 vidéos) :
+#    3540559165  Mexico  Heavy/Speed Metal  [Active, 2024-present]
+#    3540542887  United States  Deathcore  [Active, N/A]
 # Slaves (43 vidéos) :
 #    3540507999  Canada  Thrash Metal  [Unknown, N/A]
 #    3540354927  Italy  Thrash Metal  [Changed name, 2000-2002, 2002-2005 (as Insane)]
@@ -680,6 +690,8 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 #    3540471009  Italy  Gothic/Black Metal  [Unknown, 2016-?]
 #    3540388132  United States  Doom/Stoner Metal/Rock  [Split-up, 2012-2015]
 #    3540473519  United States  Black Metal  [Split-up, ?-2020]
+# LURK (32 vidéos) :
+#    3540336835  Finland  Death/Doom/Sludge Metal  [Active, 2008-present]
 # TOMBS (32 vidéos) :
 #    3540372249  United States  Black/Post-Metal  [Active, 2007-present]
 # LEAVES' EYES (31 vidéos) :
@@ -800,8 +812,12 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 #    3540506710  United States  Progressive Thrash Metal  [Changed name, 2002-2004, 2004-2016 (as Vektor), 2020-present (as Vektor)]
 # ELVENKING (22 vidéos) :
 #    387  Italy  Melodic Power/Folk Metal  [Active, 1997-present]
+# Inclination (22 vidéos) :
+#    119599  Belgium  Melodic Black/Death Metal  [Split-up, 2006-?]
 # MORS PRINCIPIUM EST (22 vidéos) :
 #    6494  Finland  Melodic Death Metal  [Active, 1999-present]
+# Landscapes (22 vidéos) :
+#    89294  Brazil  Power/Progressive Metal  [Split-up, 1994-?]
 # Legend (22 vidéos) :
 #    3540284564  France  Heavy Metal  [Split-up, N/A]
 #    46533  France  Heavy/Power Metal  [Active, 1986-1990, 2020-present]
@@ -839,13 +855,24 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 #    75070  Germany  Thrash Metal  [Split-up, 1987-?]
 # The Dark Alamorte (21 vidéos) :
 #    3540481605  United States  Atmospheric Black/Death Metal/Deathcore  [Active, 2018-present]
+# Sanction (21 vidéos) :
+#    3540540658  Australia  Progressive Death Metal  [Active, N/A]
+#    3540330087  Chile  Death/Thrash Metal  [Split-up, 2009-?]
+#    3540382752  United States  Heavy Metal  [Split-up, N/A]
+#    3540475888  United States  Heavy/Power/Thrash Metal  [Unknown, 1989-1993, ?-?]
+#    83948  United States  Heavy Metal (early); Alternative/Hard Rock (later)  [Split-up, 1988-1997]
 # THE HELL (21 vidéos) :
 #    3540395795  Serbia  Death Metal  [Active, 2013-present]
+# Downward (20 vidéos) :
+#    3540432869  Italy  Raw Black Metal  [Active, 2017-present]
+#    3540365218  United States  Black Metal  [Active, 2009-present]
 # Hardline (20 vidéos) :
 #    27562  Finland  Heavy Metal  [Split-up, ?-1987 (as Mammoth), 1987-1990]
 #    2591  Norway  Heavy Metal  [On hold, 1982-1983 (as Lipservice), 1983-2011]
 # Gravemind (20 vidéos) :
 #    3540265022  United Kingdom  Thrash Metal  [Split-up, 2007-?]
+# The Warriors (20 vidéos) :
+#    68157  Switzerland  Death Metal/Grindcore  [Unknown, 2004-?]
 # Revocation (20 vidéos) :
 #    78107  United States  Technical Death/Thrash Metal  [Active, 2000-2006 (as Cryptic Warning), 2006-present]
 #    3540272650  United Kingdom  Death Metal  [Changed name, 2006-2012, 2012-2013 (as Proskynesis)]
@@ -932,8 +959,15 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # Holy Grail (18 vidéos) :
 #    3540294870  United States  Heavy/Power Metal  [Split-up, 2008 (as Sorcerer), 2008-2022]
 #    3540419042  Russia  Melodic Heavy Metal  [Active, 2003-present]
+# Mugshot (17 vidéos) :
+#    117020  Denmark  Metalcore/Groove Metal  [Split-up, 1998-2009]
+#    3540533302  Germany  Groove Metal  [Split-up, N/A]
 # COSMOPHOBE (17 vidéos) :
 #    3540475701  United States  Technical/Progressive Death Metal/Deathcore  [Active, 2020-present]
+# Cold Moon (17 vidéos) :
+#    32296  Italy  Black Metal  [On hold, 2003-present]
+#    3540318860  United Kingdom  Heavy Metal  [Split-up, N/A]
+#    45916  United States  Heavy/Thrash/Death Metal  [Split-up, N/A]
 # Corroded (17 vidéos) :
 #    111411  Italy  Thrash Metal/Crossover  [Split-up, 1988-1991]
 #    53871  Türkiye  Death Metal/Grindcore  [Split-up, 1997-?]
@@ -1138,6 +1172,8 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 #    3540304670  Netherlands  Black Metal  [Split-up, ?-2013]
 # DEVINE DEFILEMENT (13 vidéos) :
 #    3540452963  Iceland  Death Metal/Deathcore  [Active, 2016-present]
+# Commoner (13 vidéos) :
+#    3540510605  United Kingdom  Heavy/Doom Metal  [Active, N/A]
 # SAVE US (13 vidéos) :
 #    3540263133  Spain  Melodic Heavy Metal  [Unknown, 2000-2008, 2009-?]
 # MENTAL CRUELTY (13 vidéos) :
@@ -1174,6 +1210,8 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 #    3540292074  United States  Death/Thrash Metal  [Split-up, 2004-2009 (as Frozen Embers), 2009-2017]
 # Amon Amarth (13 vidéos) :
 #    150  Sweden  Melodic Death Metal  [Active, 1988-1992 (as Scum), 1992-present]
+# Eastwood (13 vidéos) :
+#    3540367648  Russia  Post-Metal  [Active, 2009-present]
 # Chapel (13 vidéos) :
 #    76485  Australia  Black Metal  [Changed name, 2004-2008, 2008-2009 (as Sefira Drakonis), 2009-present (as Sorathian Dawn)]
 #    3540279340  Canada  Speed Metal/Black 'n' Roll  [Active, 2007-present]
@@ -1350,12 +1388,33 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 #    3540511425  United States  Slam/Brutal Death Metal  [Split-up, 2019-2022 (as Necrambulant), 2022-2025]
 # Foscor (11 vidéos) :
 #    15277  Spain  Black Metal (early); Progressive Post-Metal/Rock (later)  [Active, 1997-present]
+# Plaguestorm (11 vidéos) :
+#    3540401848  Argentina  Melodic Death Metal  [Active, 2014-present]
+#    3540373824  Sweden  Black/Death/Speed Metal  [Split-up, 2013-2015]
 # BlackRain (11 vidéos) :
 #    21769  France  Speed/Power Metal (early); Glam Metal/Hard Rock (later)  [Active, 2001-present]
 # OUTLANDERS (11 vidéos) :
 #    3540379306  Brazil  Heavy/Thrash Metal  [Active, 2009-2011 (as Hordes of Agression), 2011-present]
 # Rotting Christ (11 vidéos) :
 #    314  Greece  Melodic Black Metal, Gothic Metal  [Active, 1984-1987 (as Black Church), 1987-present]
+# Terror (11 vidéos) :
+#    3540554251  Brazil  Black/Death/War Metal  [Active, N/A]
+#    3540525486  Chile  Death Metal  [Unknown, N/A]
+#    3540319168  Colombia  Thrash Metal  [Active, 2006-present]
+#    3540329705  Colombia  Thrash/Death Metal  [Active, 2008-present]
+#    63065  Czechia  Thrash Metal  [Split-up, 1989-1996]
+#    19474  France  Black Metal  [Split-up, 2002-?]
+#    3540477476  Mexico  Death Metal  [Changed name, ?-1990, 1990 (as Unholy), 1990-1994 (as Unholier), 2009 (as Unholier)]
+#    3540505612  Norway  Thrash/Groove Metal  [Changed name, 1993-?, ?-2001 (as Semper Fi), 2014-present (as Semper Fi)]
+#    3540485109  Peru  Thrash/Death Metal  [Split-up, 1991-?]
+#    79767  Poland  Thrash Metal  [Split-up, 1988-1990 (as Desperat), 1990-?]
+#    10843  Sweden  Thrash Metal  [Split-up, 2001-?]
+#    12597  Sweden  Death Metal/Grindcore  [Split-up, 1994]
+#    3540479220  United States  Heavy/Thrash Metal  [Split-up, 1985-?]
+#    3540537298  United States  Hardcore, Thrash Metal/Crossover  [Active, 2002-present]
+#    36843  United States  Thrash Metal (early/later); Death Metal (mid)  [Active, 1986, 1987-1992, 1998, 2001-2002, 2014-present]
+#    44583  United States  Thrash Metal  [Split-up, 1996-1998]
+#    53087  United States  Speed Metal  [Split-up, 1983-?]
 # GUTRECTOMY (11 vidéos) :
 #    3540378712  Germany  Slam/Brutal Death Metal (early); Brutal Deathcore (later)  [Active, 2011-present]
 # Merci (11 vidéos) :
@@ -1546,57 +1605,19 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 #    53989  United States  Thrash Metal  [Active, 2004 (as Onslaught), 2004-present]
 # PYOGENESIS (10 vidéos) :
 #    1149  Germany  Doom/Death Metal (early); Gothic Metal, Alternative Rock/Punk (later)  [Active, 1989-1991 (as Immortal Hate), 1991-2007, 2014-present]
-# Wolf Jaw (10 vidéos) :
-#    3540511356  Norway  Sludge Metal  [Active, 2017-present]
-# Defeater (10 vidéos) :
-#    3540426167  Chile  Speed Metal  [Split-up, 2016-?]
-# KORPIKLAANI (10 vidéos) :
-#    17431  Finland  Folk Metal  [Active, 1993-1997 (as Shamaani Duo), 1997-2000 (as Shaman), 2001-2003 (as Shaman), 2003-present]
-# JORN (10 vidéos) :
-#    3100  Norway  Heavy Metal/Hard Rock  [Active, 2000-present]
-# SUIDAKRA (10 vidéos) :
-#    487  Germany  Melodic Black/Death/Folk Metal  [Active, 1994 (as Gloryfication), 1994-present]
-# MACHINE HEAD (10 vidéos) :
-#    111442  Italy  Heavy Metal/Hard Rock  [Split-up, 1985-1989]
-#    57610  Spain  Thrash Metal  [Split-up, 1991-?, ?-? (as Mother Under)]
-#    335  United States  Groove/Thrash Metal, Nu-Metal  [Active, 1991-present]
-#    3540496234  Japan  Heavy Metal  [Split-up, N/A]
-# WINTERSUN (10 vidéos) :
-#    22813  Finland  Symphonic Melodic Death Metal  [Active, 1992-2000 (as Jari Mäenpää), 2003-present]
-# ARCH ENEMY (10 vidéos) :
-#    10  Sweden  Melodic Death Metal  [Active, 1995-present]
-#    3540335196  United States  Heavy Metal  [Changed name, 1994-1998, 1998-? (as ShadowLord)]
-#    16260  United States  Death/Thrash Metal  [Split-up, 1984-1986]
-# Departe (10 vidéos) :
-#    3540416599  Australia  Post-Black/Death Metal  [Unknown, 2011-2012 (as Ørannis), 2012-?]
-# Incognito (10 vidéos) :
-#    3540465452  Romania  Heavy Metal  [Active, 1991-present]
-#    3540514920  Croatia  Groove Metal  [Active, 2004-present]
-# LOST SOCIETY (10 vidéos) :
-#    48751  Canada  Thrash Metal  [Split-up, 1989-?]
-#    3540341228  Finland  Thrash Metal (early); Groove/Nu-Metal/Metalcore (later)  [Active, 2010-present]
-# Beneath The Massacre (10 vidéos) :
-#    35773  Canada  Technical Death Metal/Deathcore  [Active, 2004-present]
-# DEVIL INSIDE (10 vidéos) :
-#    83087  Spain  Thrash/Death Metal  [Split-up, 2005-2012]
-#    3540296165  France  Heavy/Thrash Metal  [Split-up, 2003-2010]
-# 3 INCHES OF BLOOD (10 vidéos) :
-#    8571  Canada  Power/Heavy Metal  [Active, 1999-2015, 2023-present]
-# Gregorian (9 vidéos) :
-#    3540297075  United States  Death Metal/Grindcore  [Unknown, N/A]
 
-## Vidéos confirmées par chanson : 29032
+## Vidéos confirmées par chanson : 29464
 
-## Groupes introuvables sur Metal Archives (11392) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
-# Dance Gavin Dance (354 vidéos)
+## Groupes introuvables sur Metal Archives (11552) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # I See Stars (143 vidéos)
-# Asking Alexandria (142 vidéos)
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
-# Born Of Osiris (120 vidéos)
+# Stick To Your Guns (116 vidéos)
+# State Champs (113 vidéos)
 # Issues (113 vidéos)
 # Crown The Empire (107 vidéos)
 # Periphery (107 vidéos)
+# Four Year Strong (104 vidéos)
 # Wolves At The Gate (100 vidéos)
 # Memphis May Fire (100 vidéos)
 # Mayday Parade (100 vidéos)
@@ -1613,16 +1634,22 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # Oceans Ate Alaska (81 vidéos)
 # LORD OF THE LOST (80 vidéos)
 # Carlisle Jones (80 vidéos)
+# Can't Swim (79 vidéos)
+# The Story So Far (79 vidéos)
 # PUNISHABLE ACT (78 vidéos)
 # The Word Alive (76 vidéos)
 # TO THE GRAVE (75 vidéos)
 # Stray From The Path (75 vidéos)
 # Currents (74 vidéos)
+# Boston Manor (74 vidéos)
 # Holding Absence (73 vidéos)
-# Stick To Your Guns (73 vidéos)
 # Palisades (71 vidéos)
+# Spanish Love Songs (69 vidéos)
+# Knuckle Puck (67 vidéos)
+# Senses Fail (67 vidéos)
 # MARATHONMANN (67 vidéos)
 # STEVE HACKETT (66 vidéos)
+# Bearings (66 vidéos)
 # Eidola (66 vidéos)
 # FOR THE FALLEN DREAMS (65 vidéos)
 # Fit For A King (64 vidéos)
@@ -1634,38 +1661,50 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # Motion City Soundtrack (62 vidéos)
 # Ice Nine Kills (62 vidéos)
 # The Ghost Inside (62 vidéos)
+# Seaway (62 vidéos)
 # Starbenders (61 vidéos)
 # Touché Amoré (61 vidéos)
 # Cory Marks (61 vidéos)
 # Escape The Fate (61 vidéos)
+# The Early November (61 vidéos)
+# Silent Planet (59 vidéos)
 # Crippled Black Phoenix (59 vidéos)
+# Youth Fountain (59 vidéos)
+# 156/Silence (57 vidéos)
 # Pierce the Veil (57 vidéos)
-# Silent Planet (57 vidéos)
 # Sixx:A.M. (57 vidéos)
+# A Loss For Words (57 vidéos)
 # DON BROCO (56 vidéos)
 # JINJER (55 vidéos)
 # Chelsea Grin (55 vidéos)
 # The Summer Set (55 vidéos)
+# Knocked Loose (54 vidéos)
 # The Funeral Portrait (54 vidéos)
 # STATUS QUO (54 vidéos)
 # The World is a Beautiful Place & I am No Longer Afraid to Die (54 vidéos)
+# SeeYouSpaceCowboy (53 vidéos)
+# Real Friends (53 vidéos)
 # ANY GIVEN DAY (52 vidéos)
-# Knuckle Puck (51 vidéos)
+# Cloud Nothings (51 vidéos)
 # Fire From The Gods (51 vidéos)
 # Circa Survive (51 vidéos)
+# Man Overboard (51 vidéos)
+# Hawthorne Heights (50 vidéos)
 # POLAR (49 vidéos)
 # Emarosa (49 vidéos)
 # Chon (49 vidéos)
 # Eva Under Fire (48 vidéos)
 # OF VIRTUE (48 vidéos)
+# Just Friends (48 vidéos)
 # Night Riots (48 vidéos)
-# Man Overboard (48 vidéos)
 # Slimeball Mk (47 vidéos)
 # Hands Like Houses (47 vidéos)
-# A Loss For Words (47 vidéos)
+# Handguns (47 vidéos)
 # Motionless In White (47 vidéos)
 # gimmick. (46 vidéos)
 # Chunk! No, Captain Chunk! (46 vidéos)
+# Galactic Empire (45 vidéos)
+# The Seafloor Cinema (45 vidéos)
 # SUICIDE SILENCE (45 vidéos)
 # Dave Hause (45 vidéos)
 # Eths (45 vidéos)
@@ -1673,26 +1712,31 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # Foreigner (44 vidéos)
 # Varials (44 vidéos)
 # ANNISOKAY (44 vidéos)
-# 156/Silence (44 vidéos)
+# The Bouncing Souls (44 vidéos)
 # JUAKIA (44 vidéos)
 # Roadrunner United (44 vidéos)
 # Demon Hunter (44 vidéos)
 # Cane Hill (44 vidéos)
+# To The Wind (44 vidéos)
+# Vanna (44 vidéos)
 # I, The Breather (44 vidéos)
 # In Fear And Faith (44 vidéos)
 # Slaughter To Prevail (43 vidéos)
 # Alpha Wolf (43 vidéos)
+# Like Pacific (43 vidéos)
 # Attack Attack! (43 vidéos)
 # DIAMANTE (42 vidéos)
 # Falling In Reverse (42 vidéos)
 # Between The Buried And Me (42 vidéos)
 # Through Fire (42 vidéos)
+# Elder Brother (42 vidéos)
 # In This Moment (41 vidéos)
 # THE NOISE Presents (41 vidéos)
 # Movements (41 vidéos)
 # NERORGASMO (41 vidéos)
 # Earth Groans (41 vidéos)
 # Eat Your Heart Out (41 vidéos)
+# Seahaven (40 vidéos)
 # Converge (40 vidéos)
 # ANCHORS & HEARTS (40 vidéos)
 # The NOISE (40 vidéos)
@@ -1702,17 +1746,20 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # THE NEW ROSES (39 vidéos)
 # Norma Jean (39 vidéos)
 # Phinehas (39 vidéos)
-# The Early November (39 vidéos)
+# UnityTX (38 vidéos)
 # Tilian (38 vidéos)
 # Get Scared (38 vidéos)
 # THE DILLINGER ESCAPE PLAN (38 vidéos)
 # AGNOSTIC FRONT (37 vidéos)
+# Drug Church (37 vidéos)
 # CAPSTAN (37 vidéos)
 # The Ongoing Concept (37 vidéos)
 # WE BUTTER THE BREAD WITH BUTTER (37 vidéos)
 # Emmure (37 vidéos)
 # Tiger Army (37 vidéos)
 # Breathe Carolina (37 vidéos)
+# Gates (37 vidéos)
+# The American Scene (37 vidéos)
 # Winona Fighter (36 vidéos)
 # Teenage Wrist (36 vidéos)
 # The Plot In You (36 vidéos)
@@ -1730,11 +1777,13 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # THUNDERMOTHER (34 vidéos)
 # Crown Magnetar (34 vidéos)
 # Alkaline Trio (34 vidéos)
+# Action Adventure (34 vidéos)
 # LANDMVRKS (34 vidéos)
 # Thousand Below (34 vidéos)
 # Disperse (34 vidéos)
 # The Casualties (34 vidéos)
 # For All Those Sleeping (34 vidéos)
+# Less Than Jake (33 vidéos)
 # PORT NOIR (33 vidéos)
 # The Last Ten Seconds of Life (33 vidéos)
 # GOTTHARD (33 vidéos)
@@ -1743,10 +1792,15 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # ENGST (33 vidéos)
 # Pattern-Seeking Animals (33 vidéos)
 # Volumes (33 vidéos)
+# Forever Came Calling (33 vidéos)
+# Gnarwolves (33 vidéos)
 # Des Rocs (32 vidéos)
+# Bloom (32 vidéos)
+# The Chisel (32 vidéos)
 # Sevendust (32 vidéos)
-# Real Friends (32 vidéos)
+# Speak Low (32 vidéos)
 # From First To Last (32 vidéos)
+# My Iron Lung (32 vidéos)
 # BONES UK (31 vidéos)
 # THE VINTAGE CARAVAN (31 vidéos)
 # TOXPACK (31 vidéos)
@@ -1758,6 +1812,7 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # Lonely Robot (31 vidéos)
 # Cold Collective (31 vidéos)
 # Set It Off (31 vidéos)
+# Meg & Dia (31 vidéos)
 # Parkway Drive (31 vidéos)
 # PVRIS (31 vidéos)
 # ABANDON ALL SHIPS (31 vidéos)
@@ -1766,16 +1821,20 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # iwrestledabearonce (31 vidéos)
 # Before Their Eyes (31 vidéos)
 # Nytt Land (30 vidéos)
+# Koyo (30 vidéos)
 # AVRALIZE (30 vidéos)
 # Nad Sylvan (30 vidéos)
 # House of Lords (30 vidéos)
 # Until I Wake (30 vidéos)
 # Blue Öyster Cult (30 vidéos)
+# Cory Wells (30 vidéos)
 # Too Close To Touch (30 vidéos)
+# No Bragging Rights (30 vidéos)
 # Jonathan Davis (30 vidéos)
 # KEN mode (30 vidéos)
 # THE HEADLINES (30 vidéos)
 # Kingdom Of Giants (29 vidéos)
+# Rotting Out (29 vidéos)
 # Every Time I Die (29 vidéos)
 # BURY TOMORROW (29 vidéos)
 # My Ticket Home (29 vidéos)
@@ -1794,20 +1853,26 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # VENUES (27 vidéos)
 # LONG DISTANCE CALLING (27 vidéos)
 # Kublai Khan TX (27 vidéos)
+# Carpool Tunnel (27 vidéos)
 # Kingsmen (27 vidéos)
 # Danny Elfman (27 vidéos)
 # BLACK STAR RIDERS (27 vidéos)
 # Le Butcherettes (27 vidéos)
+# Derek Ted (27 vidéos)
+# Brigades (27 vidéos)
 # Northlane (27 vidéos)
 # Structures (27 vidéos)
 # Justice For The Damned (26 vidéos)
 # WEDNESDAY 13 (26 vidéos)
+# LavaLove (26 vidéos)
 # Joyce Manor (26 vidéos)
 # PUPIL SLICER (26 vidéos)
 # HUNNY (26 vidéos)
 # Savage Hands (26 vidéos)
 # THECITYISOURS (26 vidéos)
+# Grumpster (26 vidéos)
 # Justin Courtney Pierre (26 vidéos)
+# Red City Radio (26 vidéos)
 # The Frights (26 vidéos)
 # Lisa Stansfield (26 vidéos)
 # In Hearts Wake (26 vidéos)
@@ -1833,6 +1898,7 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # The Wise Man's Fear (25 vidéos)
 # Bad Religion (25 vidéos)
 # BAD BRIANS (25 vidéos)
+# Masked Intruder (25 vidéos)
 # HYVMINE (25 vidéos)
 # Make Do And Mend (25 vidéos)
 # Evan Brewer (25 vidéos)
@@ -1856,7 +1922,7 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # 8kids (24 vidéos)
 # VITJA (24 vidéos)
 # Go Radio (24 vidéos)
-# Galactic Empire (24 vidéos)
+# Reggie and The Full Effect (24 vidéos)
 # Alesana (24 vidéos)
 # THE SAFETY FIRE (24 vidéos)
 # Upon This Dawning (24 vidéos)
@@ -1867,9 +1933,13 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # Biohazard (23 vidéos)
 # Ye Banished Privateers (23 vidéos)
 # Seventh Crystal (23 vidéos)
+# Same Side (23 vidéos)
 # FOUR STROKE BARON (23 vidéos)
 # Kill The Lights (23 vidéos)
 # TIM BOWNESS (23 vidéos)
+# Lizzy Farrall (23 vidéos)
+# Sharptooth (23 vidéos)
+# Misser (23 vidéos)
 # Gone Is Gone (23 vidéos)
 # Wildways (23 vidéos)
 # Nickelback (23 vidéos)
@@ -1879,13 +1949,16 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # HYPNO5E (22 vidéos)
 # Boundaries (22 vidéos)
 # INFECTED RAIN (22 vidéos)
+# Shoreline (22 vidéos)
 # Joel Hoekstra's 13 (22 vidéos)
 # Caskets (22 vidéos)
 # Thotcrime (22 vidéos)
 # Bring Me The Horizon (22 vidéos)
 # THE TANGENT (22 vidéos)
+# With Honor (22 vidéos)
 # E-AYE (22 vidéos)
 # BREATHE ATLANTIS (22 vidéos)
+# Graduating Life (22 vidéos)
 # BLUES PILLS (22 vidéos)
 # THE 69 EYES (22 vidéos)
 # NEW DEADLINE (22 vidéos)
@@ -1899,18 +1972,19 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # VICIOUS RAIN (21 vidéos)
 # Creye (21 vidéos)
 # Impure Wilhelmina (21 vidéos)
+# Slow Crush (21 vidéos)
 # SPACE OF VARIATIONS (21 vidéos)
 # J.B.O. (21 vidéos)
 # DEEZ NUTS (21 vidéos)
 # OUR HOLLOW, OUR HOME (21 vidéos)
 # Oceano (21 vidéos)
+# Microwave (21 vidéos)
 # Sylvaine (21 vidéos)
 # Revolution Saints (21 vidéos)
 # Heart Of Gold (21 vidéos)
 # OF COLOURS (21 vidéos)
 # STAHLMANN (21 vidéos)
 # Black Peaks (21 vidéos)
-# The Bouncing Souls (21 vidéos)
 # My Enemies & I (21 vidéos)
 # TEXTURES (21 vidéos)
 # Dayshell (21 vidéos)
@@ -1918,10 +1992,15 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # Burden of a Day (21 vidéos)
 # Harem Scarem (20 vidéos)
 # Watch Out Stampede (20 vidéos)
+# Ben Quad (20 vidéos)
+# Super Sometimes (20 vidéos)
+# New Found Glory (20 vidéos)
 # Adult Mom (20 vidéos)
 # Skarlett Riot (20 vidéos)
 # Diamond Construct (20 vidéos)
 # AMARANTHE (20 vidéos)
+# Sad Park (20 vidéos)
+# thoughtcrimes (20 vidéos)
 # GOING OFF (20 vidéos)
 # Neal Morse (20 vidéos)
 # Dead Lakes (20 vidéos)
@@ -1930,66 +2009,8 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # MONSTER MAGNET (20 vidéos)
 # The Drowned God (20 vidéos)
 # Plague Vendor (20 vidéos)
-# SNOW BURIAL (20 vidéos)
-# Obey The Brave (20 vidéos)
-# Every Avenue (20 vidéos)
-# Teenage Time Killers (20 vidéos)
-# Emily's Army (20 vidéos)
-# Make Me Famous (20 vidéos)
-# BEAT DOWN (20 vidéos)
-# Tides Of Man (20 vidéos)
-# Clarity Process (20 vidéos)
-# I Set My Friends On Fire (20 vidéos)
-# ACCVSED (19 vidéos)
-# Crossbone Skully (19 vidéos)
-# The Hate Project (19 vidéos)
-# THROATCUT. (19 vidéos)
-# PSYCHOPUNCH (19 vidéos)
-# GHOST IRIS (19 vidéos)
-# The Gloom In The Corner (19 vidéos)
-# OU (19 vidéos)
-# Boston Manor (19 vidéos)
-# MONKEY3 (19 vidéos)
-# Adna (19 vidéos)
-# Kill The Kong (19 vidéos)
-# Hyro The Hero (19 vidéos)
-# ÅRABROT (19 vidéos)
-# Thrice (19 vidéos)
-# SINK THE SHIP (19 vidéos)
-# Siamese (19 vidéos)
-# The Relentless (19 vidéos)
-# Descendents (19 vidéos)
-# PHIILOSOPHER (19 vidéos)
-# Monte Pittman (19 vidéos)
-# Forever The Sickest Kids (19 vidéos)
-# City In the Sea (19 vidéos)
-# Stone Sour (19 vidéos)
-# Dead Silence Hides My Cries (19 vidéos)
-# Misser (19 vidéos)
-# Jim Peterik & World Stage (18 vidéos)
-# Miles Ross (18 vidéos)
-# CORELEONI (18 vidéos)
-# Plain White T's (18 vidéos)
-# The Alan Parsons Symphonic Project (18 vidéos)
-# OH HIROSHIMA (18 vidéos)
-# HERIOT (18 vidéos)
-# Keith Wallen (18 vidéos)
-# LLNN (18 vidéos)
-# GÖSTA BERLINGS SAGA (18 vidéos)
-# Satan Takes A Holiday (18 vidéos)
-# W.E.T. (18 vidéos)
-# The Treatment (18 vidéos)
-# ONE MORNING LEFT (18 vidéos)
-# Timelost (18 vidéos)
-# Martin Rubashov (18 vidéos)
-# CELLAR DARLING (18 vidéos)
-# La Dispute (18 vidéos)
-# ALAZKA (18 vidéos)
-# BUCKCHERRY (18 vidéos)
-# Valleyheart (18 vidéos)
-# Milestones (18 vidéos)
 
-## Vidéos ignorées automatiquement (77862) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (78788) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         Album Release Party #progmetal #progressivemetal #progressiverock #progmetal #livemusic   [Knim]  c8n89nRk6Is
 # short         Not what the family had in mind when they asked for Christmas carols. But a massive upgrade! 😉🤘   [Sabaton]  FMqYoENuICE
 # short         Algorithm believes you love epic nature & Atmospheric Black Metal, right? #winternature #blackmetal   [Withered Land & Olga Kann]  2DjpZKt3Mos
@@ -2033,6 +2054,7 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # short         Es ist soweit!   [DIE APOKALYPTISCHEN REITER]  XM9yybVUWog
 # short         LIVE HIGHLIGHT für Januar @ballroomhamburg2364  BIRTHDAY BASH am 09.01.27!!!   [GODSNAKE]  jYBhCfi7T2s
 # short         Image Of The Serpent 🐍 (2016)   [SUICIDAL ANGELS]  QhH1D-7OZBQ
+# short         Our Mirjam doing her thing. ✨🎹 #newmusic   [ILLUMISHADE]  Y6uH2CqbCl8
 # short         Tickets for our North American Tour 2027 are on sale now. Let's get some cello-metal action! 😎   [Apocalyptica]  XA-efDHX17E
 # short         Welcome Jason – Our New Live Guitarist!   [Disillusion]  FA5cXb1lYRc
 # short         5RAND - Metal   [5RAND Metal Band]  r5oPElBfIu4
@@ -2094,6 +2116,7 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # short         Hatred xXx Tour Finale in Pontypridd #shorts   [Solitary Thrash Metal]  kZthD8WN2Bg
 # short         Full video of ‘End of You’ w/ Poppy, Amy Lee & Courtney LaPlante - now on YouTube! 🔥   [SUMERIAN]  lfTCadTzTZ8
 # short         The overthinking, the chaos, the constant questioning inside your head.   [DUST↯BOLT ]  DTPv57dtA1A
+# short         The Berzerker - The Reawakening (Reel)   [Apocalyptic Witchcraft]  6ufTZEuLATo
 # short         Nightwish - Dark Chest Of Wonders Live In Amsterdam 2022   [Nightwish]  D4tUc0PikZ8
 # short         Night of Fear live   [Through N Through]  AOeAth8z0To
 # short         POV: You discovered Grailknights   [Grailknights Official]  7rsG9rpT4mw
@@ -2112,6 +2135,7 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # short         Are we slowing it down?... Not really... #technicaldeathmetal #profanitydeathmetal   [PROFANITY]  OHnQSCeFvxc
 # unboxing      Nightwish - The Greatest 30 Years On Earth (Unboxing)   [Nightwish]  wE7OebecjJc
 # short         Atmospheric Black Metal with Medieval vibes #blackmetal #atmosphericblackmetal #metal #metalband   [Withered Land & Olga Kann]  F4gEQDBJAeA
+# short         The Berzerker - Wisdom and Corruption Live (Reel)   [Apocalyptic Witchcraft]  MfWn7F2oDes
 # short         DEVINE DEFILEMENT "NECROMORPHIC WHISPERS" OUT NOW!   [SLAM WORLDWIDE]  dMH28iQqYBE
 # short         #shorts #severedangel #metal #thecostofcreation #heavymetal #newalbum #independentmusic   [Severed Angel]  P9vZ4MfFceU
 # short         #shorts #severedangel #metal #thecostofcreation #heavymetal #newalbum #independentmusic   [Severed Angel]  GpMs3nPqW50
@@ -2155,6 +2179,7 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # short         @apathy_uk, the newest members of the Mascot family, have just dropped "Hand Of Vindication"!   [Mascot Records]  G4HlTK-Bj_U
 # short         BLIND CHANNEL | YOUTHANASIA | LIVE AT HELSINKI ICE HALL   [Century Media Records]  8WRT6hQCg7I
 # short         Warhead 🔥 #thehaunted #thrashmetal #thrash   [TheHauntedOfficial]  h3P50XlkdXg
+# short         𝗚𝗛𝗢𝗦𝗧 𝗧𝗥𝗔𝗣 - There's no escape 👊🏻   [Eight Sins]  9-M7PVZING4
 # short         New video “Forsaken Flame” feat. Fabienne Erni & Johanna Kurkela is OUT NOW!   [Delain Official]  929bqS68t4U
 # direct        ÆTHER REALM - SEASON OF BLOODSHED Q&A   [Æther Realm]  _de5NJAYrk8
 # short         Dancing & Cheering ‘This Christmas’ with MAJESTICA! 🎄(Day 9/25)   [Majestica]  cc_yRyP31aI
@@ -2168,6 +2193,7 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # short         Lístok za 16€ už len do piatka 🫡 .. od soboty cena stúpne na 18€ 👀  #metalcore   #monodr #Shorts   [Etterna]  jEik_tQXfyM
 # short         The Winter Is Here to Stay -lyric video OUT NOW! #crimsonday #lyricvideo #shorts #winter   [Crimson Day]  i3z1EiDp7W0
 # short         Orchard   [WoR]  z4NiTzH7_xY
+# short         Silent Planet "Magnolia" (Official Music Video) #shorts   [Pure Noise Records]  nYiYxSgXn6k
 # short         Subversive pulse in my neural feed fueled by scars pouring gasoline #IndustrialMetal #MetalMusic   [Fear Factory]  rpkoyPZnt94
 # coulisses     Behind the scenes - Photo shooting 1 in Trikala, Greece   [NERVOSA]  g_Uaou0OGGc
 # short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  VoPvCRpga74
@@ -2223,6 +2249,7 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # short         In The Grave 🪦 (2014)   [SUICIDAL ANGELS]  j-oLGGeC-DQ
 # short         𝐎𝐍𝐄 𝐁𝐄𝐀𝐓 𝐅𝐑𝐎𝐌 𝐂𝐀𝐋𝐌, 𝐎𝐍𝐄 𝐂𝐑𝐀𝐂𝐊 𝐅𝐑𝐎𝐌 𝐖𝐈𝐃𝐄 out now #MelodicDeathMetal #DeathMetal #MetalMusic   [LEACH]  tZAvV0jfVYc
 # short         METAL IS HERE! 🔥 | SOLITARY – Bury It Now (Official Video) #Shorts   [Solitary Thrash Metal]  e7Aljw0w3dk
+# short         Mirjam bringing her magic to „The Monsters That Scream the Loudest”. ✨�   [ILLUMISHADE]  QMJGprOeyig
 # album complet NΩX - Stases (full album)   [Debemur Morti Productions]  cmdyWaP24WU
 # short         For metalheads who haven't been impressed by a breakdown in a while.   #deathcore #breakdown   [Of The Fallen]  oQQkgsD80BM
 # album complet Misotheist - Caerimonia Nidrosiæ Live, MMXXVI (Full Album)   [Black Metal Promotion]  5GwXSgyN_Bw
@@ -2284,9 +2311,3 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # short         "This movie shakes you as a parent in just the right way.” See JOSEPHINE, now playing in theaters.   [SUMERIAN]  vD8irm4-9_s
 # short         OPHIDIAN BLACK MASS "PANDEMONIUM" OUT NOW!   [SLAM WORLDWIDE]  dY9-J1LQGsw
 # short         what do you mean death metal takes talent? 🤔   [The Circle Pit]  UVlxHANzWi4
-# short         FOR YOUR CONSIDERATION: HARD ROCK ALBUM OF THE YEAR #HardRock #ClassicRock #7MilesToPittsburgh   [M-Theory Audio]  SEn9IE-7q-c
-# short         FOR YOUR CONSIDERATION: MELODIC DEATH METAL ALBUM OF THE YEAR #MelodicDeathMetal #EndlessChain   [M-Theory Audio]  7x7lx0S0O-o
-# short         Król Nieumarły już dostępny!   [Via Nocturna]  58cZBf57meQ
-# short         Give your holiday playlist a heavier upgrade 🤘🎄   [Better Noise Music]  40LfWnzr56E
-# short         THRASH METAL IN THE GREAT OUTDOORS! 🔥 | SOLITARY – I Will Not Tolerate (Live) #Shorts   [Solitary Thrash Metal]  TNhG37VZ5KI
-# short         SECRET RULE - (LIVE CONCERT) #modernmetal #live #youtubeshorts #shorts   [ROCKSHOTS Records]  D8lRGErkpo4
