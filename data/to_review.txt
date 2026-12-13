@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (3239)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (3213)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Brake Plays with Russell Crowe in Australia   [Better Noise Music]
 IBxYaG4Kjww |  | Brake Plays with Russell Crowe in Australia |
 # Terveet Kädet: Ötökkä (Official Video)   [The Svart Records Channel]
@@ -132,8 +132,6 @@ aDcz2xf_zTo |  | Magyar Posse: Intercontinental Hustle |
 7UIAWRvUoCs |  | Kid Bookie's 30th Anniversary Message |
 # Doodswens: The Black Flame (Official Video) [UNCENSORED VERSION]   [The Svart Records Channel]
 ph_YfC3LmCI |  | Doodswens: The Black Flame |
-# Stratovarius Deep Unknown   [StratovariusOfficial]
-obXw5vfLU_w |  | Stratovarius Deep Unknown |
 # Episode 2: In Conversation With Michael Sweet of Stryper   [Frontiers Music srl]
 7ff7BBKJuRk |  | Episode 2: In Conversation With Michael Sweet of Stryper |
 # Key highlights from our Frontiers Music 30th Anniversary Celebration   [Frontiers Music srl]
@@ -550,8 +548,6 @@ lEk1T-Ik-xw |  | Obnoxious Youth: Burning Savage |
 eTUOm2eMEBg |  | OU Dialogues Series Intro |
 # DAWN OF EXISTENCE  -Marble Garden (Official Video) 2024 | Black Lion Records   [Black Lion Records TV]
 HtzL-SgRp_k |  | DAWN OF EXISTENCE -Marble Garden 2024 |
-# Another Nail For Your Coffin (Feat. Kublai Khan TX & Malevolence)   [lambofgodVEVO]
-dpY_1vZQd_g |  | Another Nail For Your Coffin |
 # Drift into Black -December (Official Video) Feat  ALYXX | Black Lion Records   [Black Lion Records TV]
 kfbbL8uRpsw |  | Drift into Black -December |
 # May Releases featuring Marty Friedman, Demon, FM, The Treatment and Anette Olzon   [Frontiers Music srl]
@@ -602,8 +598,12 @@ Snuo3yiAG34 |  | Introducing the Necrofier Echo Drive Guitar Pedal |
 Lx3gQMuwDqc |  | 12th April Releases |
 # Göden: In the Vale of the Fallen (official audio)   [The Svart Records Channel]
 iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
+# Listen to Chris of @Windwakerofficial share the band's label signing story 🖤   [Fearless Records]
+YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label signing story |
+# The Coffinshakers: Wretches (Official Video)   [The Svart Records Channel]
+-Z63N4sSt70 |  | The Coffinshakers: Wretches |
 
-## À confirmer (23562 vidéos, 10593 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (23475 vidéos, 10587 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -820,10 +820,6 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    77788  Germany  Heavy/Power Metal  [Split-up, 1986-?]
 # ZOMBI (21 vidéos) :
 #    3540530454  Belarus  Thrash Metal  [Unknown, 1986-?]
-# Revocation (21 vidéos) :
-#    78107  United States  Technical Death/Thrash Metal  [Active, 2000-2006 (as Cryptic Warning), 2006-present]
-#    3540272650  United Kingdom  Death Metal  [Changed name, 2006-2012, 2012-2013 (as Proskynesis)]
-#    104158  Sweden  Melodic/Atmospheric Death Metal  [Split-up, 1995-1998, 1998-? (as Revokation)]
 # MAYHEM (21 vidéos) :
 #    3540416842  Argentina  Heavy/Thrash Metal  [Split-up, 1988-1996]
 #    69786  Brazil  Thrash/Death Metal  [Changed name, 1986-1989, 1989-1997 (as The Mist), 2018-present (as The Mist)]
@@ -850,6 +846,10 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    2591  Norway  Heavy Metal  [On hold, 1982-1983 (as Lipservice), 1983-2011]
 # Gravemind (20 vidéos) :
 #    3540265022  United Kingdom  Thrash Metal  [Split-up, 2007-?]
+# Revocation (20 vidéos) :
+#    78107  United States  Technical Death/Thrash Metal  [Active, 2000-2006 (as Cryptic Warning), 2006-present]
+#    3540272650  United Kingdom  Death Metal  [Changed name, 2006-2012, 2012-2013 (as Proskynesis)]
+#    104158  Sweden  Melodic/Atmospheric Death Metal  [Split-up, 1995-1998, 1998-? (as Revokation)]
 # DREAM THEATER (20 vidéos) :
 #    37  United States  Progressive Metal  [Active, 1985-1988 (as Majesty), 1988-present]
 # EDEN'S CURSE (20 vidéos) :
@@ -1023,12 +1023,8 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    11936  India  Heavy/Thrash Metal  [Active, 1996-1998 (as 8 on the Richter), 1998-present]
 # THICK (15 vidéos) :
 #    3540525183  United States  Death Metal  [Active, N/A]
-# Opeth (15 vidéos) :
-#    38  Sweden  Progressive Death Metal, Progressive Rock  [Active, 1990-present]
 # Regarde Les Hommes Tomber (15 vidéos) :
 #    3540361855  France  Sludge/Post-Black Metal  [Active, 2011-present]
-# HATEBREED (15 vidéos) :
-#    3540592722  United States  Hardcore/Metalcore  [Active, 1994-present]
 # THE MACHINIST (15 vidéos) :
 #    3540478191  United Kingdom  Industrial Black/Death Metal  [Active, 2004-2017 (as NekroDrako), 2020-present]
 # Empty (15 vidéos) :
@@ -1062,8 +1058,6 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    944  France  Death/Thrash Metal (early); Death Metal (later)  [Active, 1985-1999, 2000, 2002-present]
 # Unisonic (15 vidéos) :
 #    3540340579  Germany  Melodic Power Metal/Hard Rock  [Split-up, 2009-2017]
-# GWAR (15 vidéos) :
-#    31515  United States  Various  [Active, 1984 (as Gwaaarrrgghhlllgh), 1984-present]
 # Darkest Hour (15 vidéos) :
 #    3484  United States  Melodic Death Metal/Metalcore  [Active, 1995-present]
 # HOUR OF PENANCE (15 vidéos) :
@@ -1229,9 +1223,6 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3540478987  Austria  Technical Deathcore  [Active, 2016-2020 (as Dayum), 2020-present]
 # TORTUROUS INCEPTION (12 vidéos) :
 #    3540321839  United States  Technical/Brutal Death Metal  [Active, 2005-2006 (as Vomitous Rectum), 2008-2011 (as Vomitous Rectum), 2011-present]
-# Queensrÿche (12 vidéos) :
-#    340  United States  Progressive Heavy/Power Metal (early/later); Hard Rock (mid)  [Active, 1980-1981 (as Cross + Fire), 1981-1982 (as The Mob), 1982-present]
-#    3540363904  United States  Heavy/Groove Metal  [Changed name, 2012-2014, 2014-present (as Operation: Mindcrime)]
 # BONESAWER (12 vidéos) :
 #    15244  Brazil  Death Metal/Grindcore  [Changed name, 1991-1993, 1993-? (as Asterlot)]
 #    125356  Germany  Black/Death Metal  [Changed name, 1990-1991, 1991-? (as Fermenting Innards)]
@@ -1266,6 +1257,8 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    2309  Israel  Doom/Death/Middle Eastern Folk Metal (early); Middle Eastern Folk/Progressive Metal (later)  [Active, 1991-1992 (as Resurrection), 1992-1997, 2001-present]
 # POWERWOLF (12 vidéos) :
 #    34543  Germany  Power Metal  [Active, 2004-present]
+# HATEBREED (12 vidéos) :
+#    3540592722  United States  Hardcore/Metalcore  [Active, 1994-present]
 # Cruelty (12 vidéos) :
 #    3540395788  Australia  Thrash Metal  [Split-up, 1989-1992]
 #    3540540608  Australia  Avant-garde Black/Death Metal  [Unknown, N/A]
@@ -1371,8 +1364,6 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    27821  United States  Death Metal  [Active, 2003-present]
 # HORISONT (11 vidéos) :
 #    113636  Romania  Progressive Metal  [Split-up, N/A]
-# PARADISE LOST (11 vidéos) :
-#    191  United Kingdom  Doom/Death Metal, Gothic Metal/Rock  [Active, 1988-present]
 # NIGHTWISH (11 vidéos) :
 #    39  Finland  Symphonic Power Metal (early); Symphonic Metal (later)  [Active, 1996-present]
 # Eighteen Visions (11 vidéos) :
@@ -1532,22 +1523,12 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    3540353752  United States  Folk/Death Metal  [Active, 2010-present]
 # BURIAL IN THE SKY (10 vidéos) :
 #    3540377619  United States  Progressive/Technical Death Metal  [Active, 2013-present]
-# Sepultura (10 vidéos) :
-#    78  Brazil  Death/Thrash Metal (early); Nu-Metal, Groove/Thrash Metal (later)  [Split-up, 1984-2026]
 # TEMPERANCE (10 vidéos) :
 #    3540377979  Italy  Melodic Heavy/Power Metal  [Active, 2013-present]
 #    4768  Sweden  Doom/Death/Thrash Metal  [Split-up, 1988-1991 (as No Remorse), 1991-?]
 #    3540572757  United States  Heavy Metal  [Split-up, N/A]
 # EARTH EATER (10 vidéos) :
 #    3540425758  Sweden  Stoner/Doom Metal  [Active, 2014-? (as Dr. Acetone), ?-present]
-# CARNIFEX (10 vidéos) :
-#    7688  Estonia  Progressive Death Metal  [Changed name, 1993-2003, 2003-present (as Kantor Voy)]
-#    37314  Finland  Death Metal  [Split-up, 1989-1993]
-#    35288  Germany  Death Metal  [Split-up, 1993-2010]
-#    3540403313  Italy  Death Metal/Grindcore/Noise  [Split-up, 1989-1992]
-#    3540292576  Norway  Black Metal  [Split-up, 2000-2002]
-#    3540513315  Russia  Death Metal  [Split-up, N/A]
-#    91003  United States  Deathcore  [Active, 2005-2012, 2013-present]
 # IRON MASK (10 vidéos) :
 #    7566  Belgium  Power Metal  [Active, 2002-present]
 # ROSS THE BOSS (10 vidéos) :
@@ -1588,10 +1569,25 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 #    16260  United States  Death/Thrash Metal  [Split-up, 1984-1986]
 # Departe (10 vidéos) :
 #    3540416599  Australia  Post-Black/Death Metal  [Unknown, 2011-2012 (as Ørannis), 2012-?]
+# Incognito (10 vidéos) :
+#    3540465452  Romania  Heavy Metal  [Active, 1991-present]
+#    3540514920  Croatia  Groove Metal  [Active, 2004-present]
+# LOST SOCIETY (10 vidéos) :
+#    48751  Canada  Thrash Metal  [Split-up, 1989-?]
+#    3540341228  Finland  Thrash Metal (early); Groove/Nu-Metal/Metalcore (later)  [Active, 2010-present]
+# Beneath The Massacre (10 vidéos) :
+#    35773  Canada  Technical Death Metal/Deathcore  [Active, 2004-present]
+# DEVIL INSIDE (10 vidéos) :
+#    83087  Spain  Thrash/Death Metal  [Split-up, 2005-2012]
+#    3540296165  France  Heavy/Thrash Metal  [Split-up, 2003-2010]
+# 3 INCHES OF BLOOD (10 vidéos) :
+#    8571  Canada  Power/Heavy Metal  [Active, 1999-2015, 2023-present]
+# Gregorian (9 vidéos) :
+#    3540297075  United States  Death Metal/Grindcore  [Unknown, N/A]
 
 ## Vidéos confirmées par chanson : 29032
 
-## Groupes introuvables sur Metal Archives (11398) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (11392) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Dance Gavin Dance (354 vidéos)
 # I See Stars (143 vidéos)
 # Asking Alexandria (142 vidéos)
@@ -1625,7 +1621,6 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # Holding Absence (73 vidéos)
 # Stick To Your Guns (73 vidéos)
 # Palisades (71 vidéos)
-# Korn (69 vidéos)
 # MARATHONMANN (67 vidéos)
 # STEVE HACKETT (66 vidéos)
 # Eidola (66 vidéos)
@@ -1992,12 +1987,33 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # ALAZKA (18 vidéos)
 # BUCKCHERRY (18 vidéos)
 # Valleyheart (18 vidéos)
+# Milestones (18 vidéos)
 
-## Vidéos ignorées automatiquement (77842) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (77862) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         Album Release Party #progmetal #progressivemetal #progressiverock #progmetal #livemusic   [Knim]  c8n89nRk6Is
+# short         Not what the family had in mind when they asked for Christmas carols. But a massive upgrade! 😉🤘   [Sabaton]  FMqYoENuICE
+# short         Algorithm believes you love epic nature & Atmospheric Black Metal, right? #winternature #blackmetal   [Withered Land & Olga Kann]  2DjpZKt3Mos
+# short         Versus · Duelo de voces · Astral Experience   [Astral Experience]  NXAr6yrEnDA
+# short         why does your engine sound weird?   [The Circle Pit]  Ta-ESJom_HI
+# short         Best Metal Song Of 2026 By METAÑ HAMMER! 🤘🏽🔥   [BLOODHUNTER]  wXcM6ZQFFXg
+# short         Take care of your 🔮🔮   [PAIN]  wDzhmUi0K38
+# short         New skill unlocked 👌🏻🎥 @tamara_llenas   [PAIN]  maHgM_viECQ
 # short         THE SUPER SLOPPY SLIME OFF/XKWIZTE "DIMMADOME ISLAND" OUT NOW!   [SLAM WORLDWIDE]  kMv8nfVEU-Y
+# short         Can you pronounce our names correctly? #powermetal #dragonforce #heavymetal   [DragonForce]  1j6Wf8ECgDo
+# short         Don't Sleep on Underground Deathcore 😤 #deathcor #deathcore  #meta #metal   [Of The Fallen]  JklXNU7igdM
+# short         BANG YOUR HEAD TO THIS! | SOLITARY – I Will Not Tolerate (Official Video) #Shorts   [Solitary Thrash Metal]  4J5riS78JTg
 # short         VICTORIA K - Incubus #gothicmetal #femalefrontedmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  faLnckUumkc
+# short         Legends (Deluxe) Liquid Vinyl available for 72HRS ONLY 👉 bad-world.co.uk/products/sabaton   [Sabaton]  RuFRMs2GrhE
 # album complet Night - Disciple of Chaos (Full Album Premiere)   [Black Metal Promotion]  knhDJY0jvhQ
+# short         Werewolf Horror with Powerwolf   [Powerwolf Official]  8_ITqoKAr74
+# short         trying to make sense of my own fucking mind   [DUST↯BOLT ]  fOgniiUC4B0
+# short         Last stop, Norfolk, VA. What a run we had. Wouldn't ya say? Oh wait, you can't talk, you're dead!   [GWAR]  YYu1TYTIGWo
+# short         Predčasné vianoce 18.12. 🎄 #monodream #etterna #demeted #metalcore #kosice #Shorts   [Etterna]  1L-OFrQSKM8
+# short         Who needs He-Man?   [Grailknights Official]  qaym-ESbOLY
 # short         Eat the dirt!!! 'Pray' - Vana   [SUMERIAN]  ha-nSufYRK8
+# short         LABYRINTH on Tour 2027 | Secret Rule   [Secret Rule]  X-JbQJe5tjM
+# short         Wanna some new Atmospheric Black Metal for winter nights? #atmosphericblackmetal #blackmetal   [Withered Land & Olga Kann]  O_7aBnCQoVA
+# short         Singing “Ghost of Marley” in a Snowy Winter Landscape! ❄️ (Day 12/25)   [Majestica]  49-WIX8zpGA
 # short         OPERATION C*NT DESTROYER "WEAPONS OF A*S DESTRUCTION" OUT NOW!   [SLAM WORLDWIDE]  kr0oDZzRZSY
 # coulisses     MIMORIUM – The Ritual of Low Frequencies | Behind The Scenes   [Mimorium Official]  gZkc0NR47Do
 # short         Black Metal long sleeves - Withered Land band #metalmerch #metalhead #metalheads #blackmetal   [Withered Land & Olga Kann]  hvU8iQYzonM
@@ -2274,23 +2290,3 @@ iQd3tzV05lQ |  | Göden: In the Vale of the Fallen |
 # short         Give your holiday playlist a heavier upgrade 🤘🎄   [Better Noise Music]  40LfWnzr56E
 # short         THRASH METAL IN THE GREAT OUTDOORS! 🔥 | SOLITARY – I Will Not Tolerate (Live) #Shorts   [Solitary Thrash Metal]  TNhG37VZ5KI
 # short         SECRET RULE - (LIVE CONCERT) #modernmetal #live #youtubeshorts #shorts   [ROCKSHOTS Records]  D8lRGErkpo4
-# short         Etiqueta a quien siempre acaba en primera fila. #AstralExperience #ModernMetal #Metalcore   [Astral Experience]  dwqjmULYHf0
-# short         Gambling with the algorithm until it finds the deathcore crowd 😤 #deathcore  #shorts   [Of The Fallen]  chNEVo-XzS8
-# short         MY PALE COMRADE is pouring now, in cans and on draft at all Burghers locations.   [GWAR]  po8DoXfOylE
-# album complet Umbra Conscientia - The Shine of Thagirion (Full Album)   [Black Metal Promotion]  TxA2ffEtKik
-# short         WATCH US PLAY "STORMTROOPERS" AT WACKEN 2026! 🤘 Video available on our channel.   [Sabaton]  pcGsNisY7jw
-# short         HARLEKIN "EVIL NEVER DIES" OUT NOW!   [SLAM WORLDWIDE]  UXmTkdqk2FA
-# short         Have you checked out the new Bitter Breath EP yet?? 🔥   [SUMERIAN]  45hLGr8HtCI
-# coulisses     A look back at the making of Avenge the Fallen! 🔥 #heavymetal #metalmusic #metalstudio #musicstudio   [HammerFall]  itarQAh5xvw
-# short         ‘Mechanism Of Loss’ 💚🤘#thehaloeffect #deathmetal #melodicdeathmetal #metalmusic #gothenburgmetal   [The Halo Effect]  IRs5Ex65pdg
-# short         Acey Metal Bass #metal   [5RAND Metal Band]  syMN6l0WO1Q
-# podcast       Our new EP "Eternal: Eclipse" is out now! | Tundra Podcast 10   [TUNDRA]  bhcxWW_ym70
-# short         Ghost of Christmas Past, let’s go! (Day 5/25)   [Majestica]  muKd2lT_Slk
-# short         FOR YOUR CONSIDERATION: SLUDGE METAL ALBUM OF THE YEAR #SludgeMetal #FinlandMetal #BlackRoyalBand   [M-Theory Audio]  pUXVqsZI_9U
-# short         Try dancing to this   [Knim]  C1KORR3Lmrw
-# short         A week passed by 💜 but we remember that Martin was a blast 🔥 #etterna #metalcore #martin #Shorts   [Etterna]  xklN92_fEqQ
-# short         Are you a fan of EPIC BLACK METAL? #blackmetal #atmosphericblackmetal #epicblackmetal   [Withered Land & Olga Kann]  4pUfg_hXM1M
-# short         The world becomes more beautiful with Atmospheric Black Metal, agree? #atmosphericblackmetal   [Withered Land & Olga Kann]  sTpJqugO1Wo
-# short         #Vocals Warmups for #singing #metal #powermetal #heavymetal #singer   [DragonForce]  62IEUyGI1tY
-# short         ASYNCRITUS "SAVAGE LEVIATHAN" OUT NOW!   [SLAM WORLDWIDE]  NMQV3WQ9tW0
-# short         Working in the studio with Producer Nick Raskulinecz (foo fighters, rush)   [Skid Row]  _yvo0FI85wU
