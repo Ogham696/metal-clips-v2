@@ -603,7 +603,7 @@ YNIDlMaEMS4 |  | Listen to Chris of @Windwakerofficial share the band's label si
 # The Coffinshakers: Wretches (Official Video)   [The Svart Records Channel]
 -Z63N4sSt70 |  | The Coffinshakers: Wretches |
 
-## À confirmer (23475 vidéos, 10587 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (23476 vidéos, 10588 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
