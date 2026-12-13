@@ -603,7 +603,7 @@ HtzL-SgRp_k |  | DAWN OF EXISTENCE -Marble Garden 2024 |
 # Drift into Black -December (Official Video) Feat  ALYXX | Black Lion Records   [Black Lion Records TV]
 kfbbL8uRpsw |  | Drift into Black -December |
 
-## À confirmer (23976 vidéos, 10641 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (23977 vidéos, 10641 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -1606,7 +1606,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # PYOGENESIS (10 vidéos) :
 #    1149  Germany  Doom/Death Metal (early); Gothic Metal, Alternative Rock/Punk (later)  [Active, 1989-1991 (as Immortal Hate), 1991-2007, 2014-present]
 
-## Vidéos confirmées par chanson : 29464
+## Vidéos confirmées par chanson : 29469
 
 ## Groupes introuvables sur Metal Archives (11552) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # I See Stars (143 vidéos)
@@ -2010,7 +2010,8 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # The Drowned God (20 vidéos)
 # Plague Vendor (20 vidéos)
 
-## Vidéos ignorées automatiquement (78788) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (79501) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         NAILGVN "CLEANSE THE EARTH" OUT NOW!   [SLAM WORLDWIDE]  o4l3sx188OM
 # short         Album Release Party #progmetal #progressivemetal #progressiverock #progmetal #livemusic   [Knim]  c8n89nRk6Is
 # short         Not what the family had in mind when they asked for Christmas carols. But a massive upgrade! 😉🤘   [Sabaton]  FMqYoENuICE
 # short         Algorithm believes you love epic nature & Atmospheric Black Metal, right? #winternature #blackmetal   [Withered Land & Olga Kann]  2DjpZKt3Mos
@@ -2040,6 +2041,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         Black Metal long sleeves - Withered Land band #metalmerch #metalhead #metalheads #blackmetal   [Withered Land & Olga Kann]  hvU8iQYzonM
 # extrait       A small snippet from one of our vlogs during the tour. We like eachother, we promise 🤣   [Liv Sin Official]  f1H5EGRrkjs
 # short         BUGS BUNNY OR DUFFY DUCK?   [Crystal Ball]  e5NsnruliSw
+# coulisses     Slaughter Sisters - Rise Again Making Of #deathmetal   [Slaughter Sisters]  StHK8AYtQPM
 # short         🎅 Season’s Beatings, Crude Mutants!  #Metal #Christmas #happyholidays #deaththrash #nolametal   [kamikaze Zombie]  QmUTOj8mRT4
 # short         festival stage, same energy as a basement 💀💪🏼   [ESCUELA GRIND]  qEyJHiBRJqk
 # short         how epic do you want this music video to be?   [The Circle Pit]  K2D8onmWJPU
@@ -2188,6 +2190,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         HEIR OF FIRE "BORN OV FALLEN LEAVES" OUT NOW!   [SLAM WORLDWIDE]  tndRvv8a9M0
 # album complet Nordjevel - Damnous (Full Album Premiere)   [Black Metal Promotion]  FIVErMi_utc
 # short         OFFICIAL MUSIC VIDEO FOR "BREAK FREE" BY #GORODA, #THEREDJUMSUITAPPARATUS AND #SALIVA IS HERE!   [Judge & Jury]  LxsbM7cI3rE
+# short         Almost ten years in the making! Pre-order now! Out 27 February 2027!Doom on! #doommetal   [A Dream of Poe]  AYGOvVdfJx0
 # short         Cruzada - Muerte 💀// YA DISPONIBLE   [Art Gates Records]  HYJNFzq-bUc
 # short         SECRET RULE - LABYRINTH | Music Video Out Now! 🔥   [Secret Rule]  LsVP-7jFRkQ
 # short         Lístok za 16€ už len do piatka 🫡 .. od soboty cena stúpne na 18€ 👀  #metalcore   #monodr #Shorts   [Etterna]  jEik_tQXfyM
@@ -2242,6 +2245,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         Meridian Veil - The Last Garden   [Season of Mist]  jjwbgm1Z6_8
 # short         @starsetonline | [r e v e l a t 1 0 n s] | 0ut n0w   [Fearless Records]  Q9b7cofNDOg
 # short         📍 Virginia Beach, VA - What a night! 🔥 A sold-out show and a fantastic crowd. 📸 Ben Alexis   [Sabaton]  yoG2MSWnR5s
+# short         We're honoured to see our new album making its way onto several “Best of the Year” lists. #zornheym   [Zornheym Official]  9KN75WsotuU
 # short         Celestial Sanctuary's James Burke rips through "Subhuman Scum"!   [Metal Blade Records]  VotA9Mltqp4
 # short         FORGOTTEN TALES - A Thousand Lies #melodicpowermetal #symphonicpowermetal #youtubeshorts #shorts   [ROCKSHOTS Records]  bTiVzvow3EM
 # short         Static Dress just wrapped up their headline tour where they played ‘Injury Episode’ in full! 𐀏   [SUMERIAN]  89v0F4zthGY
@@ -2307,7 +2311,3 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         Der Schrei!  #konzert #liebe #apokalypse #schreinachten #dieapokalyptischenreiter   [DIE APOKALYPTISCHEN REITER]  7G4eU8ZdU8g
 # short         They came to visit us in secret 🤫   [Hypocrisy]  YcFh4k_6Q-I
 # short         Plague Over Japan 2027! #livemetal #metal #shorts #blackmetal #deathmetal   [Aegror]  3QM5VQYpHxA
-# short         JOSEPHINE will leave you asking what would you do in this situation? See JOSEPHINE in theaters now.   [SUMERIAN]  q8WtlaNWuSs
-# short         "This movie shakes you as a parent in just the right way.” See JOSEPHINE, now playing in theaters.   [SUMERIAN]  vD8irm4-9_s
-# short         OPHIDIAN BLACK MASS "PANDEMONIUM" OUT NOW!   [SLAM WORLDWIDE]  dY9-J1LQGsw
-# short         what do you mean death metal takes talent? 🤔   [The Circle Pit]  UVlxHANzWi4
