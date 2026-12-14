@@ -603,7 +603,7 @@ HtzL-SgRp_k |  | DAWN OF EXISTENCE -Marble Garden 2024 |
 # Drift into Black -December (Official Video) Feat  ALYXX | Black Lion Records   [Black Lion Records TV]
 kfbbL8uRpsw |  | Drift into Black -December |
 
-## À confirmer (23977 vidéos, 10641 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (23979 vidéos, 10642 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -1606,9 +1606,9 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # PYOGENESIS (10 vidéos) :
 #    1149  Germany  Doom/Death Metal (early); Gothic Metal, Alternative Rock/Punk (later)  [Active, 1989-1991 (as Immortal Hate), 1991-2007, 2014-present]
 
-## Vidéos confirmées par chanson : 29469
+## Vidéos confirmées par chanson : 29470
 
-## Groupes introuvables sur Metal Archives (11552) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (11554) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # I See Stars (143 vidéos)
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
@@ -2010,7 +2010,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # The Drowned God (20 vidéos)
 # Plague Vendor (20 vidéos)
 
-## Vidéos ignorées automatiquement (79927) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (79928) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  6lOkUeuBu5o
 # short         Blackened Death Metal fan?   [The Circle Pit]  AisjchNZzrA
 # short         ANERIUM "GASLIGHTER" (FT. DAMONTEAL HARRIS OF PEELINGFLESH) OUT NOW!   [SLAM WORLDWIDE]  F-ih3KEhxq0
@@ -2020,6 +2020,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         What if your chaos is what makes you unique?   [DUST↯BOLT ]  -FGj6vzsNuQ
 # short         WATCH “SOLDIER OF HEAVEN” PLAYED LIVE AT WOA 2026! 🔥👉 Available on our channel.🤘   [Sabaton]  cxH3BdRsq8g
 # short         How to become a superhero   [Grailknights Official]  0NZ8eVmE2ho
+# short         JUST WHEN YOU THINK IT CAN'T GET ANY HEAVIER... | SOLITARY – Settle Scores The Old Way #Shorts   [Solitary Thrash Metal]  nNjQfYZ1yaU
 # short         Are you sure this is what you want? 'covet' - sace6   [SUMERIAN]  vixg8_zxRGU
 # short         Hypnotizing Atmospheric Black Metal from winter forest #atmosphericblackmetal #melodicmetal   [Withered Land & Olga Kann]  3DQlNKS2OPw
 # short         Aegror - Servant of the Dead. #livemetal #metal #blackmetal #shorts #fyp   [Aegror]  WhkWq5Mt4lQ
@@ -2310,4 +2311,3 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         keeping the torch lit   [Ritual Servant]  DHaMEzB3dYM
 # annonce       Beyond The Tomb episode 3 Coming soon!   [kamikaze Zombie]  r0Tesy_ZJXw
 # short         all KAMIKAZE ZOMBIE merch on now on bandcamp merch store #deaththrash #metal #neworleans   [kamikaze Zombie]  G2SAWHsZNG0
-# short         BERIEDIR - Diva #progressivemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  hSAa8FEctgs
