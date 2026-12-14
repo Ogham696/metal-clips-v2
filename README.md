@@ -169,3 +169,14 @@ python tools/band_channels.py --limit 50    # palier de test : 50 nouvelles cha�
 python tools/band_channels.py --max-units 200
 python tools/update_all.py --no-bands       # sauter les chaînes de groupes
 ```
+
+## Fiches manuelles qui arrivent sur Metal Archives
+
+Un groupe saisi à la main (fiche `X-…`) peut apparaître plus tard sur Metal Archives. `check_manual_bands.py` (lancé par `update_all`, au plus une fois par mois et par fiche) cherche chaque fiche manuelle sur Metal Archives et note ce qu'il trouve dans `data/manual_merge.json`.
+
+Dans la revue, l'onglet **Fiches manuelles à fusionner** montre côte à côte ta fiche (pays, genre, année, nombre de vidéos liées) et le ou les groupes trouvés, avec « même pays / pays différent ». Rien n'est fusionné sans ton clic :
+
+- **Fusionner avec celui-ci** : les liens et corrections qui pointent vers `X-…` pointent vers le vrai ID, la chaîne YouTube suivie passe sous le vrai ID (rien n'est re-téléchargé, elle est notée dans `input/chaines_manuelles.txt`) et la fiche manuelle est retirée de `input/extra_bands.csv`. Une sauvegarde est faite avant dans `data/backup/`. Lance ensuite `update_all`.
+- **Ce n'est pas lui** : la fiche n'est plus jamais proposée (homonyme).
+
+En ligne de commande : `python check_manual_bands.py [--force] [--only nom] [--dry-run]` et `python merge_band.py X-korn 1234 [--dry-run]`.
