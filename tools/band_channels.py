@@ -173,6 +173,9 @@ def decide(bid, cand, api, state):
     if not info:
         st.update({"status": "error", "note": "chaîne introuvable", "checked": C.today()})
         return False
+    if st.get("id") and st["id"] != info["id"]:                # la chaîne a changé (adresse corrigée) : historique complet à refaire pour la nouvelle
+        for k in ("full_done", "api_checked", "last_run", "via_done"):
+            st.pop(k, None)
     st.update({"id": info["id"], "title": info.get("title", ""), "uploads": info.get("uploads", ""), "checked": C.today()})
     st.pop("note", None)
     twin = next((b for b, o in state.items() if b != bid and o.get("id") == info["id"] and o.get("status") == "ok"), None)

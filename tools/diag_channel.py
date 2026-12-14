@@ -12,8 +12,29 @@ Ne modifie rien.
 import argparse
 import collections
 import sys
+import unicodedata
 
 import mc_common as C
+
+
+def _plain(t):
+    return "".join(c for c in unicodedata.normalize("NFD", str(t or "").lower()) if not unicodedata.combining(c))
+
+
+def show_tracking(want):
+    """Ce que dit le suivi des chaînes de groupes (data/band_channels.json) pour ce nom."""
+    st = C.load_json(C.BAND_CHANNELS_FILE, {}) or {}
+    hits = {b: s for b, s in st.items() if _plain(want) in _plain(s.get("name")) or want == b.lower() or want == str(s.get("id", "")).lower()}
+    print(f"Suivi des chaînes de groupes pour « {want} » : {len(hits)} entrée(s)")
+    for b, s in hits.items():
+        print(f"  groupe {b} · {s.get('name')} · état : {s.get('status')} · source : {s.get('source')}")
+        print(f"      adresse : {s.get('url')}  ·  chaîne : {s.get('id') or '?'}  ·  historique complet fait : {bool(s.get('full_done'))}  ·  dernier passage : {s.get('last_run') or '?'}")
+        for k in ("note", "error", "title"):
+            if s.get(k):
+                print(f"      {k} : {str(s[k])[:160]}")
+    if not hits:
+        print("  (aucune : la chaîne n'est pas dans le suivi. Soit Metal Archives n'a pas d'adresse YouTube pour ce groupe, soit elle a été ignorée.)")
+    print()
 
 
 def main():
@@ -26,6 +47,7 @@ def main():
 
     videos = C.load_json(C.VIDEOS_FILE)
     want = a.chaine.lower()
+    show_tracking(want)
     mine = {i: v for i, v in videos.items() if want in (v.get("channel") or "").lower() or want == (v.get("channel_id") or "").lower()}
     if not mine:
         print(f"Aucune vidéo en base pour une chaîne contenant « {a.chaine} ».")
