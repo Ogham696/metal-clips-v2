@@ -94,6 +94,24 @@ def key(s):
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s]|_", " ", t)).strip()
 
 
+COLON = re.compile(r"^([^:]{1,50}?)\s*:\s+(\S.*)$")
+COLON_NOT_BAND = re.compile(r"^(?:why|how|what|when|who|watch|listen|new|official|exclusive|premiere|album|ep|single|tour|live|part|episode|ep\.?|vol\.?|chapter|story|news|update|announcement|review|reaction|interview|trailer|teaser|documentary)\b", re.I)
+
+
+def colon_split(t, channel=""):
+    """« Groupe: Titre » (deux-points au lieu du tiret). -> (groupe, titre) ou None. Prudent : partie gauche courte,
+    qui n'est pas un mot d'étiquette (Official, Live, Interview…) ; sans espace après « : » (heures, Vol:1) on ne coupe pas."""
+    m = COLON.match(squash(t))
+    if not m:
+        return None
+    left, right = squash(m.group(1)), strip_quotes(m.group(2))
+    if not left or not right or len(left.split()) > 5 or COLON_NOT_BAND.match(left):
+        return None
+    if detect_ignore(left.lower()) or detect_kind(left.lower()) != "Video":
+        return None
+    return left, right
+
+
 def analyze(title, channel="", band_channel=False, band_name=""):
     """-> dict(band, song, feat, kind, ignore, status)  ;  status : ok | review | ignored"""
     raw = strip_symbols(html.unescape(title or ""))
@@ -133,8 +151,11 @@ def analyze(title, channel="", band_channel=False, band_name=""):
     if band_channel:
         band = squash(band_name or channel)
         d = DASH.split(t, maxsplit=1)
+        c = colon_split(t)
         if len(d) == 2 and key(d[0]) == key(band):
             song = strip_quotes(d[1])
+        elif c and key(c[0]) == key(band):          # « Metallica: One »
+            song = c[1]
         else:
             song = strip_quotes(t)
     else:
@@ -152,6 +173,8 @@ def analyze(title, channel="", band_channel=False, band_name=""):
                 band, song = squash(sl[0]), strip_quotes(re.sub(r"[\s/'’‘\"\-–—]+$", "", squash(sl[1])))
             elif q:
                 band, song = squash(q.group(1)), strip_quotes(q.group(2))
+            elif (c := colon_split(t)):
+                band, song = c
             else:
                 song = strip_quotes(t)
     band = re.sub(r"\s+(?:performs?|performing|plays?|playing)$", "", band, flags=re.I)
