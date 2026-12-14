@@ -147,7 +147,7 @@ def records():
     # chaînes de groupes suivies (acceptées) : leurs vidéos sont attribuées au groupe, « confirmées par chaîne »
     for bid, bc in load_json(BAND_CHANNELS_FILE).items():
         if bc.get("id") and bc.get("status") == "ok":
-            by_channel[bc["id"]] = {"band_channel": True, "band_name": bc.get("name", ""), "band_id": bid}
+            by_channel[bc["id"]] = {"band_channel": True, "band_name": bc.get("name", ""), "band_id": str(bid).split("+")[0]}   # « 4220+2 » = 2e chaîne du groupe 4220
     out = []
     for vid, v in videos.items():
         ch = by_channel.get(v.get("channel_id")) or by_channel.get(v.get("via")) or {}      # via : publiée par une autre chaîne (VEVO…) mais listée par la chaîne suivie

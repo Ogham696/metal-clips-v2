@@ -136,7 +136,8 @@ def candidates():
             continue
         url = channel_url(p[1])
         if url:
-            out[p[0]] = {"name": (p[2] if len(p) > 2 and p[2] else "") or (out.get(p[0]) or {}).get("name") or p[0], "url": url, "source": "manual"}
+            base = p[0].split("+")[0]          # « 4220+2 » : 2e chaîne du groupe 4220 (le groupe peut en avoir plusieurs)
+            out[p[0]] = {"name": (p[2] if len(p) > 2 and p[2] else "") or (out.get(base) or {}).get("name") or base, "url": url, "source": "manual"}
         else:
             bad.append((p[0], p[2] if len(p) > 2 else p[0], p[1]))
     return out, bad
