@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (3387)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (3397)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Brake Plays with Russell Crowe in Australia   [Better Noise Music]
 IBxYaG4Kjww |  | Brake Plays with Russell Crowe in Australia |
 # Terveet Kädet: Ötökkä (Official Video)   [The Svart Records Channel]
@@ -603,7 +603,7 @@ HtzL-SgRp_k |  | DAWN OF EXISTENCE -Marble Garden 2024 |
 # Drift into Black -December (Official Video) Feat  ALYXX | Black Lion Records   [Black Lion Records TV]
 kfbbL8uRpsw |  | Drift into Black -December |
 
-## À confirmer (23979 vidéos, 10642 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (24078 vidéos, 10646 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -653,12 +653,16 @@ kfbbL8uRpsw |  | Drift into Black -December |
 #    123292  Mexico  Melodic Death Metal  [Active, N/A]
 # Marty Friedman (42 vidéos) :
 #    1682  United States  Progressive Rock/Metal, Shred  [Active, 1987-present]
+# DEEP PURPLE (42 vidéos) :
+#    1178  United Kingdom  Heavy Metal/Hard Rock  [Active, 1967-1968 (as Roundabout), 1968-1976, 1984-present]
 # Grayscale (42 vidéos) :
 #    5227  Finland  Gothic Metal  [Split-up, 2000-2004]
 # Ildjarn (41 vidéos) :
 #    382  Norway  Black Metal/Ambient  [Split-up, 1991-2005]
 # Inglorious (40 vidéos) :
 #    120580  Poland  Black Metal  [Active, 2002-present]
+# Judas Priest (39 vidéos) :
+#    97  United Kingdom  Heavy Metal  [Active, 1969-1970 (as Freight), 1970-present]
 # Sharks (39 vidéos) :
 #    42062  Italy  Heavy Metal  [Split-up, 1982-1984]
 #    3540430901  Madagascar  Thrash Metal  [Unknown, 2006-?]
@@ -718,8 +722,6 @@ kfbbL8uRpsw |  | Drift into Black -December |
 #    3540539198  Germany  Heavy Metal  [Active, 1994-1998, 2013-present]
 # EKTOMORF (28 vidéos) :
 #    3540481693  Hungary  Nu-Metal, Groove Metal/Hardcore  [Active, 1993-present]
-# DEEP PURPLE (27 vidéos) :
-#    1178  United Kingdom  Heavy Metal/Hard Rock  [Active, 1967-1968 (as Roundabout), 1968-1976, 1984-present]
 # THE PROPHECY 23 (27 vidéos) :
 #    85158  Germany  Thrash Metal  [Active, 2001-present]
 # Vulvodynia (27 vidéos) :
@@ -1139,6 +1141,8 @@ kfbbL8uRpsw |  | Drift into Black -December |
 #    28907  Netherlands  Symphonic Black Metal  [Active, 2003-present]
 # THE ARCHAIC EPIDEMIC (14 vidéos) :
 #    3540549975  United States  Deathcore  [Active, 2021-present]
+# Volbeat (14 vidéos) :
+#    33323  Denmark  Heavy/Groove Metal/Rock  [Active, 2001-present]
 # LO! (14 vidéos) :
 #    3540433734  Australia  Sludge/Post-Metal, Hardcore  [Active, 2007-present]
 # Weathers (14 vidéos) :
@@ -1335,6 +1339,8 @@ kfbbL8uRpsw |  | Drift into Black -December |
 #    3540587332  Switzerland  Heavy Metal  [Active, 2026-present]
 # GRAND MAGUS (12 vidéos) :
 #    7162  Sweden  Heavy/Doom Metal  [Active, 1996-1999 (as Smack), 1999-present]
+# Scorpions (12 vidéos) :
+#    15424  Germany  Heavy Metal/Hard Rock  [Active, 1964-1973, 1973-present]
 # Nightmares (12 vidéos) :
 #    3540402649  Australia  Metalcore  [Split-up, 2010-2015]
 #    3540423625  Poland  Thrash/Heavy/Death Metal  [Active, 2012-present]
@@ -1347,6 +1353,8 @@ kfbbL8uRpsw |  | Drift into Black -December |
 #    3540496439  United States  Melodic/Technical Death Metal/Deathcore  [Active, 2013-present]
 # Ingested (11 vidéos) :
 #    53619  United Kingdom  Slam/Brutal Death Metal/Deathcore  [Active, 2006-present]
+# Megadeth (11 vidéos) :
+#    138  United States  Thrash Metal (early/later); Heavy Metal/Rock (mid)  [Active, 1983 (as Fallen Angels), 1983-2002, 2004-present]
 # KRYPTOXIK MORTALITY (11 vidéos) :
 #    3540512305  United States  Slam/Brutal Death Metal  [Active, N/A]
 # Otherwise (11 vidéos) :
@@ -1594,19 +1602,8 @@ kfbbL8uRpsw |  | Drift into Black -December |
 #    3540261258  Germany  Heavy/Power Metal  [Split-up, 2006-2011, 2015-2026]
 # FLESHGOD APOCALYPSE (10 vidéos) :
 #    113185  Italy  Symphonic/Technical Death Metal  [Active, 2007-present]
-# Accuser (10 vidéos) :
-#    3540579098  United States  Speed/Thrash Metal  [Active, 2022-2025 (as Norman Invasion), 2025-present]
-#    1323  Germany  Thrash Metal (early); Groove/Thrash Metal (later)  [Active, 1986-1996, 2001-2004, 2004-2008 (as Scartribe), 2008-present]
-#    3540498761  United States  Thrash Metal  [Split-up, N/A]
-# DARK TRANQUILLITY (10 vidéos) :
-#    8  Sweden  Melodic Death Metal  [Active, 1989-1991 (as Septic Broiler), 1991-present]
-# WARBRINGER (10 vidéos) :
-#    30481  Italy  Epic Heavy Metal  [Changed name, 2003-2011, 2011-present (as Bringer of War)]
-#    53989  United States  Thrash Metal  [Active, 2004 (as Onslaught), 2004-present]
-# PYOGENESIS (10 vidéos) :
-#    1149  Germany  Doom/Death Metal (early); Gothic Metal, Alternative Rock/Punk (later)  [Active, 1989-1991 (as Immortal Hate), 1991-2007, 2014-present]
 
-## Vidéos confirmées par chanson : 29470
+## Vidéos confirmées par chanson : 30007
 
 ## Groupes introuvables sur Metal Archives (11554) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # I See Stars (143 vidéos)
@@ -1615,18 +1612,15 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # Stick To Your Guns (116 vidéos)
 # State Champs (113 vidéos)
 # Issues (113 vidéos)
-# Crown The Empire (107 vidéos)
 # Periphery (107 vidéos)
 # Four Year Strong (104 vidéos)
 # Wolves At The Gate (100 vidéos)
-# Memphis May Fire (100 vidéos)
 # Mayday Parade (100 vidéos)
 # The Devil Wears Prada (99 vidéos)
 # Papa Roach (96 vidéos)
 # Bad Omens (94 vidéos)
 # Palaye Royale (93 vidéos)
 # From Ashes To New (93 vidéos)
-# Betraying The Martyrs (90 vidéos)
 # Bad Wolves (88 vidéos)
 # Animals As Leaders (86 vidéos)
 # blessthefall (84 vidéos)
@@ -1655,7 +1649,6 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # Fit For A King (64 vidéos)
 # Like Moths To Flames (64 vidéos)
 # We Came As Romans (63 vidéos)
-# Wage War (63 vidéos)
 # As It Is (63 vidéos)
 # The Color Morale (63 vidéos)
 # Motion City Soundtrack (62 vidéos)
@@ -1724,7 +1717,6 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # Slaughter To Prevail (43 vidéos)
 # Alpha Wolf (43 vidéos)
 # Like Pacific (43 vidéos)
-# Attack Attack! (43 vidéos)
 # DIAMANTE (42 vidéos)
 # Falling In Reverse (42 vidéos)
 # Between The Buried And Me (42 vidéos)
@@ -1762,7 +1754,6 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # The American Scene (37 vidéos)
 # Winona Fighter (36 vidéos)
 # Teenage Wrist (36 vidéos)
-# The Plot In You (36 vidéos)
 # EMIL BULLS (36 vidéos)
 # Mestis (36 vidéos)
 # Thomas Giles (36 vidéos)
@@ -2009,10 +2000,17 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # MONSTER MAGNET (20 vidéos)
 # The Drowned God (20 vidéos)
 # Plague Vendor (20 vidéos)
+# SNOW BURIAL (20 vidéos)
+# Obey The Brave (20 vidéos)
+# Every Avenue (20 vidéos)
+# Teenage Time Killers (20 vidéos)
+# Emily's Army (20 vidéos)
+# Make Me Famous (20 vidéos)
 
-## Vidéos ignorées automatiquement (79928) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (82555) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  6lOkUeuBu5o
 # short         Blackened Death Metal fan?   [The Circle Pit]  AisjchNZzrA
+# short         New York. April 4. Terminal 5. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  H8IFVD8OwVE
 # short         ANERIUM "GASLIGHTER" (FT. DAMONTEAL HARRIS OF PEELINGFLESH) OUT NOW!   [SLAM WORLDWIDE]  F-ih3KEhxq0
 # short         SECRET RULE - Labyrinth  #modernmetal #femalefrontedmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  pxZXHDJlO2Q
 # short         Blessed Third Sunday of Advent   [Powerwolf Official]  ruQ0ivlU740
@@ -2020,6 +2018,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         What if your chaos is what makes you unique?   [DUST↯BOLT ]  -FGj6vzsNuQ
 # short         WATCH “SOLDIER OF HEAVEN” PLAYED LIVE AT WOA 2026! 🔥👉 Available on our channel.🤘   [Sabaton]  cxH3BdRsq8g
 # short         How to become a superhero   [Grailknights Official]  0NZ8eVmE2ho
+# short         Where are all our Arizona fans? 🦂🎸   [Scorpions]  kLnomfUd2aQ
 # short         JUST WHEN YOU THINK IT CAN'T GET ANY HEAVIER... | SOLITARY – Settle Scores The Old Way #Shorts   [Solitary Thrash Metal]  nNjQfYZ1yaU
 # short         Are you sure this is what you want? 'covet' - sace6   [SUMERIAN]  vixg8_zxRGU
 # short         Hypnotizing Atmospheric Black Metal from winter forest #atmosphericblackmetal #melodicmetal   [Withered Land & Olga Kann]  3DQlNKS2OPw
@@ -2034,11 +2033,13 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         Algorithm believes you love epic nature & Atmospheric Black Metal, right? #winternature #blackmetal   [Withered Land & Olga Kann]  2DjpZKt3Mos
 # short         Versus · Duelo de voces · Astral Experience   [Astral Experience]  NXAr6yrEnDA
 # short         why does your engine sound weird?   [The Circle Pit]  Ta-ESJom_HI
+# short         Boston. April 3. Roadrunner. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  SEmmYcsembE
 # short         Best Metal Song Of 2026 By METAÑ HAMMER! 🤘🏽🔥   [BLOODHUNTER]  wXcM6ZQFFXg
 # short         Take care of your 🔮🔮   [PAIN]  wDzhmUi0K38
 # short         New skill unlocked 👌🏻🎥 @tamara_llenas   [PAIN]  maHgM_viECQ
 # short         THE SUPER SLOPPY SLIME OFF/XKWIZTE "DIMMADOME ISLAND" OUT NOW!   [SLAM WORLDWIDE]  kMv8nfVEU-Y
 # short         Can you pronounce our names correctly? #powermetal #dragonforce #heavymetal   [DragonForce]  1j6Wf8ECgDo
+# short         Follow me on Instagram   [CrownTheEmpire]  AS3WFx5wOc0
 # short         Don't Sleep on Underground Deathcore 😤 #deathcor #deathcore  #meta #metal   [Of The Fallen]  JklXNU7igdM
 # short         Novelty - Remorse | Out Now   [Novelty]  KlWLI_sHRsI
 # short         BANG YOUR HEAD TO THIS! | SOLITARY – I Will Not Tolerate (Official Video) #Shorts   [Solitary Thrash Metal]  4J5riS78JTg
@@ -2065,6 +2066,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         festival stage, same energy as a basement 💀💪🏼   [ESCUELA GRIND]  qEyJHiBRJqk
 # short         how epic do you want this music video to be?   [The Circle Pit]  K2D8onmWJPU
 # album complet AETHER REALM - Season of Bloodshed (Full Album Stream)  | Napalm Records   [Napalm Records]  7oVgXeoSIYc
+# short         WORLD TOUR: PART 1 with @tdwpband and @156silence. 27 cities this spring. #shorts   [THEPLOTINYOU]  D2qYrreiGgI
 # short         NEW PLAYTHROUGH! Bass and guitar 🤘   [NERVOSA]  PdYz5QCdtso
 # short         TUMMY HURTS "TOPPING OR SIDE" OUT NOW!   [SLAM WORLDWIDE]  JgIuaC_xLq4
 # short         Good news for our fans across the pond: Elegant Weapons merch is shipping to the UK & Europe! 🤘🔥   [Elegant Weapons Band]  Wrptb2jX-gk
@@ -2092,6 +2094,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # interview     Josephine (2026) | Salma Hayek Pinault Interviews Director Beth de Araújo   [SUMERIAN]  qkYbjFJnx0U
 # short         @ACCVSED - 'Hollow Spine' OUT NOW ❌   [Arising Empire]  RFcwPzRr4mM
 # short         MAVIS launched pre-orders for their new album CHRYSALIS! #metalcore #newalbum   [Arising Empire]  8B55Mq9_dfY
+# short         Hit em with the razzle dazzle   [CrownTheEmpire]  KRzD7YB8ZKU
 # short         CAN YOU FEEL THAT CHUG IN YOUR GUTS? | SOLITARY – Live Belfast 2024 #Shorts   [Solitary Thrash Metal]  UUu4tXEA7K0
 # short         Alfonzetti - "Going For The Kill" (YT Shorts)   [Frontiers Music srl]  B-EN-Mp3-L0
 # short         Thy Despair to release new official clip 18.12.2026  #gothicmetal #symphonicmetal #goth #darkmetal   [Thy Despair]  veo4BBm4UBw
@@ -2119,6 +2122,8 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         STORM FORCE share the story behind the song I Wasn’t Finished Loving You.   [BraveWords Records]  EF3mxqQG3iY
 # short         CARNIVXROUS "FALL CREEK" OUT NOW!   [SLAM WORLDWIDE]  Cx2n8J9X3_g
 # short         Migliaia di App… ma il METRONOMO? 🎸 Il Mindset del Chitarrista #Shorts   [Pier Gonella Jam]  TJFIySmOpok
+# short         Chaney’s entire live one-take singing performance of HELL IS A PART OF ME is out now #metalcore   [ENTHEOS Official ]  wA4tj9WwLH4
+# short         Philadelphia. April 2. Franklin Music Hall. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  UlEnxrGkSXo
 # teaser        Mar de Grises - Source of Will (Teaser)   [Season of Mist]  Du8CGbhkZbE
 # short         SHREDD OR BE DEAD   [Through N Through]  yfoD9FaPt4o
 # short         NECROTTED Unexpected Hobbies Off Stage - Greg (Padel)   [NECROTTED]  3x2dKAAmip8
@@ -2167,9 +2172,12 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         #shorts #severedangel #metal #thecostofcreation #heavymetal #newalbum #independentmusic   [Severed Angel]  1kUuW0wvLFY
 # short         #shorts #severedangel #metal #thecostofcreation #heavymetal #newalbum #independentmusic   [Severed Angel]  b7V9TiO36_4
 # short         "Both Far Too Broken..."   [Machine Head]  FCVhan_kFIM
+# short         The Plot In You - Carved on Amazon Music   [THEPLOTINYOU]  -pZ-6lL-xW0
 # short         don't be a and Subscribe #deathmetal #metal #neworleans #kamikazezombie   [kamikaze Zombie]  x6HO86tk5b8
 # short         your neighbors are gonna love this song ❤️   [The Circle Pit]  Lgmp2N2MZb8
 # short         PORTUGAL - JANEIRO 2027 👇🏼   [Apotheus]  XrvreP1kkBo
+# short         HELL IS A PART OF ME (LIVE IN NASHVILLE)   [ENTHEOS Official ]  4R_EntzCf18
+# short         Left Behind - The Plot In You #shorts   [THEPLOTINYOU]  rJZNlVGaAro
 # short         Not many chances left! 👌❤️‍🔥 #listenablerecords #heavymetalsongs #livemusic #metalfans #newmusic   [RATTLESNAKESbandofficial]  c54RSKjBA4w
 # short         Live moments like these with us soon, North America!   [Seven Spires]  C-2UKN1xj_c
 # short         DARK MOOR QUICKFIRE I Scarlatta part 1 3 Questions 3 Answers #darkmoor #metal #music   [Dark Moor]  krCFc9msHcY
@@ -2179,6 +2187,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         WHEN METAL TAKES OVER... 🔥 | SOLITARY – Abominate (Live Glasgow 2026) #Shorts   [Solitary Thrash Metal]  UCP0vaNbmWA
 # short         Reign of Disease - Lyric Video out now! #shorts #metal #horror   [Aegror]  2auNtET9_fs
 # short         OÙ POURRIT LA LUMIÈRE   [LES BÂTARDS DU ROI]  Mwdk-XOR6bM
+# short         SILENCE   [THEPLOTINYOU]  09owWuHhYOU
 # short         SECRET RULE - Labyrinth #modernmetal #femalefrontedmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  KTbqtJ_UQ2c
 # short         𝐒𝐄𝐑𝐏𝐄𝐍𝐓 𝐎𝐅 𝐓𝐈𝐌𝐄 out now #melodicdeathmetal  #deathmetal  #metalmusic  #thrashmetal  #LeachSweden   [LEACH]  9OgHamgMIJk
 # short         MASACRE  - Live in Porto -  DVD - Preventa!   [MASACRE Metal Oficial]  osUAT383a1Y
@@ -2200,6 +2209,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # coulisses     Dissonance Behind The Scenes   [sevenkingdoms1]  ikKt509S0iE
 # coulisses     What is “Dissonance” really about? SEVEN KINGDOMS - Behind The Scenes   [Reigning Phoenix Music]  I4_MGcqW0Wk
 # short         @apathy_uk, the newest members of the Mascot family, have just dropped "Hand Of Vindication"!   [Mascot Records]  G4HlTK-Bj_U
+# short         Rudolf performing "Love Is The Answer" in 2013 for MTV Unplugged Athens 🦂❤️   [Scorpions]  U8PfVWjYPHg
 # short         BLIND CHANNEL | YOUTHANASIA | LIVE AT HELSINKI ICE HALL   [Century Media Records]  8WRT6hQCg7I
 # short         Warhead 🔥 #thehaunted #thrashmetal #thrash   [TheHauntedOfficial]  h3P50XlkdXg
 # short         𝗚𝗛𝗢𝗦𝗧 𝗧𝗥𝗔𝗣 - There's no escape 👊🏻   [Eight Sins]  9-M7PVZING4
@@ -2223,6 +2233,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  VoPvCRpga74
 # short         the search for undiscovered death metal bands   [The Circle Pit]  kG8_QIul9kc
 # short         Cali Rep.   [Ritual Servant]  g12_qCAzKTY
+# short         Orlando. March 30. Hard Rock Live. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  5elCMhbd5wM
 # short         BIGBANG - GiiiRIP | METAL VERSION #bigbang #kpop #kpopcover   [Arsafes]  kzsP10P6Zzo
 # short         Best time of the year #ontour #livemusic #metal   [O.N.I]  AFQvWTdUF_E
 # short         "Rock me Vienna" Guitar Experience 2027 #guitarlesson  #gitarrenunterricht #guitar #metalriffs   [Victor Smolski]  H9_LqGj0aQw
@@ -2248,6 +2259,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         ARS NOVA – Thanatos (feat. Jessie Williams) #shorts   [Art Gates Records]  IQCYwcrCBUI
 # short         Void Sector Zero - Dead Space Enigma Out Now   [Season of Mist]  uT20cCd5Xa4
 # short         With Christmas right around the corner, it's time to defrost our 'Christmas Rocks' Spotify playlist!   [Mascot Records]  z8_C5TewFeU
+# short         😅   [CrownTheEmpire]  Xvezx2e8Q7Q
 # interview     Neal Morse & The Resonance - River of Light (Band Interview Pt.5)   [InsideOutMusicTV]  xjaLTJcWoXI
 # album complet Void Sector Zero - Dead Space Enigma (Official Album Stream)   [Season of Mist]  EBt9dhr5D_0
 # short         A little Christmas jam while setting up the drums!🥁 (Day 8/25)   [Majestica]  MQrMHw-oYX0
@@ -2266,6 +2278,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         #recap Playing our show in Kolding - DENMARK #europeantour Thanks to everyone   [Eshtadur ]  g4QP3foUIf8
 # short         these riffs have me ready to go on a mf quest 🧙‍♂️   [The Circle Pit]  apTwYLh6DQY
 # short         Seven Spires - Bury You (2020)   [Seven Spires]  Xsno7--9_kA
+# short         Houston. March 28. Bayou Music Center. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  PzCyUpYhsLg
 # short         Meridian Veil - The Last Garden   [Season of Mist]  jjwbgm1Z6_8
 # short         @starsetonline | [r e v e l a t 1 0 n s] | 0ut n0w   [Fearless Records]  Q9b7cofNDOg
 # short         📍 Virginia Beach, VA - What a night! 🔥 A sold-out show and a fantastic crowd. 📸 Ben Alexis   [Sabaton]  yoG2MSWnR5s
@@ -2283,6 +2296,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # album complet Misotheist - Caerimonia Nidrosiæ Live, MMXXVI (Full Album)   [Black Metal Promotion]  5GwXSgyN_Bw
 # short         Symphonic Deathcore fan? Ruin Rising - Father of Lies out now!   [The Circle Pit]  BoJ3q9Hfrts
 # teaser        BLOOD INCANTATION | TEASER   [Century Media Records]  odj_57ZIegk
+# short         "I lose control, because of you babe" 💜🦂   [Scorpions]  Kf1OGqsJ06w
 # short         That time Keith sang "Playing With Fire" with Chelsea Grin in Germany in 2022!   [TheConvalescence Official]  D-Y-uDKWl2k
 # short         Night Ranger - "Feliz Navidad" (YT Shorts)   [Frontiers Music srl]  8PrjcxiKYBQ
 # short         🇳🇱 Utrecht, thank you for the party! 🪩   [PAIN]  jz2E8PHliQw
@@ -2294,20 +2308,3 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         Bound to the trees. Suspended Between Worlds.   [IATT Official]  U3xX3n5oobg
 # documentaire  Revocation - 20 Years Of Torment (Tour Documentary)   [Revocation]  kd_JxrN6FR8
 # short         An epic bass slide into a chrous! Ghost of Christmas Present. (Day 7/25)   [Majestica]  TXzERP65w5M
-# short         Krakow!! Warsaw!!! Prepare! #blackmetal   [SvarttjernOfficial]  xErBwex3rKQ
-# short         Svarttjern confirmed for Hellfest 2027 - see you in hell. #blackmetal #metal #hellfestopenair   [SvarttjernOfficial]  oblM7R7QDb0
-# short         Vypera - "Somebody's Calling" (YT Shorts)   [Frontiers Music srl]  t3ryhvSUQW4
-# short         Happy birthday to Joshua Lopez, bassist of power-prog metal act Immortal Guardian! #ImmortalGuardian   [M-Theory Audio]  4YBGEtWgKLc
-# short         More drum tracking for Epikoros “Gishbargal” album - 2027 ⚔️   [Epikoros]  3GOfrDCXIQI
-# short         ANOINTING OF THE SICK "GOD MONEY" OUT NOW!   [SLAM WORLDWIDE]  -yyy0Etor60
-# short         Hans Kanonenfieber playing Panzerhenker   [Kanonenfieber]  SoLLxGf3TGg
-# short         Fans of Medieval Black Metal? Algorithm thinks you will like it #blackmetal #acousticguitar   [Withered Land & Olga Kann]  3drz0BbJ0OQ
-# short         Demeted pozývajú do Košického Collossea 🇵🇱🇸🇰 #etterna #metalcore #demeted #collosseum  #Shorts   [Etterna]  kucFFjZHRMc
-# short         #extrememetal #metalmusic #metalhead #deathmetal   [Symbolical Band]  eswOXU1ahbw
-# short         DESTROY THE BOREDOM 2026 -EXTRA- at Shinyokohama NEW  SIDE BEACH!! (2026.12.6)   [ANTHEM OFFICIAL Channel]  mchxJOKeFmM
-# short         #stitch with @RockFeed #uptheirons #ozzfest2005   [Trivium]  tBf0Wv8I0bQ
-# short         I cause system malfunction powered by a doom wake desire ⚙️  #IndustrialMetal #MetalMusic #Metal   [Fear Factory]  Ny4xUApe_Cg
-# short         not sure if metal vocals or...   [The Circle Pit]  cJEXiRgY7j8
-# short         keeping the torch lit   [Ritual Servant]  DHaMEzB3dYM
-# annonce       Beyond The Tomb episode 3 Coming soon!   [kamikaze Zombie]  r0Tesy_ZJXw
-# short         all KAMIKAZE ZOMBIE merch on now on bandcamp merch store #deaththrash #metal #neworleans   [kamikaze Zombie]  G2SAWHsZNG0
