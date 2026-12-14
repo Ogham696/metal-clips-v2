@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (2759)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (2760)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Brake Plays with Russell Crowe in Australia   [Better Noise Music]
 IBxYaG4Kjww |  | Brake Plays with Russell Crowe in Australia |
 # 10 Questions With The Crimson Armada    [Lawnchair Youth]
@@ -603,7 +603,7 @@ fKyohKLwXbE |  | Graceless' ferociously crushing albums now available with bonus
 # Deitus 'Voyeur' Ft. Toni Coe-Brooker (Official Music Video)   [Candlelight]
 Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 
-## À confirmer (24996 vidéos, 11242 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (24995 vidéos, 11241 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -1605,7 +1605,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 
 ## Vidéos confirmées par chanson : 31366
 
-## Groupes introuvables sur Metal Archives (12041) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (12039) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # I See Stars (143 vidéos)
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
@@ -1759,7 +1759,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Thomas Giles (36 vidéos)
 # ANTICOPS (36 vidéos)
 # Exist Immortal (35 vidéos)
-# Spiritbox (35 vidéos)
 # Bound in Fear (35 vidéos)
 # Black Veil Brides (35 vidéos)
 # ERRA (35 vidéos)
@@ -2006,8 +2005,9 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Teenage Time Killers (20 vidéos)
 # Emily's Army (20 vidéos)
 # Make Me Famous (20 vidéos)
+# BEAT DOWN (20 vidéos)
 
-## Vidéos ignorées automatiquement (90737) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (91815) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         Sylvania - Vivo en tu Memoria (One Take Cover) ✨// YA DISPONIBLE   [Art Gates Records]  9gNexE-T5eM
 # short         KINGCROWN - Back To The 80's #powermetal  #heavymetal #youtubeshorts #shorts   [ROCKSHOTS Records]  LmHytXyD2MA
 # short         Ando San + Fred Durst = iconic👏 'Bounce (ft. Fred Durst) - Ando San out now!🔥   [SUMERIAN]  IkXCd4pk1jU
