@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (3397)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (3439)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Brake Plays with Russell Crowe in Australia   [Better Noise Music]
 IBxYaG4Kjww |  | Brake Plays with Russell Crowe in Australia |
 # Terveet Kädet: Ötökkä (Official Video)   [The Svart Records Channel]
@@ -40,6 +40,8 @@ XEE8F1Lohnk |  | PHIL SOUSSAN “THE MORE YOU TAKE” the Second Single from Cos
 6BMRydiysz8 |  | Burn Eternal signs to Metal Blade Records |
 # Terveet Kädet: Nylkijä (Official Video)   [The Svart Records Channel]
 bluEhTsjdC0 |  | Terveet Kädet: Nylkijä |
+# Lynfera -Essere Ancora (Single Track)   [Atmospheric Black Metal Albums]
+6osGcJ86YpY |  | Lynfera -Essere Ancora |
 # Pekka Laine: Willow Tree (feat. Nightbird) (Official Video)   [The Svart Records Channel]
 ut9VFo73MjM |  | Pekka Laine: Willow Tree |
 # GRAVE DIGGER -The Number (Official Lyric Video)   [Reaper Entertainment]
@@ -96,6 +98,8 @@ EdnKm1iQxRQ |  | Frontiers Music Releases: July, 2026 |
 4n_3z9IXlWM |  | CONGEALED FLESH -☠ ☠ |
 # Royal Sorrow "Survival Complex" One-Take Drum Playthrough   [InsideOutMusicTV]
 h2T27zwtazY |  | Royal Sorrow "Survival Complex" One-Take Drum Playthrough |
+# Baase All Dead Amongst Flowers Full EP   [Atmospheric Black Metal Albums]
+t2XQQ26U4O0 |  | Baase All Dead Amongst Flowers Full EP |
 # ➤ MIDIR -☠(MIDIR FULL EP 𝟮𝟬𝟮𝟲)☠ @MIDIRnoise   [ExtremeundergrounD SongS PremierE]
 hxbEuEy-ouQ |  | MIDIR -☠ ☠ @MIDIRnoise |
 # Infected Disarray -Promulgation of Infected Innards-Twitch of the Death Nerve cover(Official Stream)   [Unique Leader Records]
@@ -140,6 +144,8 @@ XYuuQH49pE8 |  | Episode 3: All Things Music with Phil X |
 6T61Rw0aIKE |  | Serafino Perugino's speech from the Frontiers Music 30th Anniversary Event |
 # Magyar Posse: Intercontinental Hustle (Official Visualiser)   [The Svart Records Channel]
 aDcz2xf_zTo |  | Magyar Posse: Intercontinental Hustle |
+# Au Clair de Lune/Falaise/Abriction/øltreluce/To writhe love on her arms/Vëlh - (Full Split)   [Atmospheric Black Metal Albums]
+PV67y2-5jGw |  | Au Clair de Lune/Falaise/Abriction/øltreluce/To writhe love on her arms/Vëlh |
 # Kid Bookie's 30th Anniversary Message   [Frontiers Music srl]
 7UIAWRvUoCs |  | Kid Bookie's 30th Anniversary Message |
 # Doodswens: The Black Flame (Official Video) [UNCENSORED VERSION]   [The Svart Records Channel]
@@ -510,6 +516,8 @@ oZl8gUmAGzM |  | MAMMOTH GRINDER September 8, 2024 |
 IhkptFMzG6U |  | Zangoma: Chimbilimbili |
 # ➤ STRIXSKOG (Slaughtered - Full EP)☠   [ExtremeundergrounD SongS PremierE]
 JDyc7SMKI8k |  | STRIXSKOG ☠ |
+# Grylle -Le Triomphe de la Mort (New song 2024)   [Atmospheric Black Metal Albums]
+VtyWAlndcYU |  | Grylle -Le Triomphe de la Mort |
 # Neal Morse & The Resonance work on orchestral theme   [InsideOutMusicTV]
 kKabvz5sHow |  | Neal Morse & The Resonance work on orchestral theme |
 # October 2024 Releases: Fans Of The Dark, House Of Lords, CLEANBREAK, Radioactive, and more!   [Frontiers Music srl]
@@ -594,16 +602,8 @@ FzdAJaIigTM |  | CRIMSON GLORY Vocalist Travis Wills Offers a Sing Through of So
 lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Jinjer, Poppy, ABR, Kittie + more! |
 # Aino & Hajonneet: Sid & Nancy (Official Video)   [The Svart Records Channel]
 -lb7GsXRHf0 |  | Aino & Hajonneet: Sid & Nancy |
-# Obnoxious Youth: Burning Savage (Official Video)   [The Svart Records Channel]
-lEk1T-Ik-xw |  | Obnoxious Youth: Burning Savage |
-# OU Dialogues Series Intro   [InsideOutMusicTV]
-eTUOm2eMEBg |  | OU Dialogues Series Intro |
-# DAWN OF EXISTENCE  -Marble Garden (Official Video) 2024 | Black Lion Records   [Black Lion Records TV]
-HtzL-SgRp_k |  | DAWN OF EXISTENCE -Marble Garden 2024 |
-# Drift into Black -December (Official Video) Feat  ALYXX | Black Lion Records   [Black Lion Records TV]
-kfbbL8uRpsw |  | Drift into Black -December |
 
-## À confirmer (24078 vidéos, 10646 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (24418 vidéos, 10795 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -1353,6 +1353,8 @@ kfbbL8uRpsw |  | Drift into Black -December |
 #    3540496439  United States  Melodic/Technical Death Metal/Deathcore  [Active, 2013-present]
 # Ingested (11 vidéos) :
 #    53619  United Kingdom  Slam/Brutal Death Metal/Deathcore  [Active, 2006-present]
+# Jours Pales (11 vidéos) :
+#    3540479577  France  Melodic/Post-Black Metal  [Active, 2020-present]
 # Megadeth (11 vidéos) :
 #    138  United States  Thrash Metal (early/later); Heavy Metal/Rock (mid)  [Active, 1983 (as Fallen Angels), 1983-2002, 2004-present]
 # KRYPTOXIK MORTALITY (11 vidéos) :
@@ -1600,12 +1602,10 @@ kfbbL8uRpsw |  | Drift into Black -December |
 #    7566  Belgium  Power Metal  [Active, 2002-present]
 # ROSS THE BOSS (10 vidéos) :
 #    3540261258  Germany  Heavy/Power Metal  [Split-up, 2006-2011, 2015-2026]
-# FLESHGOD APOCALYPSE (10 vidéos) :
-#    113185  Italy  Symphonic/Technical Death Metal  [Active, 2007-present]
 
-## Vidéos confirmées par chanson : 30034
+## Vidéos confirmées par chanson : 30562
 
-## Groupes introuvables sur Metal Archives (11554) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (11594) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # I See Stars (143 vidéos)
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
@@ -2007,8 +2007,12 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # Emily's Army (20 vidéos)
 # Make Me Famous (20 vidéos)
 
-## Vidéos ignorées automatiquement (82907) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (84946) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         New thrash metal from Specthro   [Via Nocturna]  vRBJYv9h-TI
+# short         Kicking off the week with some "Jingle Bell Rock", courtesy of @StormOrchestra! 🎅🎄   [Mascot Records]  9vKMqAKHBEQ
+# short         Nonstop rock and metal steaming live 24/7 on our channel 🤘   [Better Noise Music]  DW1i1l3taV8
 # short         Wyrdstaef's Revenant (Reel 3)   [Apocalyptic Witchcraft]  XqyhrOUL3m8
+# album complet Archon - Le Toille, L'Empereur, Le Diable (Full Album)   [Atmospheric Black Metal Albums]  OCFyY_vtFF8
 # short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  6lOkUeuBu5o
 # short         Blackened Death Metal fan?   [The Circle Pit]  AisjchNZzrA
 # short         New York. April 4. Terminal 5. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  H8IFVD8OwVE
@@ -2030,6 +2034,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         NAILGVN "CLEANSE THE EARTH" OUT NOW!   [SLAM WORLDWIDE]  o4l3sx188OM
 # short         We never get tired of performing this classic for you ❤️‍🔥 #induction #powermetal #metalvocals   [INDUCTION]  3lWPDReOQgQ
 # short         Album Release Party #progmetal #progressivemetal #progressiverock #progmetal #livemusic   [Knim]  c8n89nRk6Is
+# album complet Eternal Spells - katabasis (Full Album)   [Atmospheric Black Metal Albums]  nUPfiouwAEs
 # short         Not what the family had in mind when they asked for Christmas carols. But a massive upgrade! 😉🤘   [Sabaton]  FMqYoENuICE
 # short         Algorithm believes you love epic nature & Atmospheric Black Metal, right? #winternature #blackmetal   [Withered Land & Olga Kann]  2DjpZKt3Mos
 # short         Versus · Duelo de voces · Astral Experience   [Astral Experience]  NXAr6yrEnDA
@@ -2090,6 +2095,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         GTA 6 Now Lets You Play in Metal Band! #gta6 #gta #metal   [DragonForce]  GKjiFGB9zVg
 # short         What inspired us to write a song about the legendary Viking Berserker?  Pär reveals all! 🤘   [Sabaton]  53T-Bueoe4Q
 # annonce       Normal metal band vs. Grailknights - Concert announcement   [Grailknights Official]  Bg-YXY-EaRA
+# album complet Wintergrau -  Der Himmel über dem Land zwischen den zwei Meeren (Full Album)   [Atmospheric Black Metal Albums]  L9U8r5DGgOI
 # short         Gracing the stage with blasphemy 🔥 #behemoth   [Behemoth]  rGOTd27RcPk
 # coulisses     The mood of the song. On screen 🔥SEVEN KINGDOMS - Behind The Scenes   [Reigning Phoenix Music]  T1rKWUt93Kc
 # short         What a magical night at CLUB SUPERNOVA! 🪩⭐️ New Diamante album SUPERNOVA - Jan 8th💙✨   [SUMERIAN]  t1GI7-6bJfs
@@ -2164,6 +2170,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         VULVARINE - Cosmic Coven Pre-Order Start   [Napalm Records]  wAFuRitMLp8
 # short         Are we slowing it down?... Not really... #technicaldeathmetal #profanitydeathmetal   [PROFANITY]  OHnQSCeFvxc
 # unboxing      Nightwish - The Greatest 30 Years On Earth (Unboxing)   [Nightwish]  wE7OebecjJc
+# album complet In Bitter Sorrow - An Eidolon Named Night (Full Album)   [Atmospheric Black Metal Albums]  vBE1BQ4cRO8
 # short         Atmospheric Black Metal with Medieval vibes #blackmetal #atmosphericblackmetal #metal #metalband   [Withered Land & Olga Kann]  F4gEQDBJAeA
 # short         The Berzerker - Wisdom and Corruption Live (Reel)   [Apocalyptic Witchcraft]  MfWn7F2oDes
 # short         DEVINE DEFILEMENT "NECROMORPHIC WHISPERS" OUT NOW!   [SLAM WORLDWIDE]  dMH28iQqYBE
@@ -2270,6 +2277,7 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         Powell-Payne - "Save Me" (YT Shorts)   [Frontiers Music srl]  3qX4F6d3vyg
 # short         Dimebag Darrell - Gone 22 years today   [Pantera]  yqW5gUXMpQs
 # short         Higanbana feat. Buddhist Monk   [Sable Hills]  YuI8sC_x6_M
+# album complet Eduardo Alberton Die Philosophie der Erlösung Full Album   [Atmospheric Black Metal Albums]  3rJU7QxJQuw
 # short         F.O.A.D. Records’ December 2026 releases   [F.O.A.D. Records]  2xSHaD9I4OE
 # short         Typical Black Metal vocalist 😁 love this buddy / #metalmemes #blackmetal #atmosphericblackmetal   [Withered Land & Olga Kann]  gp5uBzjBfBA
 # annonce       Coming Soon // Harmony Breaks // Live at Liberty Hall, Sydney, Australia 26.09.26   [theeternalband]  sp7LToMwX70
@@ -2300,11 +2308,3 @@ kfbbL8uRpsw |  | Drift into Black -December |
 # short         Symphonic Deathcore fan? Ruin Rising - Father of Lies out now!   [The Circle Pit]  BoJ3q9Hfrts
 # teaser        BLOOD INCANTATION | TEASER   [Century Media Records]  odj_57ZIegk
 # short         "I lose control, because of you babe" 💜🦂   [Scorpions]  Kf1OGqsJ06w
-# short         That time Keith sang "Playing With Fire" with Chelsea Grin in Germany in 2022!   [TheConvalescence Official]  D-Y-uDKWl2k
-# short         Night Ranger - "Feliz Navidad" (YT Shorts)   [Frontiers Music srl]  8PrjcxiKYBQ
-# short         🇳🇱 Utrecht, thank you for the party! 🪩   [PAIN]  jz2E8PHliQw
-# teaser        LABYRINTH – Official Music Video Teaser   [Secret Rule]  ik6puKnxX54
-# short         A few days since the release of 'The Shadows We Buried'. 🌑 The official music video is out now.   [Crownshift Official]  An1C5nWcC78
-# short         AWAKE CONSCIOUSNESS – Fight Your Inner Demons 🔥 Get Kusali Chöd #shorts   [Art Gates Records]  YwB-siUon1s
-# short         Craig discusses the Roli Seaboard Rise 2 which is very prominent on the new Drift into Black album   [Drift Into Black]  0EOJ7iu6L0A
-# short         www.lapintarock.com   [Black Sun Official]  jMIK6_qZdbA
