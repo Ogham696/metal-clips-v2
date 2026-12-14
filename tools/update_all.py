@@ -3,7 +3,8 @@
 
     1. récupère les nouvelles vidéos des chaînes YouTube de labels (fetch_channels.py), puis celles des chaînes de groupes
        (band_channels.py), puis relève le nombre de vues (update_views.py) : dans cet ordre si le quota YouTube manque
-    2. cherche les groupes sur Metal Archives (resolve_bands.py)
+    2. cherche les groupes sur Metal Archives (resolve_bands.py), puis vérifie si les fiches saisies à la main y existent
+       maintenant (check_manual_bands.py ; à fusionner dans la revue, onglet « Fiches manuelles à fusionner »)
     3. fabrique les fichiers du site (build_data.py)
     4. relève les infos des groupes sur Metal Archives (update_ma_cache.py)
     5. refabrique les fichiers du site avec ces infos, puis le fichier de questions Lumia (make_lumia_quiz.py)
@@ -130,6 +131,7 @@ def main():
     else:
         codes.append(run("update_views.py"))
     codes.append(run("resolve_bands.py", *limit))
+    codes.append(run("check_manual_bands.py"))       # une fiche manuelle (X-…) existe-t-elle maintenant sur Metal Archives ? (au plus 1 fois par mois et par fiche)
     codes.append(run("build_data.py"))
     codes.append(run("update_ma_cache.py", *limit))
     codes.append(run("build_data.py"))

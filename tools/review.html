@@ -26,7 +26,7 @@ button.g{background:transparent;color:var(--fg);border:1px solid var(--line);bor
 const $=(s,e=document)=>e.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let S=null,tab="todo",editing=null,found={};
-const TABS=[["todo","À confirmer"],["nogroup","Sans groupe"],["titles","Titres illisibles"],["decided","Choix manuels"],["inspect","Chercher un groupe"],["extra","Fiches hors Metal Archives"],["channels","Chaînes à vérifier"],["ignored","Vidéos ignorées"]];
+const TABS=[["todo","À confirmer"],["nogroup","Sans groupe"],["titles","Titres illisibles"],["decided","Choix manuels"],["inspect","Chercher un groupe"],["extra","Fiches hors Metal Archives"],["channels","Chaînes à vérifier"],["merges","Fiches manuelles à fusionner"],["ignored","Vidéos ignorées"]];
 function toast(t,bad){const e=$("#toast");e.textContent=t;e.style.display="block";e.style.borderColor=bad?"var(--bad)":"var(--ok)";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",bad?5000:1800)}
 async function post(url,data){const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json","X-MC":"1"},body:JSON.stringify(data)});const j=await r.json();if(!j.ok){toast(j.error||"Erreur",true);throw new Error(j.error)}return j.result}
 async function load(){S=await (await fetch("/api/state")).json();render()}
@@ -43,6 +43,7 @@ function render(){
   else if(tab=="inspect")m.innerHTML=inspectView();
   else if(tab=="titles")m.innerHTML=S.titles.length?S.titles.map(titleCard).join(""):"<p>Tous les titres sont lisibles 🎉</p>";
   else if(tab=="channels")m.innerHTML=channelsView();
+  else if(tab=="merges")m.innerHTML=mergesView();
   else if(tab=="ignored")m.innerHTML=`<p class="mut">Ignorées automatiquement (trailer, interview, Short…). « Garder » remet la vidéo en jeu.</p>`+S.ignored.map(ignCard).join("");
   else m.innerHTML=extraView();
 }
@@ -55,6 +56,20 @@ function channelsView(){
   return `<p class="mut">Chaînes YouTube proposées par Metal Archives dont l'adresse ou le nom ne contient pas le nom du groupe (chaîne d'un label, d'un fan, d'un homonyme…). Elles ne sont suivies qu'après ton accord ; une chaîne refusée n'est plus jamais reproposée (sauf si son adresse change). Les chaînes saisies dans une fiche manuelle ne sont pas contrôlées.</p>`+
    (todo.length?todo.map(card).join(""):"<p>Rien à vérifier 🎉</p>")+(no.length?`<h3 class="mut">Refusées (${no.length})</h3>`+no.map(card).join(""):"");
 }
+function mergesView(){
+  const card=(m,i)=>`<div class="card"><div class="row"><div style="flex:1 1 260px"><b>${esc(m.name)}</b> <span class="tag">fiche manuelle ${esc(m.x_id)}</span><br>
+      <span class="mut">${esc(m.country||"pays ?")} · ${esc(m.genre||"genre ?")} · formé en ${esc(m.formed||"?")} · ${m.videos} vidéo(s) liée(s) · vérifié le ${esc(m.checked)}</span>
+      ${m.youtube?`<br><a href="${esc(m.youtube)}" target="_blank">chaîne YouTube ↗</a>`:""}</div>
+      <div style="flex:2 1 380px">${m.cands.map(c=>`<div class="cand${c.same_country?" sel":""}"><span><b>${esc(c.name)}</b> <span class="mut">${esc(c.country)} · ${esc(c.genre)} · ${esc(c.status)} · ${esc(c.years||c.formed)}</span>
+        ${c.same_country===true?'<span class="tag ok">même pays</span>':c.same_country===false?'<span class="tag bad">pays différent</span>':""} ${maLink(c.id)}</span>
+        <button class="b" onclick="doMerge(${i},'${esc(c.id)}')">Fusionner avec celui-ci</button></div>`).join("")}
+        <div style="margin-top:6px"><button class="g" onclick="mergeNo(${i})">Ce n'est pas lui (ne plus proposer)</button></div></div></div></div>`;
+  return `<p class="mut">Des groupes que tu avais saisis à la main existent maintenant sur Metal Archives (vérification mensuelle, python tools/check_manual_bands.py). <b>Rien n'est fusionné sans ton clic</b> : compare le pays, le genre et les années. « Fusionner » rattache les vidéos de la fiche manuelle au groupe Metal Archives, reporte sa chaîne YouTube et retire la fiche manuelle ; une sauvegarde est faite avant dans data/backup/.</p>`+
+   (S.merges.length?S.merges.map((m,i)=>card(m,i)).join(""):"<p>Aucune fiche manuelle à fusionner 🎉</p>");
+}
+async function doMerge(i,ma){const m=S.merges[i],x=m.x_id;if(!confirm("Fusionner la fiche manuelle « "+m.name+" » ("+x+", "+m.videos+" vidéo(s) liée(s)) avec le groupe Metal Archives n° "+ma+" ?\nUne sauvegarde est faite avant."))return;
+  const r=await post("/api/merge",{x_id:x,ma_id:ma});toast("Fusion faite ("+r.liens+" lien(s)). Lance « Mettre à jour to_review.txt » puis update_all.");load()}
+async function mergeNo(i){if(!confirm("Ne plus proposer la fusion de cette fiche ?"))return;await post("/api/merge_decide",{x_id:S.merges[i].x_id,decision:"refused"});toast("Ok, plus proposé");load()}
 async function decideChan(id,how){await post("/api/bchan",{id,decision:how});toast(how=="ok"?"Chaîne suivie : ses vidéos arriveront au prochain update_all":how=="refused"?"Chaîne refusée":"Remise à vérifier");load()}
 const mk=(kind,i)=>kind+i;
 function checkedIds(id){return [...document.querySelectorAll(".ck"+id+":checked")].map(e=>e.value)}

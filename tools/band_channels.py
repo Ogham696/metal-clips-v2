@@ -129,6 +129,16 @@ def candidates():
             out[bid] = {"name": low.get("band") or bid, "url": url, "source": "manual"}      # la saisie manuelle prime
         else:
             bad.append((bid, low.get("band") or bid, raw))
+    f2 = C.INPUT / "chaines_manuelles.txt"          # « ID Metal Archives | adresse | nom » : écrit par la fusion d'une fiche manuelle
+    for line in C.read_lines(f2):
+        p = [x.strip() for x in line.split("|")]
+        if len(p) < 2 or not p[0] or not p[1]:
+            continue
+        url = channel_url(p[1])
+        if url:
+            out[p[0]] = {"name": (p[2] if len(p) > 2 and p[2] else "") or (out.get(p[0]) or {}).get("name") or p[0], "url": url, "source": "manual"}
+        else:
+            bad.append((p[0], p[2] if len(p) > 2 else p[0], p[1]))
     return out, bad
 
 

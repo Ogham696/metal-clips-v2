@@ -29,6 +29,7 @@ from urllib.parse import urlparse
 import build_data
 import mc_common as C
 import mc_identify as I
+import merge_band
 from import_old import EXTRA_COLUMNS
 
 HTML = Path(__file__).with_name("review.html")
@@ -264,7 +265,7 @@ def state():
            "ignored": [vid(r) for r in recs if r["status"] == "ignored" and not r["forced"]][:400],
            "todo": [card(k, rs, True) for k, rs in sorted(todo.items(), key=lambda kv: -len(kv[1]))[:150]],
            "nogroup": [card(k, rs, False) for k, rs in sorted(nogroup.items(), key=lambda kv: -len(kv[1]))[:150]],
-           "decided": [], "extra": read_extra(), "channels": band_channels_state()}
+           "decided": [], "extra": read_extra(), "channels": band_channels_state(), "merges": merge_state(recs)}
     for k, rs in sorted(manual.items(), key=lambda kv: kv[1][0]["band"].lower()):
         c = card(k, rs, False)
         c.update({"id": rs[0]["ma_id"], "via_text": k in bc})
@@ -283,6 +284,48 @@ def band_channels_state():
                         "note": st.get("note", ""), "source": st.get("source", ""), "status": st["status"]})
     out.sort(key=lambda x: (x["status"] != "review", x["name"].lower()))
     return out
+
+
+def merge_state(recs):
+    """Fiches manuelles (X-…) dont le nom existe maintenant sur Metal Archives : à fusionner ou à laisser."""
+    ms = merge_band.load_state()
+    extra = {(r.get("ID metal-archives") or "").strip(): r for r in read_extra()}
+    n_vid = {}
+    for r in recs:
+        if r["ma_id"] in ms:
+            n_vid[r["ma_id"]] = n_vid.get(r["ma_id"], 0) + 1
+    norm = lambda t: re.sub(r"[^a-z]", "", str(t or "").lower())
+    out = []
+    for x, st in ms.items():
+        if st.get("status") not in ("proposed", "multiple") or x not in extra:
+            continue
+        row = extra[x]
+        cands = []
+        for c in st.get("cands", []):
+            same = (norm(row.get("Country of origin")) == norm(c.get("country"))) if row.get("Country of origin") and c.get("country") else None
+            cands.append({**c, "same_country": same})
+        out.append({"x_id": x, "name": row.get("Band", x), "status": st["status"], "videos": n_vid.get(x, 0),
+                    "country": row.get("Country of origin", ""), "genre": row.get("Genre", ""), "formed": row.get("Formed in", ""),
+                    "youtube": row.get("YouTube", ""), "checked": st.get("checked", ""), "cands": cands})
+    out.sort(key=lambda m: (m["status"] != "proposed", m["name"].lower()))
+    return out
+
+
+def do_merge(d):
+    """Fusionne la fiche manuelle avec le groupe Metal Archives choisi (sauvegarde faite avant)."""
+    return merge_band.merge(d.get("x_id"), d.get("ma_id"))
+
+
+def merge_decide(d):
+    """« Ce n'est pas lui » : la fiche manuelle n'est plus proposée à la fusion."""
+    x = clean(d.get("x_id"))
+    ms = merge_band.load_state()
+    if x not in ms:
+        raise ValueError("fiche inconnue")
+    ms[x]["status"] = "refused" if d.get("decision") == "refused" else "none"
+    ms[x]["decided"] = C.today()
+    merge_band.save_state(ms)
+    return ms[x]["status"]
 
 
 def decide_channel(d):
@@ -305,7 +348,7 @@ def rebuild(_):
 
 
 ROUTES = {"/api/video": save_video, "/api/band": save_band, "/api/link": link_videos, "/api/unlink": unlink_videos, "/api/inspect": inspect, "/api/extra": save_extra, "/api/extra_delete": delete_extra,
-          "/api/search": ma_search, "/api/bchan": decide_channel, "/api/rebuild": rebuild}
+          "/api/search": ma_search, "/api/bchan": decide_channel, "/api/merge": do_merge, "/api/merge_decide": merge_decide, "/api/rebuild": rebuild}
 
 
 class Handler(http.server.BaseHTTPRequestHandler):
