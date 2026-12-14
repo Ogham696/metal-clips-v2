@@ -140,6 +140,17 @@ def unlink_videos(d):
     return len(ids)
 
 
+def group_videos(d):
+    """Toutes les vidéos « sans groupe » d'un nom de groupe (onglet Sans groupe, à l'ouverture d'un groupe)."""
+    key = d.get("key") or ""
+    out = []
+    for r in C.records():
+        if r["status"] == "ok" and r["band"] and not r["ma_id"] and r["link"] != "todo" and I.key(r["band"]) == key:
+            out.append({"id": r["id"], "title": r["title"], "song": r["song"], "channel": r["channel"], "published": (r["published"] or "")[:10]})
+    out.sort(key=lambda v: v["published"], reverse=True)
+    return out
+
+
 def inspect(d):
     q = I.key(d.get("query", ""))
     if len(q) < 2:
@@ -264,7 +275,7 @@ def state():
     out = {"titles": [vid(r) for r in recs if r["status"] == "review"][:400],
            "ignored": [vid(r) for r in recs if r["status"] == "ignored" and not r["forced"]][:400],
            "todo": [card(k, rs, True) for k, rs in sorted(todo.items(), key=lambda kv: -len(kv[1]))[:150]],
-           "nogroup": [card(k, rs, False) for k, rs in sorted(nogroup.items(), key=lambda kv: -len(kv[1]))[:150]],
+           "nogroup": [{"key": k, "name": rs[0]["band"], "n": len(rs)} for k, rs in sorted(nogroup.items(), key=lambda kv: (-len(kv[1]), kv[0]))],   # liste légère : les vidéos d'un groupe sont chargées à l'ouverture (group_videos)
            "decided": [], "extra": read_extra(), "channels": band_channels_state(), "merges": merge_state(recs), "vevo": vevo_state()}
     for k, rs in sorted(manual.items(), key=lambda kv: kv[1][0]["band"].lower()):
         c = card(k, rs, False)
@@ -415,7 +426,7 @@ def rebuild(_):
     return {"ok": True}
 
 
-ROUTES = {"/api/video": save_video, "/api/band": save_band, "/api/link": link_videos, "/api/unlink": unlink_videos, "/api/inspect": inspect, "/api/extra": save_extra, "/api/extra_delete": delete_extra,
+ROUTES = {"/api/video": save_video, "/api/band": save_band, "/api/link": link_videos, "/api/unlink": unlink_videos, "/api/inspect": inspect, "/api/group_videos": group_videos, "/api/extra": save_extra, "/api/extra_delete": delete_extra,
           "/api/search": ma_search, "/api/bchan": decide_channel, "/api/merge": do_merge, "/api/merge_decide": merge_decide, "/api/vevo_set": vevo_set, "/api/vevo_keep": vevo_keep, "/api/rebuild": rebuild}
 
 

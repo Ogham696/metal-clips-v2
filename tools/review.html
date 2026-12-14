@@ -17,6 +17,9 @@ button.g{background:transparent;color:var(--fg);border:1px solid var(--line);bor
 .cand{border:1px solid var(--line);border-radius:6px;padding:8px;margin:6px 0;display:flex;justify-content:space-between;gap:10px;align-items:center}
 .cand.sel{border-color:var(--ok)}.mut{color:var(--mut);font-size:13px}.tag{font-size:12px;border-radius:4px;padding:1px 6px;background:#3a312b}
 .tag.ok{background:var(--ok);color:#000}.tag.bad{background:var(--bad)}
+.ngh{cursor:pointer;align-items:center;justify-content:space-between}.ngh:hover b{color:var(--acc)}.ngv{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:12px 0}
+.ngv label{display:flex;flex-direction:column;gap:4px;font-size:13px;cursor:pointer;background:#0d0b0a;border:1px solid var(--line);border-radius:6px;padding:6px}.ngv img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.ngv label.off{opacity:.4}.ngbar{position:sticky;top:96px;background:var(--card);padding:6px 0;z-index:3}
 .form{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}.form label{display:flex;flex-direction:column;font-size:12px;color:var(--mut);gap:2px}
 #toast{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:#000;border:1px solid var(--line);padding:8px 14px;border-radius:8px;display:none}
 </style></head><body>
@@ -38,7 +41,7 @@ function render(){
    `<button class="g" onclick="doRebuild()">Mettre à jour to_review.txt</button>`;
   const m=$("#main");
   if(tab=="todo")m.innerHTML=`<p class="mut">Le groupe existe sur Metal Archives mais la chanson n'y a pas été retrouvée : <b>aucun lien n'est fait tant que tu n'as pas confirmé</b>. Coche les vidéos, puis choisis le bon groupe. (${S.counts.todo} vidéos)</p>`+(S.todo.length?S.todo.map((b,i)=>groupCard(b,i,"todo")).join(""):"<p>Rien à confirmer 🎉</p>");
-  else if(tab=="nogroup")m.innerHTML=`<p class="mut">Aucun groupe de ce nom sur Metal Archives (retenté chaque semaine). Tu peux lier les vidéos à un groupe (autre orthographe), ou créer une fiche à la main. (${S.counts.nogroup} vidéos)</p>`+(S.nogroup.length?S.nogroup.map((b,i)=>groupCard(b,i,"nogroup")).join(""):"<p>Aucun 🎉</p>");
+  else if(tab=="nogroup"){m.innerHTML=ngView();ngList()}
   else if(tab=="decided")m.innerHTML=`<p class="mut">Liens que tu as faits à la main. « Annuler » remet les vidéos en vérification.</p>`+S.decided.map((b,i)=>groupCard(b,i,"decided")).join("");
   else if(tab=="inspect")m.innerHTML=inspectView();
   else if(tab=="titles")m.innerHTML=S.titles.length?S.titles.map(titleCard).join(""):"<p>Tous les titres sont lisibles 🎉</p>";
@@ -48,6 +51,32 @@ function render(){
   else if(tab=="ignored")m.innerHTML=`<p class="mut">Ignorées automatiquement (trailer, interview, Short…). « Garder » remet la vidéo en jeu.</p>`+S.ignored.map(ignCard).join("");
   else m.innerHTML=extraView();
 }
+let ng={open:null,vids:[],filter:"",res:""};
+function ngView(){return `<p class="mut">Aucun groupe de ce nom sur Metal Archives (retenté chaque semaine). Clique sur un nom pour voir toutes ses vidéos en grand, puis lie-les à un groupe (autre orthographe) ou crée une fiche à la main. (${S.counts.nogroup} vidéos, ${S.nogroup.length} noms)</p>
+  <input id="ngf" placeholder="Filtrer les noms…" style="width:100%;margin-bottom:10px" value="${esc(ng.filter)}" oninput="ng.filter=this.value;ngList()"><div id="nglist"></div>`}
+function ngList(){
+  const f=ng.filter.trim().toLowerCase(),all=S.nogroup.map((b,i)=>[b,i]).filter(([b])=>!f||b.name.toLowerCase().includes(f)||b.key.includes(f)),shown=all.slice(0,300);
+  if(ng.open&&!shown.some(([b])=>b.key==ng.open)){const j=all.find(([b])=>b.key==ng.open);if(j)shown.unshift(j)}
+  $("#nglist").innerHTML=(shown.length?shown.map(([b,i])=>ng.open==b.key?ngOpenCard(b,i):`<div class="card"><div class="row ngh" onclick="ngToggle(${i})"><span><b>${esc(b.name)}</b> <span class="mut">(${b.n} vidéo${b.n>1?"s":""})</span></span><span class="mut">▸</span></div></div>`).join(""):"<p>Aucun 🎉</p>")+(all.length>shown.length?`<p class="mut">${all.length-shown.length} autres noms : affine le filtre.</p>`:"")}
+function ngOpenCard(b,i){
+  const vs=ng.vids.map(v=>`<label><a href="https://www.youtube.com/watch?v=${v.id}" target="_blank"><img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" loading="lazy"></a>
+    <span><input type="checkbox" class="ckng" value="${v.id}" checked onchange="this.closest('label').classList.toggle('off',!this.checked)"> <b>${esc(v.song||v.title)}</b></span><span class="mut">${esc(v.title)}</span><span class="mut">${esc(v.channel)} · ${esc(v.published)}</span></label>`).join("");
+  return `<div class="card" style="border-color:var(--acc)"><div class="row ngh" onclick="ngToggle(${i})"><span><b style="font-size:17px">${esc(b.name)}</b> <span class="mut">(${ng.vids.length||b.n} vidéo${b.n>1?"s":""})</span></span><span class="mut">▾</span></div>
+   <div class="ngbar"><div class="row"><input id="ngq" value="${esc(b.name)}" placeholder="Groupe supposé : nom, ID ou adresse Metal Archives" style="flex:1 1 260px" onkeydown="if(event.key=='Enter')ngSearch()">
+    <button class="g" onclick="ngSearch()">Chercher</button><button class="g" onclick="ngSetId()">Utiliser cet ID</button><button class="g" onclick="ngNew(${i})">Créer une fiche à la main…</button>
+    <button class="g" onclick="ngAll(true)">Tout cocher</button><button class="g" onclick="ngAll(false)">Tout décocher</button></div><div id="ngr">${ng.res}</div></div>
+   <div class="ngv">${vs||"<span class='mut'>Chargement…</span>"}</div></div>`}
+async function ngToggle(i){const b=S.nogroup[i];if(ng.open==b.key){ng.open=null;ng.vids=[];ng.res="";ngList();return}
+  ng.open=b.key;ng.vids=[];ng.res="";ngList();try{ng.vids=await post("/api/group_videos",{key:b.key})}catch(e){ng.open=null}ngList();
+  const el=[...document.querySelectorAll("#nglist .card")].find(c=>c.style.borderColor);if(el)el.scrollIntoView({block:"start"})}
+function ngAll(on){document.querySelectorAll(".ckng").forEach(e=>{e.checked=on;e.closest("label").classList.toggle("off",!on)})}
+async function ngSearch(){const q=$("#ngq").value.trim();if(!q)return;const r=$("#ngr");r.innerHTML="<p class='mut'>Recherche sur Metal Archives…</p>";
+  try{const c=await post("/api/search",{query:q});ng.res=c.length?c.map(x=>`<div class="cand"><div><b>${esc(x.name)}</b> <span class="mut">${esc(x.country)} · ${esc(x.genre)}</span><br><span class="mut">${x.status?`<span class="tag ${/^active/i.test(x.status)?"ok":""}">${esc(x.status)}</span> `:""}formé ${esc(x.formed||"?")} · actif ${esc(x.years||"?")}</span> ${maLink(x.id)}</div><button class="b" onclick="ngLink('${esc(x.id)}')">Lier les vidéos cochées</button></div>`).join(""):"<p class='mut'>Aucun résultat.</p>"}catch(e){ng.res=""}
+  const e=$("#ngr");if(e)e.innerHTML=ng.res}
+function ngSetId(){const v=$("#ngq").value.trim();if(v)ngLink(v)}
+async function ngLink(mid){const ids=checkedIds("ng");if(!ids.length){toast("Aucune vidéo cochée",true);return}
+  const n=await post("/api/link",{ids,key:ng.open,rest:false,ma_id:mid});toast(n+" vidéo(s) liée(s)");ng.open=null;ng.vids=[];ng.res="";load()}
+function ngNew(i){const b=S.nogroup[i];newExtra(b.name,{link_key:b.key,link_ids:checkedIds("ng"),link_skip:skippedIds("ng"),link_rest:false})}
 function channelsView(){
   const todo=S.channels.filter(c=>c.status=="review"),no=S.channels.filter(c=>c.status=="refused");
   const card=c=>`<div class="card"><div class="row"><div style="flex:1"><b>${esc(c.name)}</b> ${maLink(c.id)}<br>
