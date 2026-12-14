@@ -245,7 +245,7 @@
     switchTab("bands");
     for (const [name, val] of Object.entries(filters || {})) {
       const h = col(state.data.bands.headers, name);
-      if (h) state.filters[h] = val;
+      if (h) state.filters[h] = Array.isArray(val) ? val : [val];
     }
     buildFilters(); render();
   }
@@ -314,6 +314,34 @@
     render();
   }
 
+  // liste déroulante à choix multiples : plusieurs valeurs d'un même filtre = « ou » ; filtres différents = « et »
+  function multiSelect(label, values, h) {
+    const wrap = document.createElement("div"); wrap.className = "ms";
+    const btn = document.createElement("button"); btn.type = "button"; btn.className = "ms-btn";
+    const panel = document.createElement("div"); panel.className = "ms-panel hidden";
+    const sel = () => state.filters[h] = (Array.isArray(state.filters[h]) ? state.filters[h] : state.filters[h] ? [state.filters[h]] : []);
+    const title = () => { const n = sel().length; btn.textContent = `${label} : ${n === 0 ? "tous" : n === 1 ? sel()[0] : n + " choix"}`; btn.classList.toggle("on", n > 0); };
+    panel.innerHTML = `<input type="search" class="ms-q" placeholder="Rechercher…" autocomplete="off"><div class="ms-bar"><button type="button" class="ghost ms-clear">Tout effacer</button></div><div class="ms-list"></div>`;
+    const list = panel.querySelector(".ms-list"), q = panel.querySelector(".ms-q");
+    values.forEach((v) => {
+      const lb = document.createElement("label"); lb.className = "ms-opt"; lb.dataset.v = norm(v);
+      const cb = document.createElement("input"); cb.type = "checkbox"; cb.value = v; cb.checked = sel().includes(v);
+      cb.addEventListener("change", () => { state.filters[h] = cb.checked ? [...sel(), v] : sel().filter((x) => x !== v); title(); state.page = 1; render(); });
+      lb.append(cb, document.createTextNode(" " + v)); list.appendChild(lb);
+    });
+    q.addEventListener("input", () => { const t = norm(q.value); list.querySelectorAll(".ms-opt").forEach((o) => { o.style.display = !t || o.dataset.v.includes(t) ? "" : "none"; }); });
+    panel.querySelector(".ms-clear").addEventListener("click", () => { state.filters[h] = []; list.querySelectorAll("input").forEach((c) => { c.checked = false; }); title(); state.page = 1; render(); });
+    btn.addEventListener("click", () => {
+      const open = panel.classList.contains("hidden");
+      document.querySelectorAll(".ms-panel").forEach((p) => p.classList.add("hidden"));
+      panel.classList.toggle("hidden", !open);
+      if (open) { q.value = ""; q.dispatchEvent(new Event("input")); q.focus({ preventScroll: true }); }
+    });
+    title(); wrap.append(btn, panel); return wrap;
+  }
+  document.addEventListener("click", (e) => { if (!e.target.closest(".ms")) document.querySelectorAll(".ms-panel").forEach((p) => p.classList.add("hidden")); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") document.querySelectorAll(".ms-panel").forEach((p) => p.classList.add("hidden")); });
+
   function buildFilters() {
     const cfg = CONFIG[state.tab], { headers, rows } = state.data[state.tab];
     const box = $("#filters"); box.innerHTML = "";
@@ -331,12 +359,7 @@
         const v = clean(r[h]); if (!v) continue;
         (f.split ? v.split(f.split) : [v]).forEach((x) => { x = x.trim(); if (x) set.add(x); });
       }
-      const sel = document.createElement("select");
-      sel.innerHTML = `<option value="">${esc(lab(h))} : tous</option>` +
-        [...set].sort((a, b) => a.localeCompare(b)).map((v) => `<option>${esc(v)}</option>`).join("");
-      sel.value = state.filters[h] || "";
-      sel.addEventListener("change", () => { state.filters[h] = sel.value; state.page = 1; render(); });
-      box.appendChild(sel);
+      box.appendChild(multiSelect(lab(h), [...set].sort((a, b) => a.localeCompare(b)), h));
     }
   }
 
@@ -372,11 +395,12 @@
         if (t === null || (d1 !== null && t < d1) || (d2 !== null && t > d2)) return false;
       }
       for (const [h, v] of Object.entries(state.filters)) {
-        if (!v) continue;
+        const vs = Array.isArray(v) ? v : v ? [v] : [];
+        if (!vs.length) continue;
         const f = cfg.filters.find((x) => norm(x.col) === norm(h));
         const cell = clean(r[h]);
         const parts = f && f.split ? cell.split(f.split).map((x) => x.trim()) : [cell];
-        if (!parts.includes(v)) return false;
+        if (!vs.some((x) => parts.includes(x))) return false;
       }
       if (q) return headers.some((h) => norm(clean(r[h])).includes(q));
       return true;
