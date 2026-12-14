@@ -603,7 +603,7 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # Aino & Hajonneet: Sid & Nancy (Official Video)   [The Svart Records Channel]
 -lb7GsXRHf0 |  | Aino & Hajonneet: Sid & Nancy |
 
-## À confirmer (24418 vidéos, 10795 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (24934 vidéos, 11216 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -1566,6 +1566,8 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 #    3540491389  United States  Melodic Black Metal  [Active, N/A]
 # FRED (10 vidéos) :
 #    3540471327  United States  Doom/Stoner Metal/Rock  [Active, 2017-present]
+# AN AUTUMN FOR CRIPPLED CHILDREN (10 vidéos) :
+#    3540302963  Netherlands  Post-Black Metal, Shoegaze  [Active, 2009-2024 (as An Autumn for Crippled Children), 2024-present]
 # ONSLAUGHT (10 vidéos) :
 #    782  United Kingdom  Hardcore Punk (early); Thrash Metal (later)  [Active, 1982-1991, 2004-present]
 #    3540385069  United States  Thrash Metal  [Changed name, 1993-1996, 2001-2002, 2013-present (as Exist in Sin)]
@@ -1600,12 +1602,10 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 #    3540425758  Sweden  Stoner/Doom Metal  [Active, 2014-? (as Dr. Acetone), ?-present]
 # IRON MASK (10 vidéos) :
 #    7566  Belgium  Power Metal  [Active, 2002-present]
-# ROSS THE BOSS (10 vidéos) :
-#    3540261258  Germany  Heavy/Power Metal  [Split-up, 2006-2011, 2015-2026]
 
-## Vidéos confirmées par chanson : 30562
+## Vidéos confirmées par chanson : 31209
 
-## Groupes introuvables sur Metal Archives (11594) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (11867) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # I See Stars (143 vidéos)
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
@@ -2007,12 +2007,17 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # Emily's Army (20 vidéos)
 # Make Me Famous (20 vidéos)
 
-## Vidéos ignorées automatiquement (84946) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (87839) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         TO BREAK FREE YOU'LL NEED TO BREATH #shorts #breakfree #GORODA #BobbyAmaru #theredjumpsuitapparatus   [Judge & Jury]  3feN041lrco
 # short         New thrash metal from Specthro   [Via Nocturna]  vRBJYv9h-TI
 # short         Kicking off the week with some "Jingle Bell Rock", courtesy of @StormOrchestra! 🎅🎄   [Mascot Records]  9vKMqAKHBEQ
 # short         Nonstop rock and metal steaming live 24/7 on our channel 🤘   [Better Noise Music]  DW1i1l3taV8
 # short         Wyrdstaef's Revenant (Reel 3)   [Apocalyptic Witchcraft]  XqyhrOUL3m8
 # album complet Archon - Le Toille, L'Empereur, Le Diable (Full Album)   [Atmospheric Black Metal Albums]  OCFyY_vtFF8
+# short         Check out "Limbus" by Vihilija! second single from our upcoming album Liber Heretica ...   [Vihilija]  UG6lwox-_hk
+# short         Слухайце «Limbus» ад Vihilija! Гэта другi крок да альбома Liber Heretica I: Limbus. Т...   [Vihilija]  kcygKHXy7Ak
+# short         Гурт Vihilija прадстаўляе другi сінгл з будучага альбома Liber Heretica I: Limbus - «...   [Vihilija]  fmE3Rl6fNms
+# short         Привет! Мы группа Vihilija из Минска. «Limbus» - второй сингл с предстоящего альбома ...   [Vihilija]  wPX7cxY1Xwg
 # short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  6lOkUeuBu5o
 # short         Blackened Death Metal fan?   [The Circle Pit]  AisjchNZzrA
 # short         New York. April 4. Terminal 5. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  H8IFVD8OwVE
@@ -2020,12 +2025,15 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         SECRET RULE - Labyrinth  #modernmetal #femalefrontedmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  pxZXHDJlO2Q
 # short         Blessed Third Sunday of Advent   [Powerwolf Official]  ruQ0ivlU740
 # short         Deathcore that butters my croissant 🥐   [The Circle Pit]  WFpFVHdeK9Y
+# short         Новый сингл «Limbus» от Vihilija уже в сети! второй трек к выходу альбома Liber Heret...   [Vihilija]  L4LK2iB0A88
+# short         Party Is Over   [Hangover in Minsk]  Gx29oiJfBQc
 # short         What if your chaos is what makes you unique?   [DUST↯BOLT ]  -FGj6vzsNuQ
 # short         WATCH “SOLDIER OF HEAVEN” PLAYED LIVE AT WOA 2026! 🔥👉 Available on our channel.🤘   [Sabaton]  cxH3BdRsq8g
 # short         How to become a superhero   [Grailknights Official]  0NZ8eVmE2ho
 # short         Where are all our Arizona fans? 🦂🎸   [Scorpions]  kLnomfUd2aQ
 # short         JUST WHEN YOU THINK IT CAN'T GET ANY HEAVIER... | SOLITARY – Settle Scores The Old Way #Shorts   [Solitary Thrash Metal]  nNjQfYZ1yaU
 # short         Are you sure this is what you want? 'covet' - sace6   [SUMERIAN]  vixg8_zxRGU
+# short         Vihilija from Minsk: stream our new single "Limbus"! The second glimpse into our upco...   [Vihilija]  szRxa89ru8A
 # short         Hypnotizing Atmospheric Black Metal from winter forest #atmosphericblackmetal #melodicmetal   [Withered Land & Olga Kann]  3DQlNKS2OPw
 # short         Aegror - Servant of the Dead. #livemetal #metal #blackmetal #shorts #fyp   [Aegror]  WhkWq5Mt4lQ
 # short         🇨🇭Lausanne, thank you so much! It’s was a fire 🔥   [PAIN]  5D9UTXRwBYo
@@ -2038,10 +2046,15 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         Not what the family had in mind when they asked for Christmas carols. But a massive upgrade! 😉🤘   [Sabaton]  FMqYoENuICE
 # short         Algorithm believes you love epic nature & Atmospheric Black Metal, right? #winternature #blackmetal   [Withered Land & Olga Kann]  2DjpZKt3Mos
 # short         Versus · Duelo de voces · Astral Experience   [Astral Experience]  NXAr6yrEnDA
+# short         Vihilija - Limbus. другi сінгл з новага альбома. Атмасферны пост-блэк з Мінска. Слуха...   [Vihilija]  S6ihtftCKmc
+# short         New post-black metal release by Vihilija from Minsk! "Limbus" is the lead single from...   [Vihilija]  IINTjZjkfkg
+# short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  ViWukzgH8Fk
+# short         Vihilija here! "Limbus" is out now - the lead single from Liber Heretica I: Limbus. S...   [Vihilija]  d-ykD7NyOjA
 # short         why does your engine sound weird?   [The Circle Pit]  Ta-ESJom_HI
 # short         Boston. April 3. Roadrunner. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  SEmmYcsembE
 # short         Best Metal Song Of 2026 By METAÑ HAMMER! 🤘🏽🔥   [BLOODHUNTER]  wXcM6ZQFFXg
 # short         Take care of your 🔮🔮   [PAIN]  wDzhmUi0K38
+# short         Schreigarm- Oath to the gods live in Munich   [Schreigarm]  Jz06QYHmM4M
 # short         New skill unlocked 👌🏻🎥 @tamara_llenas   [PAIN]  maHgM_viECQ
 # short         THE SUPER SLOPPY SLIME OFF/XKWIZTE "DIMMADOME ISLAND" OUT NOW!   [SLAM WORLDWIDE]  kMv8nfVEU-Y
 # short         Can you pronounce our names correctly? #powermetal #dragonforce #heavymetal   [DragonForce]  1j6Wf8ECgDo
@@ -2052,6 +2065,7 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         VICTORIA K - Incubus #gothicmetal #femalefrontedmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  faLnckUumkc
 # short         If the whole world shook you couldn't even see   [HAVIC]  nRm3VYG9dgU
 # short         Legends (Deluxe) Liquid Vinyl available for 72HRS ONLY 👉 bad-world.co.uk/products/sabaton   [Sabaton]  RuFRMs2GrhE
+# short         Vihilija из Минска: слушайте «Limbus»! второй сингл с альбома Liber Heretica I: Limbu...   [Vihilija]  IDuQUCEaab8
 # album complet Night - Disciple of Chaos (Full Album Premiere)   [Black Metal Promotion]  knhDJY0jvhQ
 # short         Werewolf Horror with Powerwolf   [Powerwolf Official]  8_ITqoKAr74
 # short         trying to make sense of my own fucking mind   [DUST↯BOLT ]  fOgniiUC4B0
@@ -2059,6 +2073,7 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         Predčasné vianoce 18.12. 🎄 #monodream #etterna #demeted #metalcore #kosice #Shorts   [Etterna]  1L-OFrQSKM8
 # short         Who needs He-Man?   [Grailknights Official]  qaym-ESbOLY
 # short         Eat the dirt!!! 'Pray' - Vana   [SUMERIAN]  ha-nSufYRK8
+# short         New single "Limbus" by Vihilija! The second track leading up to our upcoming album Li...   [Vihilija]  aKGhjLxqcw4
 # short         LABYRINTH on Tour 2027 | Secret Rule   [Secret Rule]  X-JbQJe5tjM
 # short         Wanna some new Atmospheric Black Metal for winter nights? #atmosphericblackmetal #blackmetal   [Withered Land & Olga Kann]  O_7aBnCQoVA
 # short         WASHINGTON DC. - TOMORROW NIGHT! - END OF TOUR HOMETOWN PARTY! 12/13!   [darkesthourdudes]  hM9vRjUrL5A
@@ -2066,8 +2081,13 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         OPERATION C*NT DESTROYER "WEAPONS OF A*S DESTRUCTION" OUT NOW!   [SLAM WORLDWIDE]  kr0oDZzRZSY
 # coulisses     MIMORIUM – The Ritual of Low Frequencies | Behind The Scenes   [Mimorium Official]  gZkc0NR47Do
 # short         Black Metal long sleeves - Withered Land band #metalmerch #metalhead #metalheads #blackmetal   [Withered Land & Olga Kann]  hvU8iQYzonM
+# short         we created a band about beer   [Hangover in Minsk]  umoowB11ukA
+# short         Мы Vihilija из Минска. Наш новый сингл «Limbus» - второй релиз к альбому Liber Hereti...   [Vihilija]  m8-4UXQSJKc
 # extrait       A small snippet from one of our vlogs during the tour. We like eachother, we promise 🤣   [Liv Sin Official]  f1H5EGRrkjs
 # short         BUGS BUNNY OR DUFFY DUCK?   [Crystal Ball]  e5NsnruliSw
+# short         Зацените «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretica I: ...   [Vihilija]  mEyBmkArmmQ
+# short         Слухайце новы трэк «Limbus» ад Vihilija! другi сінгл да альбома Liber Heretica I: Lim...   [Vihilija]  rzT217RJCk4
+# short         "Limbus" by Vihilija is live on all platforms! The second single leading up to Liber ...   [Vihilija]  OaBsrcZgeKE
 # coulisses     Slaughter Sisters - Rise Again Making Of #deathmetal   [Slaughter Sisters]  StHK8AYtQPM
 # short         🎅 Season’s Beatings, Crude Mutants!  #Metal #Christmas #happyholidays #deaththrash #nolametal   [kamikaze Zombie]  QmUTOj8mRT4
 # short         festival stage, same energy as a basement 💀💪🏼   [ESCUELA GRIND]  qEyJHiBRJqk
@@ -2087,8 +2107,10 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         Our Mirjam doing her thing. ✨🎹 #newmusic   [ILLUMISHADE]  Y6uH2CqbCl8
 # short         Tickets for our North American Tour 2027 are on sale now. Let's get some cello-metal action! 😎   [Apocalyptica]  XA-efDHX17E
 # short         Welcome Jason – Our New Live Guitarist!   [Disillusion]  FA5cXb1lYRc
+# short         Hangover in Minsk at Prophecy Fest   [Hangover in Minsk]  txVaIcUOgHY
 # short         5RAND - Metal   [5RAND Metal Band]  r5oPElBfIu4
 # short         METATRONE - Fuori Dal Tempio #powermetal #christianmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  1IYrgBTbzE8
+# short         Vihilija from Minsk: stream our new single "Limbus"! The second glimpse into our upco...   [Vihilija]  L4Vi6abS3TQ
 # interview     Salma Hayek Pinault interviews Beth de Araújo, writer and director of JOSEPHINE—only in theaters now   [SUMERIAN]  TT5OXY-bbik
 # short         Deathcore Isn't Dead 😤     #deathcore #myspacedeathcore #deathmetal #metal   [Of The Fallen]  23w_cVV8LWk
 # short         "SUPERNOVA" ✧ OUT NOW ON OUR YOUTUBE CHANNEL .𖥔   [Rise Of The Northstar]  EC8kXjCSog4
@@ -2104,6 +2126,7 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         MAVIS launched pre-orders for their new album CHRYSALIS! #metalcore #newalbum   [Arising Empire]  8B55Mq9_dfY
 # short         Hit em with the razzle dazzle   [CrownTheEmpire]  KRzD7YB8ZKU
 # short         CAN YOU FEEL THAT CHUG IN YOUR GUTS? | SOLITARY – Live Belfast 2024 #Shorts   [Solitary Thrash Metal]  UUu4tXEA7K0
+# short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  zrMu8Q1SC_g
 # short         Alfonzetti - "Going For The Kill" (YT Shorts)   [Frontiers Music srl]  B-EN-Mp3-L0
 # short         Thy Despair to release new official clip 18.12.2026  #gothicmetal #symphonicmetal #goth #darkmetal   [Thy Despair]  veo4BBm4UBw
 # short         The new official clip is coming on 18th December   [Thy Despair]  EEx0n1Lo7wk
@@ -2123,8 +2146,12 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         BLOOD INCANTATION | STARSPAWN (10TH ANNIVERSARY EDITION) | OUT NOW   [Century Media Records]  5bOzvm69IrA
 # short         The Sorceress 10th Anniversary Edition is now officially available for pre-order!   [Opeth]  lgXUtzixqB0
 # short         Nightwish - Dark Chest Of Wonders (Live Amsterdam 2022)   [Nightwish]  ZwmyPujG7q0
+# short         Зацените «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretica I: ...   [Vihilija]  zfePnXHDM6M
+# short         "Limbus" by Vihilija is live on all platforms! The second single leading up to Liber ...   [Vihilija]  MoHobO7fBkQ
+# short         Vihilija - Limbus. второй сингл с нового альбома Liber Heretica I: Limbus. Послушайте...   [Vihilija]  ZdelPV3PIjo
 # short         DISSOCIATED "SELF-TITLED" OUT NOW!   [SLAM WORLDWIDE]  gREtT6piVnE
 # album complet DISSOCIATED - SELF-TITLED [OFFICIAL ALBUM STREAM] (2026) SW EXCLUSIVE   [SLAM WORLDWIDE]  3BXNj5NGISk
+# short         Зацаніце новы пост-блэк сінгл «Limbus» ад Vihilija! другi рэліз з альбома Liber Heret...   [Vihilija]  v2Drw61zfYM
 # short         #metal #drums   [Sparrows Metal]  FxDAmaSP5FE
 # album complet Slain Divine - Slytheral (Full Album Stream)   [Slain Divine]  Wnro5kMd2Vg
 # short         STORM FORCE share the story behind the song I Wasn’t Finished Loving You.   [BraveWords Records]  EF3mxqQG3iY
@@ -2148,6 +2175,7 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         ON TOUR. What city will we see you in?   [O.N.I]  XDTjjfwUSXY
 # short         Another behind-the-scenes look at Tanith in the studio recording their upcoming record, "Worldview".   [Metal Blade Records]  vftOb3s4QyI
 # short         Corn Fed Deathcore™                               #deathcore #metal #metalmusic #hxc   [Of The Fallen]  FQr--Siomyw
+# short         We are Vihilija from Minsk. "Limbus" is waiting for you via the link in bio! second s...   [Vihilija]  kiA9wyzD8IU
 # album complet The Monolith Man - Beyond the Dead Bound (Full Album Premiere)   [Black Metal Promotion]  YjeQBpJXtHI
 # short         Hatred xXx Tour Finale in Pontypridd #shorts   [Solitary Thrash Metal]  kZthD8WN2Bg
 # short         Full video of ‘End of You’ w/ Poppy, Amy Lee & Courtney LaPlante - now on YouTube! 🔥   [SUMERIAN]  lfTCadTzTZ8
@@ -2157,13 +2185,17 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         Night of Fear live   [Through N Through]  AOeAth8z0To
 # short         POV: You discovered Grailknights   [Grailknights Official]  7rsG9rpT4mw
 # short         GIVE US THIS DAY "OUTCAST" OUT NOW!   [SLAM WORLDWIDE]  To56U2a4Pyo
+# short         BEER BLASTER   [Hangover in Minsk]  Iw5PzSyXYAg
 # short         5yrs ago today, Bad Omens released dual single, ‘What do you want from me?’ & ‘ARTIFICIAL SUICIDE’🖤   [SUMERIAN]  EmG0phIm4eY
+# short         Bones&Bonds live   [Hangover in Minsk]  qrmS-mHfzNY
 # short         Care Of Night - "Holding On To This Feeling" (YT Shorts)   [Frontiers Music srl]  Zh6TRL73SxQ
+# short         Vihilija - "Limbus" is out now! Lead single from our upcoming album Liber Heretica I:...   [Vihilija]  ZLL8MzC_k_Q
 # album complet Heilung - Sagas (Official Album Stream)   [Season of Mist]  KdjtDBgG1M8
 # short         When a Business Meeting Turns Into a Christmas Concert 😂 (Day 10/25k   [Majestica]  pY7O-oi6j5Y
 # trailer       Dream Theater - Living The Dream: Live in Santiago Trailer   [Dream Theater]  elSQAx37_DA
 # short         Secret Sphere - "Lost Land Of Lyonesse" (YT Shorts)   [Frontiers Music srl]  BQCutbtoW78
 # réaction      Your First Reactions to LABYRINTH 🖤 | SECRET RULE   [Secret Rule]  YY18dd-LENY
+# short         Zorya - MOURNING — Swallowed By Night │ #postblackmetal   [Z O R Y A ]  _dCUJAOKLPY
 # short         I Legion - No Way Back 💀👻 // OUT NOW!   [Art Gates Records]  vMwQH7s62CQ
 # short         8 dní ⏳ #etterna #metalcore #kosice #collosseum #bandmeme #Shorts   [Etterna]  ZqSq7zDW_oA
 # short         🔥 IS IGNORANCE REALLY BLISS? …   [Crystal Ball]  M357aKPC1-8
@@ -2172,8 +2204,12 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # unboxing      Nightwish - The Greatest 30 Years On Earth (Unboxing)   [Nightwish]  wE7OebecjJc
 # album complet In Bitter Sorrow - An Eidolon Named Night (Full Album)   [Atmospheric Black Metal Albums]  vBE1BQ4cRO8
 # short         Atmospheric Black Metal with Medieval vibes #blackmetal #atmosphericblackmetal #metal #metalband   [Withered Land & Olga Kann]  F4gEQDBJAeA
+# short         Vihilija - Limbus. другi сінгл з новага альбома. Атмасферны пост-блэк з Мінска. Слуха...   [Vihilija]  SxM2L8Z8vgE
+# short         Vihilija з Мінска: «Limbus» - другi сінгл з будучага альбома Liber Heretica I: Limbus...   [Vihilija]  pVSlsZIi2Hc
 # short         The Berzerker - Wisdom and Corruption Live (Reel)   [Apocalyptic Witchcraft]  MfWn7F2oDes
+# short         Привет! Мы группа Vihilija из Минска. «Limbus» - второй сингл с предстоящего альбома ...   [Vihilija]  06vUEIldU3w
 # short         DEVINE DEFILEMENT "NECROMORPHIC WHISPERS" OUT NOW!   [SLAM WORLDWIDE]  dMH28iQqYBE
+# short         Новы крок Vihilija да альбома Liber Heretica I: Limbus. Слухайце другi сінгл «Limbus»...   [Vihilija]  YFXs6phSDyE
 # short         #shorts #severedangel #metal #thecostofcreation #heavymetal #newalbum #independentmusic   [Severed Angel]  P9vZ4MfFceU
 # short         #shorts #severedangel #metal #thecostofcreation #heavymetal #newalbum #independentmusic   [Severed Angel]  GpMs3nPqW50
 # short         #shorts #severedangel #metal #thecostofcreation #heavymetal #newalbum #independentmusic   [Severed Angel]  ofjF7kq2tjE
@@ -2203,6 +2239,7 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         ALBANY - WORCESTER NYC - PHILLY - DC - THIS WEEK! LFG!! 🔥   [darkesthourdudes]  Bz2-yc0FDvw
 # short         As Midgård quakes, our shackles break, it's time the Allfather awakes🛡️   [Amon Amarth]  -ay8q_-Wh0k
 # short         Every Stratovarius song starts somewhere. But what does the creative process look like these days?   [Stratovarius Official]  RQ-2YtPqbCA
+# short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  FYSTOVQBJAg
 # short         The algorithm has one job: Find the deathcore fans. 😤 #deathcore #metal   [Of The Fallen]  O0hjVmJqKGs
 # short         What's your favorite song off the new Carnifex album, 'More Than Misery' ? 🔥   [SUMERIAN]  f9LqwDF8gkA
 # short         Ya has visto Versus?  Vídeo completo en el canal de Art Gates Records   [Astral Experience]  tycmRDk6JI8
@@ -2223,6 +2260,7 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         BLIND CHANNEL | YOUTHANASIA | LIVE AT HELSINKI ICE HALL   [Century Media Records]  8WRT6hQCg7I
 # short         Warhead 🔥 #thehaunted #thrashmetal #thrash   [TheHauntedOfficial]  h3P50XlkdXg
 # short         𝗚𝗛𝗢𝗦𝗧 𝗧𝗥𝗔𝗣 - There's no escape 👊🏻   [Eight Sins]  9-M7PVZING4
+# short         Слухайце новы трэк «Limbus» ад Vihilija! другi сінгл да альбома Liber Heretica I: Lim...   [Vihilija]  JAMIbKVAHSY
 # short         New video “Forsaken Flame” feat. Fabienne Erni & Johanna Kurkela is OUT NOW!   [Delain Official]  929bqS68t4U
 # direct        ÆTHER REALM - SEASON OF BLOODSHED Q&A   [Æther Realm]  _de5NJAYrk8
 # short         Dancing & Cheering ‘This Christmas’ with MAJESTICA! 🎄(Day 9/25)   [Majestica]  cc_yRyP31aI
@@ -2236,9 +2274,13 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         SECRET RULE - LABYRINTH | Music Video Out Now! 🔥   [Secret Rule]  LsVP-7jFRkQ
 # short         Lístok za 16€ už len do piatka 🫡 .. od soboty cena stúpne na 18€ 👀  #metalcore   #monodr #Shorts   [Etterna]  jEik_tQXfyM
 # short         The Winter Is Here to Stay -lyric video OUT NOW! #crimsonday #lyricvideo #shorts #winter   [Crimson Day]  i3z1EiDp7W0
+# short         Гурт Vihilija прадстаўляе другi сінгл з будучага альбома Liber Heretica I: Limbus - «...   [Vihilija]  M3ByBkO_kj8
 # short         Orchard   [WoR]  z4NiTzH7_xY
+# short         Vihilija - Limbus! второй сингл с альбома Liber Heretica I: Limbus. Ждем ваше мнение ...   [Vihilija]  VRVDc6ci1LA
+# short         Новый сингл «Limbus» от Vihilija уже в сети! второй трек к выходу альбома Liber Heret...   [Vihilija]  ONPJfhbxHbI
 # short         Silent Planet "Magnolia" (Official Music Video) #shorts   [Pure Noise Records]  nYiYxSgXn6k
 # short         Subversive pulse in my neural feed fueled by scars pouring gasoline #IndustrialMetal #MetalMusic   [Fear Factory]  rpkoyPZnt94
+# short         Мы Vihilija з Мінска. «Limbus» - другi сінгл з нашага новага альбома. Спасылка ў проф...   [Vihilija]  XY885gb4AbU
 # coulisses     Behind the scenes - Photo shooting 1 in Trikala, Greece   [NERVOSA]  g_Uaou0OGGc
 # short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  VoPvCRpga74
 # short         the search for undiscovered death metal bands   [The Circle Pit]  kG8_QIul9kc
@@ -2249,6 +2291,7 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         "Rock me Vienna" Guitar Experience 2027 #guitarlesson  #gitarrenunterricht #guitar #metalriffs   [Victor Smolski]  H9_LqGj0aQw
 # short         It’s necessary #aura #howardjones #metalmusic   [O.N.I]  DqsHST4_qBw
 # short         Put back the fractures and build a better shell. 'Reflection' - Holding Absence   [SUMERIAN]  b9RTJCJzOqg
+# short         ShakesBEER   [Hangover in Minsk]  yVBuZZwk-L0
 # short         NECROTTED Unexpected Hobbies Off Stage - Fabi (Yu-Gi-Oh!)   [NECROTTED]  NwWZmU-5VVI
 # short         We Are Symbolical short part 1 #deathmetal #extrememetal #metalhead #polishmetal #symbolical   [Symbolical Band]  XmnHqkX9qEI
 # short         Novelty – Remorse | Music Video Premieres Friday, Dec 11 #metal #noveltyband #metalcore   [Novelty]  vl2Bnz1NuVI
@@ -2258,53 +2301,10 @@ lG7ck-6vMYg |  | MAYHEM Fest Returns w/ Bad Omens, Parkway Drive, Architects, Ji
 # short         THAT'S NOT A GUITAR SOLO. THAT'S AN EXORCISM! 🔥 | SOLITARY – I Will Not Tolerate #Shorts   [Solitary Thrash Metal]  kVzX4QuCZ5w
 # short         YOU CANNOT ESCAPE. THIS IS YOUR FATE.  Credit: @j.dragonfly_   [GWAR]  WJQo22ww5Jc
 # short         Every album has a defining moment. For Evolution, “Generation Me” was that moment 🔊   [Elegant Weapons Band]  M20ecv3zcjQ
+# short         Vihilija - Limbus! Новы сінгл і другi крок да альбома Liber Heretica I: Limbus ужо на...   [Vihilija]  DSEBz4FPK_0
 # short         When your sleep paralysis demon discovers deathcore 💀 #deathcore #meta #metal   [Of The Fallen]  Jefrva2FyWQ
 # short         🎥 A DAY IN LIFE – EPISODE 01 | MARKUS GROSSKOPF   [Helloween]  1jC708pxFNQ
 # short         Dance to the Grave tour merch reveal 👁️   [GREEN LUNG]  kAdzn-bRG2k
 # short         FLESHFORMED "DEMO MMXXIV" OUT NOW!   [SLAM WORLDWIDE]  V_lTl9-XPXw
 # short         BLOOD INCANTATION | METICULOUS SOUL DEVOURMENT MUSIC VIDEO | OUT NOW   [Century Media Records]  BElbcz4Q9n8
 # short         From Hero to zero   [Grailknights Official]  jvXTi_y7smk
-# réaction      my honest reaction.. #withintemptation #throughfireandashes #livemusic #tour   [Within Temptation]  u8om7YR5Blo
-# short         SECRET RULE – LABYRINTH | Chorus Sneak Peek 🔥   [Secret Rule]  F-kBExjgqao
-# short         ARS NOVA – Thanatos (feat. Jessie Williams) #shorts   [Art Gates Records]  IQCYwcrCBUI
-# short         Void Sector Zero - Dead Space Enigma Out Now   [Season of Mist]  uT20cCd5Xa4
-# short         With Christmas right around the corner, it's time to defrost our 'Christmas Rocks' Spotify playlist!   [Mascot Records]  z8_C5TewFeU
-# short         😅   [CrownTheEmpire]  Xvezx2e8Q7Q
-# interview     Neal Morse & The Resonance - River of Light (Band Interview Pt.5)   [InsideOutMusicTV]  xjaLTJcWoXI
-# album complet Void Sector Zero - Dead Space Enigma (Official Album Stream)   [Season of Mist]  EBt9dhr5D_0
-# short         A little Christmas jam while setting up the drums!🥁 (Day 8/25)   [Majestica]  MQrMHw-oYX0
-# coulisses     Graham Bonnet Band ft. Bruce Dickinson - The Making Of "The Fifth Force of Nature"   [Frontiers Music srl]  2ZvJkVFCL-k
-# short         Powell-Payne - "Save Me" (YT Shorts)   [Frontiers Music srl]  3qX4F6d3vyg
-# short         Dimebag Darrell - Gone 22 years today   [Pantera]  yqW5gUXMpQs
-# short         Higanbana feat. Buddhist Monk   [Sable Hills]  YuI8sC_x6_M
-# album complet Eduardo Alberton Die Philosophie der Erlösung Full Album   [Atmospheric Black Metal Albums]  3rJU7QxJQuw
-# short         F.O.A.D. Records’ December 2026 releases   [F.O.A.D. Records]  2xSHaD9I4OE
-# short         Typical Black Metal vocalist 😁 love this buddy / #metalmemes #blackmetal #atmosphericblackmetal   [Withered Land & Olga Kann]  gp5uBzjBfBA
-# annonce       Coming Soon // Harmony Breaks // Live at Liberty Hall, Sydney, Australia 26.09.26   [theeternalband]  sp7LToMwX70
-# direct        REXORIA – Royal Tour Livestream 👑   [REXORIA]  IcUTffgAI7I
-# short         RITUAL KILLER "BLOOD & CLAY" (FT. NATE LOWERY OF BACKSLIDE) OUT NOW!   [SLAM WORLDWIDE]  _bjheQ9IuxA
-# short         DUR KHROD 🔥🔥🔥 OVERTOUN #metal #latinmetal #overtoun #metalchileno   [Overtoun]  9if7YBfPF9g
-# short         New stuff from the Lair #metal #drums   [Sparrows Metal]  S5aJjb74Lg8
-# short         “Ascension” is Out ! Check the related video ✨ #apotheus #metal #newsong   [Apotheus]  d1ZpVgjPEu4
-# short         #recap Playing our show in Kolding - DENMARK #europeantour Thanks to everyone   [Eshtadur ]  g4QP3foUIf8
-# short         these riffs have me ready to go on a mf quest 🧙‍♂️   [The Circle Pit]  apTwYLh6DQY
-# short         Seven Spires - Bury You (2020)   [Seven Spires]  Xsno7--9_kA
-# short         Houston. March 28. Bayou Music Center. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  PzCyUpYhsLg
-# short         Meridian Veil - The Last Garden   [Season of Mist]  jjwbgm1Z6_8
-# short         @starsetonline | [r e v e l a t 1 0 n s] | 0ut n0w   [Fearless Records]  Q9b7cofNDOg
-# short         📍 Virginia Beach, VA - What a night! 🔥 A sold-out show and a fantastic crowd. 📸 Ben Alexis   [Sabaton]  yoG2MSWnR5s
-# short         We're honoured to see our new album making its way onto several “Best of the Year” lists. #zornheym   [Zornheym Official]  9KN75WsotuU
-# short         Celestial Sanctuary's James Burke rips through "Subhuman Scum"!   [Metal Blade Records]  VotA9Mltqp4
-# short         FORGOTTEN TALES - A Thousand Lies #melodicpowermetal #symphonicpowermetal #youtubeshorts #shorts   [ROCKSHOTS Records]  bTiVzvow3EM
-# short         Static Dress just wrapped up their headline tour where they played ‘Injury Episode’ in full! 𐀏   [SUMERIAN]  89v0F4zthGY
-# short         Archived riff titled “Slam” quickly progressed into being a main riff in our song Dead Inside Of Me   [Trivium]  tbMUIM1zyMY
-# short         In The Grave 🪦 (2014)   [SUICIDAL ANGELS]  j-oLGGeC-DQ
-# short         𝐎𝐍𝐄 𝐁𝐄𝐀𝐓 𝐅𝐑𝐎𝐌 𝐂𝐀𝐋𝐌, 𝐎𝐍𝐄 𝐂𝐑𝐀𝐂𝐊 𝐅𝐑𝐎𝐌 𝐖𝐈𝐃𝐄 out now #MelodicDeathMetal #DeathMetal #MetalMusic   [LEACH]  tZAvV0jfVYc
-# short         METAL IS HERE! 🔥 | SOLITARY – Bury It Now (Official Video) #Shorts   [Solitary Thrash Metal]  e7Aljw0w3dk
-# short         Mirjam bringing her magic to „The Monsters That Scream the Loudest”. ✨�   [ILLUMISHADE]  QMJGprOeyig
-# album complet NΩX - Stases (full album)   [Debemur Morti Productions]  cmdyWaP24WU
-# short         For metalheads who haven't been impressed by a breakdown in a while.   #deathcore #breakdown   [Of The Fallen]  oQQkgsD80BM
-# album complet Misotheist - Caerimonia Nidrosiæ Live, MMXXVI (Full Album)   [Black Metal Promotion]  5GwXSgyN_Bw
-# short         Symphonic Deathcore fan? Ruin Rising - Father of Lies out now!   [The Circle Pit]  BoJ3q9Hfrts
-# teaser        BLOOD INCANTATION | TEASER   [Century Media Records]  odj_57ZIegk
-# short         "I lose control, because of you babe" 💜🦂   [Scorpions]  Kf1OGqsJ06w
