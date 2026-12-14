@@ -265,7 +265,7 @@ def state():
            "ignored": [vid(r) for r in recs if r["status"] == "ignored" and not r["forced"]][:400],
            "todo": [card(k, rs, True) for k, rs in sorted(todo.items(), key=lambda kv: -len(kv[1]))[:150]],
            "nogroup": [card(k, rs, False) for k, rs in sorted(nogroup.items(), key=lambda kv: -len(kv[1]))[:150]],
-           "decided": [], "extra": read_extra(), "channels": band_channels_state(), "merges": merge_state(recs)}
+           "decided": [], "extra": read_extra(), "channels": band_channels_state(), "merges": merge_state(recs), "vevo": vevo_state()}
     for k, rs in sorted(manual.items(), key=lambda kv: kv[1][0]["band"].lower()):
         c = card(k, rs, False)
         c.update({"id": rs[0]["ma_id"], "via_text": k in bc})
@@ -284,6 +284,74 @@ def band_channels_state():
                         "note": st.get("note", ""), "source": st.get("source", ""), "status": st["status"]})
     out.sort(key=lambda x: (x["status"] != "review", x["name"].lower()))
     return out
+
+
+VEVO_FILE = C.DATA / "vevo_review.json"            # chaînes VEVO que tu as décidé de garder (reste sur ton PC)
+
+
+def _manual_channels():
+    """input/chaines_manuelles.txt -> {ID: adresse}."""
+    out = {}
+    for line in C.read_lines(merge_band.MANUAL_CHANNELS):
+        p = [x.strip() for x in line.split("|")]
+        if len(p) >= 2 and p[0] and p[1]:
+            out[p[0]] = p[1]
+    return out
+
+
+def vevo_state():
+    """Chaînes de groupes dont l'adresse ou le nom contient « VEVO » : souvent une chaîne secondaire, pas la chaîne officielle du groupe."""
+    kept = C.load_json(VEVO_FILE, {}) or {}
+    manual = _manual_channels()
+    hits = {b: st for b, st in (C.load_json(C.BAND_CHANNELS_FILE) or {}).items()
+            if "vevo" in (str(st.get("url", "")) + " " + str(st.get("title", ""))).lower() and st.get("status") in ("ok", "review")}
+    count = {}
+    if hits:
+        ids = {st.get("id"): b for b, st in hits.items() if st.get("id")}
+        for v in (C.load_json(C.VIDEOS_FILE) or {}).values():
+            b = ids.get(v.get("channel_id")) or ids.get(v.get("via"))
+            if b:
+                count[b] = count.get(b, 0) + 1
+    out = []
+    for b, st in hits.items():
+        if kept.get(b) == "kept":
+            continue
+        out.append({"id": b, "name": st.get("name", b), "url": st.get("url", ""), "title": st.get("title", ""), "status": st.get("status"),
+                    "videos": count.get(b, 0), "pending": manual.get(b, "") if manual.get(b, "") != st.get("url") else ""})
+    out.sort(key=lambda x: (-x["videos"], x["name"].lower()))
+    return out
+
+
+def vevo_set(d):
+    """Choisit à la main la chaîne officielle d'un groupe (prise en compte au prochain passage de band_channels.py)."""
+    import band_channels as B
+    bid, raw = clean(d.get("id")), clean(d.get("url"))
+    url = B.channel_url(raw)
+    if not url:
+        raise ValueError("adresse non reconnue : colle l'adresse de la chaîne (https://www.youtube.com/@nom ou /channel/UC…)")
+    if bid.upper().startswith("X-"):                     # fiche manuelle : la chaîne se range dans la fiche
+        rows = read_extra()
+        row = next((r for r in rows if (r.get("ID metal-archives") or "").strip().lower() == bid.lower()), None)
+        if row is None:
+            raise ValueError("fiche manuelle introuvable")
+        row["YouTube"] = url
+        write_extra(rows)
+        return {"where": "fiche manuelle", "url": url}
+    name = (C.load_json(C.BAND_CHANNELS_FILE).get(bid) or {}).get("name", bid)
+    f = merge_band.MANUAL_CHANNELS
+    lines = [l for l in (f.read_text(encoding="utf-8-sig").splitlines() if f.exists() else []) if not l.strip().startswith(bid + " ")]
+    lines.append(f"{bid} | {url} | {name}")
+    f.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return {"where": "input/chaines_manuelles.txt", "url": url}
+
+
+def vevo_keep(d):
+    """« Garder celle-ci » : cette chaîne VEVO n'est plus signalée."""
+    bid = clean(d.get("id"))
+    k = C.load_json(VEVO_FILE, {}) or {}
+    k[bid] = "kept"
+    C.save_json(VEVO_FILE, k)
+    return "kept"
 
 
 def merge_state(recs):
@@ -348,7 +416,7 @@ def rebuild(_):
 
 
 ROUTES = {"/api/video": save_video, "/api/band": save_band, "/api/link": link_videos, "/api/unlink": unlink_videos, "/api/inspect": inspect, "/api/extra": save_extra, "/api/extra_delete": delete_extra,
-          "/api/search": ma_search, "/api/bchan": decide_channel, "/api/merge": do_merge, "/api/merge_decide": merge_decide, "/api/rebuild": rebuild}
+          "/api/search": ma_search, "/api/bchan": decide_channel, "/api/merge": do_merge, "/api/merge_decide": merge_decide, "/api/vevo_set": vevo_set, "/api/vevo_keep": vevo_keep, "/api/rebuild": rebuild}
 
 
 class Handler(http.server.BaseHTTPRequestHandler):

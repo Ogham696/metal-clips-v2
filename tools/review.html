@@ -26,7 +26,7 @@ button.g{background:transparent;color:var(--fg);border:1px solid var(--line);bor
 const $=(s,e=document)=>e.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let S=null,tab="todo",editing=null,found={};
-const TABS=[["todo","À confirmer"],["nogroup","Sans groupe"],["titles","Titres illisibles"],["decided","Choix manuels"],["inspect","Chercher un groupe"],["extra","Fiches hors Metal Archives"],["channels","Chaînes à vérifier"],["merges","Fiches manuelles à fusionner"],["ignored","Vidéos ignorées"]];
+const TABS=[["todo","À confirmer"],["nogroup","Sans groupe"],["titles","Titres illisibles"],["decided","Choix manuels"],["inspect","Chercher un groupe"],["extra","Fiches hors Metal Archives"],["channels","Chaînes à vérifier"],["merges","Fiches manuelles à fusionner"],["vevo","Chaînes VEVO"],["ignored","Vidéos ignorées"]];
 function toast(t,bad){const e=$("#toast");e.textContent=t;e.style.display="block";e.style.borderColor=bad?"var(--bad)":"var(--ok)";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",bad?5000:1800)}
 async function post(url,data){const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json","X-MC":"1"},body:JSON.stringify(data)});const j=await r.json();if(!j.ok){toast(j.error||"Erreur",true);throw new Error(j.error)}return j.result}
 async function load(){S=await (await fetch("/api/state")).json();render()}
@@ -44,6 +44,7 @@ function render(){
   else if(tab=="titles")m.innerHTML=S.titles.length?S.titles.map(titleCard).join(""):"<p>Tous les titres sont lisibles 🎉</p>";
   else if(tab=="channels")m.innerHTML=channelsView();
   else if(tab=="merges")m.innerHTML=mergesView();
+  else if(tab=="vevo")m.innerHTML=vevoView();
   else if(tab=="ignored")m.innerHTML=`<p class="mut">Ignorées automatiquement (trailer, interview, Short…). « Garder » remet la vidéo en jeu.</p>`+S.ignored.map(ignCard).join("");
   else m.innerHTML=extraView();
 }
@@ -56,6 +57,20 @@ function channelsView(){
   return `<p class="mut">Chaînes YouTube proposées par Metal Archives dont l'adresse ou le nom ne contient pas le nom du groupe (chaîne d'un label, d'un fan, d'un homonyme…). Elles ne sont suivies qu'après ton accord ; une chaîne refusée n'est plus jamais reproposée (sauf si son adresse change). Les chaînes saisies dans une fiche manuelle ne sont pas contrôlées.</p>`+
    (todo.length?todo.map(card).join(""):"<p>Rien à vérifier 🎉</p>")+(no.length?`<h3 class="mut">Refusées (${no.length})</h3>`+no.map(card).join(""):"");
 }
+function vevoView(){
+  const card=(c,i)=>`<div class="card"><div class="row"><div style="flex:1 1 280px"><b>${esc(c.name)}</b> ${maLink(c.id)}<br>
+      <a href="${esc(c.url)}" target="_blank">${esc(c.title||c.url)} ↗</a> <span class="mut">${esc(c.url)}</span><br>
+      <span class="mut">${c.videos} vidéo(s) en base · ${c.status=="ok"?"suivie":"à vérifier"}</span>
+      ${c.pending?`<br><span class="tag ok">nouvelle chaîne enregistrée, prise en compte au prochain passage : ${esc(c.pending)}</span>`:""}</div>
+      <div style="flex:2 1 420px"><input id="vv${i}" type="text" placeholder="adresse de la chaîne officielle, ex. https://www.youtube.com/@nomdugroupe" style="width:100%">
+        <div style="margin-top:6px"><button class="b" onclick="vevoSet(${i})">Utiliser cette chaîne à la place</button>
+        <button class="g" onclick="vevoKeep(${i})">Garder celle-ci (ne plus signaler)</button></div></div></div></div>`;
+  return `<p class="mut">Chaînes de groupes dont l'adresse ou le nom contient « VEVO » : souvent une chaîne secondaire, avec peu de vidéos, alors que la chaîne officielle du groupe a le reste. Colle l'adresse de la chaîne officielle : elle remplace celle-ci pour ce groupe. Ensuite, lance <code>python band_channels.py --only "nom du groupe"</code> (ou update_all) : tout l'historique de la nouvelle chaîne est alors récupéré. Les vidéos déjà en base restent.</p>`+
+   (S.vevo.length?S.vevo.map((c,i)=>card(c,i)).join(""):"<p>Aucune chaîne VEVO à vérifier 🎉</p>");
+}
+async function vevoSet(i){const c=S.vevo[i],url=document.getElementById("vv"+i).value.trim();if(!url){toast("Colle d'abord l'adresse de la chaîne officielle",true);return}
+  const r=await post("/api/vevo_set",{id:c.id,url});toast("Enregistré ("+r.where+"). Lance band_channels.py --only \""+c.name+"\"");load()}
+async function vevoKeep(i){await post("/api/vevo_keep",{id:S.vevo[i].id});toast("Ok, plus signalée");load()}
 function mergesView(){
   const card=(m,i)=>`<div class="card"><div class="row"><div style="flex:1 1 260px"><b>${esc(m.name)}</b> <span class="tag">fiche manuelle ${esc(m.x_id)}</span><br>
       <span class="mut">${esc(m.country||"pays ?")} · ${esc(m.genre||"genre ?")} · formé en ${esc(m.formed||"?")} · ${m.videos} vidéo(s) liée(s) · vérifié le ${esc(m.checked)}</span>
