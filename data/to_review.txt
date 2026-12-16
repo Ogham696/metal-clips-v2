@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (2760)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (2762)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Brake Plays with Russell Crowe in Australia   [Better Noise Music]
 IBxYaG4Kjww |  | Brake Plays with Russell Crowe in Australia |
 # 10 Questions With The Crimson Armada    [Lawnchair Youth]
@@ -603,15 +603,11 @@ fKyohKLwXbE |  | Graceless' ferociously crushing albums now available with bonus
 # Deitus 'Voyeur' Ft. Toni Coe-Brooker (Official Music Video)   [Candlelight]
 Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 
-## À confirmer (24997 vidéos, 11243 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
-# NOTHING MORE (98 vidéos) :
-#    50638  Italy  Thrash Metal  [Split-up, 2000-?]
+## À confirmer (24817 vidéos, 11251 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # TROOPERS (81 vidéos) :
 #    3540454407  Germany  Heavy/Thrash Metal/Punk/Oi!  [Active, 1982-present]
 # THE OCEAN (78 vidéos) :
 #    25189  Germany  Progressive/Atmospheric Sludge/Post-Metal  [Active, 2000-2018 (as The Ocean), 2018-present]
-# Imminence (77 vidéos) :
-#    3540322193  Germany  Black Metal  [On hold, 2009-2013]
 # Counterparts (71 vidéos) :
 #    12738  Brazil  Melodic Heavy Metal  [Active, 1996-present]
 # Loathe (56 vidéos) :
@@ -732,9 +728,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    54764  Sweden  Heavy/Power Metal  [Active, 2004-present]
 # MONUMENTS (26 vidéos) :
 #    3540376876  Netherlands  Black/Doom Metal  [Changed name, 2012-2015, 2015-2019 (as Apotelesma), 2020-present (as Apotelesma)]
-# VEXED (26 vidéos) :
-#    3540385438  Italy  Thrash Metal  [Split-up, 1992-?]
-#    726  Italy  Black/Death/Thrash Metal  [On hold, 1996-?]
 # Engel (26 vidéos) :
 #    43656  Spain  Heavy Metal  [Split-up, 2002-2005]
 # BEAR (25 vidéos) :
@@ -1597,10 +1590,18 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540425758  Sweden  Stoner/Doom Metal  [Active, 2014-? (as Dr. Acetone), ?-present]
 # IRON MASK (10 vidéos) :
 #    7566  Belgium  Power Metal  [Active, 2002-present]
+# ROSS THE BOSS (10 vidéos) :
+#    3540261258  Germany  Heavy/Power Metal  [Split-up, 2006-2011, 2015-2026]
+# FLESHGOD APOCALYPSE (10 vidéos) :
+#    113185  Italy  Symphonic/Technical Death Metal  [Active, 2007-present]
+# Accuser (10 vidéos) :
+#    3540579098  United States  Speed/Thrash Metal  [Active, 2022-2025 (as Norman Invasion), 2025-present]
+#    1323  Germany  Thrash Metal (early); Groove/Thrash Metal (later)  [Active, 1986-1996, 2001-2004, 2004-2008 (as Scartribe), 2008-present]
+#    3540498761  United States  Thrash Metal  [Split-up, N/A]
 
-## Vidéos confirmées par chanson : 31374
+## Vidéos confirmées par chanson : 31443
 
-## Groupes introuvables sur Metal Archives (12035) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (12029) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -1609,22 +1610,17 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Four Year Strong (104 vidéos)
 # Wolves At The Gate (100 vidéos)
 # Mayday Parade (100 vidéos)
-# Palaye Royale (93 vidéos)
-# Animals As Leaders (86 vidéos)
-# blessthefall (84 vidéos)
-# Sleeping With Sirens (84 vidéos)
+# Palaye Royale (94 vidéos)
 # Oceans Ate Alaska (81 vidéos)
-# LORD OF THE LOST (80 vidéos)
 # Carlisle Jones (80 vidéos)
 # Can't Swim (79 vidéos)
 # The Story So Far (79 vidéos)
 # PUNISHABLE ACT (78 vidéos)
 # The Word Alive (76 vidéos)
-# TO THE GRAVE (75 vidéos)
 # Stray From The Path (75 vidéos)
+# Holding Absence (74 vidéos)
 # Currents (74 vidéos)
 # Boston Manor (74 vidéos)
-# Holding Absence (73 vidéos)
 # Palisades (71 vidéos)
 # Spanish Love Songs (69 vidéos)
 # Knuckle Puck (67 vidéos)
@@ -1656,7 +1652,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Sixx:A.M. (57 vidéos)
 # A Loss For Words (57 vidéos)
 # DON BROCO (56 vidéos)
-# JINJER (55 vidéos)
 # Chelsea Grin (55 vidéos)
 # The Summer Set (55 vidéos)
 # Dirty Heads (54 vidéos)
@@ -1840,7 +1835,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Structures (27 vidéos)
 # Justice For The Damned (26 vidéos)
 # WEDNESDAY 13 (26 vidéos)
-# The HU (26 vidéos)
 # LavaLove (26 vidéos)
 # Joyce Manor (26 vidéos)
 # PUPIL SLICER (26 vidéos)
@@ -2001,8 +1995,25 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # THROATCUT. (19 vidéos)
 # PSYCHOPUNCH (19 vidéos)
 # GHOST IRIS (19 vidéos)
+# The Gloom In The Corner (19 vidéos)
+# OU (19 vidéos)
+# MONKEY3 (19 vidéos)
+# Adna (19 vidéos)
+# Kill The Kong (19 vidéos)
+# Hyro The Hero (19 vidéos)
+# ÅRABROT (19 vidéos)
 
-## Vidéos ignorées automatiquement (92530) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (94609) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         CRAVE MUSIC VIDEO JUST DROPPED!🔥🤘 #shorts #crave #tabloidfire #veda #judgeandjury   [Judge & Jury]  jfcRzUK0yk4
+# short         Left in the wake, but now I'm drenched in gold. 'I Hope Your Light is Bleak' - Bitter Breath   [SUMERIAN]  L0QiUEy-qo8
+# short         DUST (Live Concert) #deathmetal #extrememetal #youtubeshorts #shorts   [ROCKSHOTS Records]  5XWOjR1waOk
+# short         We are going on tour with Apocalyptica again in 2027!   [The HU]  C4PtaaXjHck
+# album complet Karner - Zebrest:Zintrest (Full Album Premiere)   [Black Metal Promotion]  RowSoMgELZY
+# short         Beth De Araújoon discovering Mason Reeves at a farmers market. JOSEPHINE is only in theaters now.   [SUMERIAN]  ycXyCFDkG8I
+# short         TERMINAL DECAY "KAGAMI: THE CRIMSON OBSESSION" OUT NOW!   [SLAM WORLDWIDE]  yPVc8no1AKQ
+# short         Holding Absence - 'Modern Life Is Lonely' (Track by Track)🤖🩵 Full video on our YouTube Channel!   [SUMERIAN]  ZUutMMxy6kA
+# short         Mar de Grises - The Source of Will   [Season of Mist]  paxYL9h_xOY
+# short         We cannot wait to return to the stage!   [The HU]  eRNJRqDOUI8
 # short         Weight Of The Crown  #powermetal #lyricvideo   [Scarlet Records]  xr_m9OD7lY4
 # short         Madvice - The Ecstasy of Dying 😈// OUT NOW!   [Art Gates Records]  N_Pw8qtIHqg
 # short         Algorithm believes you will like my song, is it true? #atmosphericblackmetal #folkmetal #metalband   [Withered Land & Olga Kann]  y9-F5-VLUWc
@@ -2018,6 +2029,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # coulisses     As Nacre: The Making of 'Iridescence'   [Together to the Stars]  zb5f5hTZss4
 # short         Toronto. April 7. Rebel. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  33JPYFQHRzA
 # album complet Anne Tapt - A Gentle Glow (Full Album - Ambient Black Metal)   [NATURMACHT]  d8WzCnsgBAw
+# short         We released our third studio album this year! Do you have a favorite song from HUN?   [The HU]  GV1ktPCkAnM
 # short         When Hatred Takes Shape: Solitary's Vow of Retaliation #shorts   [Solitary Thrash Metal]  93_uom0yvNA
 # short         ESHTADUR - Soy Real #deathmetal  #extrememetal #youtubeshorts #shorts   [ROCKSHOTS Records]  kOC4Qo8oHr8
 # short         Thunder Inside #rock #live #newmusic #metal #heavymetal   [Revengin Official]  Vv3GgpSncZY
@@ -2073,6 +2085,8 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         AMMUT "OBELISK" OUT NOW!   [SLAM WORLDWIDE]  Aer-4Kg4SHk
 # short         Montreal (Laval). April 6. Place Bell. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  2ipb49usBK4
 # short         Brutal Deathcore   [The Circle Pit]  ICoO792fqpI
+# short         Thank you to everyone who has bought their tickets already!   [The HU]  8dDEgZZxxEE
+# short         Halfway through our LATAM tour & feeling love everywhere we’ve been lucky enough to play so far ❤️   [Sleeping With Sirens]  lN0Ii0lU23g
 # short         THIS IS WHY WE LOVE THRASH! | SOLITARY – Live Belfast 2024 #Shorts   [Solitary Thrash Metal]  akJA3ZjFX5U
 # short         Sylvania - Vivo en tu Memoria (One Take Cover) ✨// YA DISPONIBLE   [Art Gates Records]  9gNexE-T5eM
 # short         Andrew Metal drum solo 5RAND - #Metal   [5RAND Metal Band]  A_eWZ8sM84U
@@ -2113,6 +2127,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Привет! Мы группа Vihilija из Минска. «Limbus» - второй сингл с предстоящего альбома ...   [Vihilija]  wPX7cxY1Xwg
 # short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  6lOkUeuBu5o
 # short         Blackened Death Metal fan?   [The Circle Pit]  AisjchNZzrA
+# short         Brazil… we have arrived. See you tonight 🇧🇷 #sleepingwithsirens #sws #ontour   [Sleeping With Sirens]  5cARW3HpzLg
 # short         New York. April 4. Terminal 5. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  H8IFVD8OwVE
 # short         ANERIUM "GASLIGHTER" (FT. DAMONTEAL HARRIS OF PEELINGFLESH) OUT NOW!   [SLAM WORLDWIDE]  F-ih3KEhxq0
 # short         SECRET RULE - Labyrinth  #modernmetal #femalefrontedmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  pxZXHDJlO2Q
@@ -2126,6 +2141,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         How to become a superhero   [Grailknights Official]  0NZ8eVmE2ho
 # short         Where are all our Arizona fans? 🦂🎸   [Scorpions]  kLnomfUd2aQ
 # short         JUST WHEN YOU THINK IT CAN'T GET ANY HEAVIER... | SOLITARY – Settle Scores The Old Way #Shorts   [Solitary Thrash Metal]  nNjQfYZ1yaU
+# short         We are celebrating 6 years of Wolf Totem ft Jacoby Shaddix!   [The HU]  aBE3dnT4IKo
 # short         Are you sure this is what you want? 'covet' - sace6   [SUMERIAN]  vixg8_zxRGU
 # short         Vihilija from Minsk: stream our new single "Limbus"! The second glimpse into our upco...   [Vihilija]  szRxa89ru8A
 # short         Hypnotizing Atmospheric Black Metal from winter forest #atmosphericblackmetal #melodicmetal   [Withered Land & Olga Kann]  3DQlNKS2OPw
@@ -2153,6 +2169,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Take care of your 🔮🔮   [PAIN]  wDzhmUi0K38
 # short         Schreigarm- Oath to the gods live in Munich   [Schreigarm]  Jz06QYHmM4M
 # short         New skill unlocked 👌🏻🎥 @tamara_llenas   [PAIN]  maHgM_viECQ
+# short         Waiting to return to the stage 🤘   [The HU]  iI8YI1Tc2gA
 # short         💀 #bass #metal   [PlasticSkin]  WVE8rFi2Bi0
 # short         CONSPIRACY live   [LIVING DEAD GIRL OFFICIAL]  zg-v_o2OSoM
 # short         THE SUPER SLOPPY SLIME OFF/XKWIZTE "DIMMADOME ISLAND" OUT NOW!   [SLAM WORLDWIDE]  kMv8nfVEU-Y
@@ -2184,6 +2201,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # coulisses     MIMORIUM – The Ritual of Low Frequencies | Behind The Scenes   [Mimorium Official]  gZkc0NR47Do
 # short         Black Metal long sleeves - Withered Land band #metalmerch #metalhead #metalheads #blackmetal   [Withered Land & Olga Kann]  hvU8iQYzonM
 # short         we created a band about beer   [Hangover in Minsk]  umoowB11ukA
+# short         LORD-SHOP.de   [Lord Of The Lost]  U7n5CxM_8vA
 # short         Мы Vihilija из Минска. Наш новый сингл «Limbus» - второй релиз к альбому Liber Hereti...   [Vihilija]  m8-4UXQSJKc
 # extrait       A small snippet from one of our vlogs during the tour. We like eachother, we promise 🤣   [Liv Sin Official]  f1H5EGRrkjs
 # short         BUGS BUNNY OR DUFFY DUCK?   [Crystal Ball]  e5NsnruliSw
@@ -2191,6 +2209,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Слухайце новы трэк «Limbus» ад Vihilija! другi сінгл да альбома Liber Heretica I: Lim...   [Vihilija]  rzT217RJCk4
 # short         "Limbus" by Vihilija is live on all platforms! The second single leading up to Liber ...   [Vihilija]  OaBsrcZgeKE
 # coulisses     Slaughter Sisters - Rise Again Making Of #deathmetal   [Slaughter Sisters]  StHK8AYtQPM
+# short         2 rowdy nights in Buenos Aires! Thanks for showing up and leaving it all in the pit 🙏🏼 🖤   [Sleeping With Sirens]  5MIQPMlDCew
 # short         🎅 Season’s Beatings, Crude Mutants!  #Metal #Christmas #happyholidays #deaththrash #nolametal   [kamikaze Zombie]  QmUTOj8mRT4
 # short         festival stage, same energy as a basement 💀💪🏼   [ESCUELA GRIND]  qEyJHiBRJqk
 # short         how epic do you want this music video to be?   [The Circle Pit]  K2D8onmWJPU
@@ -2241,6 +2260,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # coulisses     Dissonance, layer by layer 🎥 SEVEN KINGDOMS - Behind The Scenes   [Reigning Phoenix Music]  Of9JAI4dA3k
 # short         Dalton - "Rock Will Never Die" (YT Shorts)   [Frontiers Music srl]  mIDmTq5JoJY
 # short         METAMORPHOSIS OUT NOW 🎧   [Cassyette]  7moxGj3X7-k
+# short         LORDFEST 2026 - 1 week to go! That's it, nothing more to add.   [Lord Of The Lost]  36sZPZ8E1Xo
 # short         Happy birthday to Marcus D'Angelo of Claustrofobia! #Claustrofobia #BrazilMetal #DeathThrash   [M-Theory Audio]  W7_A9lwErjE
 # short         .WHITEHOT. "CHARLATAN" OUT NOW!   [SLAM WORLDWIDE]  BZvs1SIsd9I
 # album complet Grafvitnir - Útgarðr (Full Album Premiere)   [Black Metal Promotion]  MDXuMqRgstg
@@ -2284,22 +2304,3 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         We are Vihilija from Minsk. "Limbus" is waiting for you via the link in bio! second s...   [Vihilija]  kiA9wyzD8IU
 # album complet The Monolith Man - Beyond the Dead Bound (Full Album Premiere)   [Black Metal Promotion]  YjeQBpJXtHI
 # short         Hatred xXx Tour Finale in Pontypridd #shorts   [Solitary Thrash Metal]  kZthD8WN2Bg
-# short         Full video of ‘End of You’ w/ Poppy, Amy Lee & Courtney LaPlante - now on YouTube! 🔥   [SUMERIAN]  lfTCadTzTZ8
-# short         The overthinking, the chaos, the constant questioning inside your head.   [DUST↯BOLT ]  DTPv57dtA1A
-# short         The Berzerker - The Reawakening (Reel)   [Apocalyptic Witchcraft]  6ufTZEuLATo
-# short         Nightwish - Dark Chest Of Wonders Live In Amsterdam 2022   [Nightwish]  D4tUc0PikZ8
-# short         Just my two cents   [LIVING DEAD GIRL OFFICIAL]  8dEDuyqjduE
-# short         Night of Fear live   [Through N Through]  AOeAth8z0To
-# short         POV: You discovered Grailknights   [Grailknights Official]  7rsG9rpT4mw
-# short         GIVE US THIS DAY "OUTCAST" OUT NOW!   [SLAM WORLDWIDE]  To56U2a4Pyo
-# short         all bass no guitars ✨ #bass #metal   [PlasticSkin]  nnD5MMafH6k
-# short         BEER BLASTER   [Hangover in Minsk]  Iw5PzSyXYAg
-# short         5yrs ago today, Bad Omens released dual single, ‘What do you want from me?’ & ‘ARTIFICIAL SUICIDE’🖤   [SUMERIAN]  EmG0phIm4eY
-# short         Dymna Lotva - VEHA   [Dymna Lotva]  D_dvD4cUgBk
-# short         Bones&Bonds live   [Hangover in Minsk]  qrmS-mHfzNY
-# short         Care Of Night - "Holding On To This Feeling" (YT Shorts)   [Frontiers Music srl]  Zh6TRL73SxQ
-# short         Vihilija - "Limbus" is out now! Lead single from our upcoming album Liber Heretica I:...   [Vihilija]  ZLL8MzC_k_Q
-# album complet Heilung - Sagas (Official Album Stream)   [Season of Mist]  KdjtDBgG1M8
-# short         When a Business Meeting Turns Into a Christmas Concert 😂 (Day 10/25k   [Majestica]  pY7O-oi6j5Y
-# trailer       Dream Theater - Living The Dream: Live in Santiago Trailer   [Dream Theater]  elSQAx37_DA
-# short         Secret Sphere - "Lost Land Of Lyonesse" (YT Shorts)   [Frontiers Music srl]  BQCutbtoW78
