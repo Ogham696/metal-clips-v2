@@ -68,8 +68,21 @@ def common_suffix(a, b):
     return i
 
 
+_WORDS = {}
+
+
+def _info(s):
+    """(clé normalisée, mots) calculés une seule fois par nom : c'est ce qui rendait le script si lent."""
+    r = _WORDS.get(s)
+    if r is None:
+        k = name_key(s)
+        r = _WORDS[s] = (k, k.split(" ") if k else [])
+    return r
+
+
 def similarity(a, b):
-    wa, wb = words(a), words(b)
+    ka, wa = _info(a)
+    kb, wb = _info(b)
     if not wa or not wb:
         return 0.0
     sc = 6.0 if len(wa) == len(wb) else -2.0 * min(3, abs(len(wa) - len(wb)))
@@ -86,15 +99,36 @@ def similarity(a, b):
     sc += 1.5 * min(4, common_suffix(la, lb))
     if la == lb and len(wa) > 1:
         sc += 2
-    sc -= 0.4 * abs(len(wa[0]) - len(wb[0])) + 0.4 * abs(len(la) - len(lb)) + 0.15 * abs(len(name_key(a)) - len(name_key(b)))
+    sc -= 0.4 * abs(len(wa[0]) - len(wb[0])) + 0.4 * abs(len(la) - len(lb)) + 0.15 * abs(len(ka) - len(kb))
     return sc
 
 
-def close_names(correct, names, rng, count=3):
+class Pool:
+    """Noms classés par (nombre de mots, première lettre) : les ressemblances les plus fortes viennent presque toujours
+    de là, inutile de comparer chaque groupe avec les ~10 000 autres."""
+
+    def __init__(self, names):
+        self.names, self.by = names, {}
+        for n in names:
+            w = _info(n)[1]
+            if w:
+                self.by.setdefault((len(w), w[0][0]), []).append(n)
+
+    def near(self, correct):
+        w = _info(correct)[1]
+        if not w:
+            return self.names
+        c = []
+        for dn in (0, 1, -1):
+            c += self.by.get((len(w) + dn, w[0][0]), [])
+        return c if len(c) >= 40 else self.names
+
+
+def close_names(correct, names, rng, count=3, pool=None):
     seen = {name_key(correct)}
     scored = []
-    for n in names:
-        k = name_key(n)
+    for n in (pool.near(correct) if pool else names):
+        k = _info(n)[0]
         if not k or k in seen:
             continue
         seen.add(k)
@@ -196,8 +230,9 @@ def main():
 
     fmt = (lambda s: s.upper()) if UPPERCASE_NAMES else (lambda s: s)
     questions = []
+    pool = Pool(names)
     for b in unique:
-        options = [b["name"]] + close_names(b["name"], names, rng)
+        options = [b["name"]] + close_names(b["name"], names, rng, pool=pool)
         rng.shuffle(options)
         letters = "abcd"
         questions.append({
