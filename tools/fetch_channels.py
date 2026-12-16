@@ -168,7 +168,7 @@ def resolve_channel(entry, api):
 
 
 def rss_videos(channel_id):
-    root = ET.fromstring(http_get(f"{RSS_BASE}?channel_id={channel_id}"))
+    root = ET.fromstring(http_get(f"{RSS_BASE}?channel_id={channel_id}", retries=2))   # 2 essais (3 s d'attente) : le RSS est gratuit, pas la peine d'attendre 20 s par chaîne
     ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
     out = []
     for e in root.findall("a:entry", ns):

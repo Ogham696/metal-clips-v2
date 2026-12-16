@@ -362,7 +362,7 @@ def main():
     light = sorted((b for b in todo_fetch if state[b].get("full_done")), key=lambda b: state[b].get("last_run", ""))
     queue = (heavy[: args.limit] if args.limit else heavy) + light
     prog = Progress("Chaînes de groupes", len(queue))
-    added, problems, since_save, stopped = 0, 0, 0, ""
+    added, problems, since_save, stopped, busy = 0, 0, 0, "", 0
 
     def save():
         for bid, d in C.load_json(C.BAND_CHANNELS_FILE).items():          # décision prise dans la revue pendant le lancement : elle gagne
@@ -379,7 +379,17 @@ def main():
                 stopped = f"limite de {args.max_units} unités de quota atteinte pour ce lancement : les nouvelles chaînes reprendront au prochain (les relevés RSS ont continué)."
                 continue                                  # examen / historique complet = quota : on saute, mais le RSS gratuit des autres continue
             c = cands[bid]
-            prog.start(c["name"])
+            st0 = state[bid]
+            if bid in todo_decide:
+                mode = "API · examen"
+            elif not st0.get("full_done"):
+                mode = "API · historique complet"
+            elif not over and days_since(st0.get("api_checked")) >= MONTHLY_DAYS:
+                mode = "API · contrôle mensuel"
+            else:
+                mode = "RSS"
+            label = f"{c['name']}  [{mode}]"
+            prog.start(label)
             t0 = time.time()
             try:
                 if bid in todo_decide:
@@ -394,8 +404,9 @@ def main():
                         continue
                 st = state[bid]
                 new = update(bid, st, api, videos, sweep=not over)
+                busy = 0
                 if args.lent and time.time() - t0 > args.lent:
-                    prog.log(f"[{c['name']}] lent : {time.time() - t0:.0f} s")
+                    prog.log(f"[{c['name']}] lent : {time.time() - t0:.0f} s ({mode})")
                 for r in new:
                     videos[r["id"]] = r
                 added += len(new)
@@ -405,8 +416,14 @@ def main():
                 prog.finish_item(c["name"], len(new))
             except F.ApiError as err:
                 why = " ".join(str(err).split())[:120]
-                prog.log(f"[{c['name']}] erreur : {why}", err=True)
+                prog.log(f"[{c['name']} · {mode}] erreur : {why}", err=True)
                 problems += 1
+                if err.code in (429, 503):                  # YouTube freine : après 5 refus d'affilée, pause pour le laisser respirer
+                    busy += 1
+                    if busy >= 5:
+                        prog.log("   YouTube refuse plusieurs requêtes d'affilée (503) : pause de 60 s")
+                        time.sleep(60)
+                        busy = 0
                 state[bid]["last_run"], state[bid]["error"] = C.today(), why          # pas de nouvel essai avant demain
                 prog.finish_item(c["name"])
             since_save += 1
