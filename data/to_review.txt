@@ -603,7 +603,7 @@ fKyohKLwXbE |  | Graceless' ferociously crushing albums now available with bonus
 # Deitus 'Voyeur' Ft. Toni Coe-Brooker (Official Music Video)   [Candlelight]
 Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 
-## À confirmer (25002 vidéos, 11243 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (24994 vidéos, 11243 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -1467,13 +1467,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    1504  Sweden  Melodic Progressive Rock/Metal  [Active, 1994-2010, 2012-present]
 #    50591  Germany  Melodic Power Metal  [Split-up, 1999-?]
 #    3540359687  United States  Melodic Death/Folk Metal  [Split-up, 2007-2017]
-# FATHOM (10 vidéos) :
-#    37946  Canada  Heavy Metal  [Changed name, ?-?, ?-? (as Legions of Chaos)]
-#    3540541536  Netherlands  Doom/Sludge Metal  [Split-up, 2002-2005]
-#    2413  United States  Melodic Power/Speed Metal  [Changed name, ?-?, ?-? (as Last Sabatical)]
-#    3540281058  United States  Groove/Heavy Metal  [Split-up, 1992-?]
-#    115202  United States  Blackened Heavy/Progressive Metal  [Active, 2001-2008 (as Fathom), 2008-present]
-#    3540500031  Unknown  Ambient/Raw Black Metal  [Unknown, N/A]
 # Dawn Of Destiny (10 vidéos) :
 #    63866  Germany  Power Metal  [Active, 2005-present]
 # ESOPHAGUS (10 vidéos) :
@@ -1602,10 +1595,12 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540572757  United States  Heavy Metal  [Split-up, N/A]
 # EARTH EATER (10 vidéos) :
 #    3540425758  Sweden  Stoner/Doom Metal  [Active, 2014-? (as Dr. Acetone), ?-present]
+# IRON MASK (10 vidéos) :
+#    7566  Belgium  Power Metal  [Active, 2002-present]
 
-## Vidéos confirmées par chanson : 31371
+## Vidéos confirmées par chanson : 31372
 
-## Groupes introuvables sur Metal Archives (12043) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (12041) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # I See Stars (143 vidéos)
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
@@ -1616,10 +1611,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Four Year Strong (104 vidéos)
 # Wolves At The Gate (100 vidéos)
 # Mayday Parade (100 vidéos)
-# The Devil Wears Prada (99 vidéos)
 # From Ashes To New (97 vidéos)
-# Papa Roach (96 vidéos)
-# Bad Omens (94 vidéos)
 # Palaye Royale (93 vidéos)
 # Bad Wolves (88 vidéos)
 # Animals As Leaders (86 vidéos)
@@ -2006,8 +1998,11 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Emily's Army (20 vidéos)
 # Make Me Famous (20 vidéos)
 # BEAT DOWN (20 vidéos)
+# Tides Of Man (20 vidéos)
+# Clarity Process (20 vidéos)
+# I Set My Friends On Fire (20 vidéos)
 
-## Vidéos ignorées automatiquement (91909) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (92278) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         Madvice - The Ecstasy of Dying 😈// OUT NOW!   [Art Gates Records]  N_Pw8qtIHqg
 # short         Algorithm believes you will like my song, is it true? #atmosphericblackmetal #folkmetal #metalband   [Withered Land & Olga Kann]  y9-F5-VLUWc
 # short         A Blackgaze Band Worth Discovering | De l’Abîme Naît l’Aube   [De l'Abîme Naît l'Aube]  aCRURjGuNEs
