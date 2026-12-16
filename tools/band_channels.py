@@ -28,7 +28,9 @@ import csv
 import datetime as dt
 import re
 import sys
+import time
 import unicodedata
+import zlib
 
 import fetch_channels as F
 import mc_common as C
@@ -206,10 +208,10 @@ def poll_rss(st, api, videos):
     return new
 
 
-def update(bid, st, api, videos, full=False):
-    """Nouvelles vidéos d'une chaîne suivie -> liste de fiches."""
+def update(bid, st, api, videos, full=False, sweep=True):
+    """Nouvelles vidéos d'une chaîne suivie -> liste de fiches. sweep=False : pas de contrôle mensuel par l'API (quota du lancement épuisé)."""
     first = not st.get("full_done")
-    if api and (first or full or days_since(st.get("api_checked")) >= MONTHLY_DAYS):
+    if api and (first or full or (sweep and days_since(st.get("api_checked")) >= MONTHLY_DAYS)):
         new, _ = F.fetch_new(st, st.get("url", ""), api, videos, full=first or full)
         st["api_checked"] = C.today()
     else:
@@ -289,6 +291,7 @@ def main():
     ap = argparse.ArgumentParser(description="Suit les chaînes YouTube des groupes.")
     ap.add_argument("--dry-run", action="store_true", help="liste ce qui serait fait, sans appeler YouTube ni rien écrire")
     ap.add_argument("--limit", type=int, default=400, help="nouvelles chaînes (examen + historique complet) traitées au plus par lancement ; les relevés RSS quotidiens ne sont pas limités (0 = sans limite)")
+    ap.add_argument("--lent", type=float, default=8.0, help="signale les chaînes qui ont pris plus de N secondes (0 = jamais)")
     ap.add_argument("--max-units", type=int, default=600, help="quota YouTube utilisé au plus par lancement (1 appel = 1 unité)")
     ap.add_argument("--only", help="ne traite que le groupe (ID Metal Archives ou morceau du nom) correspondant")
     ap.add_argument("--repair-via", action="store_true", help="réparation (une fois) : relie aux chaînes de groupes les vidéos publiées par une autre chaîne (VEVO…) ; coûte environ 1 unité par 50 vidéos")
@@ -319,6 +322,12 @@ def main():
     for bid in list(state):                                      # fiche retirée / adresse supprimée : on arrête de suivre
         if bid not in cands and not args.only and state[bid].get("status") == "ok" and state[bid].get("source"):
             state[bid]["status"] = "off"
+    # contrôle mensuel par l'API : les chaînes qui n'en ont jamais eu sont étalées sur 30 jours (sinon elles tombent toutes
+    # à échéance le même jour, mangent le quota et bloquent le relevé RSS quotidien des autres)
+    for b in todo_fetch:
+        st = state[b]
+        if st.get("full_done") and not st.get("api_checked"):
+            st["api_checked"] = (dt.date.today() - dt.timedelta(days=zlib.crc32(b.encode()) % MONTHLY_DAYS)).isoformat()
     never = [b for b in todo_fetch if not state[b].get("full_done")]
     status = {}
     for st in state.values():
@@ -365,11 +374,13 @@ def main():
 
     try:
         for bid in queue:
-            if api and api.units >= args.max_units:
-                stopped = f"limite de {args.max_units} unités de quota atteinte pour ce lancement : reprise au prochain."
-                break
+            over = bool(api and api.units >= args.max_units)
+            if over and (bid in todo_decide or not state[bid].get("full_done")):
+                stopped = f"limite de {args.max_units} unités de quota atteinte pour ce lancement : les nouvelles chaînes reprendront au prochain (les relevés RSS ont continué)."
+                continue                                  # examen / historique complet = quota : on saute, mais le RSS gratuit des autres continue
             c = cands[bid]
             prog.start(c["name"])
+            t0 = time.time()
             try:
                 if bid in todo_decide:
                     if not decide(bid, c, api, state):
@@ -382,7 +393,9 @@ def main():
                         prog.finish_item(c["name"])
                         continue
                 st = state[bid]
-                new = update(bid, st, api, videos)
+                new = update(bid, st, api, videos, sweep=not over)
+                if args.lent and time.time() - t0 > args.lent:
+                    prog.log(f"[{c['name']}] lent : {time.time() - t0:.0f} s")
                 for r in new:
                     videos[r["id"]] = r
                 added += len(new)
