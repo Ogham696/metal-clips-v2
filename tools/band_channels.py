@@ -193,9 +193,19 @@ def decide(bid, cand, api, state):
     return True
 
 
-def poll_rss(st, api, videos):
-    """Chaîne suivie, jour ordinaire : flux RSS (gratuit) ; l'API ne lit que les vidéos nouvelles."""
-    feed = [d for d in F.rss_videos(st["id"]) if d["id"] not in videos and d["published"] <= C.now_iso()]
+def poll_rss(st, api, videos, fallback=True):
+    """Chaîne suivie, jour ordinaire : flux RSS (gratuit) ; l'API ne lit que les vidéos nouvelles.
+    Si le RSS reste en panne (503 de YouTube) : repli sur l'API (1 unité = les 50 dernières vidéos de la chaîne)."""
+    try:
+        feed = [d for d in F.rss_videos(st["id"]) if d["id"] not in videos and d["published"] <= C.now_iso()]
+    except F.ApiError as err:
+        if not (api and fallback and err.code in (0, 429, 500, 502, 503, 504)):
+            raise
+        ids, _ = api.playlist_page("UU" + st["id"][2:])
+        det = api.details([i for i in ids if i not in videos]) if ids else {}
+        feed = [d for d in det.values() if d["published"] <= C.now_iso()]
+        st["via_api"] = C.today()
+        return [F.to_record(d, "channel", C.today()) for d in feed if d["live"] not in ("upcoming", "live") and d["privacy"] != "private"]
     if not feed:
         return []
     if not api:
@@ -215,7 +225,7 @@ def update(bid, st, api, videos, full=False, sweep=True):
         new, _ = F.fetch_new(st, st.get("url", ""), api, videos, full=first or full)
         st["api_checked"] = C.today()
     else:
-        new = poll_rss(st, api, videos)
+        new = poll_rss(st, api, videos, fallback=sweep)
     for r in new:                                    # vidéo publiée par une autre chaîne (ex. KornVEVO) mais listée par la chaîne du groupe
         if st.get("id") and r.get("channel_id") and r["channel_id"] != st["id"]:
             r["via"] = st["id"]

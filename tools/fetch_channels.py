@@ -44,7 +44,7 @@ class ApiError(Exception):
         self.code, self.body = code, body
 
 
-def http_get(url, retries=4):
+def http_get(url, retries=4, backoff=3):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
     for i in range(retries):
         try:
@@ -53,13 +53,13 @@ def http_get(url, retries=4):
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", "replace")
             if e.code in (429, 500, 502, 503, 504) and i < retries - 1:
-                time.sleep(3 * 2 ** i)
+                time.sleep(backoff * 2 ** i)
                 continue
             raise ApiError(e.code, body)
         except (urllib.error.URLError, TimeoutError) as e:
             if i == retries - 1:
                 raise ApiError(0, str(e))
-            time.sleep(3 * 2 ** i)
+            time.sleep(backoff * 2 ** i)
 
 
 class Api:
@@ -168,7 +168,7 @@ def resolve_channel(entry, api):
 
 
 def rss_videos(channel_id):
-    root = ET.fromstring(http_get(f"{RSS_BASE}?channel_id={channel_id}", retries=2))   # 2 essais (3 s d'attente) : le RSS est gratuit, pas la peine d'attendre 20 s par chaîne
+    root = ET.fromstring(http_get(f"{RSS_BASE}?channel_id={channel_id}", retries=5, backoff=0.5))   # le RSS de YouTube répond 503 une fois sur deux par moments : plusieurs essais rapprochés (0,5 s, 1 s, 2 s, 4 s)
     ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
     out = []
     for e in root.findall("a:entry", ns):
