@@ -141,14 +141,16 @@ def unlink_videos(d):
 
 
 def group_videos(d):
-    """Toutes les vidéos « sans groupe » d'un nom de groupe (onglet Sans groupe, à l'ouverture d'un groupe)."""
+    """Toutes les vidéos non liées d'un nom de groupe (onglet Sans groupe, à l'ouverture d'un groupe) + ses candidats Metal Archives s'il y en a."""
     key = d.get("key") or ""
     out = []
     for r in C.records():
-        if r["status"] == "ok" and r["band"] and not r["ma_id"] and r["link"] != "todo" and I.key(r["band"]) == key:
+        if r["status"] == "ok" and r["band"] and not r["ma_id"] and I.key(r["band"]) == key:
             out.append({"id": r["id"], "title": r["title"], "song": r["song"], "channel": r["channel"], "published": (r["published"] or "")[:10]})
     out.sort(key=lambda v: v["published"], reverse=True)
-    return out
+    cands = [{x: c.get(x, "") for x in ("id", "name", "country", "genre", "status", "years", "formed")}
+             for c in (C.load_json(C.NAMES_FILE).get(key) or {}).get("cands", [])]
+    return {"vids": out, "cands": cands}
 
 
 def inspect(d):
@@ -275,13 +277,14 @@ def state():
     out = {"titles": [vid(r) for r in recs if r["status"] == "review"][:400],
            "ignored": [vid(r) for r in recs if r["status"] == "ignored" and not r["forced"]][:400],
            "todo": [card(k, rs, True) for k, rs in sorted(todo.items(), key=lambda kv: -len(kv[1]))[:150]],
-           "nogroup": [{"key": k, "name": rs[0]["band"], "n": len(rs)} for k, rs in sorted(nogroup.items(), key=lambda kv: (-len(kv[1]), kv[0]))],   # liste légère : les vidéos d'un groupe sont chargées à l'ouverture (group_videos)
+           "nogroup": [{"key": k, "name": rs[0]["band"], "n": len(rs), "todo": k in todo, "nc": len((names.get(k) or {}).get("cands", []))}
+                       for k, rs in sorted({**nogroup, **{k: v for k, v in todo.items() if k not in nogroup}}.items(), key=lambda kv: (-len(kv[1]), kv[0]))],   # liste légère : les vidéos d'un groupe sont chargées à l'ouverture (group_videos)
            "decided": [], "extra": read_extra(), "channels": band_channels_state(), "merges": merge_state(recs), "vevo": vevo_state()}
     for k, rs in sorted(manual.items(), key=lambda kv: kv[1][0]["band"].lower()):
         c = card(k, rs, False)
         c.update({"id": rs[0]["ma_id"], "via_text": k in bc})
         out["decided"].append(c)
-    out["counts"] = {"todo": sum(len(v) for v in todo.values()), "nogroup": sum(len(v) for v in nogroup.values())}
+    out["counts"] = {"todo": sum(len(v) for v in todo.values()), "nogroup": sum(len(v) for v in nogroup.values()) + sum(len(v) for k, v in todo.items() if k not in nogroup)}
     out["names"] = sorted({r["band"] for r in recs if r["band"]}, key=str.lower)
     return out
 
