@@ -104,6 +104,7 @@ const _normPlace = (s) => (s || "").toString().toLowerCase().normalize("NFD").re
   .replace(/['’`´]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim()
   .replace(/\bst\b/g, "saint").replace(/\bmt\b/g, "mount");
 
+const OLD_ISO = new Set(["FX", "HV", "DY", "ZR", "YU", "CS", "TP", "DD", "SU", "UK", "BU", "NH", "RH", "VD", "YD", "AN"]);
 let _isoByCountry = null;
 function countryISO(name) {
   if (!_isoByCountry) {
@@ -112,6 +113,9 @@ function countryISO(name) {
       const dn = new Intl.DisplayNames(["en"], { type: "region" });
       for (let a = 65; a <= 90; a++) for (let b = 65; b <= 90; b++) {
         const cc = String.fromCharCode(a, b);
+        // anciens codes réservés (FX = France métropolitaine, YU = Yougoslavie…) : ils portent le même nom que le vrai pays
+        // et, venant plus tard dans l'alphabet, l'écrasaient (France -> « FX », donc aucune ville française trouvée)
+        if (OLD_ISO.has(cc)) continue;
         let n; try { n = dn.of(cc); } catch (e) { continue; }
         if (n && n !== cc) _isoByCountry[_normPlace(n)] = cc;
       }
