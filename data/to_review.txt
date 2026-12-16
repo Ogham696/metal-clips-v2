@@ -603,7 +603,7 @@ fKyohKLwXbE |  | Graceless' ferociously crushing albums now available with bonus
 # Deitus 'Voyeur' Ft. Toni Coe-Brooker (Official Music Video)   [Candlelight]
 Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 
-## À confirmer (24994 vidéos, 11243 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (24997 vidéos, 11243 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -1598,22 +1598,18 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # IRON MASK (10 vidéos) :
 #    7566  Belgium  Power Metal  [Active, 2002-present]
 
-## Vidéos confirmées par chanson : 31372
+## Vidéos confirmées par chanson : 31374
 
-## Groupes introuvables sur Metal Archives (12041) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
-# I See Stars (143 vidéos)
+## Groupes introuvables sur Metal Archives (12035) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
-# Stick To Your Guns (116 vidéos)
 # State Champs (113 vidéos)
 # Issues (113 vidéos)
 # Periphery (107 vidéos)
 # Four Year Strong (104 vidéos)
 # Wolves At The Gate (100 vidéos)
 # Mayday Parade (100 vidéos)
-# From Ashes To New (97 vidéos)
 # Palaye Royale (93 vidéos)
-# Bad Wolves (88 vidéos)
 # Animals As Leaders (86 vidéos)
 # blessthefall (84 vidéos)
 # Sleeping With Sirens (84 vidéos)
@@ -1664,7 +1660,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Chelsea Grin (55 vidéos)
 # The Summer Set (55 vidéos)
 # Dirty Heads (54 vidéos)
-# Knocked Loose (54 vidéos)
 # The Funeral Portrait (54 vidéos)
 # STATUS QUO (54 vidéos)
 # The World is a Beautiful Place & I am No Longer Afraid to Die (54 vidéos)
@@ -1686,7 +1681,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Slimeball Mk (47 vidéos)
 # Hands Like Houses (47 vidéos)
 # Handguns (47 vidéos)
-# Motionless In White (47 vidéos)
 # gimmick. (46 vidéos)
 # Galactic Empire (46 vidéos)
 # Chunk! No, Captain Chunk! (46 vidéos)
@@ -2001,8 +1995,15 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Tides Of Man (20 vidéos)
 # Clarity Process (20 vidéos)
 # I Set My Friends On Fire (20 vidéos)
+# ACCVSED (19 vidéos)
+# Crossbone Skully (19 vidéos)
+# The Hate Project (19 vidéos)
+# THROATCUT. (19 vidéos)
+# PSYCHOPUNCH (19 vidéos)
+# GHOST IRIS (19 vidéos)
 
-## Vidéos ignorées automatiquement (92278) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (92530) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         Weight Of The Crown  #powermetal #lyricvideo   [Scarlet Records]  xr_m9OD7lY4
 # short         Madvice - The Ecstasy of Dying 😈// OUT NOW!   [Art Gates Records]  N_Pw8qtIHqg
 # short         Algorithm believes you will like my song, is it true? #atmosphericblackmetal #folkmetal #metalband   [Withered Land & Olga Kann]  y9-F5-VLUWc
 # short         A Blackgaze Band Worth Discovering | De l’Abîme Naît l’Aube   [De l'Abîme Naît l'Aube]  aCRURjGuNEs
@@ -2302,4 +2303,3 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         When a Business Meeting Turns Into a Christmas Concert 😂 (Day 10/25k   [Majestica]  pY7O-oi6j5Y
 # trailer       Dream Theater - Living The Dream: Live in Santiago Trailer   [Dream Theater]  elSQAx37_DA
 # short         Secret Sphere - "Lost Land Of Lyonesse" (YT Shorts)   [Frontiers Music srl]  BQCutbtoW78
-# short         Shamanic postmetal from Switzerland   [De l'Abîme Naît l'Aube]  6Vi4SQ_XBKI
