@@ -603,7 +603,7 @@ fKyohKLwXbE |  | Graceless' ferociously crushing albums now available with bonus
 # Deitus 'Voyeur' Ft. Toni Coe-Brooker (Official Music Video)   [Candlelight]
 Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 
-## À confirmer (24995 vidéos, 11241 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25001 vidéos, 11243 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # NOTHING MORE (98 vidéos) :
 #    50638  Italy  Thrash Metal  [Split-up, 2000-?]
 # TROOPERS (81 vidéos) :
@@ -1603,9 +1603,9 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # EARTH EATER (10 vidéos) :
 #    3540425758  Sweden  Stoner/Doom Metal  [Active, 2014-? (as Dr. Acetone), ?-present]
 
-## Vidéos confirmées par chanson : 31366
+## Vidéos confirmées par chanson : 31370
 
-## Groupes introuvables sur Metal Archives (12039) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (12043) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # I See Stars (143 vidéos)
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
