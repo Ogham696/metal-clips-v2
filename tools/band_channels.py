@@ -385,11 +385,11 @@ def main():
     try:
         for bid in queue:
             over = bool(api and api.units >= args.max_units)
-            if over and (bid in todo_decide or not state[bid].get("full_done")):
+            if over and (bid in todo_decide or not (state.get(bid) or {}).get("full_done")):
                 stopped = f"limite de {args.max_units} unités de quota atteinte pour ce lancement : les nouvelles chaînes reprendront au prochain (les relevés RSS ont continué)."
                 continue                                  # examen / historique complet = quota : on saute, mais le RSS gratuit des autres continue
             c = cands[bid]
-            st0 = state[bid]
+            st0 = state.get(bid) or {}                  # chaîne nouvelle : pas encore d'état
             if bid in todo_decide:
                 mode = "API · examen"
             elif not st0.get("full_done"):
