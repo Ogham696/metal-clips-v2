@@ -20,11 +20,16 @@ button.g{background:transparent;color:var(--fg);border:1px solid var(--line);bor
 .ngh{cursor:pointer;align-items:center;justify-content:space-between}.ngh:hover b{color:var(--acc)}.ngv{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:12px 0}
 .ngv label{display:flex;flex-direction:column;gap:4px;font-size:13px;cursor:pointer;background:#0d0b0a;border:1px solid var(--line);border-radius:6px;padding:6px}.ngv img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
 .ngv label.off{opacity:.4}.ngbar{position:sticky;top:96px;background:var(--card);padding:6px 0;z-index:3}
+.xt{overflow:auto;max-height:calc(100vh - 250px);position:relative;left:50%;transform:translateX(-50%);width:97vw;border:1px solid var(--line);border-radius:8px}
+.xt table{border-collapse:collapse;font-size:13px;white-space:nowrap}.xt th,.xt td{padding:5px 9px;border-bottom:1px solid var(--line);text-align:left}
+.xt th{position:sticky;top:0;background:#0d0b0a;cursor:pointer;user-select:none;z-index:2}.xt th:hover{color:var(--acc)}.xt tr:hover td{background:#2a231f}
+.xt td.t{max-width:190px;overflow:hidden;text-overflow:ellipsis}.no{color:var(--bad);opacity:.7}.chip{cursor:pointer}.chip.on{background:var(--acc);color:#000}
 .form{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}.form label{display:flex;flex-direction:column;font-size:12px;color:var(--mut);gap:2px}
 #toast{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:#000;border:1px solid var(--line);padding:8px 14px;border-radius:8px;display:none}
 </style></head><body>
 <header><h1>🤘 Metal Clips – revue</h1><nav id="nav"></nav></header>
 <main id="main">Chargement…</main><div id="toast"></div>
+<script src="/site/countries.js"></script>
 <script>
 const $=(s,e=document)=>e.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -165,13 +170,40 @@ const EX=["Band","Country of origin","Location","Formed in","Genre","Themes","St
 const EXL={"Band":"Nom du groupe","Country of origin":"Pays (en anglais, ex. Belgium)","Location":"Ville (ex. Liège)","Formed in":"Année de formation","Genre":"Genre","Themes":"Thèmes","Status":"Statut (Active, Split-up…)","Years active":"Années d'activité","Label":"Label","URL Logo":"Adresse de l'image du logo","Spotify":"Spotify (adresse)","YouTube":"Chaîne YouTube (adresse)","Facebook":"Facebook (adresse)","Instagram":"Instagram (adresse)","Twitter":"X / Twitter (adresse)","TikTok":"TikTok (adresse)","Bandcamp":"Bandcamp (adresse)","Website":"Site officiel (adresse)"};
 function newExtraFor(kind,i){const b=S[kind][i],id=mk(kind,i);newExtra(b.name,{link_key:b.key,link_ids:checkedIds(id),link_skip:skippedIds(id),link_rest:!!$("#rest"+id)?.checked})}
 function newExtra(name,link){tab="extra";editing={"ID metal-archives":"","Band":name||"",...(link||{})};render();scrollTo(0,0)}
+const XC=[["Band","Nom"],["ID metal-archives","ID"],["Country of origin","Pays"],["Location","Ville"],["_map","Carte"],["Formed in","Formé"],["Genre","Genre"],["Themes","Thèmes"],["Status","Statut"],["Years active","Années"],["Label","Label"],["URL Logo","Logo"],["Spotify","Spotify"],["YouTube","YouTube"],["_chan","Chaîne suivie"],["_videos","Vidéos"],["Facebook","Facebook"],["Instagram","Instagram"],["Twitter","X"],["TikTok","TikTok"],["Bandcamp","Bandcamp"],["Website","Site"]];
+const XURL=new Set(["URL Logo","Spotify","YouTube","Facebook","Instagram","Twitter","TikTok","Bandcamp","Website"]);
+let xs={col:"Band",dir:1,q:"",miss:""},citiesAsked=false;
+function mapStatus(r){const c=(r["Country of origin"]||"").trim(),l=(r["Location"]||"").trim();
+  if(!c)return["Pays manquant","bad"];if(!countryCoord(c))return["Pays inconnu de la carte","bad"];
+  if(!l)return["Pays seulement (pas de ville)","warn"];if(!window.CITY_INDEX)return["…",""];
+  return cityCoord(l,c)?["Ville trouvée","ok"]:["Ville introuvable → centre du pays","warn"]}
+const XMISS={pays:["Sans pays",r=>!(r["Country of origin"]||"").trim()],ville:["Sans ville",r=>!(r["Location"]||"").trim()],carte:["Ville introuvable sur la carte",r=>["bad","warn"].includes(mapStatus(r)[1])&&(r["Location"]||"").trim()!=""],
+  logo:["Sans logo",r=>!r["URL Logo"]],yt:["Sans YouTube",r=>!r["YouTube"]],chan:["YouTube non suivi",r=>!!r["YouTube"]&&r._chan!="ok"],genre:["Sans genre",r=>!r["Genre"]],vid:["Sans vidéo",r=>!r._videos]};
+function xval(r,c){return c=="_map"?mapStatus(r)[0]:(r[c]??"")}
 function extraView(){
+  if(!citiesAsked&&!window.CITY_INDEX){citiesAsked=true;fetch("/site/cities.json").then(x=>x.json()).then(j=>{window.CITY_INDEX=j;if(tab=="extra")render()}).catch(()=>{})}
   let h=`<p class="mut">Groupes absents de Metal Archives : ils ont leur fiche, leur place sur la carte et leurs jeux, comme les autres. Un identifiant « X-… » est créé automatiquement.${editing&&editing.link_ids?` Les vidéos cochées (${editing.link_ids.length}${editing.link_rest?" + les autres du même nom":""}) seront liées à cette fiche.`:""}</p><button class="b" onclick="newExtra('')">+ Nouveau groupe</button>`;
   if(editing)h+=`<div class="card" style="margin-top:12px"><h3 style="margin-top:0">${editing["ID metal-archives"]?"Modifier "+esc(editing["ID metal-archives"]):"Nouvelle fiche"}</h3><div class="form">`+EX.map((c,j)=>`<label>${EXL[c]}<input id="e${j}" value="${esc(editing[c]||"")}"></label>`).join("")+`</div>
    <div class="row" style="margin-top:10px"><button class="b" onclick="saveExtra()">Enregistrer</button><button class="g" onclick="editing=null;render()">Annuler</button></div></div>`;
-  h+=S.extra.map((r,i)=>`<div class="card"><div class="row"><div style="flex:1"><b>${esc(r.Band)}</b> <span class="tag">${esc(r["ID metal-archives"])}</span><br><span class="mut">${esc(r["Country of origin"])} ${esc(r.Location)} · ${esc(r.Genre)} · ${esc(r["Formed in"])}</span></div>
-   <button class="g" onclick="editing=S.extra[${i}];render();scrollTo(0,0)">Modifier</button><button class="g" onclick="delExtra(${i})">Supprimer</button></div></div>`).join("");
-  return h}
+  const rows=S.extra.map((r,i)=>[r,i]);
+  h+=`<div class="row" style="margin:14px 0 8px;align-items:center"><input id="xq" placeholder="Filtrer (nom, pays, ville, genre…)" value="${esc(xs.q)}" style="width:280px" oninput="xs.q=this.value;xTable()">`+
+     Object.entries(XMISS).map(([k,[lab,f]])=>`<span class="tag chip ${xs.miss==k?"on":""}" onclick="xs.miss=xs.miss=='${k}'?'':'${k}';render()">${lab} (${rows.filter(([r])=>f(r)).length})</span>`).join("")+`<span class="mut" id="xcount"></span></div><div class="xt" id="xt"></div>`;
+  setTimeout(xTable,0);return h}
+function xTable(){const el=$("#xt");if(!el)return;
+  const q=xs.q.trim().toLowerCase(),f=xs.miss?XMISS[xs.miss][1]:null;
+  let rows=S.extra.map((r,i)=>[r,i]).filter(([r])=>(!f||f(r))&&(!q||XC.some(([c])=>String(xval(r,c)).toLowerCase().includes(q))));
+  const num=["_videos","Formed in"].includes(xs.col);
+  rows.sort(([a],[b])=>{let x=xval(a,xs.col),y=xval(b,xs.col);const ex=x===""||x==null,ey=y===""||y==null;if(ex||ey)return ex&&ey?0:ex?1:-1;
+    return(num?(parseFloat(x)||0)-(parseFloat(y)||0):String(x).localeCompare(String(y),"fr",{sensitivity:"base"}))*xs.dir});
+  const cell=(r,c)=>{if(c=="_map"){const[t,k]=mapStatus(r);return`<td><span class="tag ${k=="ok"?"ok":k=="bad"?"bad":""}">${esc(t)}</span></td>`}
+    if(c=="_chan"){const v=r._chan;return`<td>${v=="ok"?'<span class="tag ok">suivie</span>':v?`<span class="tag bad">${esc(v)}</span>`:'<span class="no">—</span>'}</td>`}
+    if(c=="_videos")return`<td>${r._videos||'<span class="no">0</span>'}</td>`;
+    const v=r[c]||"";if(!v)return'<td><span class="no">—</span></td>';
+    return XURL.has(c)?`<td><a href="${esc(v)}" target="_blank" title="${esc(v)}">✓</a></td>`:`<td class="t" title="${esc(v)}">${esc(v)}</td>`};
+  el.innerHTML=`<table><thead><tr>${XC.map(([c,l])=>`<th onclick="xSort('${c}')">${l}${xs.col==c?(xs.dir>0?" ▲":" ▼"):""}</th>`).join("")}<th></th></tr></thead><tbody>`+
+    rows.map(([r,i])=>`<tr>${XC.map(([c])=>cell(r,c)).join("")}<td><button class="g" onclick="editing=S.extra[${i}];render();scrollTo(0,0)">Modifier</button> <button class="g" onclick="delExtra(${i})">Supprimer</button></td></tr>`).join("")+`</tbody></table>`;
+  $("#xcount").textContent=`${rows.length} / ${S.extra.length} fiches`}
+function xSort(c){xs.dir=xs.col==c?-xs.dir:1;xs.col=c;xTable()}
 async function saveExtra(){const d={"ID metal-archives":editing["ID metal-archives"],link_key:editing.link_key,link_ids:editing.link_ids,link_skip:editing.link_skip,link_rest:editing.link_rest};EX.forEach((c,j)=>d[c]=$("#e"+j).value);const id=await post("/api/extra",d);toast("Fiche enregistrée ("+id+")");editing=null;load()}
 async function delExtra(i){if(!confirm("Supprimer cette fiche ?"))return;await post("/api/extra_delete",{id:S.extra[i]["ID metal-archives"]});load()}
 async function doRebuild(){await post("/api/rebuild",{});toast("data/to_review.txt et clips.csv mis à jour");load()}

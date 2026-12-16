@@ -279,13 +279,27 @@ def state():
            "todo": [card(k, rs, True) for k, rs in sorted(todo.items(), key=lambda kv: -len(kv[1]))[:150]],
            "nogroup": [{"key": k, "name": rs[0]["band"], "n": len(rs), "todo": k in todo, "nc": len((names.get(k) or {}).get("cands", []))}
                        for k, rs in sorted({**nogroup, **{k: v for k, v in todo.items() if k not in nogroup}}.items(), key=lambda kv: (-len(kv[1]), kv[0]))],   # liste légère : les vidéos d'un groupe sont chargées à l'ouverture (group_videos)
-           "decided": [], "extra": read_extra(), "channels": band_channels_state(), "merges": merge_state(recs), "vevo": vevo_state()}
+           "decided": [], "extra": extra_rows(recs), "channels": band_channels_state(), "merges": merge_state(recs), "vevo": vevo_state()}
     for k, rs in sorted(manual.items(), key=lambda kv: kv[1][0]["band"].lower()):
         c = card(k, rs, False)
         c.update({"id": rs[0]["ma_id"], "via_text": k in bc})
         out["decided"].append(c)
     out["counts"] = {"todo": sum(len(v) for v in todo.values()), "nogroup": sum(len(v) for v in nogroup.values()) + sum(len(v) for k, v in todo.items() if k not in nogroup)}
     out["names"] = sorted({r["band"] for r in recs if r["band"]}, key=str.lower)
+    return out
+
+
+def extra_rows(recs):
+    """Fiches hors Metal Archives + nombre de vidéos liées et état de la chaîne suivie (colonnes de l'onglet)."""
+    count = {}
+    for r in recs:
+        if r["status"] == "ok" and r["ma_id"]:
+            count[r["ma_id"]] = count.get(r["ma_id"], 0) + 1
+    chans = C.load_json(C.BAND_CHANNELS_FILE) or {}
+    out = []
+    for row in read_extra():
+        bid = row.get("ID metal-archives", "")
+        out.append({**row, "_videos": count.get(bid, 0), "_chan": (chans.get(bid) or {}).get("status", "")})
     return out
 
 
@@ -433,6 +447,9 @@ ROUTES = {"/api/video": save_video, "/api/band": save_band, "/api/link": link_vi
           "/api/search": ma_search, "/api/bchan": decide_channel, "/api/merge": do_merge, "/api/merge_decide": merge_decide, "/api/vevo_set": vevo_set, "/api/vevo_keep": vevo_keep, "/api/rebuild": rebuild}
 
 
+SITE_FILES = {"/site/countries.js": C.DATA.parent / "countries.js", "/site/cities.json": C.DATA / "cities.json"}
+
+
 class Handler(http.server.BaseHTTPRequestHandler):
     def _send(self, obj, code=200, ctype="application/json"):
         body = obj if isinstance(obj, bytes) else json.dumps(obj, ensure_ascii=False).encode("utf-8")
@@ -448,6 +465,9 @@ class Handler(http.server.BaseHTTPRequestHandler):
             return self._send(HTML.read_bytes(), ctype="text/html")
         if p == "/api/state":
             return self._send(state())
+        if p in SITE_FILES:                                  # mêmes fichiers que la carte du site (pays, villes) pour vérifier les fiches
+            f = SITE_FILES[p]
+            return self._send(f.read_bytes() if f.exists() else b"{}", ctype="application/javascript" if f.suffix == ".js" else "application/json")
         self._send({"error": "inconnu"}, 404)
 
     def do_POST(self):
