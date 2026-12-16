@@ -62,17 +62,21 @@ function ngOpenCard(b,i){
   const vs=ng.vids.map(v=>`<label><a href="https://www.youtube.com/watch?v=${v.id}" target="_blank"><img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" loading="lazy"></a>
     <span><input type="checkbox" class="ckng" value="${v.id}" checked onchange="this.closest('label').classList.toggle('off',!this.checked)"> <b>${esc(v.song||v.title)}</b></span><span class="mut">${esc(v.title)}</span><span class="mut">${esc(v.channel)} · ${esc(v.published)}</span></label>`).join("");
   return `<div class="card" style="border-color:var(--acc)"><div class="row ngh" onclick="ngToggle(${i})"><span><b style="font-size:17px">${esc(b.name)}</b> <span class="mut">(${ng.vids.length||b.n} vidéo${b.n>1?"s":""})</span></span><span class="mut">▾</span></div>
-   <div class="ngbar"><div class="row"><input id="ngq" value="${esc(b.name)}" placeholder="Groupe supposé : nom, ID ou adresse Metal Archives" style="flex:1 1 260px" onkeydown="if(event.key=='Enter')ngSearch()">
+   <div class="ngbar"><div class="row"><input id="ngq" list="ngdl" value="${esc(b.name)}" placeholder="Groupe supposé : nom, ID ou adresse Metal Archives" style="flex:1 1 260px" onkeydown="if(event.key=='Enter')ngSearch()">
     <button class="g" onclick="ngSearch()">Chercher</button><button class="g" onclick="ngSetId()">Utiliser cet ID</button><button class="g" onclick="ngNew(${i})">Créer une fiche à la main…</button>
-    <button class="g" onclick="ngAll(true)">Tout cocher</button><button class="g" onclick="ngAll(false)">Tout décocher</button></div><div id="ngr">${ng.res}</div></div>
+    <button class="g" onclick="ngAll(true)">Tout cocher</button><button class="g" onclick="ngAll(false)">Tout décocher</button></div><div id="ngr">${ng.res}</div><datalist id="ngdl">${(S.extra||[]).map(r=>`<option value="${esc(r["ID metal-archives"])}">${esc(r["Band"])}</option>`).join("")}</datalist></div>
    <div class="ngv">${vs||"<span class='mut'>Chargement…</span>"}</div></div>`}
 async function ngToggle(i){const b=S.nogroup[i];if(ng.open==b.key){ng.open=null;ng.vids=[];ng.res="";ngList();return}
-  ng.open=b.key;ng.vids=[];ng.res="";ngList();try{const g=await post("/api/group_videos",{key:b.key});ng.vids=g.vids;ng.res=g.cands.length?"<p class='mut'>Candidats Metal Archives :</p>"+ngCands(g.cands):""}catch(e){ng.open=null}ngList();
+  ng.open=b.key;ng.vids=[];ng.res="";ngList();try{const g=await post("/api/group_videos",{key:b.key});ng.vids=g.vids;ng.res=ngManual(b.name)+(g.cands.length?"<p class='mut'>Candidats Metal Archives :</p>"+ngCands(g.cands):"")}catch(e){ng.open=null}ngList();
   const el=[...document.querySelectorAll("#nglist .card")].find(c=>c.style.borderColor);if(el)el.scrollIntoView({block:"start"})}
 function ngAll(on){document.querySelectorAll(".ckng").forEach(e=>{e.checked=on;e.closest("label").classList.toggle("off",!on)})}
+const nk=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+function ngMatch(a,b){a=nk(a);b=nk(b);if(!a||!b)return false;if(a==b)return true;const x=a.split(" "),y=b.split(" ");return x.every(w=>y.includes(w))||y.every(w=>x.includes(w))}
+function ngManual(q){const m=(S.extra||[]).filter(r=>ngMatch(q,r["Band"]));
+  return m.length?"<p class='mut'>Tes fiches manuelles :</p>"+m.map(r=>`<div class="cand"><div><b>${esc(r["Band"])}</b> <span class="tag">fiche manuelle</span> <span class="mut">${esc(r["Country of origin"]||"")} · ${esc(r["Genre"]||"")} · ${esc(r["ID metal-archives"])}</span></div><button class="b" onclick="ngLink('${esc(r["ID metal-archives"])}')">Lier les vidéos cochées</button></div>`).join(""):""}
 function ngCands(c){return c.map(x=>`<div class="cand"><div><b>${esc(x.name)}</b> <span class="mut">${esc(x.country)} · ${esc(x.genre)}</span><br><span class="mut">${x.status?`<span class="tag ${/^active/i.test(x.status)?"ok":""}">${esc(x.status)}</span> `:""}formé ${esc(x.formed||"?")} · actif ${esc(x.years||"?")}</span> ${maLink(x.id)}</div><button class="b" onclick="ngLink('${esc(x.id)}')">Lier les vidéos cochées</button></div>`).join("")}
 async function ngSearch(){const q=$("#ngq").value.trim();if(!q)return;const r=$("#ngr");r.innerHTML="<p class='mut'>Recherche sur Metal Archives…</p>";
-  try{const c=await post("/api/search",{query:q});ng.res=c.length?ngCands(c):"<p class='mut'>Aucun résultat.</p>"}catch(e){ng.res=""}
+  try{const c=await post("/api/search",{query:q});ng.res=ngManual(q)+(c.length?ngCands(c):"<p class='mut'>Aucun résultat sur Metal Archives.</p>")}catch(e){ng.res=""}
   const e=$("#ngr");if(e)e.innerHTML=ng.res}
 function ngSetId(){const v=$("#ngq").value.trim();if(v)ngLink(v)}
 async function ngLink(mid){const ids=checkedIds("ng");if(!ids.length){toast("Aucune vidéo cochée",true);return}
