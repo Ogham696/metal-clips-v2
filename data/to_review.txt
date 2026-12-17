@@ -603,7 +603,7 @@ fKyohKLwXbE |  | Graceless' ferociously crushing albums now available with bonus
 # Deitus 'Voyeur' Ft. Toni Coe-Brooker (Official Music Video)   [Candlelight]
 Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 
-## À confirmer (24895 vidéos, 11274 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (24896 vidéos, 11274 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # TROOPERS (81 vidéos) :
 #    3540454407  Germany  Heavy/Thrash Metal/Punk/Oi!  [Active, 1982-present]
 # THE OCEAN (78 vidéos) :
@@ -2003,7 +2003,9 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # The Gloom In The Corner (19 vidéos)
 # OU (19 vidéos)
 
-## Vidéos ignorées automatiquement (95758) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (96031) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         OUT NOW - THE GHOST OF WHAT WE KNEW #newmusic #metalfans #metal #romanianmusic   [RedMotion]  unbidLzbSXI
+# short         WISCONSIN METAL 🗣🗣 #metal #metalcore #metalfans #metalmusic #breakdown #heavymetal #moshpit #music   [Surefire]  XI2dCqOPUnM
 # short         When I hear heavy music in the car next to me 👀   [The Circle Pit]  fflIOeuTuQ8
 # short         BIG YOGURT "NUTCRACKER CBT" OUT NOW!   [SLAM WORLDWIDE]  rcWZTUJAEpo
 # short         Numetalheads unite!💜 #metalfans   [Pentastone]  gIqtqCPjVGw
@@ -2024,6 +2026,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Vihilija - Limbus! второй сингл с предстоящего альбома Liber Heretica I: Limbus. Заце...   [Vihilija]  qf2eLuPLBjk
 # short         We are going on tour with Apocalyptica again in 2027!   [The HU]  C4PtaaXjHck
 # album complet Karner - Zebrest:Zintrest (Full Album Premiere)   [Black Metal Promotion]  RowSoMgELZY
+# short         NEW LIVE SESSION IS OUT  #metal  #deathmetal #metalmusic   [INDICIBLE]  7Ah6XilUK6k
 # short         Beth De Araújoon discovering Mason Reeves at a farmers market. JOSEPHINE is only in theaters now.   [SUMERIAN]  ycXyCFDkG8I
 # short         TERMINAL DECAY "KAGAMI: THE CRIMSON OBSESSION" OUT NOW!   [SLAM WORLDWIDE]  yPVc8no1AKQ
 # short         We’re never growing up    [LIVING DEAD GIRL OFFICIAL]  2U4_IdxH9y8
@@ -2038,6 +2041,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Weight Of The Crown  #powermetal #lyricvideo   [Scarlet Records]  xr_m9OD7lY4
 # short         Who Needs Jingle Bells When You Have Drums? (Day 16/25)   [Majestica]  -D6tbFngh-4
 # short         ARCH ENEMY - TO THE LAST BREATH HITS 4 MILLION VIEWS   [Arch Enemy]  iOA-fad5Ns0
+# short         The Crimson Seal is OUT NOW! #melodicmetalcore #wrecklessshadow #thecrimsonseal   [Wreckless Shadow Official]  of-k1qyCWmE
 # short         7 студзеня выходзіць Irritum   [Vihilija]  -Ob_5JXhUtE
 # short         Kanonenfieber - Kampf und Sturm   [Kanonenfieber]  UaTFvVZtZsw
 # short         THIS IS CRAAAAAZY   [Never Obey Again]  LKQHr3EQQ9Y
@@ -2052,6 +2056,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Julia Elenoir 5RAND - #Metal   [5RAND Metal Band]  VQAXP1W-CKU
 # short         Слухайце «Limbus» ад Vihilija! Гэта другi крок да альбома Liber Heretica I: Limbus. Т...   [Vihilija]  fPn2xxL8Dpc
 # short         EHH XMAS XTRAVAGANZA 2026   [Machine Head]  ePBayN8MIno
+# short         BURN IT ALL DOWN #metal #metalcore #metalfans #metalmusic #heavymetalsongs #rock #hardcore #newmusic   [Surefire]  nocSx-AW2xE
 # short         turbulence 🌀 off dreams on algorithms   [ESCUELA GRIND]  rdFa--q9Df0
 # short         2000+ Guitar Backing Tracks 🎸 | Pick a Track & Start Jamming! #Shorts #guitar   [Pier Gonella Jam]  UFX7YN7e1Bk
 # short         PRXFANITY "ESCLAVO" OUT NOW!   [SLAM WORLDWIDE]  LqpC1CTdaEM
@@ -2061,6 +2066,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Toronto. April 7. Rebel. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  33JPYFQHRzA
 # album complet Anne Tapt - A Gentle Glow (Full Album - Ambient Black Metal)   [NATURMACHT]  d8WzCnsgBAw
 # short         We released our third studio album this year! Do you have a favorite song from HUN?   [The HU]  GV1ktPCkAnM
+# short         A live session is coming - INDICIBLE   [INDICIBLE]  T627HVtGCAo
 # short         When Hatred Takes Shape: Solitary's Vow of Retaliation #shorts   [Solitary Thrash Metal]  93_uom0yvNA
 # short         ESHTADUR - Soy Real #deathmetal  #extrememetal #youtubeshorts #shorts   [ROCKSHOTS Records]  kOC4Qo8oHr8
 # short         Thunder Inside #rock #live #newmusic #metal #heavymetal   [Revengin Official]  Vv3GgpSncZY
@@ -2069,6 +2075,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         ‘End of You' - Poppy, Amy Lee, & Courtney LaPlante - GRAMMYs® Best Metal Performance Nominee 🖤   [SUMERIAN]  g6k4ggWRZyM
 # short         Dymna Lotva at Zobens un Lemess   [Dymna Lotva]  gY-aeeFKYbw
 # short         "Out Of Place" - Keep Close #rock #hardrock #metal #metalcore #alternative #alt #emo #livemusic   [The Artery Foundation]  5BmkSTafRnE
+# short         ON THE GUILLOTINE 🗣 #metal #metalcore #metalfans #heavymetalsongs #moshpit #breakdowns #headbang   [Surefire]  lGJSwFWKqn8
 # short         Is Bad Future the next big Nu-metal band? #shorts   [Lawnchair Youth]  R_ZaWO5wfeo
 # short         💀COLLIDE💀 #metal #metalfans #femalevocals #heavymetalsongs   [Sailor Hunter Official]  rmGsccPHF2o
 # short         Guitarist, songwriter and sonic architect. Matias! 🤘 #Stratovarius #Powermetal #Metal   [Stratovarius Official]  fblYacNUE_U
@@ -2105,6 +2112,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Welcome Nico Pedrali on drums!   [Atlas Pain]  pZ45cxBNXVc
 # short         We are Vihilija from Minsk. Our new single "Limbus" is live - the second release from...   [Vihilija]  YK10Mx3Rebs
 # short         My soul needs winter forest and Atmospheric Metal. What about you? #atmosphericblackmetal #winter   [Withered Land & Olga Kann]  rydcH6NSPAI
+# short         THE WAIT IS ALMOST OVER! 🔥🔥🔥'The Crimson Seal' Official Music Video drops TOMORROW at 5pm IST   [Wreckless Shadow Official]  mrWO02lUiM4
 # short         Organizers be like   [Eternal Returns]  XHLJusYVMfI
 # short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  FDIAWKaLp6Q
 # short         When Distortion Becomes Transcendence | De l’Abîme Naît l’Aube   [De l'Abîme Naît l'Aube]  qm0Few_UzB0
@@ -2131,6 +2139,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         KINGCROWN - Back To The 80's #powermetal  #heavymetal #youtubeshorts #shorts   [ROCKSHOTS Records]  LmHytXyD2MA
 # short         POV: you finally found something in metalcore that feels fresh🕯️ #deadlands #savior #newmusic #pov   [Deadlands]  CYQSv4hkDSc
 # short         Drum tracking is completed for “Gishbargal” ⚔️ #blackmetal   [Epikoros]  _goDcAesf8g
+# short         OUT NOW - THE GHOST OF WHAT WE KNEW #newmusic #metalfans #metal   [RedMotion]  jXzEh_dVP_w
 # short         Ando San + Fred Durst = iconic👏 'Bounce (ft. Fred Durst) - Ando San out now!🔥   [SUMERIAN]  IkXCd4pk1jU
 # short         Привет! Мы группа Vihilija из Минска. «Limbus» - второй сингл с предстоящего альбома ...   [Vihilija]  sD8ltQFN5ac
 # short         Texas Deathcore You Probably Haven't Heard Yet.  #deathcore #undergroundmusic #heavy #metal   [Of The Fallen]  LaaAxfEVYkw
@@ -2163,6 +2172,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Слухайце «Limbus» ад Vihilija! Гэта другi крок да альбома Liber Heretica I: Limbus. Т...   [Vihilija]  kcygKHXy7Ak
 # short         Гурт Vihilija прадстаўляе другi сінгл з будучага альбома Liber Heretica I: Limbus - «...   [Vihilija]  fmE3Rl6fNms
 # short         Привет! Мы группа Vihilija из Минска. «Limbus» - второй сингл с предстоящего альбома ...   [Vihilija]  wPX7cxY1Xwg
+# short         MILWAUKEE METALCORE 🔥 #metal #metalcore #music #metalhead #deathcore #breakdown #band #mosh #moshpit   [Surefire]  cXTrfJk2QTE
 # short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  6lOkUeuBu5o
 # short         Support your Local bands #metalfans   [Pentastone]  V3qV8ePHoUo
 # short         Blackened Death Metal fan?   [The Circle Pit]  AisjchNZzrA
@@ -2192,6 +2202,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         NAILGVN "CLEANSE THE EARTH" OUT NOW!   [SLAM WORLDWIDE]  o4l3sx188OM
 # short         😍 thanks for all the love on ‘Metamorphosis’ it’s finally out 🖤   [Cassyette]  8T4Jt1u1-Ks
 # short         We never get tired of performing this classic for you ❤️‍🔥 #induction #powermetal #metalvocals   [INDUCTION]  3lWPDReOQgQ
+# short         CAN I GET A HELL YEAH? #hardcore #metalcore #,deathcore #moshpit #breakdown #newmusic #metal  #music   [Surefire]  VWhBwfpazbQ
 # short         Album Release Party #progmetal #progressivemetal #progressiverock #progmetal #livemusic   [Knim]  c8n89nRk6Is
 # short         Regensburg 2026   [DOROSCHANNEL]  3bhsCxu7_dk
 # album complet Eternal Spells - katabasis (Full Album)   [Atmospheric Black Metal Albums]  nUPfiouwAEs
@@ -2218,6 +2229,8 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Can you pronounce our names correctly? #powermetal #dragonforce #heavymetal   [DragonForce]  1j6Wf8ECgDo
 # short         Follow me on Instagram   [CrownTheEmpire]  AS3WFx5wOc0
 # short         Don't Sleep on Underground Deathcore 😤 #deathcor #deathcore  #meta #metal   [Of The Fallen]  JklXNU7igdM
+# teaser        Wreckless Shadow - The Crimson Seal (Teaser)    [Wreckless Shadow Official]  esSUPuwABvY
+# short         OUT NOW - THE GHOST OF WHAT WE KNEW   [RedMotion]  G74s3_RIUc0
 # short         Novelty - Remorse | Out Now   [Novelty]  KlWLI_sHRsI
 # short         BANG YOUR HEAD TO THIS! | SOLITARY – I Will Not Tolerate (Official Video) #Shorts   [Solitary Thrash Metal]  4J5riS78JTg
 # short         VICTORIA K - Incubus #gothicmetal #femalefrontedmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  faLnckUumkc
@@ -2241,6 +2254,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         OPERATION C*NT DESTROYER "WEAPONS OF A*S DESTRUCTION" OUT NOW!   [SLAM WORLDWIDE]  kr0oDZzRZSY
 # short         Death kisses your eyes   [Dymna Lotva]  4PqXs_gjcfw
 # coulisses     MIMORIUM – The Ritual of Low Frequencies | Behind The Scenes   [Mimorium Official]  gZkc0NR47Do
+# short         HAWK TUAH - GUILLOTINE  OUT NOW #metal #metalcore #deathcore #metalhead #music #band #violence #core   [Surefire]  G567tqlsRVc
 # short         Black Metal long sleeves - Withered Land band #metalmerch #metalhead #metalheads #blackmetal   [Withered Land & Olga Kann]  hvU8iQYzonM
 # short         we created a band about beer   [Hangover in Minsk]  umoowB11ukA
 # short         LORD-SHOP.de   [Lord Of The Lost]  U7n5CxM_8vA
@@ -2251,6 +2265,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Зацените «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretica I: ...   [Vihilija]  mEyBmkArmmQ
 # short         Слухайце новы трэк «Limbus» ад Vihilija! другi сінгл да альбома Liber Heretica I: Lim...   [Vihilija]  rzT217RJCk4
 # short         COLLIDE ON CD NOW 🔥 💿 https://elasticstage.com/sailorhunter/releases/collide-albumWatch   [Sailor Hunter Official]  YWXfiu_pe9k
+# short         GUILLOTINE - OUT NOW #deathcore #metal #metalhead #metalcore #music #band #breakdown #newmusic   [Surefire]  aOpXRfnBFSs
 # short         Sailor Hunter – COLLIDE | CD Promo | Get the Debut Album   [Sailor Hunter Official]  8sOPu-O374o
 # short         "Limbus" by Vihilija is live on all platforms! The second single leading up to Liber ...   [Vihilija]  OaBsrcZgeKE
 # coulisses     Slaughter Sisters - Rise Again Making Of #deathmetal   [Slaughter Sisters]  StHK8AYtQPM
@@ -2269,7 +2284,9 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Which name is your favorite? Rent or buy BUTTHOLE SURFERS: THE HOLE TRUTH AND NOTHING BUTT now. 🎸   [SUMERIAN]  v25sOUotOMY
 # short         @VENUESofficial - 'SHEEN' OUT NOW 🔥   [Arising Empire]  6aypuheeiX8
 # short         Es ist soweit!   [DIE APOKALYPTISCHEN REITER]  XM9yybVUWog
+# short         It's really that simple #meme #viral #wow #satisfying #metal #metalcore #deathcore # #memecore   [Surefire]  u21YPOQ6YpI
 # short         LIVE HIGHLIGHT für Januar @ballroomhamburg2364  BIRTHDAY BASH am 09.01.27!!!   [GODSNAKE]  jYBhCfi7T2s
+# short         Losing. Your. Self. #metal #rock #music   [RedMotion]  klBsCiXNgX4
 # short         Image Of The Serpent 🐍 (2016)   [SUICIDAL ANGELS]  QhH1D-7OZBQ
 # short         Our Mirjam doing her thing. ✨🎹 #newmusic   [ILLUMISHADE]  Y6uH2CqbCl8
 # short         Tickets for our North American Tour 2027 are on sale now. Let's get some cello-metal action! 😎   [Apocalyptica]  XA-efDHX17E
@@ -2287,20 +2304,3 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         What inspired us to write a song about the legendary Viking Berserker?  Pär reveals all! 🤘   [Sabaton]  53T-Bueoe4Q
 # annonce       Normal metal band vs. Grailknights - Concert announcement   [Grailknights Official]  Bg-YXY-EaRA
 # album complet Wintergrau -  Der Himmel über dem Land zwischen den zwei Meeren (Full Album)   [Atmospheric Black Metal Albums]  L9U8r5DGgOI
-# short         Gracing the stage with blasphemy 🔥 #behemoth   [Behemoth]  rGOTd27RcPk
-# coulisses     The mood of the song. On screen 🔥SEVEN KINGDOMS - Behind The Scenes   [Reigning Phoenix Music]  T1rKWUt93Kc
-# short         What a magical night at CLUB SUPERNOVA! 🪩⭐️ New Diamante album SUPERNOVA - Jan 8th💙✨   [SUMERIAN]  t1GI7-6bJfs
-# interview     Josephine (2026) | Salma Hayek Pinault Interviews Director Beth de Araújo   [SUMERIAN]  qkYbjFJnx0U
-# short         @ACCVSED - 'Hollow Spine' OUT NOW ❌   [Arising Empire]  RFcwPzRr4mM
-# short         MAVIS launched pre-orders for their new album CHRYSALIS! #metalcore #newalbum   [Arising Empire]  8B55Mq9_dfY
-# short         Hit em with the razzle dazzle   [CrownTheEmpire]  KRzD7YB8ZKU
-# short         CAN YOU FEEL THAT CHUG IN YOUR GUTS? | SOLITARY – Live Belfast 2024 #Shorts   [Solitary Thrash Metal]  UUu4tXEA7K0
-# short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  zrMu8Q1SC_g
-# short         The best soundtrack for Geminides meteor shower   [Dymna Lotva]  23GAYxYYeDA
-# short         Alfonzetti - "Going For The Kill" (YT Shorts)   [Frontiers Music srl]  B-EN-Mp3-L0
-# short         Thy Despair to release new official clip 18.12.2026  #gothicmetal #symphonicmetal #goth #darkmetal   [Thy Despair]  veo4BBm4UBw
-# short         The new official clip is coming on 18th December   [Thy Despair]  EEx0n1Lo7wk
-# short         Any fans of Melodic Atmospheric Black Metal? #atmosphericblackmetal #melodicmetal #metalband   [Withered Land & Olga Kann]  pI7LYd-obsc
-# short         Archon Angel - "Bloodline"  (YT Shorts)   [Frontiers Music srl]  TfZqD9XLzGs
-# short         ’A Christmas Story’ with Joel and Tommy! (Day 11/25)   [Majestica]  bRdeqR4IXj8
-# coulisses     Dissonance, layer by layer 🎥 SEVEN KINGDOMS - Behind The Scenes   [Reigning Phoenix Music]  Of9JAI4dA3k
