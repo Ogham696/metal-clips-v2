@@ -1,6 +1,7 @@
 """Lecture du titre d'une vidéo YouTube : groupe, titre de la chanson, type de vidéo, vidéos à ignorer."""
 import html
 import re
+from pathlib import Path
 
 # groupes de parenthèses / crochets qui ne font pas partie du titre (« (Official Video) », « [4K] »…)
 NOISE = re.compile(
@@ -112,9 +113,75 @@ def colon_split(t, channel=""):
     return left, right
 
 
+# ---------------------------------------------------------------- règles propres à une chaîne (input/regles_chaines.txt)
+RULES_FILE = Path(__file__).resolve().parent.parent / "input" / "regles_chaines.txt"
+_RULES = {"mtime": None, "rules": []}
+
+
+def _chan_key(s):
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", (s or "").lower())).strip()
+
+
+def channel_rules():
+    """Lignes « chaîne | action | valeur » (rechargées si le fichier change). Une ligne invalide est ignorée."""
+    try:
+        mt = RULES_FILE.stat().st_mtime
+    except OSError:
+        _RULES.update(mtime=None, rules=[])
+        return _RULES["rules"]
+    if _RULES["mtime"] != mt:
+        rules = []
+        for line in RULES_FILE.read_text(encoding="utf-8-sig").splitlines():
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            p = [x.strip() for x in line.split("|", 2)]
+            if len(p) < 3 or not p[0] or not p[2]:
+                continue
+            act, val = p[1].lower(), p[2]
+            if act == "regex":
+                pat, _, rep = val.partition("=>")
+                try:
+                    val = (re.compile(pat.strip(), re.I), rep.strip())
+                except re.error:
+                    continue
+            elif act not in ("supprimer", "fin", "debut", "apres"):
+                continue
+            rules.append(("*" if p[0] == "*" else _chan_key(p[0]), act, val))
+        _RULES.update(mtime=mt, rules=rules)
+    return _RULES["rules"]
+
+
+def apply_channel_rules(title, channel):
+    """Nettoie le titre brut selon les règles de sa chaîne (ex. AFM Records ajoute « // » à la fin de ses titres)."""
+    rules = channel_rules()
+    if not rules:
+        return title
+    ck = _chan_key(channel)
+    for who, act, val in rules:
+        if who != "*" and who != ck:
+            continue
+        if act == "supprimer":
+            title = title.replace(val, " ")
+        elif act == "fin":
+            while title.rstrip().endswith(val):
+                title = title.rstrip()[: -len(val)]
+        elif act == "debut":
+            while title.lstrip().startswith(val):
+                title = title.lstrip()[len(val):]
+        elif act == "apres":
+            i = title.find(val)
+            if i > 0:
+                title = title[:i]
+        elif act == "regex":
+            title = val[0].sub(val[1], title)
+        title = re.sub(r"\s+", " ", title).strip()
+    return title
+
+
 def analyze(title, channel="", band_channel=False, band_name=""):
     """-> dict(band, song, feat, kind, ignore, status)  ;  status : ok | review | ignored"""
-    raw = strip_symbols(html.unescape(title or ""))
+    raw = strip_symbols(apply_channel_rules(html.unescape(title or ""), channel))
     low = raw.lower()
     kind, ignore = detect_kind(low), detect_ignore(low)
     t = raw
