@@ -603,7 +603,7 @@ fKyohKLwXbE |  | Graceless' ferociously crushing albums now available with bonus
 # Deitus 'Voyeur' Ft. Toni Coe-Brooker (Official Music Video)   [Candlelight]
 Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 
-## À confirmer (24908 vidéos, 11274 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (24804 vidéos, 11270 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # TROOPERS (81 vidéos) :
 #    3540454407  Germany  Heavy/Thrash Metal/Punk/Oi!  [Active, 1982-present]
 # THE OCEAN (78 vidéos) :
@@ -649,8 +649,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    123292  Mexico  Melodic Death Metal  [Active, N/A]
 # Marty Friedman (42 vidéos) :
 #    1682  United States  Progressive Rock/Metal, Shred  [Active, 1987-present]
-# DEEP PURPLE (42 vidéos) :
-#    1178  United Kingdom  Heavy Metal/Hard Rock  [Active, 1967-1968 (as Roundabout), 1968-1976, 1984-present]
 # Grayscale (42 vidéos) :
 #    5227  Finland  Gothic Metal  [Split-up, 2000-2004]
 # Ildjarn (41 vidéos) :
@@ -696,8 +694,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540336835  Finland  Death/Doom/Sludge Metal  [Active, 2008-present]
 # TOMBS (32 vidéos) :
 #    3540372249  United States  Black/Post-Metal  [Active, 2007-present]
-# EKTOMORF (31 vidéos) :
-#    3540481693  Hungary  Nu-Metal, Groove Metal/Hardcore  [Active, 1993-present]
 # CRIPPLE BASTARDS (30 vidéos) :
 #    3540391015  Italy  Noisecore (early); Grindcore (later)  [Active, 1987-1988 (as Grimcorpses), 1988-present]
 # The Kindred (30 vidéos) :
@@ -720,8 +716,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540539198  Germany  Heavy Metal  [Active, 1994-1998, 2013-present]
 # THE PROPHECY 23 (27 vidéos) :
 #    85158  Germany  Thrash Metal  [Active, 2001-present]
-# Vulvodynia (27 vidéos) :
-#    3540381723  South Africa  Deathcore/Brutal Death Metal  [Active, 2014-present]
 # TESSERACT (27 vidéos) :
 #    9432  Ukraine  Death Metal  [Split-up, 1991-1996, 1999-2007]
 # BLOODBOUND (26 vidéos) :
@@ -1598,10 +1592,17 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540579098  United States  Speed/Thrash Metal  [Active, 2022-2025 (as Norman Invasion), 2025-present]
 #    1323  Germany  Thrash Metal (early); Groove/Thrash Metal (later)  [Active, 1986-1996, 2001-2004, 2004-2008 (as Scartribe), 2008-present]
 #    3540498761  United States  Thrash Metal  [Split-up, N/A]
+# DARK TRANQUILLITY (10 vidéos) :
+#    8  Sweden  Melodic Death Metal  [Active, 1989-1991 (as Septic Broiler), 1991-present]
+# WARBRINGER (10 vidéos) :
+#    30481  Italy  Epic Heavy Metal  [Changed name, 2003-2011, 2011-present (as Bringer of War)]
+#    53989  United States  Thrash Metal  [Active, 2004 (as Onslaught), 2004-present]
+# Dying Fetus (10 vidéos) :
+#    45  United States  Brutal Death Metal/Grindcore  [Active, 1991-present]
 
 ## Vidéos confirmées par chanson : 31493
 
-## Groupes introuvables sur Metal Archives (12320) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (12311) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -2003,7 +2004,8 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # The Gloom In The Corner (19 vidéos)
 # OU (19 vidéos)
 
-## Vidéos ignorées automatiquement (96184) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (96185) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         Kubika - Not You, Not Me ‼️/ OUT NOW!   [Art Gates Records]  3ARYIgxMT_g
 # album complet Артилерийскиятъ огънь - Древните Учения на Кръвта (Full Album)   [Atmospheric Black Metal Albums]  k81NbjnhGoA
 # short         OUT NOW - THE GHOST OF WHAT WE KNEW #newmusic #metalfans #metal #romanianmusic   [RedMotion]  unbidLzbSXI
 # short         WISCONSIN METAL 🗣🗣 #metal #metalcore #metalfans #metalmusic #breakdown #heavymetal #moshpit #music   [Surefire]  XI2dCqOPUnM
@@ -2303,4 +2305,3 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         for fans nirvana and deftones #grunge #shoegaze   [PlasticSkin]  x2t95waQRrc
 # short         GTA 6 Now Lets You Play in Metal Band! #gta6 #gta #metal   [DragonForce]  GKjiFGB9zVg
 # short         What inspired us to write a song about the legendary Viking Berserker?  Pär reveals all! 🤘   [Sabaton]  53T-Bueoe4Q
-# annonce       Normal metal band vs. Grailknights - Concert announcement   [Grailknights Official]  Bg-YXY-EaRA
