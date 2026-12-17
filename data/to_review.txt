@@ -603,7 +603,7 @@ fKyohKLwXbE |  | Graceless' ferociously crushing albums now available with bonus
 # Deitus 'Voyeur' Ft. Toni Coe-Brooker (Official Music Video)   [Candlelight]
 Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 
-## À confirmer (24807 vidéos, 11270 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (24782 vidéos, 11268 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # TROOPERS (81 vidéos) :
 #    3540454407  Germany  Heavy/Thrash Metal/Punk/Oi!  [Active, 1982-present]
 # THE OCEAN (78 vidéos) :
@@ -795,8 +795,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    45088  Ukraine  Avant-garde Death Metal  [Changed name, 1992 (as Temptation), 1992-1997, 1997-? (as Graal)]
 #    19388  United States  Death/Thrash Metal  [Split-up, 1990-?]
 #    3540527041  Japan  Metalcore  [Changed name, 1997-2001, 2001-2004 (as Days of Oblivion)]
-# MANEGARM (22 vidéos) :
-#    985  Sweden  Black/Folk/Viking Metal  [Active, 1995 (as Antikrist), 1995-present]
 # SERIOUS BLACK (22 vidéos) :
 #    3540391171  International  Power Metal  [Active, 2014-present]
 # LOCRIAN (22 vidéos) :
@@ -1599,6 +1597,8 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    53989  United States  Thrash Metal  [Active, 2004 (as Onslaught), 2004-present]
 # Dying Fetus (10 vidéos) :
 #    45  United States  Brutal Death Metal/Grindcore  [Active, 1991-present]
+# PYOGENESIS (10 vidéos) :
+#    1149  Germany  Doom/Death Metal (early); Gothic Metal, Alternative Rock/Punk (later)  [Active, 1989-1991 (as Immortal Hate), 1991-2007, 2014-present]
 
 ## Vidéos confirmées par chanson : 31496
 
@@ -2004,7 +2004,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # The Gloom In The Corner (19 vidéos)
 # OU (19 vidéos)
 
-## Vidéos ignorées automatiquement (96198) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (96203) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         The story behind the song KARMA’S A BITCH, from STORM FORCE.   [BraveWords Records]  nDF3Twg_VlE
 # short         METATRONE - Fuori Dal Tempio #powermetal #christianmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  j-1_SiIjnCk
 # short         Swathe - The Tender Lie of Spring out now!   [The Circle Pit]  qc7zdzrNKsk
