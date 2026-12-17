@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (2769)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (2770)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Brake Plays with Russell Crowe in Australia   [Better Noise Music]
 IBxYaG4Kjww |  | Brake Plays with Russell Crowe in Australia |
 # 10 Questions With The Crimson Armada    [Lawnchair Youth]
@@ -78,6 +78,8 @@ rb4hNPx3bm8 |  | PSYCHOTIC BEATING- Murder Is the Final Language-☠(𝐓𝐑�
 Rb_uWmT2Wnw |  | GREG FRASER “O Canada” Guitar Instrumental from STORM FORCE & BRIGHTON ROCK |
 # Record Shopping with Jordan Pundik of New Found Glory at Grimey's in Nashville   [Pure Noise Records]
 BlfWTjp-IWQ |  | Record Shopping with Jordan Pundik of New Found Glory at Grimey's in Nashville |
+# Saint Gore   [letanista]
+e-paGkirDdg |  | Saint Gore |
 # Record Shopping with Alex Melton at Grimeys in Nashville   [Pure Noise Records]
 SfXKl0bvwq4 |  | Record Shopping with Alex Melton at Grimeys in Nashville |
 # Royal Sorrow "Release Your Shadow" One-Take Drum Playthrough   [InsideOutMusicTV]
@@ -600,10 +602,8 @@ E9hiJMS6v-I |  | Mikael Åkerfeldt on the 'Morningrise' Writing Process #Opeth |
 WUd84NtoUHk |  | The NOISE June 2023 Edition |
 # Graceless' ferociously crushing albums now available with bonus tracks ! Absolute Power !!   [LISTENABLE RECORDS]
 fKyohKLwXbE |  | Graceless' ferociously crushing albums now available with bonus tracks ! Absolute Power !! |
-# Deitus 'Voyeur' Ft. Toni Coe-Brooker (Official Music Video)   [Candlelight]
-Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 
-## À confirmer (24782 vidéos, 11268 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (24691 vidéos, 11259 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # TROOPERS (81 vidéos) :
 #    3540454407  Germany  Heavy/Thrash Metal/Punk/Oi!  [Active, 1982-present]
 # THE OCEAN (78 vidéos) :
@@ -726,11 +726,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    43656  Spain  Heavy Metal  [Split-up, 2002-2005]
 # BEAR (25 vidéos) :
 #    3540548125  Poland  Black Metal  [Active, N/A]
-# FIREWIND (25 vidéos) :
-#    2025  Greece  Heavy/Power Metal  [Active, 1998-present]
-#    3540475979  Sweden  Heavy Metal  [Split-up, N/A]
-# EVERGREY (25 vidéos) :
-#    1388  Sweden  Progressive/Power Metal  [Active, 1993-present]
 # GUS G. (25 vidéos) :
 #    73525  Greece  Heavy Metal/Hard Rock/Shred  [Active, 2001, 2013-present]
 # Forevermore (25 vidéos) :
@@ -986,8 +981,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Decayer (16 vidéos) :
 #    3540344509  Sweden  Black Metal  [Split-up, 2010-2013]
 #    55478  Ireland  Death/Doom Metal  [Split-up, 2001-2011]
-# FEUERSCHWANZ (16 vidéos) :
-#    3540470153  Germany  Medieval Folk (early); Folk Metal/Rock (later)  [Active, 2004-present]
 # ORTHODOX (16 vidéos) :
 #    101717  Czechia  Thrash/Death Metal  [Unknown, 2001-?]
 #    32093  Italy  Death/Thrash Metal  [Split-up, 1991-1996, 2005-2011]
@@ -1599,10 +1592,16 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    45  United States  Brutal Death Metal/Grindcore  [Active, 1991-present]
 # PYOGENESIS (10 vidéos) :
 #    1149  Germany  Doom/Death Metal (early); Gothic Metal, Alternative Rock/Punk (later)  [Active, 1989-1991 (as Immortal Hate), 1991-2007, 2014-present]
+# Wolf Jaw (10 vidéos) :
+#    3540511356  Norway  Sludge Metal  [Active, 2017-present]
+# Defeater (10 vidéos) :
+#    3540426167  Chile  Speed Metal  [Split-up, 2016-?]
+# KORPIKLAANI (10 vidéos) :
+#    17431  Finland  Folk Metal  [Active, 1993-1997 (as Shamaani Duo), 1997-2000 (as Shaman), 2001-2003 (as Shaman), 2003-present]
 
-## Vidéos confirmées par chanson : 31496
+## Vidéos confirmées par chanson : 31498
 
-## Groupes introuvables sur Metal Archives (12313) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (12309) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -1631,7 +1630,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Bearings (66 vidéos)
 # Eidola (66 vidéos)
 # FOR THE FALLEN DREAMS (65 vidéos)
-# Fit For A King (64 vidéos)
 # Like Moths To Flames (64 vidéos)
 # We Came As Romans (63 vidéos)
 # As It Is (63 vidéos)
@@ -1679,7 +1677,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Handguns (47 vidéos)
 # gimmick. (46 vidéos)
 # Galactic Empire (46 vidéos)
-# Chunk! No, Captain Chunk! (46 vidéos)
 # The Seafloor Cinema (45 vidéos)
 # SUICIDE SILENCE (45 vidéos)
 # Dave Hause (45 vidéos)
@@ -1824,7 +1821,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # ELECTRIC CALLBOY (28 vidéos)
 # VENUES (27 vidéos)
 # LONG DISTANCE CALLING (27 vidéos)
-# Kublai Khan TX (27 vidéos)
 # Carpool Tunnel (27 vidéos)
 # Kingsmen (27 vidéos)
 # Danny Elfman (27 vidéos)
@@ -2003,8 +1999,11 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # GHOST IRIS (19 vidéos)
 # The Gloom In The Corner (19 vidéos)
 # OU (19 vidéos)
+# MONKEY3 (19 vidéos)
+# Adna (19 vidéos)
+# Kill The Kong (19 vidéos)
 
-## Vidéos ignorées automatiquement (96203) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (96445) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         The story behind the song KARMA’S A BITCH, from STORM FORCE.   [BraveWords Records]  nDF3Twg_VlE
 # short         METATRONE - Fuori Dal Tempio #powermetal #christianmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  j-1_SiIjnCk
 # short         Swathe - The Tender Lie of Spring out now!   [The Circle Pit]  qc7zdzrNKsk
@@ -2102,6 +2101,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Texas Deathcore for Fans of the MySpace Era   [Of The Fallen]  YtD3kB0xvYE
 # short         Cheaper than therapy…   [DOMINUM]  6Yo3lDW9wlo
 # short         Europe! Come celebrate 20 Years Of Torment with us next year. 🥳   [Revocation]  frz8MPhxfYY
+# short         Check out “Shadows” by Detained #metal #metalcore #guitar #music   [detainedband]  aY3YQ_097EM
 # short         For we don't know what beasts the night dreams. 'If Not Now, When' - Imminence⚔️   [SUMERIAN]  9pHzeJ9RFGQ
 # short         A message from John Trivium: give the gift of live music this holiday season 🎁   [Trivium]  lmXb10YATKw
 # short         Is that a drill on the guitar?!   [DUST↯BOLT ]  9pqt7-wY8P4
@@ -2148,6 +2148,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Halfway through our LATAM tour & feeling love everywhere we’ve been lucky enough to play so far ❤️   [Sleeping With Sirens]  lN0Ii0lU23g
 # short         THIS IS WHY WE LOVE THRASH! | SOLITARY – Live Belfast 2024 #Shorts   [Solitary Thrash Metal]  akJA3ZjFX5U
 # short         Sylvania - Vivo en tu Memoria (One Take Cover) ✨// YA DISPONIBLE   [Art Gates Records]  9gNexE-T5eM
+# short         Detained - “Shadows” #metal #metalcore #drums #drummer #band   [detainedband]  AI_CjjeUQuI
 # short         Andrew Metal drum solo 5RAND - #Metal   [5RAND Metal Band]  A_eWZ8sM84U
 # short         Eyesick's Signature Drumsticks from Scorpion Percussion are available now!!!   [TheConvalescence Official]  IZmqq1Gq43w
 # short         𝐎𝐍𝐄 𝐁𝐄𝐀𝐓 𝐅𝐑𝐎𝐌 𝐂𝐀𝐋𝐌, 𝐎𝐍𝐄 𝐂𝐑𝐀𝐂𝐊 𝐅𝐑𝐎𝐌 𝐖𝐈𝐃𝐄 out now #melodicdeathmetal  #deathmetal  #metalmusic   [LEACH]  iqtb3MnrY-Q
@@ -2193,6 +2194,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Support your Local bands #metalfans   [Pentastone]  V3qV8ePHoUo
 # short         Blackened Death Metal fan?   [The Circle Pit]  AisjchNZzrA
 # short         Brazil… we have arrived. See you tonight 🇧🇷 #sleepingwithsirens #sws #ontour   [Sleeping With Sirens]  5cARW3HpzLg
+# short         The shadows surround me, they say my name… I won’t let them win this twisted game… #metal #metalcore   [detainedband]  RXKrIJsFuOs
 # short         New York. April 4. Terminal 5. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  H8IFVD8OwVE
 # short         ANERIUM "GASLIGHTER" (FT. DAMONTEAL HARRIS OF PEELINGFLESH) OUT NOW!   [SLAM WORLDWIDE]  F-ih3KEhxq0
 # short         SECRET RULE - Labyrinth  #modernmetal #femalefrontedmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  pxZXHDJlO2Q
@@ -2230,6 +2232,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  ViWukzgH8Fk
 # short         still searching for my anti-AI-slop baddies, where you at?   [Sanctify Her]  RWW9Wb-L7KY
 # short         Vihilija here! "Limbus" is out now - the lead single from Liber Heretica I: Limbus. S...   [Vihilija]  d-ykD7NyOjA
+# short         “Shadows” #metal #music #hardcore #metalcore   [detainedband]  CQkRtcE8dKM
 # short         why does your engine sound weird?   [The Circle Pit]  Ta-ESJom_HI
 # short         Is it working?   [Never Obey Again]  P-E9iXdhHuY
 # short         Boston. April 3. Roadrunner. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  SEmmYcsembE
@@ -2295,13 +2298,9 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         NEW PLAYTHROUGH! Bass and guitar 🤘   [NERVOSA]  PdYz5QCdtso
 # short         TUMMY HURTS "TOPPING OR SIDE" OUT NOW!   [SLAM WORLDWIDE]  JgIuaC_xLq4
 # short         Good news for our fans across the pond: Elegant Weapons merch is shipping to the UK & Europe! 🤘🔥   [Elegant Weapons Band]  Wrptb2jX-gk
+# coulisses     Some Behind The Scenes Raw Footage of the “Shadows” Music Video #metal #music #newmusic #metalmusic   [detainedband]  MKzmaEA7F4c
+# short         Shadows Music Video Out Now   [detainedband]  bBRW3w5DP7o
 # short         THEIGNS & THRALLS – Songs To Get Drunk To (Acoustic EP) #folkmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  qaD7zRmrvxw
 # short         @icesealedeyes - 'Comfort=)' taken from their new EP 'Tape II: Beyond Wounds' I OUT NOW 🗡️   [Arising Empire]  eTZOVf_BopA
 # short         Which name is your favorite? Rent or buy BUTTHOLE SURFERS: THE HOLE TRUTH AND NOTHING BUTT now. 🎸   [SUMERIAN]  v25sOUotOMY
 # short         @VENUESofficial - 'SHEEN' OUT NOW 🔥   [Arising Empire]  6aypuheeiX8
-# short         Es ist soweit!   [DIE APOKALYPTISCHEN REITER]  XM9yybVUWog
-# short         It's really that simple #meme #viral #wow #satisfying #metal #metalcore #deathcore # #memecore   [Surefire]  u21YPOQ6YpI
-# short         LIVE HIGHLIGHT für Januar @ballroomhamburg2364  BIRTHDAY BASH am 09.01.27!!!   [GODSNAKE]  jYBhCfi7T2s
-# short         Losing. Your. Self. #metal #rock #music   [RedMotion]  klBsCiXNgX4
-# short         Image Of The Serpent 🐍 (2016)   [SUICIDAL ANGELS]  QhH1D-7OZBQ
-# short         Our Mirjam doing her thing. ✨🎹 #newmusic   [ILLUMISHADE]  Y6uH2CqbCl8
