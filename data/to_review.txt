@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (2764)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (2769)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Brake Plays with Russell Crowe in Australia   [Better Noise Music]
 IBxYaG4Kjww |  | Brake Plays with Russell Crowe in Australia |
 # 10 Questions With The Crimson Armada    [Lawnchair Youth]
@@ -603,7 +603,7 @@ fKyohKLwXbE |  | Graceless' ferociously crushing albums now available with bonus
 # Deitus 'Voyeur' Ft. Toni Coe-Brooker (Official Music Video)   [Candlelight]
 Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 
-## À confirmer (24896 vidéos, 11274 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (24908 vidéos, 11274 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # TROOPERS (81 vidéos) :
 #    3540454407  Germany  Heavy/Thrash Metal/Punk/Oi!  [Active, 1982-present]
 # THE OCEAN (78 vidéos) :
@@ -681,6 +681,8 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540525107  Argentina  Heavy Metal  [Active, 2022-present]
 # Woe, Is Me (35 vidéos) :
 #    3540375442  Belarus  Funeral Doom Metal  [Active, 2007-present]
+# LEAVES' EYES (34 vidéos) :
+#    26706  Germany  Symphonic Metal  [Active, 2003-present]
 # RESOLVE (33 vidéos) :
 #    3540381241  Netherlands  Progressive Metal/Rock  [Split-up, 2010-2018]
 # Sentinels (32 vidéos) :
@@ -694,8 +696,8 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540336835  Finland  Death/Doom/Sludge Metal  [Active, 2008-present]
 # TOMBS (32 vidéos) :
 #    3540372249  United States  Black/Post-Metal  [Active, 2007-present]
-# LEAVES' EYES (31 vidéos) :
-#    26706  Germany  Symphonic Metal  [Active, 2003-present]
+# EKTOMORF (31 vidéos) :
+#    3540481693  Hungary  Nu-Metal, Groove Metal/Hardcore  [Active, 1993-present]
 # CRIPPLE BASTARDS (30 vidéos) :
 #    3540391015  Italy  Noisecore (early); Grindcore (later)  [Active, 1987-1988 (as Grimcorpses), 1988-present]
 # The Kindred (30 vidéos) :
@@ -716,8 +718,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # FM (28 vidéos) :
 #    3540522314  Colombia  Black Metal  [Active, 2004-present, 2004-present]
 #    3540539198  Germany  Heavy Metal  [Active, 1994-1998, 2013-present]
-# EKTOMORF (28 vidéos) :
-#    3540481693  Hungary  Nu-Metal, Groove Metal/Hardcore  [Active, 1993-present]
 # THE PROPHECY 23 (27 vidéos) :
 #    85158  Germany  Thrash Metal  [Active, 2001-present]
 # Vulvodynia (27 vidéos) :
@@ -782,6 +782,8 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3751  United States  Black Metal  [Split-up, 1997-1999 (as Angel's Decay), 1999-?]
 #    62232  United States  Black Metal  [Split-up, N/A]
 #    3540576621  Unknown  Melodic Death Metal  [Split-up, N/A]
+# ELVENKING (23 vidéos) :
+#    387  Italy  Melodic Power/Folk Metal  [Active, 1997-present]
 # After The Burial (23 vidéos) :
 #    101594  United States  Progressive Metalcore/Deathcore/Djent  [Active, 2004-present]
 # Cannibal Corpse (23 vidéos) :
@@ -805,8 +807,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540391171  International  Power Metal  [Active, 2014-present]
 # LOCRIAN (22 vidéos) :
 #    3540506710  United States  Progressive Thrash Metal  [Changed name, 2002-2004, 2004-2016 (as Vektor), 2020-present (as Vektor)]
-# ELVENKING (22 vidéos) :
-#    387  Italy  Melodic Power/Folk Metal  [Active, 1997-present]
 # Inclination (22 vidéos) :
 #    119599  Belgium  Melodic Black/Death Metal  [Split-up, 2006-?]
 # MORS PRINCIPIUM EST (22 vidéos) :
@@ -1013,8 +1013,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Bonfire (16 vidéos) :
 #    3540438386  Colombia  Black/Thrash Metal  [Active, 2015-present]
 #    3540449483  Germany  Melodic Heavy Metal/Hard Rock  [Active, 1972-1986 (as Cacumen), 1986-present]
-# TANKARD (16 vidéos) :
-#    535  Germany  Thrash Metal  [Active, 1982 (as Avenger), 1982-1983 (as Vortex), 1983-present]
 # Alkaloid (16 vidéos) :
 #    3540392807  Germany  Progressive Death Metal  [Active, 2013-present]
 #    117874  Japan  Heavy Metal  [Split-up, 1984-1987, 2001]
@@ -1048,6 +1046,8 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540262806  Greece  Progressive Metal  [Split-up, 1992-?]
 # FAÜLEN (15 vidéos) :
 #    3540299713  Germany  Black Metal  [Split-up, 2009-2013]
+# TANKARD (15 vidéos) :
+#    535  Germany  Thrash Metal  [Active, 1982 (as Avenger), 1982-1983 (as Vortex), 1983-present]
 # KRYPTOS (15 vidéos) :
 #    11936  India  Heavy/Thrash Metal  [Active, 1996-1998 (as 8 on the Richter), 1998-present]
 # THICK (15 vidéos) :
@@ -1240,6 +1240,10 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540556674  Indonesia  Raw Black Metal  [Active, N/A]
 # CALL OF THE VOID (13 vidéos) :
 #    3540457482  Mexico  Death/Doom Metal  [Active, 2018-present]
+# THE NEW BLACK (13 vidéos) :
+#    3540273112  Germany  Southern/Groove Metal  [Active, 2008-present]
+# KISSIN' DYNAMITE (13 vidéos) :
+#    3540258296  Germany  Heavy Metal/Hard Rock  [Active, 2001-2007 (as Blues Kids), 2007-present]
 # ENEMY INSIDE (12 vidéos) :
 #    78545  Austria  Melodic Thrash Metal  [Split-up, 1999-?]
 #    3540402720  Bosnia and Herzegovina  Thrash Metal  [Active, 2005-2008, 2014-present]
@@ -1317,10 +1321,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540493939  United Kingdom  NWOBHM/Heavy Metal/Hard Rock  [Split-up, 1979-1981, 1985]
 # PAURA (12 vidéos) :
 #    61875  Brazil  Metalcore  [Active, 1995-present]
-# THE NEW BLACK (12 vidéos) :
-#    3540273112  Germany  Southern/Groove Metal  [Active, 2008-present]
-# KISSIN' DYNAMITE (12 vidéos) :
-#    3540258296  Germany  Heavy Metal/Hard Rock  [Active, 2001-2007 (as Blues Kids), 2007-present]
 # Zodiac (12 vidéos) :
 #    3540360142  Australia  Doom Metal  [Split-up, 2010-?]
 #    3540272937  Austria  Melodic Death Metal  [Changed name, 2006 (as Nothing But All), 2006-2011, 2011-2013 (as Blasphemist)]
@@ -1391,6 +1391,33 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540416178  Chile  Death Metal  [Active, N/A]
 # INVIRULANT (11 vidéos) :
 #    3540511425  United States  Slam/Brutal Death Metal  [Split-up, 2019-2022 (as Necrambulant), 2022-2025]
+# NIGHTMARE (11 vidéos) :
+#    108538  Brazil  Thrash/Death Metal  [Split-up, 1987-1988]
+#    3540389084  Brazil  Speed Metal  [Active, 2008-present]
+#    129149  Bulgaria  Death Metal  [Split-up, 1989-1991, 1993-1995]
+#    3540327213  Bulgaria  Death/Thrash Metal  [Active, 2000-present]
+#    3540342958  Chile  Speed/Black/Thrash Metal  [Split-up, 2010-2014]
+#    28263  Colombia  Heavy/Speed Metal  [Active, 1999-present]
+#    3540552503  Ecuador  Thrash Metal  [Changed name, 2017-?, ?-present (as Arkillator)]
+#    2727  France  Heavy/Power Metal  [Active, 1979-1988, 1999-present]
+#    3540554904  Germany  Heavy Metal/Hard Rock  [Split-up, N/A]
+#    3540259689  Greece  Thrash/Doom Metal  [Changed name, 1987-1988, 1988-1990 (as Asfyx), 1990-? (as Andromedas Accent)]
+#    98804  Greece  Black Metal  [Split-up, 1994-?]
+#    41833  Italy  Heavy Metal  [Changed name, 1983-?, ?-? (as Nightlife)]
+#    48268  Malaysia  Black Metal  [Changed name, 1997-1998 (as Syaitir), 1998-2011, 2011-present (as Funeral Nightmare)]
+#    3540568887  Myanmar  Groove Metal/Metalcore  [Active, 2004-present]
+#    50775  Poland  Thrash/Speed Metal (early); Thrash/Death Metal (later)  [Split-up, 1987-1988 (as Uzurpator), 1988-1997, 2010]
+#    3540425567  United States  Speed Metal  [Active, N/A]
+#    3540524356  United States  Heavy Metal  [Split-up, N/A]
+#    120215  Australia  Power/Thrash Metal  [Changed name, 2005-2018, 2018-present (as Great Leap Skyward)]
+#    3540449030  Bangladesh  Heavy Metal/Hard Rock  [Split-up, 1994-2010]
+#    3540455834  Sweden  Heavy Metal  [Active, 2017-present]
+#    2062  Canada  Thrash Metal  [Unknown, 1991-?]
+#    40192  United States  Heavy Metal (early); Heavy Metal/Hard Rock (later)  [Split-up, 1985-?]
+#    2690  Germany  Heavy Metal  [Split-up, 1982-1983 (as Nightmare), 1984-1989]
+#    107434  China  Progressive Metal  [Unknown, 2000-2004, 2005-?]
+#    101279  Greece  Heavy/Thrash Metal (early); Power/Speed Metal (later)  [Changed name, 1994-1995 (as Εφιάλτης), 1995-2000, 2000-? (as Everdome)]
+#    3540369135  China  Thrash Metal (early); Melodic Death Metal (later)  [Unknown, 1996-1998 (as 灵魂), 1998-2000 (as 腐烂), 2000-2008 (as 梦魇), 2008-?]
 # Foscor (11 vidéos) :
 #    15277  Spain  Black Metal (early); Progressive Post-Metal/Rock (later)  [Active, 1997-present]
 # Plaguestorm (11 vidéos) :
@@ -1512,33 +1539,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    3540373585  Serbia  Progressive Metal  [On hold, 2004-2012]
 #    3540322820  Romania  Groove/Thrash Metal  [Active, 2008-present]
 #    3540580577  Argentina  Technical Groove/Heavy Metal (early); Brutal Death Metal (later)  [Active, 2022-present]
-# NIGHTMARE (10 vidéos) :
-#    108538  Brazil  Thrash/Death Metal  [Split-up, 1987-1988]
-#    3540389084  Brazil  Speed Metal  [Active, 2008-present]
-#    129149  Bulgaria  Death Metal  [Split-up, 1989-1991, 1993-1995]
-#    3540327213  Bulgaria  Death/Thrash Metal  [Active, 2000-present]
-#    3540342958  Chile  Speed/Black/Thrash Metal  [Split-up, 2010-2014]
-#    28263  Colombia  Heavy/Speed Metal  [Active, 1999-present]
-#    3540552503  Ecuador  Thrash Metal  [Changed name, 2017-?, ?-present (as Arkillator)]
-#    2727  France  Heavy/Power Metal  [Active, 1979-1988, 1999-present]
-#    3540554904  Germany  Heavy Metal/Hard Rock  [Split-up, N/A]
-#    3540259689  Greece  Thrash/Doom Metal  [Changed name, 1987-1988, 1988-1990 (as Asfyx), 1990-? (as Andromedas Accent)]
-#    98804  Greece  Black Metal  [Split-up, 1994-?]
-#    41833  Italy  Heavy Metal  [Changed name, 1983-?, ?-? (as Nightlife)]
-#    48268  Malaysia  Black Metal  [Changed name, 1997-1998 (as Syaitir), 1998-2011, 2011-present (as Funeral Nightmare)]
-#    3540568887  Myanmar  Groove Metal/Metalcore  [Active, 2004-present]
-#    50775  Poland  Thrash/Speed Metal (early); Thrash/Death Metal (later)  [Split-up, 1987-1988 (as Uzurpator), 1988-1997, 2010]
-#    3540425567  United States  Speed Metal  [Active, N/A]
-#    3540524356  United States  Heavy Metal  [Split-up, N/A]
-#    120215  Australia  Power/Thrash Metal  [Changed name, 2005-2018, 2018-present (as Great Leap Skyward)]
-#    3540449030  Bangladesh  Heavy Metal/Hard Rock  [Split-up, 1994-2010]
-#    3540455834  Sweden  Heavy Metal  [Active, 2017-present]
-#    2062  Canada  Thrash Metal  [Unknown, 1991-?]
-#    40192  United States  Heavy Metal (early); Heavy Metal/Hard Rock (later)  [Split-up, 1985-?]
-#    2690  Germany  Heavy Metal  [Split-up, 1982-1983 (as Nightmare), 1984-1989]
-#    107434  China  Progressive Metal  [Unknown, 2000-2004, 2005-?]
-#    101279  Greece  Heavy/Thrash Metal (early); Power/Speed Metal (later)  [Changed name, 1994-1995 (as Εφιάλτης), 1995-2000, 2000-? (as Everdome)]
-#    3540369135  China  Thrash Metal (early); Melodic Death Metal (later)  [Unknown, 1996-1998 (as 灵魂), 1998-2000 (as 腐烂), 2000-2008 (as 梦魇), 2008-?]
 # AEOLIAN (10 vidéos) :
 #    3540444956  Spain  Melodic Death Metal  [Active, 2016-present]
 # SONS OF SOUNDS (10 vidéos) :
@@ -1599,9 +1599,9 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 #    1323  Germany  Thrash Metal (early); Groove/Thrash Metal (later)  [Active, 1986-1996, 2001-2004, 2004-2008 (as Scartribe), 2008-present]
 #    3540498761  United States  Thrash Metal  [Split-up, N/A]
 
-## Vidéos confirmées par chanson : 31479
+## Vidéos confirmées par chanson : 31493
 
-## Groupes introuvables sur Metal Archives (12319) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (12320) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -1923,6 +1923,7 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # INFECTED RAIN (22 vidéos)
 # Shoreline (22 vidéos)
 # Joel Hoekstra's 13 (22 vidéos)
+# J.B.O. (22 vidéos)
 # Caskets (22 vidéos)
 # Thotcrime (22 vidéos)
 # Bring Me The Horizon (22 vidéos)
@@ -1946,7 +1947,6 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Impure Wilhelmina (21 vidéos)
 # Slow Crush (21 vidéos)
 # SPACE OF VARIATIONS (21 vidéos)
-# J.B.O. (21 vidéos)
 # DEEZ NUTS (21 vidéos)
 # OUR HOLLOW, OUR HOME (21 vidéos)
 # Oceano (21 vidéos)
@@ -2003,7 +2003,8 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # The Gloom In The Corner (19 vidéos)
 # OU (19 vidéos)
 
-## Vidéos ignorées automatiquement (96031) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (95994) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# album complet Артилерийскиятъ огънь - Древните Учения на Кръвта (Full Album)   [Atmospheric Black Metal Albums]  k81NbjnhGoA
 # short         OUT NOW - THE GHOST OF WHAT WE KNEW #newmusic #metalfans #metal #romanianmusic   [RedMotion]  unbidLzbSXI
 # short         WISCONSIN METAL 🗣🗣 #metal #metalcore #metalfans #metalmusic #breakdown #heavymetal #moshpit #music   [Surefire]  XI2dCqOPUnM
 # short         When I hear heavy music in the car next to me 👀   [The Circle Pit]  fflIOeuTuQ8
@@ -2303,4 +2304,3 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         GTA 6 Now Lets You Play in Metal Band! #gta6 #gta #metal   [DragonForce]  GKjiFGB9zVg
 # short         What inspired us to write a song about the legendary Viking Berserker?  Pär reveals all! 🤘   [Sabaton]  53T-Bueoe4Q
 # annonce       Normal metal band vs. Grailknights - Concert announcement   [Grailknights Official]  Bg-YXY-EaRA
-# album complet Wintergrau -  Der Himmel über dem Land zwischen den zwei Meeren (Full Album)   [Atmospheric Black Metal Albums]  L9U8r5DGgOI
