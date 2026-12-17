@@ -1,0 +1,13 @@
+# Règles de nettoyage des titres propres à une chaîne YouTube.
+# Une règle par ligne :   nom de la chaîne | action | valeur
+# Le nom de la chaîne est celui affiché sur le site (majuscules, accents et ponctuation ignorés). « * » = toutes les chaînes.
+# Actions :
+#   supprimer | texte          retire ce texte, où qu'il soit dans le titre
+#   fin       | texte          retire ce texte à la fin du titre
+#   debut     | texte          retire ce texte au début du titre
+#   apres     | texte          retire ce texte ET tout ce qui le suit
+#   regex     | motif => remplacement      expression régulière (remplacement vide = suppression)
+# Les règles sont appliquées avant la lecture du titre (groupe / chanson) ; relance ensuite update_all (ou build_data.py).
+#
+# Exemple : AFM Records termine souvent ses titres par « // » (parfois suivi de « AFM Records »)
+AFM Records | apres | //
