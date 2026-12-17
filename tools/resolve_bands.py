@@ -33,6 +33,7 @@ import mc_identify as I
 
 MA_BASE = os.environ.get("MA_BASE", "https://www.metal-archives.com")
 RATE_WAITS = (20, 60, 120)
+NET_WAITS = (10, 30)       # pannes réseau (délai dépassé…) : deux nouveaux essais avant de compter un échec
 MAX_FAILURES = 5
 EXIT_BLOCKED = 3
 RETRY_NONE_DAYS = 7        # groupe introuvable : on retente chaque semaine
@@ -60,8 +61,18 @@ def make_getter():
     session = cr.Session(impersonate="chrome")
 
     def get(url):
+        net_waits = list(NET_WAITS)
         for wait in RATE_WAITS + (None,):
-            r = session.get(url, headers={"Accept-Language": "en-US,en;q=0.9", "X-Requested-With": "XMLHttpRequest"}, timeout=30)
+            while True:
+                try:
+                    r = session.get(url, headers={"Accept-Language": "en-US,en;q=0.9", "X-Requested-With": "XMLHttpRequest"}, timeout=30)
+                    break
+                except cr.exceptions.RequestException as e:       # délai dépassé, connexion coupée… : on réessaie, puis on signale un échec
+                    if not net_waits:
+                        raise Blocked(f"réseau : {str(e)[:80]}") from e
+                    w = net_waits.pop(0)
+                    print(f"   (réseau : {str(e)[:60]} ; nouvel essai dans {w} s)", flush=True)
+                    time.sleep(w)
             if r.status_code != 429 or wait is None:
                 break
             print(f"   (429 : Metal Archives demande de ralentir, pause de {wait} s)", flush=True)
@@ -235,7 +246,19 @@ def main():
     counts = {"song": 0, "todo": 0, "none": 0}
     fail = streak = since_save = 0
 
+    import copy
+    orig = copy.deepcopy(links)          # état au démarrage : sert à repérer ce que review.py change pendant le lot
+
     def save():
+        # review.py peut modifier links.json pendant qu'un lot tourne : on reprend ses changements avant d'écrire
+        disk = C.load_json(C.LINKS_FILE)
+        for vid, v in disk.items():
+            if v != orig.get(vid):
+                links[vid] = v           # lien ajouté / modifié à la main : il gagne
+        for vid in list(orig):
+            if vid not in disk and links.get(vid) == orig[vid]:
+                links.pop(vid, None)     # lien retiré à la main (et non retouché par le lot)
+        orig.clear(); orig.update(copy.deepcopy(links))
         C.save_json(C.LINKS_FILE, links)
         C.save_json(C.NAMES_FILE, names)
 
