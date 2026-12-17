@@ -603,7 +603,7 @@ fKyohKLwXbE |  | Graceless' ferociously crushing albums now available with bonus
 # Deitus 'Voyeur' Ft. Toni Coe-Brooker (Official Music Video)   [Candlelight]
 Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 
-## À confirmer (24804 vidéos, 11270 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (24807 vidéos, 11270 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # TROOPERS (81 vidéos) :
 #    3540454407  Germany  Heavy/Thrash Metal/Punk/Oi!  [Active, 1982-present]
 # THE OCEAN (78 vidéos) :
@@ -1600,9 +1600,9 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # Dying Fetus (10 vidéos) :
 #    45  United States  Brutal Death Metal/Grindcore  [Active, 1991-present]
 
-## Vidéos confirmées par chanson : 31493
+## Vidéos confirmées par chanson : 31496
 
-## Groupes introuvables sur Metal Archives (12311) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (12313) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -2004,7 +2004,20 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # The Gloom In The Corner (19 vidéos)
 # OU (19 vidéos)
 
-## Vidéos ignorées automatiquement (96185) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (96198) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         The story behind the song KARMA’S A BITCH, from STORM FORCE.   [BraveWords Records]  nDF3Twg_VlE
+# short         METATRONE - Fuori Dal Tempio #powermetal #christianmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  j-1_SiIjnCk
+# short         Swathe - The Tender Lie of Spring out now!   [The Circle Pit]  qc7zdzrNKsk
+# short         Listen to @kimdracula’s new single They Only Like You (When You're Skinny)   [riserecords]  JRLQlpBcxXc
+# album complet A Different Cloud - Animalistic Existence (Full Album Premiere)   [Black Metal Promotion]  aWu9Ur0ofXg
+# short         Capturing JOSEPHINE from an 8-year-old's perspective. Only in theaters now   [SUMERIAN]  8OG-hENiCxY
+# short         The holidays simply aren't complete without an ugly Christmas sweater! 🎄@conquerdividemusic   [Mascot Records]  ZY9skRYdbeY
+# short         Am I still living under your spell? Feels like I've been here forever. 'Heaven' - Holding Absence   [SUMERIAN]  zTuUVWdpEZM
+# short         NECK FIST "BAD TRIP" (FEAT. BELLAKO) OUT NOW!   [SLAM WORLDWIDE]  BNtDlpJoy5E
+# short         Chris Harms x Ryan Shuck   [Napalm Records]  pHvw0LrDSO4
+# short         STRÅLE - "Fireworks" (YT Shorts)   [Frontiers Music srl]  bMfD-tiMa_o
+# short         Start 2027 by experiencing Helsott live! #Helsott #SanDiegoMetal   [M-Theory Audio]  wQzx_aSVAEY
+# short         'Never Know' - Bad Omens was released on this day 7 years ago! 🖤   [SUMERIAN]  9Hok62Wd-OQ
 # short         Kubika - Not You, Not Me ‼️/ OUT NOW!   [Art Gates Records]  3ARYIgxMT_g
 # album complet Артилерийскиятъ огънь - Древните Учения на Кръвта (Full Album)   [Atmospheric Black Metal Albums]  k81NbjnhGoA
 # short         OUT NOW - THE GHOST OF WHAT WE KNEW #newmusic #metalfans #metal #romanianmusic   [RedMotion]  unbidLzbSXI
@@ -2292,16 +2305,3 @@ Z9WfIJJTjPo |  | Deitus 'Voyeur' -Brooker |
 # short         Losing. Your. Self. #metal #rock #music   [RedMotion]  klBsCiXNgX4
 # short         Image Of The Serpent 🐍 (2016)   [SUICIDAL ANGELS]  QhH1D-7OZBQ
 # short         Our Mirjam doing her thing. ✨🎹 #newmusic   [ILLUMISHADE]  Y6uH2CqbCl8
-# short         Tickets for our North American Tour 2027 are on sale now. Let's get some cello-metal action! 😎   [Apocalyptica]  XA-efDHX17E
-# short         Welcome Jason – Our New Live Guitarist!   [Disillusion]  FA5cXb1lYRc
-# short         Hangover in Minsk at Prophecy Fest   [Hangover in Minsk]  txVaIcUOgHY
-# short         5RAND - Metal   [5RAND Metal Band]  r5oPElBfIu4
-# short         CON$PIRACY 💸   [LIVING DEAD GIRL OFFICIAL]  49qsqRTEhJo
-# short         METATRONE - Fuori Dal Tempio #powermetal #christianmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  1IYrgBTbzE8
-# short         Vihilija from Minsk: stream our new single "Limbus"! The second glimpse into our upco...   [Vihilija]  L4Vi6abS3TQ
-# interview     Salma Hayek Pinault interviews Beth de Araújo, writer and director of JOSEPHINE—only in theaters now   [SUMERIAN]  TT5OXY-bbik
-# short         Deathcore Isn't Dead 😤     #deathcore #myspacedeathcore #deathmetal #metal   [Of The Fallen]  23w_cVV8LWk
-# short         "SUPERNOVA" ✧ OUT NOW ON OUR YOUTUBE CHANNEL .𖥔   [Rise Of The Northstar]  EC8kXjCSog4
-# short         for fans nirvana and deftones #grunge #shoegaze   [PlasticSkin]  x2t95waQRrc
-# short         GTA 6 Now Lets You Play in Metal Band! #gta6 #gta #metal   [DragonForce]  GKjiFGB9zVg
-# short         What inspired us to write a song about the legendary Viking Berserker?  Pär reveals all! 🤘   [Sabaton]  53T-Bueoe4Q
