@@ -180,3 +180,9 @@ Dans la revue, l'onglet **Fiches manuelles à fusionner** montre côte à côte 
 - **Ce n'est pas lui** : la fiche n'est plus jamais proposée (homonyme).
 
 En ligne de commande : `python check_manual_bands.py [--force] [--only nom] [--dry-run]` et `python merge_band.py X-korn 1234 [--dry-run]`.
+
+## Règles de nettoyage propres à une chaîne
+
+Certaines chaînes ont leurs habitudes (AFM Records termine ses titres par « // »). Le fichier `input/regles_chaines.txt` contient une règle par ligne : `nom de la chaîne | action | valeur`.
+Actions : `supprimer` (retire un texte), `fin`, `debut`, `apres` (retire le texte et tout ce qui suit), `regex` (`motif => remplacement`). Le nom de la chaîne est celui affiché sur le site ; `*` vise toutes les chaînes.
+Les règles sont appliquées avant la lecture du titre ; relance ensuite `update_all.py` (ou `build_data.py`).
