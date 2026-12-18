@@ -603,9 +603,7 @@ E9hiJMS6v-I |  | Mikael Åkerfeldt on the 'Morningrise' Writing Process #Opeth |
 # The NOISE June 2023 Edition   [Better Noise Music]
 WUd84NtoUHk |  | The NOISE June 2023 Edition |
 
-## À confirmer (24693 vidéos, 11261 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
-# TROOPERS (81 vidéos) :
-#    3540454407  Germany  Heavy/Thrash Metal/Punk/Oi!  [Active, 1982-present]
+## À confirmer (24612 vidéos, 11258 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # THE OCEAN (78 vidéos) :
 #    25189  Germany  Progressive/Atmospheric Sludge/Post-Metal  [Active, 2000-2018 (as The Ocean), 2018-present]
 # Counterparts (71 vidéos) :
@@ -1598,8 +1596,10 @@ WUd84NtoUHk |  | The NOISE June 2023 Edition |
 #    3540426167  Chile  Speed Metal  [Split-up, 2016-?]
 # KORPIKLAANI (10 vidéos) :
 #    17431  Finland  Folk Metal  [Active, 1993-1997 (as Shamaani Duo), 1997-2000 (as Shaman), 2001-2003 (as Shaman), 2003-present]
+# JORN (10 vidéos) :
+#    3100  Norway  Heavy Metal/Hard Rock  [Active, 2000-present]
 
-## Vidéos confirmées par chanson : 31500
+## Vidéos confirmées par chanson : 31509
 
 ## Groupes introuvables sur Metal Archives (12310) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
@@ -2003,7 +2003,7 @@ WUd84NtoUHk |  | The NOISE June 2023 Edition |
 # Adna (19 vidéos)
 # Kill The Kong (19 vidéos)
 
-## Vidéos ignorées automatiquement (96572) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (96584) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         How Heavy Can Christmas Riffs Get? (Day 18/25)   [Majestica]  GNdhpShV038
 # short         We know Christmas isn't for everyone, so here's @DraggedUnder's  home performance of This Holiday!   [Mascot Records]  6rCgN89ch-Q
 # album complet Knellrite - Veiled By Twilight Emanations (Full Album Premiere)   [Black Metal Promotion]  z3NcEV1FORg
