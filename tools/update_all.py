@@ -8,6 +8,7 @@
     3. fabrique les fichiers du site (build_data.py)
     4. relève les infos des groupes sur Metal Archives (update_ma_cache.py)
     5. refabrique les fichiers du site avec ces infos, puis le fichier de questions Lumia (make_lumia_quiz.py)
+       (si update_ma_cache trouve de nouvelles chaînes YouTube de groupes : second passage de band_channels.py puis update_views.py)
     6. envoie le tout sur GitHub (commit + push), toujours, même si une étape s'est arrêtée en route
        (la progression est gardée) ; --no-push pour tout faire sans envoyer
 
@@ -20,6 +21,7 @@ L'envoi demande que le dossier soit un dépôt Git (cloné avec GitHub Desktop, 
 (--push est toujours accepté : c'est maintenant le comportement par défaut.)
 """
 import glob
+import json
 import os
 import shutil
 import subprocess
@@ -96,6 +98,15 @@ def push():
         return 1
 
 
+def youtube_by_band():
+    """{ID Metal Archives : adresse YouTube} d'après data/ma_cache.json (pour repérer les chaînes de groupes nouvelles)."""
+    try:
+        cache = json.loads((ROOT / "data" / "ma_cache.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return {k: (v.get("youtube") or "").strip() for k, v in cache.items() if isinstance(v, dict) and (v.get("youtube") or "").strip()}
+
+
 def run(script, *args):
     print(f"\n===== {script} =====", flush=True)
     return subprocess.call([sys.executable, str(HERE / script), *args])
@@ -133,7 +144,22 @@ def main():
     codes.append(run("resolve_bands.py", *limit))
     codes.append(run("check_manual_bands.py"))       # une fiche manuelle (X-…) existe-t-elle maintenant sur Metal Archives ? (au plus 1 fois par mois et par fiche)
     codes.append(run("build_data.py"))
+    before = youtube_by_band()
     codes.append(run("update_ma_cache.py", *limit))
+    # update_ma_cache vient peut-être de trouver des chaînes YouTube de groupes (ou d'en changer) : band_channels est déjà passé
+    # plus haut, il ne les a pas vues. On le relance une seconde fois (puis les vues) pour ne pas attendre le lendemain.
+    after = youtube_by_band()
+    new = [k for k, u in after.items() if before.get(k) != u]
+    if new and "--no-bands" not in argv and not quota_out:
+        print(f"\n({len(new)} chaîne(s) YouTube de groupe nouvelle(s) ou modifiée(s) trouvée(s) sur Metal Archives : second passage des chaînes de groupes.)")
+        bc2 = run("band_channels.py")
+        codes.append(bc2)
+        quota_out = bc2 == 3
+        if "--no-views" not in argv and not quota_out:
+            codes.append(run("update_views.py"))
+    elif new:
+        print(f"\n({len(new)} chaîne(s) YouTube de groupe nouvelle(s) trouvée(s) : relevées au prochain lancement"
+              f"{', quota YouTube épuisé' if quota_out else ''}.)")
     codes.append(run("build_data.py"))
     codes.append(run("make_lumia_quiz.py"))
     if do_push:
