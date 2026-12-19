@@ -306,9 +306,14 @@ def extra_rows(recs):
 def band_channels_state():
     """Chaînes de groupes à vérifier (le nom du groupe n'est pas dans l'adresse ni dans le nom de la chaîne) et chaînes refusées."""
     out = []
+    manual = {}                                           # chaînes encodées à la main (chaines_manuelles.txt) : ID, ID+2…
+    for line in C.read_lines(merge_band.MANUAL_CHANNELS):
+        p = [x.strip() for x in line.split("|")]
+        if len(p) >= 2 and p[0] and p[1]:
+            manual.setdefault(p[0].split("+")[0], []).append(p[1])
     for bid, st in C.load_json(C.BAND_CHANNELS_FILE).items():
         if st.get("status") in ("review", "refused"):
-            out.append({"id": bid, "name": st.get("name", bid), "url": st.get("url", ""), "title": st.get("title", ""),
+            out.append({"pending": manual.get(bid, []), "id": bid, "name": st.get("name", bid), "url": st.get("url", ""), "title": st.get("title", ""),
                         "note": st.get("note", ""), "source": st.get("source", ""), "status": st["status"]})
     out.sort(key=lambda x: (x["status"] != "review", x["name"].lower()))
     return out
@@ -371,6 +376,45 @@ def vevo_set(d):
     lines.append(f"{bid} | {url} | {name}")
     f.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return {"where": "input/chaines_manuelles.txt", "url": url}
+
+
+def chan_set(d):
+    """Encode une ou plusieurs chaînes YouTube pour un groupe (« Chaînes à vérifier »). Première -> ID | adresse | nom,
+    suivantes -> ID+2, ID+3… (un groupe peut avoir plusieurs chaînes). keep : garder aussi la chaîne proposée."""
+    import band_channels as B
+    bid = clean(d.get("id"))
+    raws = [x for x in re.split(r"[\s,;]+", d.get("urls") if isinstance(d.get("urls"), str) else " ".join(d.get("urls") or [])) if x]
+    data = C.load_json(C.BAND_CHANNELS_FILE)
+    if d.get("keep") and (data.get(bid) or {}).get("url"):
+        raws.insert(0, data[bid]["url"])
+    urls, bad = [], []
+    for r in raws:
+        u = B.channel_url(r)
+        if not u:
+            bad.append(r)
+        elif u not in urls:
+            urls.append(u)
+    if bad:
+        raise ValueError("adresse non reconnue : " + ", ".join(bad[:3]) + " (attendu : https://www.youtube.com/@nom ou /channel/UC…)")
+    if not urls:
+        raise ValueError("colle au moins une adresse de chaîne")
+    name = (data.get(bid) or {}).get("name", bid)
+    f = merge_band.MANUAL_CHANNELS
+    first = lambda l: l.split("|")[0].strip()
+    lines = [l for l in (f.read_text(encoding="utf-8-sig").splitlines() if f.exists() else [])
+             if first(l) != bid and not first(l).startswith(bid + "+")]
+    if bid.upper().startswith("X-"):                     # fiche manuelle : la 1re chaîne se range dans la fiche
+        rows = read_extra()
+        row = next((r for r in rows if (r.get("ID metal-archives") or "").strip().lower() == bid.lower()), None)
+        if row is None:
+            raise ValueError("fiche manuelle introuvable")
+        row["YouTube"] = urls[0]
+        write_extra(rows)
+    else:
+        lines.append(f"{bid} | {urls[0]} | {name}")
+    lines += [f"{bid}+{k} | {u}" for k, u in enumerate(urls[1:], 2)]
+    f.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return {"n": len(urls), "urls": urls}
 
 
 def vevo_keep(d):
@@ -444,7 +488,7 @@ def rebuild(_):
 
 
 ROUTES = {"/api/video": save_video, "/api/band": save_band, "/api/link": link_videos, "/api/unlink": unlink_videos, "/api/inspect": inspect, "/api/group_videos": group_videos, "/api/extra": save_extra, "/api/extra_delete": delete_extra,
-          "/api/search": ma_search, "/api/bchan": decide_channel, "/api/merge": do_merge, "/api/merge_decide": merge_decide, "/api/vevo_set": vevo_set, "/api/vevo_keep": vevo_keep, "/api/rebuild": rebuild}
+          "/api/search": ma_search, "/api/bchan": decide_channel, "/api/merge": do_merge, "/api/merge_decide": merge_decide, "/api/vevo_set": vevo_set, "/api/chan_set": chan_set, "/api/vevo_keep": vevo_keep, "/api/rebuild": rebuild}
 
 
 SITE_FILES = {"/site/countries.js": C.DATA.parent / "countries.js", "/site/cities.json": C.DATA / "cities.json"}

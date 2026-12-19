@@ -93,7 +93,11 @@ function channelsView(){
   const card=c=>`<div class="card"><div class="row"><div style="flex:1"><b>${esc(c.name)}</b> ${maLink(c.id)}<br>
     <a href="${esc(c.url)}" target="_blank">${esc(c.title||c.url)} ↗</a> <span class="mut">${esc(c.url)}</span>${c.note?`<br><span class="mut">${esc(c.note)}</span>`:""}</div>
     ${c.status=="review"?`<button class="b" onclick="decideChan('${esc(c.id)}','ok')">Suivre cette chaîne</button><button class="g" onclick="decideChan('${esc(c.id)}','refused')">Refuser</button>`
-      :`<button class="g" onclick="decideChan('${esc(c.id)}','review')">Remettre à vérifier</button>`}</div></div>`;
+      :`<button class="g" onclick="decideChan('${esc(c.id)}','review')">Remettre à vérifier</button>`}</div>
+    ${c.pending&&c.pending.length?`<div class="mut" style="margin-top:6px"><span class="tag ok">chaîne(s) enregistrée(s), prises en compte au prochain passage</span> ${c.pending.map(u=>`<a href="${esc(u)}" target="_blank">${esc(u)}</a>`).join(" · ")}</div>`:""}
+    <div class="row" style="margin-top:8px"><textarea id="cs_${esc(c.id)}" rows="2" placeholder="Autre(s) chaîne(s) YouTube de ce groupe : une adresse par ligne (https://www.youtube.com/@nom ou /channel/UC…)" style="flex:1 1 320px;background:#0d0b0a;color:var(--fg);border:1px solid var(--line);border-radius:5px;padding:6px 8px;font:inherit"></textarea>
+      <div><label class="mut" style="display:flex;gap:4px;align-items:center"><input type="checkbox" id="ck_${esc(c.id)}"> Garder aussi la chaîne proposée</label>
+      <button class="b" style="margin-top:6px" onclick="chanSet('${esc(c.id)}')">Enregistrer ces chaînes</button></div></div></div>`;
   return `<p class="mut">Chaînes YouTube proposées par Metal Archives dont l'adresse ou le nom ne contient pas le nom du groupe (chaîne d'un label, d'un fan, d'un homonyme…). Elles ne sont suivies qu'après ton accord ; une chaîne refusée n'est plus jamais reproposée (sauf si son adresse change). Les chaînes saisies dans une fiche manuelle ne sont pas contrôlées.</p>`+
    (todo.length?todo.map(card).join(""):"<p>Rien à vérifier 🎉</p>")+(no.length?`<h3 class="mut">Refusées (${no.length})</h3>`+no.map(card).join(""):"");
 }
@@ -125,6 +129,8 @@ function mergesView(){
 async function doMerge(i,ma){const m=S.merges[i],x=m.x_id;if(!confirm("Fusionner la fiche manuelle « "+m.name+" » ("+x+", "+m.videos+" vidéo(s) liée(s)) avec le groupe Metal Archives n° "+ma+" ?\nUne sauvegarde est faite avant."))return;
   const r=await post("/api/merge",{x_id:x,ma_id:ma});toast("Fusion faite ("+r.liens+" lien(s)). Lance « Mettre à jour to_review.txt » puis update_all.");load()}
 async function mergeNo(i){if(!confirm("Ne plus proposer la fusion de cette fiche ?"))return;await post("/api/merge_decide",{x_id:S.merges[i].x_id,decision:"refused"});toast("Ok, plus proposé");load()}
+async function chanSet(id){const urls=$("#cs_"+id).value.trim();if(!urls){toast("Colle d'abord une adresse de chaîne",true);return}
+  const r=await post("/api/chan_set",{id,urls,keep:$("#ck_"+id).checked});toast(r.n+" chaîne(s) enregistrée(s). Lance band_channels.py (ou update_all) pour les relever.");load()}
 async function decideChan(id,how){await post("/api/bchan",{id,decision:how});toast(how=="ok"?"Chaîne suivie : ses vidéos arriveront au prochain update_all":how=="refused"?"Chaîne refusée":"Remise à vérifier");load()}
 const mk=(kind,i)=>kind+i;
 function checkedIds(id){return [...document.querySelectorAll(".ck"+id+":checked")].map(e=>e.value)}
