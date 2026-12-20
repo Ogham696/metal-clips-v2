@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (2950)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (2995)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Covanje- Something Wicked  (Lyric Video)   [WormHoleDeathLabel]
 mNtw2I56huk |  | Covanje- Something Wicked |
 # REDRUM   [【公式】MAD'S iNK【マッズインク】]
@@ -150,6 +150,8 @@ T2x8nGgOvGk |  | BANGALORE CHOIR “ANGEL IN BLACK” Live Mörlenbach, Germany 
 Kh-WHvmQA60 |  | "Escape from the Asylum |
 # Inside Howard Benson’s Favorite Records #behindthemix #shorts #hardrock   [Judge & Jury]
 7058uXjMVM0 |  | Inside Howard Benson’s Favorite Records #behindthemix #shorts #hardrock |
+# Unidentified song ''Ravage'' (Pro-wrestling CHIKARA) March, 2005   [Slaughtered]
+qza8Q-Qug44 |  | Unidentified song ''Ravage'' (Pro-wrestling CHIKARA) March, 2005 |
 # FIREBORN- Point Of No Return (2025) // official Clip // El-Puerto-Records   [El Puerto Records]
 kdIXINnSuKE |  | FIREBORN- Point Of No Return // |
 # The Epitaph Story, a short film about our early days as a label, is up now 🤘   [Epitaph Records]
@@ -294,6 +296,8 @@ XuiIQSedokg |  | GOLEM OF GORE 'Chronic Obstructive Caustic Vomit' w/ Tom/Haggus
 Td-Umc142c8 |  | ⁠@MannequinPussy made their TV debut on ​⁠​Netflix’s Everybody’s Live with John Mulaney |
 # The Warriors Shock & Awe   [Pure Noise Records]
 ewjTsu9gTS0 |  | The Warriors Shock & Awe |
+# [ TOP 10 ] Nice tunes to hug your loved ones to ❤️   [Slaughtered]
+Km0vUmaTKmg |  | [ TOP 10 ] Nice tunes to hug your loved ones to ❤ |
 # Refused are F*cking Dead   [Epitaph Records]
 TD_MKcoCMkk |  | Refused are F*cking Dead |
 # February 2025 Releases!   [Frontiers Music srl]
@@ -318,6 +322,8 @@ YIshkOldxZU |  | Klaw- Swell // |
 rRJoOv31gj8 |  | Ontborg -Thorns Of Crimson Death (Dissection cover) |
 # BRUIT ≤ EPHEMERAL - MUSIC VIDEO -   [Pelagic Records]
 AIrb5oTlj0I |  | BRUIT ≤ EPHEMERAL |
+# How to Make a Ucalegon: Lilu Dallas & Stray from the Path [ FULL SPLIT ]   [Slaughtered]
+Ii92_VHwIO8 |  | How to Make a Ucalegon: Lilu Dallas & Stray from the Path |
 # if Metal Genres had Football Teams   [The Circle Pit]
 J_OeGBMTwYc |  | if Metal Genres had Football Teams |
 # if Metal Genres were Knights   [The Circle Pit]
@@ -346,6 +352,8 @@ f1UnL4OOsNY |  | DYNAZTY- Game of Faces |
 FIKsflzqKw0 |  | DISTANT- Acolytes Of Damnation |
 # Rhett Forrester Dr. Dirty Live Red Deer, Canada 1992   [BraveWords Records]
 evIUaFbJ-pA |  | Rhett Forrester Dr. Dirty Live Red Deer, Canada 1992 |
+# The Erosion Split (Rotten Terror & D0nnie Brasc0) [ FULL SPLIT ]   [Slaughtered]
+joQnsXw0CIo |  | The Erosion Split (Rotten Terror & D0nnie Brasc0) |
 # 10 Questions With Frail Body | LCY Media   [Lawnchair Youth]
 _nMe_FEczJ0 |  | 10 Questions With Frail Body |
 # Your backstage pass to #NothingMore is here 🤘🎬 Don’t miss this Behind The Noise episode!   [Better Noise Music]
@@ -590,18 +598,10 @@ eu6hUBDMJB4 |  | Hideous Divinity -The Servant's Speech |
 vzopKmkUBN8 |  | MARC HUDSON -「THE SIREN」 |
 # Despotz Record Label Tour Stockholm   [Despotz Records]
 CC54mNxryvY |  | Despotz Record Label Tour Stockholm |
+# XV YEARS OF BREAKDOWNS PART TWO   [Slaughtered]
+MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # Chamber "Tremble" Guitar Playthrough   [Pure Noise Records]
 igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
-# Wretched signs to Metal Blade Records   [Metal Blade Records]
-Vx_7PffqEC4 |  | Wretched signs to Metal Blade Records |
-# KISSIN' BLACK 🥀 Veleno (Official Music Video 4k) 2023   [Metalapolis Records]
-ny63BC_FgPU |  | KISSIN' BLACK Veleno 2023 |
-# MARC HUDSON -「ASTRALIVE」(Official Video) | Napalm Records   [Napalm Records]
-gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
-# WORMREIGN- IMPERIUM INFERNUM (Videoclip)   [Atmospheric Black Metal Albums]
-CRqFj17TMSs |  | WORMREIGN- IMPERIUM INFERNUM |
-# URNE 'The Burden' Out Now #Shorts   [Candlelight]
-ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 
 ## À confirmer (25197 vidéos, 11534 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # THE OCEAN (78 vidéos) :
@@ -1601,7 +1601,7 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 
 ## Vidéos confirmées par chanson : 32434
 
-## Groupes introuvables sur Metal Archives (12360) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (12362) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -1629,7 +1629,7 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # STEVE HACKETT (66 vidéos)
 # Bearings (66 vidéos)
 # Eidola (66 vidéos)
-# FOR THE FALLEN DREAMS (65 vidéos)
+# FOR THE FALLEN DREAMS (66 vidéos)
 # Like Moths To Flames (64 vidéos)
 # We Came As Romans (63 vidéos)
 # As It Is (63 vidéos)
@@ -1651,7 +1651,7 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # Sixx:A.M. (57 vidéos)
 # A Loss For Words (57 vidéos)
 # DON BROCO (56 vidéos)
-# Chelsea Grin (55 vidéos)
+# Chelsea Grin (56 vidéos)
 # The Summer Set (55 vidéos)
 # Dirty Heads (54 vidéos)
 # The Funeral Portrait (54 vidéos)
@@ -1677,8 +1677,8 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # Handguns (47 vidéos)
 # gimmick. (46 vidéos)
 # Galactic Empire (46 vidéos)
+# SUICIDE SILENCE (46 vidéos)
 # The Seafloor Cinema (45 vidéos)
-# SUICIDE SILENCE (45 vidéos)
 # Dave Hause (45 vidéos)
 # Eths (45 vidéos)
 # Foreigner (44 vidéos)
@@ -1719,6 +1719,7 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # Phinehas (39 vidéos)
 # UnityTX (38 vidéos)
 # Tilian (38 vidéos)
+# Emmure (38 vidéos)
 # Get Scared (38 vidéos)
 # THE DILLINGER ESCAPE PLAN (38 vidéos)
 # AGNOSTIC FRONT (37 vidéos)
@@ -1726,7 +1727,6 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # CAPSTAN (37 vidéos)
 # The Ongoing Concept (37 vidéos)
 # WE BUTTER THE BREAD WITH BUTTER (37 vidéos)
-# Emmure (37 vidéos)
 # Tiger Army (37 vidéos)
 # Breathe Carolina (37 vidéos)
 # Gates (37 vidéos)
@@ -1748,6 +1748,7 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # Alkaline Trio (34 vidéos)
 # Action Adventure (34 vidéos)
 # LANDMVRKS (34 vidéos)
+# THE OKLAHOMA KID (34 vidéos)
 # Thousand Below (34 vidéos)
 # Disperse (34 vidéos)
 # The Casualties (34 vidéos)
@@ -1757,7 +1758,6 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # The Last Ten Seconds of Life (33 vidéos)
 # GOTTHARD (33 vidéos)
 # PURE REASON REVOLUTION (33 vidéos)
-# THE OKLAHOMA KID (33 vidéos)
 # ENGST (33 vidéos)
 # Pattern-Seeking Animals (33 vidéos)
 # Volumes (33 vidéos)
@@ -1769,6 +1769,7 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # Sevendust (32 vidéos)
 # Speak Low (32 vidéos)
 # From First To Last (32 vidéos)
+# IWRESTLEDABEARONCE (32 vidéos)
 # My Iron Lung (32 vidéos)
 # BONES UK (31 vidéos)
 # THE VINTAGE CARAVAN (31 vidéos)
@@ -1787,7 +1788,6 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # ABANDON ALL SHIPS (31 vidéos)
 # RADIO DEAD ONES (31 vidéos)
 # Sirens & Sailors (31 vidéos)
-# iwrestledabearonce (31 vidéos)
 # Before Their Eyes (31 vidéos)
 # Nytt Land (30 vidéos)
 # Koyo (30 vidéos)
@@ -1830,6 +1830,7 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # Brigades (27 vidéos)
 # Northlane (27 vidéos)
 # Structures (27 vidéos)
+# Oh, Sleeper (26 vidéos)
 # Justice For The Damned (26 vidéos)
 # WEDNESDAY 13 (26 vidéos)
 # LavaLove (26 vidéos)
@@ -1849,7 +1850,6 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # Frank Turner (26 vidéos)
 # Alice Cooper (25 vidéos)
 # BLACKTOOTHED (25 vidéos)
-# Oh, Sleeper (25 vidéos)
 # REIGNING TV (25 vidéos)
 # Story Of The Year (25 vidéos)
 # Haste The Day (25 vidéos)
@@ -1923,6 +1923,7 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # J.B.O. (22 vidéos)
 # Caskets (22 vidéos)
 # Thotcrime (22 vidéos)
+# Oceano (22 vidéos)
 # Bring Me The Horizon (22 vidéos)
 # THE TANGENT (22 vidéos)
 # With Honor (22 vidéos)
@@ -1946,7 +1947,6 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # SPACE OF VARIATIONS (21 vidéos)
 # DEEZ NUTS (21 vidéos)
 # OUR HOLLOW, OUR HOME (21 vidéos)
-# Oceano (21 vidéos)
 # Microwave (21 vidéos)
 # Sylvaine (21 vidéos)
 # Revolution Saints (21 vidéos)
@@ -2003,7 +2003,9 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # Adna (19 vidéos)
 # Kill The Kong (19 vidéos)
 
-## Vidéos ignorées automatiquement (102313) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (102648) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# album complet Will of Reason - In Aeternum (Full Album)   [Atmospheric Black Metal Albums]  pfDtJF3X1Sc
+# short         🤘   [The Circle Pit]  _zATf72wjSQ
 # short         #newalbum pre-save / pre-order link in description   [ComaniacOfficial]  BWfaZwrNjVk
 # short         you’re missing a little ✨cvnt✨ in your playlist #altmusic #femmefatale #metalcore   [Sanctify Her]  CixEzB-31CI
 # short         Long drives call for loud music. Stream our Road Trippin’ playlist now.   [Better Noise Music]  ABhUVCffLrU
@@ -2302,5 +2304,3 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # short         THIS IS WHY WE LOVE THRASH! | SOLITARY – Live Belfast 2024 #Shorts   [Solitary Thrash Metal]  akJA3ZjFX5U
 # album complet Fimbul - I I (Full Album)   [Black Metal Catalog]  Kkr1tlkZDrI
 # short         Sylvania - Vivo en tu Memoria (One Take Cover) ✨// YA DISPONIBLE   [Art Gates Records]  9gNexE-T5eM
-# short         Detained - “Shadows” #metal #metalcore #drums #drummer #band   [detainedband]  AI_CjjeUQuI
-# short         Andrew Metal drum solo 5RAND - #Metal   [5RAND Metal Band]  A_eWZ8sM84U
