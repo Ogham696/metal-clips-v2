@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (2923)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (2950)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Covanje- Something Wicked  (Lyric Video)   [WormHoleDeathLabel]
 mNtw2I56huk |  | Covanje- Something Wicked |
 # REDRUM   [【公式】MAD'S iNK【マッズインク】]
@@ -68,6 +68,8 @@ Gzge3A7RCek |  | Episode 6: Greywind: When the World Finally Catches Up to Your 
 4n_3z9IXlWM |  | CONGEALED FLESH -☠ ☠ |
 # Royal Sorrow "Survival Complex" One-Take Drum Playthrough   [InsideOutMusicTV]
 h2T27zwtazY |  | Royal Sorrow "Survival Complex" One-Take Drum Playthrough |
+# Trench Warfare "Dissenter" Rehearsal Drum Cam   [Clawhammer PR]
+HLXJUzfrv-g |  | Trench Warfare "Dissenter" Rehearsal Drum Cam |
 # Baase All Dead Amongst Flowers Full EP   [Atmospheric Black Metal Albums]
 t2XQQ26U4O0 |  | Baase All Dead Amongst Flowers Full EP |
 # ➤ MIDIR -☠(MIDIR FULL EP 𝟮𝟬𝟮𝟲)☠ @MIDIRnoise   [ExtremeundergrounD SongS PremierE]
@@ -82,10 +84,14 @@ rb4hNPx3bm8 |  | PSYCHOTIC BEATING- Murder Is the Final Language-☠(𝐓𝐑�
 Rb_uWmT2Wnw |  | GREG FRASER “O Canada” Guitar Instrumental from STORM FORCE & BRIGHTON ROCK |
 # Record Shopping with Jordan Pundik of New Found Glory at Grimey's in Nashville   [Pure Noise Records]
 BlfWTjp-IWQ |  | Record Shopping with Jordan Pundik of New Found Glory at Grimey's in Nashville |
+# Greyhawk Seeks New Singer!   [Clawhammer PR]
+sQvsVcGgzUI |  | Greyhawk Seeks New Singer! |
 # Saint Gore   [letanista]
 e-paGkirDdg |  | Saint Gore |
 # Record Shopping with Alex Melton at Grimeys in Nashville   [Pure Noise Records]
 SfXKl0bvwq4 |  | Record Shopping with Alex Melton at Grimeys in Nashville |
+# BIG RECORDS SHOWCASE RECAP   [BEREAVE IN GOD RECORDS]
+bobBlaYrIxI |  | BIG RECORDS SHOWCASE RECAP |
 # Royal Sorrow "Release Your Shadow" One-Take Drum Playthrough   [InsideOutMusicTV]
 3EFuLQbZP44 |  | Royal Sorrow "Release Your Shadow" One-Take Drum Playthrough |
 # SUN DONT SHINE 'ALL YOU WASTED"   [Corpse Paint Records]
@@ -596,14 +602,8 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 CRqFj17TMSs |  | WORMREIGN- IMPERIUM INFERNUM |
 # URNE 'The Burden' Out Now #Shorts   [Candlelight]
 ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
-# This is what touring with Dirty Heads looks like #tourlife   [Better Noise Music]
-I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
-# Bonecarver-  Carnage Funeral (Official Live Video)   [Unique Leader Records]
-60_fPjlIjK0 |  | Bonecarver- Carnage Funeral |
-# PELAGIC RECORDS visit Dunk! Pressing   [Pelagic Records]
-EBxOo2-sX-k |  | PELAGIC RECORDS visit Dunk! Pressing |
 
-## À confirmer (24943 vidéos, 11424 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25197 vidéos, 11534 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # THE OCEAN (78 vidéos) :
 #    25189  Germany  Progressive/Atmospheric Sludge/Post-Metal  [Active, 2000-2018 (as The Ocean), 2018-present]
 # Counterparts (71 vidéos) :
@@ -998,6 +998,8 @@ EBxOo2-sX-k |  | PELAGIC RECORDS visit Dunk! Pressing |
 # Bonfire (16 vidéos) :
 #    3540438386  Colombia  Black/Thrash Metal  [Active, 2015-present]
 #    3540449483  Germany  Melodic Heavy Metal/Hard Rock  [Active, 1972-1986 (as Cacumen), 1986-present]
+# HOUR OF PENANCE (16 vidéos) :
+#    10433  Italy  Technical/Brutal Death Metal  [Active, 1999-present]
 # Alkaloid (16 vidéos) :
 #    3540392807  Germany  Progressive Death Metal  [Active, 2013-present]
 #    117874  Japan  Heavy Metal  [Split-up, 1984-1987, 2001]
@@ -1074,8 +1076,6 @@ EBxOo2-sX-k |  | PELAGIC RECORDS visit Dunk! Pressing |
 #    3540340579  Germany  Melodic Power Metal/Hard Rock  [Split-up, 2009-2017]
 # Darkest Hour (15 vidéos) :
 #    3484  United States  Melodic Death Metal/Metalcore  [Active, 1995-present]
-# HOUR OF PENANCE (15 vidéos) :
-#    10433  Italy  Technical/Brutal Death Metal  [Active, 1999-present]
 # Extreme (14 vidéos) :
 #    12023  Czechia  Death Metal  [Active, 1988-1993, 1996-present]
 # Der Weg einer Freiheit (14 vidéos) :
@@ -1480,6 +1480,8 @@ EBxOo2-sX-k |  | PELAGIC RECORDS visit Dunk! Pressing |
 #    3540359687  United States  Melodic Death/Folk Metal  [Split-up, 2007-2017]
 # Dawn Of Destiny (10 vidéos) :
 #    63866  Germany  Power Metal  [Active, 2005-present]
+# DEADWOOD (10 vidéos) :
+#    3540265733  Germany  Post-Black Metal  [Active, 2004-present]
 # ESOPHAGUS (10 vidéos) :
 #    47687  Austria  Brutal Death Metal  [Split-up, 1999-?, 2002 (as The Legion)]
 #    3540280600  Chile  Slam/Brutal Death Metal  [Active, 2008-present]
@@ -1596,12 +1598,10 @@ EBxOo2-sX-k |  | PELAGIC RECORDS visit Dunk! Pressing |
 #    45  United States  Brutal Death Metal/Grindcore  [Active, 1991-present]
 # PYOGENESIS (10 vidéos) :
 #    1149  Germany  Doom/Death Metal (early); Gothic Metal, Alternative Rock/Punk (later)  [Active, 1989-1991 (as Immortal Hate), 1991-2007, 2014-present]
-# Wolf Jaw (10 vidéos) :
-#    3540511356  Norway  Sludge Metal  [Active, 2017-present]
 
-## Vidéos confirmées par chanson : 31763
+## Vidéos confirmées par chanson : 32434
 
-## Groupes introuvables sur Metal Archives (12339) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (12360) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -2003,17 +2003,39 @@ EBxOo2-sX-k |  | PELAGIC RECORDS visit Dunk! Pressing |
 # Adna (19 vidéos)
 # Kill The Kong (19 vidéos)
 
-## Vidéos ignorées automatiquement (100545) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (102313) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         #newalbum pre-save / pre-order link in description   [ComaniacOfficial]  BWfaZwrNjVk
+# short         you’re missing a little ✨cvnt✨ in your playlist #altmusic #femmefatale #metalcore   [Sanctify Her]  CixEzB-31CI
+# short         Long drives call for loud music. Stream our Road Trippin’ playlist now.   [Better Noise Music]  ABhUVCffLrU
+# short         Tomorrow! Join us for our first ever Holiday Hangout with our Patreon peeps!   [ALLEGAEON]  P_J0009EEQk
+# short         Omaha. April 13. The Astro. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  -rKODusiWoY
+# short         Classic 70s Scorpions 🎸   [Scorpions]  HOMZe91F3ek
+# short         Death - To Forgive is to Suffer cont. melody theme   [Obvurt]  6Cmi7aapL-I
+# short         See HUN live on our 2027 tour!   [The HU]  mfpMWaq2J4Y
+# short         THIS IS WHAT AGGRESSION SOUNDS LIKE! #shorts   [Solitary Thrash Metal]  4RNlJIQl2Ec
+# short         Forward Momentum. #darktranquillity #deathmetal #melodicdeathmetal   [Dark Tranquillity]  9uLIKTIGBDc
+# short         Dynazty @ Ratiopharm Arena, Neu-Ulm, 18.12.2026   [DynaztyOfficial]  ch0JfqtEr8Q
 # short         CEREBRAL SPASM "INTERCRANIAL MOL*STER" OUT NOW!   [SLAM WORLDWIDE]  iZvr_R4A1HM
 # short         DUST - (Guitar & Bass Playthrough) #deathmetal #extrememetal #playthrough #youtubeshorts #shorts   [ROCKSHOTS Records]  wytYcMFW2iU
+# short         Прывітанне ад Vihilija! Наш новы сінгл «Limbus» - другi крок да альбома Liber Heretic...   [Vihilija]  sp1p4Na5EY0
+# short         Leverage – Moon of Madness | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  Z8iPZlVCaBk
+# short         Versus · Estribillo · Astral Experience   [Astral Experience]  rXkW-WaJZ2M
+# short         The torch is passed   [LeavesEyesOfficial]  sOXYuYWJ_7I
 # album complet Draco Ignis Luciferi - Verba Ignis Gladius Mortis (Full Album)   [Black Metal Promotion]  vRIc3X2ftxQ
 # short         Here’s a special holiday card from us to you! 10 Days of SharpTone: Day 6  #10daysofsharptone   [SharpTone Records]  hEGQQg1lrb0
 # short         “Ivory” by @Mothica  is out everywhere now. 🖤   [SharpTone Records]  Zf90aYmtUX0
 # album complet Granitader - Zwischen Natur und Mensch (Full Album)   [Atmospheric Black Metal Albums]  nKLR00I2pAI
+# short         New live video of us performing “Christmas Truce” at WOA 2026 available on our channel. Watch it! 😎   [Sabaton]  Aju2J-MMLQc
+# short         TORII Releases Despaire #metal #postmetal #doommetal   [Clawhammer PR]  _zPMtLGHyc0
+# short         Зацените «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretica I: ...   [Vihilija]  _1z35gssk5w
 # album complet Svartidauði - Revelations of the Red Sword (2018) [Full Album]   [Black Death Metal Plague]  EB9sz54gqEY
 # short         give me something to remember. ‘nepenthe’ - sace6   [SUMERIAN]  OimF-b8yRKk
 # short         Our ENTIRE store is 20% off until 1/4 for our 20th Anniversary Holiday Sale🖤(Excludes pre-orders)   [SUMERIAN]  4OLaBD3nLZQ
+# short         Are you ready for ‘This Christmas’? 🎄(Day19/25)   [Majestica]  5BPWO3xfnvU
+# short         Thy Despair - Зайка (Ajattara tribute)   [Thy Despair]  oI2H9OGIqvo
+# short         Comment your favorite line from the newest single below 👇🏻#newmusic #withintemptation   [Within Temptation]  Zy3lCaglmo0
 # short         CAZZOSKY "THE GOD'S SERVANTS FEET" (FEAT. TRAIØ) OUT NOW!   [SLAM WORLDWIDE]  eHC2_KOe18g
+# short         Finland 🤍🇫🇮 we’re coming for you! Grab your tickets at neverobeyagain.com   [Never Obey Again]  rGfZ1gEtcaI
 # short         It gets darker from here 🖤 Remorse   [Novelty]  5rQ02LiGlg8
 # short         Enter the Atmosphere of Ritual Blackgaze   [De l'Abîme Naît l'Aube]  -fmu38DGw68
 # short         Leverage – Superstition | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  zQKcoyFkm54
@@ -2146,6 +2168,7 @@ EBxOo2-sX-k |  | PELAGIC RECORDS visit Dunk! Pressing |
 # short         Numetalheads unite!💜 #metalfans   [Pentastone]  gIqtqCPjVGw
 # short         Oath - Live in Europe 2026. Watch now @pelagicrecords channel! #postrock #postmetal #progmetal   [TELEPATHY]  SmZZNyv-vCo
 # short         You Get One - The Plot In You #shorts   [THEPLOTINYOU]  3jq3M8Na1EA
+# short         Numidian Killing Machine Releasing New EP  #metal #speedmetal #blackmetal #thrashmetal   [Clawhammer PR]  IOp1pcE43y4
 # short         Hangover shows   [Hangover in Minsk]  I5tRJoLlcy4
 # short         What a year! 🔥   [BLOODHUNTER]  05_96fm42q4
 # short         MASTIC SCUM 'D-TERMINATION' NEW VIDEO! #deathmetal #deathcore   [MASTIC SCUM]  9VE1EAz1ynY
@@ -2156,6 +2179,7 @@ EBxOo2-sX-k |  | PELAGIC RECORDS visit Dunk! Pressing |
 # short         Tensions out THIS FRIDAY!   [HAVIC]  RvR57yureIY
 # short         𝐒𝐄𝐑𝐏𝐄𝐍𝐓 𝐎𝐅 𝐓𝐈𝐌𝐄 out now #melodicdeathmetal  #deathmetal  #metalmusic  #thrashmetal  #LeachSweden   [LEACH]  VA0dTK_YgMA
 # album complet Arthemesia - Devs - Iratvs (2001) [Full Album]   [Black Death Metal Plague]  y64mwwFSdf0
+# unboxing      Unboxing: SEES "Suoja" (Jewel case CD)   [Agonia Records]  Zva7XiJz1Mw
 # short         DUST (Live Concert) #deathmetal #extrememetal #youtubeshorts #shorts   [ROCKSHOTS Records]  5XWOjR1waOk
 # short         GET THOSE FISTS IN THE AIR! | SOLITARY – Settle Scores The Old Way #Shorts   [Solitary Thrash Metal]  zP19l8ZpzKw
 # short         You need new Nordic Black Metal merch for this winter, right? #metalmerch #nordicstyle #blackmetal   [Withered Land & Olga Kann]  JJq84qTR27w
@@ -2163,6 +2187,7 @@ EBxOo2-sX-k |  | PELAGIC RECORDS visit Dunk! Pressing |
 # short         We are going on tour with Apocalyptica again in 2027!   [The HU]  C4PtaaXjHck
 # album complet Karner - Zebrest:Zintrest (Full Album Premiere)   [Black Metal Promotion]  RowSoMgELZY
 # short         NEW LIVE SESSION IS OUT  #metal  #deathmetal #metalmusic   [INDICIBLE]  7Ah6XilUK6k
+# short         An excerpt from our upcoming album The Exaltation of Extinction   [Illusions Dead]  3h4_mWp00sw
 # short         Beth De Araújoon discovering Mason Reeves at a farmers market. JOSEPHINE is only in theaters now.   [SUMERIAN]  ycXyCFDkG8I
 # short         TERMINAL DECAY "KAGAMI: THE CRIMSON OBSESSION" OUT NOW!   [SLAM WORLDWIDE]  yPVc8no1AKQ
 # short         We’re never growing up    [LIVING DEAD GIRL OFFICIAL]  2U4_IdxH9y8
@@ -2200,6 +2225,7 @@ EBxOo2-sX-k |  | PELAGIC RECORDS visit Dunk! Pressing |
 # short         @Brakelovesu plays with Russell Crowe in Australia 🤘   [Better Noise Music]  qjktcNC1QE8
 # short         Welcome to the Show (Live in Los Angeles) OUT NOW! 🔱 #HardRock #HeavyMetal #LiveShow #ARMAGELION   [ARMAGELION]  PGbCH7sfY4M
 # coulisses     As Nacre: The Making of 'Iridescence'   [Together to the Stars]  zb5f5hTZss4
+# short         TORII Delivers Despaire on December 18  #metal #postmetal #doommetal #doomdeathmetal   [Clawhammer PR]  ODGOwHQ4E5g
 # short         Toronto. April 7. Rebel. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  33JPYFQHRzA
 # album complet Anne Tapt - A Gentle Glow (Full Album - Ambient Black Metal)   [NATURMACHT]  d8WzCnsgBAw
 # short         We released our third studio album this year! Do you have a favorite song from HUN?   [The HU]  GV1ktPCkAnM
@@ -2239,6 +2265,7 @@ EBxOo2-sX-k |  | PELAGIC RECORDS visit Dunk! Pressing |
 # short         Ronnie Romero - "Bring the Rock" ft. Gus G. (YT Shorts)   [Frontiers Music srl]  pKdok8zzopQ
 # short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  eGH5lJWwj5c
 # short         December 15, 2026   [S A M A E L TV]  ItQ2QN36UgE
+# short         HAVE YOU EVER????   [BROJOB]  wACooeeLC7o
 # album complet Stormlord - Supreme Art of War (1999) [Full Album]   [Black Death Metal Plague]  mYH98KP9oGE
 # short         Fuel. Sphere. Las Vegas. October 24, 2026   [Metallica]  5tKJgwe1u7I
 # short         When Christmas Spirit Meets Heavy Metal! (Day 15/25)   [Majestica]  _z55-UzZVG4
@@ -2277,30 +2304,3 @@ EBxOo2-sX-k |  | PELAGIC RECORDS visit Dunk! Pressing |
 # short         Sylvania - Vivo en tu Memoria (One Take Cover) ✨// YA DISPONIBLE   [Art Gates Records]  9gNexE-T5eM
 # short         Detained - “Shadows” #metal #metalcore #drums #drummer #band   [detainedband]  AI_CjjeUQuI
 # short         Andrew Metal drum solo 5RAND - #Metal   [5RAND Metal Band]  A_eWZ8sM84U
-# short         Eyesick's Signature Drumsticks from Scorpion Percussion are available now!!!   [TheConvalescence Official]  IZmqq1Gq43w
-# short         𝐎𝐍𝐄 𝐁𝐄𝐀𝐓 𝐅𝐑𝐎𝐌 𝐂𝐀𝐋𝐌, 𝐎𝐍𝐄 𝐂𝐑𝐀𝐂𝐊 𝐅𝐑𝐎𝐌 𝐖𝐈𝐃𝐄 out now #melodicdeathmetal  #deathmetal  #metalmusic   [LEACH]  iqtb3MnrY-Q
-# short         💀 #bass #metal   [PlasticSkin]  4MrfiteL9k4
-# short         KINGCROWN - Back To The 80's #powermetal  #heavymetal #youtubeshorts #shorts   [ROCKSHOTS Records]  LmHytXyD2MA
-# short         POV: you finally found something in metalcore that feels fresh🕯️ #deadlands #savior #newmusic #pov   [Deadlands]  CYQSv4hkDSc
-# short         14 décembre 2026   [Wedingoth]  tkjfDCk1FVE
-# short         Drum tracking is completed for “Gishbargal” ⚔️ #blackmetal   [Epikoros]  _goDcAesf8g
-# short         OUT NOW - THE GHOST OF WHAT WE KNEW #newmusic #metalfans #metal   [RedMotion]  jXzEh_dVP_w
-# short         Ando San + Fred Durst = iconic👏 'Bounce (ft. Fred Durst) - Ando San out now!🔥   [SUMERIAN]  IkXCd4pk1jU
-# short         Привет! Мы группа Vihilija из Минска. «Limbus» - второй сингл с предстоящего альбома ...   [Vihilija]  sD8ltQFN5ac
-# short         Texas Deathcore You Probably Haven't Heard Yet.  #deathcore #undergroundmusic #heavy #metal   [Of The Fallen]  LaaAxfEVYkw
-# album complet Black Altar - XXX Years ov Rituals upon the Black Altar: 1996-2026 (Full Album Premiere)   [Black Metal Promotion]  I5pqwsrTd4k
-# short         DEVIL SAVES   [Hangover in Minsk]  FdU290qlukA
-# short         Wrong answers only   [Grailknights Official]  uOqsMvcydvA
-# short         DEVOUR "DEVOURED BY AN AGELESS GREED" OUT NOW!   [SLAM WORLDWIDE]  -7-3i3LdutE
-# short         Unto Others - "Negative Charge" (YT Shorts)   [BLKIIBLK]  x_Kka-QlTYg
-# short         New single ‘A Guest Room Graveyard’ lands this Friday DEC 18TH   [Drift Into Black]  BO9LklysVIE
-# short         Lukas talking about the variety of Death Metal  #technicaldeathmetal #profanitydeathmetal   [PROFANITY]  2T30SFVTurY
-# short         Vihilija - Limbus! другi сінгл з будучага альбома Liber Heretica I: Limbus ужо ў сеці...   [Vihilija]  wx_zrxX5xlI
-# short         ROTN☆ at Paris Zenith for the first time with Malevolence & Ten 56 🦅🇬🇧🩸20•03•27 ⚔️   [Rise Of The Northstar]  EtPJJN-xjL4
-# short         One moon until we sail with @70000tons   [Avaland Official]  A0pm5W4Tbko
-# album complet Primitive Graven Image - Celebrating Impending Chaos (2010) [Full Album]   [Black Death Metal Plague]  K3shIzOBR5o
-# short         NEW ALBUM OUT! Check description ⚡️   [Apotheus]  AvrOLWDPgOs
-# short         ASIA - "Dont Cry" (YT Shorts)   [Frontiers Music srl]  0OjfOHym_-0
-# short         Words to live by🤘⚔️ @Sabaton   [Better Noise Music]  kq5qegvllTs
-# short         EUROPE! WE ARE COMING FOR YOU! #industrialmetal #metal #gothic #rock   [KING SATAN OFFICIAL]  QO0oLSV8HY8
-# annonce       Last Profanity show Announcement for 2026 #technicaldeathmetal   [PROFANITY]  M_RBw3plOr0
