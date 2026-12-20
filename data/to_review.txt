@@ -603,7 +603,7 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # Chamber "Tremble" Guitar Playthrough   [Pure Noise Records]
 igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 
-## À confirmer (25197 vidéos, 11534 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25861 vidéos, 12027 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # THE OCEAN (78 vidéos) :
 #    25189  Germany  Progressive/Atmospheric Sludge/Post-Metal  [Active, 2000-2018 (as The Ocean), 2018-present]
 # Counterparts (71 vidéos) :
@@ -1125,6 +1125,17 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    3540549975  United States  Deathcore  [Active, 2021-present]
 # Volbeat (14 vidéos) :
 #    33323  Denmark  Heavy/Groove Metal/Rock  [Active, 2001-present]
+# Labyrinth (14 vidéos) :
+#    3540570362  Australia  Heavy Metal/Hard Rock  [Changed name, ?-?, 2000-present (as Temtris)]
+#    47926  Canada  Heavy Metal  [Unknown, 1985-?, 2009-?]
+#    96551  Germany  Melodic Death/Thrash Metal  [Split-up, N/A]
+#    3540285778  United States  Technical Death Metal/Grindcore/Deathcore  [Split-up, 2008-?]
+#    3540388070  United States  Heavy Metal  [Split-up, 1987-1988]
+#    3540492581  United States  Heavy/Power Metal  [Split-up, 1986-1989, 2009]
+#    3540506020  United States  Thrash Metal  [Split-up, 2021-2022, 2023-2026]
+#    37047  United States  Progressive Heavy Metal/Hard Rock  [Changed name, 1990-1998, 1998-present (as Unified Past)]
+#    46531  United States  Heavy Metal/Hard Rock  [Split-up, 1979-1986]
+#    1068  Italy  Progressive Power Metal  [Active, 1990-1993 (as Morbid Vision), 1993-1994 (as Vision), 1994-present]
 # LO! (14 vidéos) :
 #    3540433734  Australia  Sludge/Post-Metal, Hardcore  [Active, 2007-present]
 # Weathers (14 vidéos) :
@@ -1168,17 +1179,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # THROWN (13 vidéos) :
 #    77171  Sweden  Black/Doom/Heavy Metal  [Split-up, N/A]
 #    3540471684  United States  Heavy/Doom/Speed Metal  [On hold, ?-2018]
-# Labyrinth (13 vidéos) :
-#    3540570362  Australia  Heavy Metal/Hard Rock  [Changed name, ?-?, 2000-present (as Temtris)]
-#    47926  Canada  Heavy Metal  [Unknown, 1985-?, 2009-?]
-#    96551  Germany  Melodic Death/Thrash Metal  [Split-up, N/A]
-#    3540285778  United States  Technical Death Metal/Grindcore/Deathcore  [Split-up, 2008-?]
-#    3540388070  United States  Heavy Metal  [Split-up, 1987-1988]
-#    3540492581  United States  Heavy/Power Metal  [Split-up, 1986-1989, 2009]
-#    3540506020  United States  Thrash Metal  [Split-up, 2021-2022, 2023-2026]
-#    37047  United States  Progressive Heavy Metal/Hard Rock  [Changed name, 1990-1998, 1998-present (as Unified Past)]
-#    46531  United States  Heavy Metal/Hard Rock  [Split-up, 1979-1986]
-#    1068  Italy  Progressive Power Metal  [Active, 1990-1993 (as Morbid Vision), 1993-1994 (as Vision), 1994-present]
 # DIMINISH THE GODS (13 vidéos) :
 #    3540401595  Australia  Technical/Melodic Deathcore  [Active, 2012-present]
 # AVATARIUM (13 vidéos) :
@@ -1448,6 +1448,8 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    1544  United States  Heavy/Power Metal  [Active, 1983-1996, 1999-2004, 2006-present]
 # NIGHTWISH (11 vidéos) :
 #    39  Finland  Symphonic Power Metal (early); Symphonic Metal (later)  [Active, 1996-present]
+# Beneath the Massacre (11 vidéos) :
+#    35773  Canada  Technical Death Metal/Deathcore  [Active, 2004-present]
 # Eighteen Visions (11 vidéos) :
 #    3540474787  United States  Metalcore  [Changed name, 1995-1996, 1996-2007 (as Eighteen Visions), 2017-present (as Eighteen Visions)]
 # Acceptance (11 vidéos) :
@@ -1494,6 +1496,19 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    3540364788  United States  Death/Doom Metal  [Active, 2013-present]
 # 9 DEAD (10 vidéos) :
 #    3540475947  United States  Brutal Death Metal/Deathcore  [Active, 2020-present]
+# SEVERANCE (10 vidéos) :
+#    3540494501  Australia  Deathcore/Groove Metal  [Split-up, 2011-2014]
+#    3540373548  Brazil  Thrash/Death Metal  [Split-up, 2010-2011]
+#    3540540668  Canada  Melodic Death/Groove Metal/Metalcore  [Active, 2008-2012, 2017-present]
+#    3540582340  France  Thrash Metal/Crossover/Hardcore  [Active, N/A]
+#    111515  Italy  Heavy Metal/Hard Rock  [Changed name, 1984-1991, 2018, 2022-present (as Super Severance Evolution)]
+#    3540312690  United Kingdom  Death Metal  [Changed name, 1990-1992 (as Periodic Slaughter), 1992-1993, 1993-1994 (as Agonist)]
+#    1949  United States  Death Metal  [Active, 1989-1990 (as Rest in Pain), 1990-present]
+#    3540364759  United States  Death Metal  [Split-up, 1990-1992]
+#    61600  United States  Groove Metal/Metalcore  [Changed name, 2002-?, ?-present (as Mara)]
+#    3540478962  Canada  Thrash Metal  [Split-up, 1989-1992, ?-2013]
+#    108183  United Kingdom  Death Metal  [Active, 2006-present]
+#    3540277377  United States  Heavy Metal  [Unknown, 2008-?]
 # Hate Within (10 vidéos) :
 #    3540548268  International  Symphonic Deathcore  [Active, 2024-present]
 #    3540266435  Spain  Death/Thrash Metal  [Split-up, N/A]
@@ -1502,6 +1517,8 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    3540529127  United States  Crossover/Hardcore/Thrash Metal  [Active, N/A]
 # Face Yourself (10 vidéos) :
 #    3540329064  Slovakia  Melodic Death Metal/Metalcore  [Unknown, 2008-?]
+# DAYWALKER (10 vidéos) :
+#    86844  United States  Gothic Metal  [Split-up, N/A]
 # CONSUMED BY VULTURES (10 vidéos) :
 #    3540403668  Switzerland  Brutal Death Metal  [Active, 2013-present]
 # ANTI ANTI ANTI (10 vidéos) :
@@ -1591,17 +1608,10 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    3540498761  United States  Thrash Metal  [Split-up, N/A]
 # DARK TRANQUILLITY (10 vidéos) :
 #    8  Sweden  Melodic Death Metal  [Active, 1989-1991 (as Septic Broiler), 1991-present]
-# WARBRINGER (10 vidéos) :
-#    30481  Italy  Epic Heavy Metal  [Changed name, 2003-2011, 2011-present (as Bringer of War)]
-#    53989  United States  Thrash Metal  [Active, 2004 (as Onslaught), 2004-present]
-# Dying Fetus (10 vidéos) :
-#    45  United States  Brutal Death Metal/Grindcore  [Active, 1991-present]
-# PYOGENESIS (10 vidéos) :
-#    1149  Germany  Doom/Death Metal (early); Gothic Metal, Alternative Rock/Punk (later)  [Active, 1989-1991 (as Immortal Hate), 1991-2007, 2014-present]
 
-## Vidéos confirmées par chanson : 32434
+## Vidéos confirmées par chanson : 32722
 
-## Groupes introuvables sur Metal Archives (12362) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13013) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -2003,7 +2013,7 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # Adna (19 vidéos)
 # Kill The Kong (19 vidéos)
 
-## Vidéos ignorées automatiquement (102648) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (102873) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # album complet Will of Reason - In Aeternum (Full Album)   [Atmospheric Black Metal Albums]  pfDtJF3X1Sc
 # short         🤘   [The Circle Pit]  _zATf72wjSQ
 # short         #newalbum pre-save / pre-order link in description   [ComaniacOfficial]  BWfaZwrNjVk
