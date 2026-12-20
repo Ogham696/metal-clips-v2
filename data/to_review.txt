@@ -603,7 +603,7 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # Chamber "Tremble" Guitar Playthrough   [Pure Noise Records]
 igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 
-## À confirmer (25861 vidéos, 12027 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25862 vidéos, 12027 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # THE OCEAN (78 vidéos) :
 #    25189  Germany  Progressive/Atmospheric Sludge/Post-Metal  [Active, 2000-2018 (as The Ocean), 2018-present]
 # Counterparts (71 vidéos) :
@@ -1609,9 +1609,9 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # DARK TRANQUILLITY (10 vidéos) :
 #    8  Sweden  Melodic Death Metal  [Active, 1989-1991 (as Septic Broiler), 1991-present]
 
-## Vidéos confirmées par chanson : 32722
+## Vidéos confirmées par chanson : 32723
 
-## Groupes introuvables sur Metal Archives (13013) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13014) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -2013,7 +2013,13 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # Adna (19 vidéos)
 # Kill The Kong (19 vidéos)
 
-## Vidéos ignorées automatiquement (102873) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (102879) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         🤘   [The Circle Pit]  mUk7yb-ozb0
+# short         9MM LOBOTOMY "YOUR BLOOD, MY VALENTINE" OUT NOW!   [SLAM WORLDWIDE]  PMCifiAUxUQ
+# short         May this pain never find its way. 'May this pain never leave' - Boundaries   [SUMERIAN]  fyA_ceVWzxk
+# short         OMNIUM GATHERUM | FULL LIVE SET @ MOTOCULTUR 2026 | OUT NOW   [Century Media Records]  xSaTH0t7isY
+# album complet Empyreal Destroyer - Curse All Creation (2015) [Full Album]   [Black Death Metal Plague]  LtsRAvkImdI
+# album complet Katarsis - Nascent (Full Album Premiere)   [Black Metal Promotion]  4tjejUhkvbA
 # album complet Will of Reason - In Aeternum (Full Album)   [Atmospheric Black Metal Albums]  pfDtJF3X1Sc
 # short         🤘   [The Circle Pit]  _zATf72wjSQ
 # short         #newalbum pre-save / pre-order link in description   [ComaniacOfficial]  BWfaZwrNjVk
@@ -2308,9 +2314,3 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # short         AMMUT "OBELISK" OUT NOW!   [SLAM WORLDWIDE]  Aer-4Kg4SHk
 # short         Montreal (Laval). April 6. Place Bell. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  2ipb49usBK4
 # short         Brutal Deathcore   [The Circle Pit]  ICoO792fqpI
-# short         Thank you to everyone who has bought their tickets already!   [The HU]  8dDEgZZxxEE
-# short         i love an adrenaline rush   [Sanctify Her]  cd46x6ggWig
-# short         Halfway through our LATAM tour & feeling love everywhere we’ve been lucky enough to play so far ❤️   [Sleeping With Sirens]  lN0Ii0lU23g
-# short         THIS IS WHY WE LOVE THRASH! | SOLITARY – Live Belfast 2024 #Shorts   [Solitary Thrash Metal]  akJA3ZjFX5U
-# album complet Fimbul - I I (Full Album)   [Black Metal Catalog]  Kkr1tlkZDrI
-# short         Sylvania - Vivo en tu Memoria (One Take Cover) ✨// YA DISPONIBLE   [Art Gates Records]  9gNexE-T5eM
