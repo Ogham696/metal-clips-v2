@@ -29,8 +29,6 @@
 <<<<<<< Updated upstream
 3540492513 | https://www.youtube.com/@synestia_band | Synestia
 =======
-3540379998 | https://www.youtube.com/user/jun1lefaittuer | A.V.D.L
-3540379998+2 | https://www.youtube.com/@abrogation_band
 1203 | https://www.youtube.com/user/pflantzstudios | Abrogation
 1203+2 | https://www.youtube.com/@abrogation_band
 >>>>>>> Stashed changes
