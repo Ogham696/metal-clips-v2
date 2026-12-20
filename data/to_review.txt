@@ -603,17 +603,11 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # Chamber "Tremble" Guitar Playthrough   [Pure Noise Records]
 igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 
-## À confirmer (25862 vidéos, 12027 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
-# THE OCEAN (78 vidéos) :
-#    25189  Germany  Progressive/Atmospheric Sludge/Post-Metal  [Active, 2000-2018 (as The Ocean), 2018-present]
-# Counterparts (71 vidéos) :
-#    12738  Brazil  Melodic Heavy Metal  [Active, 1996-present]
+## À confirmer (25290 vidéos, 12003 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
 #    49884  Malta  Death Metal/Crossover  [Split-up, 1999-2025]
-# Tarja (55 vidéos) :
-#    110710  Finland  Symphonic Metal/Rock, Neoclassical  [Active, 2004-present]
 # Polaris (51 vidéos) :
 #    3540348379  Brazil  Speed Metal  [Active, 2009-present]
 #    3540289848  Germany  Thrash Metal  [Split-up, 2004-2016]
@@ -623,8 +617,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    125028  United States  Thrash/Power Metal  [Split-up, 1989-?]
 #    67058  United States  Progressive/Power Metal  [Split-up, 2003-?]
 #    67062  France  Heavy Metal  [Active, 1996-1997 (as Blaster), 1997-2000 (as Polaris), 2001-2011 (as Polaris), 2012-present]
-# ORDEN OGAN (50 vidéos) :
-#    4667  Germany  Power Metal  [Active, 1996-present]
 # Secrets (50 vidéos) :
 #    3540538803  Sweden  Black Metal  [Active, N/A]
 # Transit (50 vidéos) :
@@ -712,8 +704,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # FM (28 vidéos) :
 #    3540522314  Colombia  Black Metal  [Active, 2004-present, 2004-present]
 #    3540539198  Germany  Heavy Metal  [Active, 1994-1998, 2013-present]
-# THE PROPHECY 23 (27 vidéos) :
-#    85158  Germany  Thrash Metal  [Active, 2001-present]
 # TESSERACT (27 vidéos) :
 #    9432  Ukraine  Death Metal  [Split-up, 1991-1996, 1999-2007]
 # BLOODBOUND (26 vidéos) :
@@ -722,8 +712,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    3540376876  Netherlands  Black/Doom Metal  [Changed name, 2012-2015, 2015-2019 (as Apotelesma), 2020-present (as Apotelesma)]
 # Engel (26 vidéos) :
 #    43656  Spain  Heavy Metal  [Split-up, 2002-2005]
-# BEAR (25 vidéos) :
-#    3540548125  Poland  Black Metal  [Active, N/A]
 # GUS G. (25 vidéos) :
 #    73525  Greece  Heavy Metal/Hard Rock/Shred  [Active, 2001, 2013-present]
 # Forevermore (25 vidéos) :
@@ -993,8 +981,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    3540541147  Spain  Groove/Death Metal  [Split-up, N/A]
 #    5306  United States  Symphonic Gothic/Doom Metal  [Active, 1997-1998 (as In Mourning), 1998-present]
 #    3540372105  Russia  Folk/Pagan Metal  [Active, 1998-present]
-# RED FANG (16 vidéos) :
-#    96000  United States  Stoner Metal/Rock  [Active, 2005-present]
 # Bonfire (16 vidéos) :
 #    3540438386  Colombia  Black/Thrash Metal  [Active, 2015-present]
 #    3540449483  Germany  Melodic Heavy Metal/Hard Rock  [Active, 1972-1986 (as Cacumen), 1986-present]
@@ -1003,8 +989,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # Alkaloid (16 vidéos) :
 #    3540392807  Germany  Progressive Death Metal  [Active, 2013-present]
 #    117874  Japan  Heavy Metal  [Split-up, 1984-1987, 2001]
-# Carnation (16 vidéos) :
-#    3540392965  Belgium  Death Metal  [Active, 2013-present]
 # ATROCITY (16 vidéos) :
 #    3540323752  Brazil  Thrash Metal  [Split-up, 1986-?]
 #    646  Germany  Technical Death Metal (early); Various (mid); Symphonic Death Metal (later)  [Active, 1985-1988 (as Instigator), 1988-present]
@@ -1022,10 +1006,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    8696  Sweden  Power/Heavy Metal  [Active, 2001-present]
 # HAMMERFALL (16 vidéos) :
 #    201  Sweden  Heavy/Power Metal  [Active, 1993-present]
-# CHILDREN OF BODOM (16 vidéos) :
-#    22  Finland  Melodic Death/Power Metal  [Active, 1993-1997 (as Inearthed), 1997-2019, 2025-present]
-# WALLS OF JERICHO (16 vidéos) :
-#    3540587171  United States  Metalcore/Hardcore  [Active, 1998-2001, 2003-present]
 # Art of Dying (16 vidéos) :
 #    3540311717  United States  Melodic Death Metal/Metalcore  [Changed name, 2004-2006, 2006-present (as A Vision Grotesque)]
 # Greyhaven (15 vidéos) :
@@ -1039,8 +1019,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    11936  India  Heavy/Thrash Metal  [Active, 1996-1998 (as 8 on the Richter), 1998-present]
 # THICK (15 vidéos) :
 #    3540525183  United States  Death Metal  [Active, N/A]
-# Regarde Les Hommes Tomber (15 vidéos) :
-#    3540361855  France  Sludge/Post-Black Metal  [Active, 2011-present]
 # THE MACHINIST (15 vidéos) :
 #    3540478191  United Kingdom  Industrial Black/Death Metal  [Active, 2004-2017 (as NekroDrako), 2020-present]
 # Empty (15 vidéos) :
@@ -1053,11 +1031,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    40500  United States  Death Metal  [Split-up, ?-? (as Empty), ?-?]
 # Lifelong (15 vidéos) :
 #    3540464476  Netherlands  Doom/Sludge Metal  [Active, N/A]
-# LACUNA COIL (15 vidéos) :
-#    124  Italy  Gothic Metal/Rock (early); Alternative Rock/Metal (later)  [Active, 1994-1995 (as Sleep of Right), 1995-1997 (as Ethereal), 1997-present]
-# AS I LAY DYING (15 vidéos) :
-#    75866  Austria  Melodic Doom/Death Metal  [Split-up, 1991-1995 (as Visceral Evisceration), 1995-1996]
-#    20825  United States  Metalcore  [Active, 1998-2000 (as Against the Mark), 2000 (as Life Once Lost), 2000-2014, 2017-present]
 # SINNER (15 vidéos) :
 #    3540287006  Argentina  Thrash Metal  [Split-up, N/A]
 #    3540476739  Bulgaria  Black Metal  [Active, 2019-present]
@@ -1067,24 +1040,11 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    71307  Poland  Death Metal  [Split-up, 1992-?]
 #    3540321898  United States  Heavy Metal/Hard Rock  [Split-up, N/A]
 #    1854  Germany  Heavy Metal  [Split-up, 1981-1983 (as Sinner), 1983-1989]
-# SABATON (15 vidéos) :
-#    484  Sweden  Power Metal  [Active, 1999 (as Aeon), 1999-present]
-#    459  Spain  Heavy Metal  [Split-up, 1995-2006, 2008-2016, 2017]
-# Loudblast (15 vidéos) :
-#    944  France  Death/Thrash Metal (early); Death Metal (later)  [Active, 1985-1999, 2000, 2002-present]
-# Unisonic (15 vidéos) :
-#    3540340579  Germany  Melodic Power Metal/Hard Rock  [Split-up, 2009-2017]
-# Darkest Hour (15 vidéos) :
-#    3484  United States  Melodic Death Metal/Metalcore  [Active, 1995-present]
 # Extreme (14 vidéos) :
 #    12023  Czechia  Death Metal  [Active, 1988-1993, 1996-present]
-# Der Weg einer Freiheit (14 vidéos) :
-#    3540275159  Germany  Black Metal  [Active, 2009-present]
 # Masterplan (14 vidéos) :
 #    3540318181  Brazil  Progressive/Power Metal  [Split-up, 1998-?]
 #    1510  Germany  Power Metal  [Active, 2001-present]
-# FORCED TO BLEED (14 vidéos) :
-#    3540577468  United States  Technical Deathcore  [Active, N/A]
 # SENNA (14 vidéos) :
 #    3540410979  Malaysia  Heavy Metal/Hard Rock  [Active, 1995-present]
 # THUNDER (14 vidéos) :
@@ -1111,18 +1071,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    3540281294  Portugal  Melodic Death/Groove Metal  [Split-up, 2005-?]
 # Pincer+ (14 vidéos) :
 #    3540567505  United States  Thrash Metal  [Active, 2025-present]
-# MONUMENT OF MISANTHROPY (14 vidéos) :
-#    3540376307  Austria  Brutal Death Metal  [Active, 2010-present]
-# Whitechapel (14 vidéos) :
-#    3540326030  France  Progressive Metal  [Changed name, 1982-2004 (as Amethyste), 2004-2012, 2012-present (as Ghost Opera)]
-#    3540565043  Sweden  Heavy Metal  [Changed name, 1999-2002 (as Twilight Throne), 2002-?, 2021-present (as Twilight Throne)]
-#    100482  United States  Deathcore  [Active, 2006-present]
-# Carach Angren (14 vidéos) :
-#    28907  Netherlands  Symphonic Black Metal  [Active, 2003-present]
-# Forevercold (14 vidéos) :
-#    3540525134  Hungary  Atmospheric Black Metal  [Active, N/A]
-# THE ARCHAIC EPIDEMIC (14 vidéos) :
-#    3540549975  United States  Deathcore  [Active, 2021-present]
 # Volbeat (14 vidéos) :
 #    33323  Denmark  Heavy/Groove Metal/Rock  [Active, 2001-present]
 # Labyrinth (14 vidéos) :
@@ -1608,8 +1556,73 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    3540498761  United States  Thrash Metal  [Split-up, N/A]
 # DARK TRANQUILLITY (10 vidéos) :
 #    8  Sweden  Melodic Death Metal  [Active, 1989-1991 (as Septic Broiler), 1991-present]
+# WARBRINGER (10 vidéos) :
+#    30481  Italy  Epic Heavy Metal  [Changed name, 2003-2011, 2011-present (as Bringer of War)]
+#    53989  United States  Thrash Metal  [Active, 2004 (as Onslaught), 2004-present]
+# Dying Fetus (10 vidéos) :
+#    45  United States  Brutal Death Metal/Grindcore  [Active, 1991-present]
+# PYOGENESIS (10 vidéos) :
+#    1149  Germany  Doom/Death Metal (early); Gothic Metal, Alternative Rock/Punk (later)  [Active, 1989-1991 (as Immortal Hate), 1991-2007, 2014-present]
+# Wolf Jaw (10 vidéos) :
+#    3540511356  Norway  Sludge Metal  [Active, 2017-present]
+# Defeater (10 vidéos) :
+#    3540426167  Chile  Speed Metal  [Split-up, 2016-?]
+# KORPIKLAANI (10 vidéos) :
+#    17431  Finland  Folk Metal  [Active, 1993-1997 (as Shamaani Duo), 1997-2000 (as Shaman), 2001-2003 (as Shaman), 2003-present]
+# JORN (10 vidéos) :
+#    3100  Norway  Heavy Metal/Hard Rock  [Active, 2000-present]
+# SUIDAKRA (10 vidéos) :
+#    487  Germany  Melodic Black/Death/Folk Metal  [Active, 1994 (as Gloryfication), 1994-present]
+# MACHINE HEAD (10 vidéos) :
+#    111442  Italy  Heavy Metal/Hard Rock  [Split-up, 1985-1989]
+#    57610  Spain  Thrash Metal  [Split-up, 1991-?, ?-? (as Mother Under)]
+#    335  United States  Groove/Thrash Metal, Nu-Metal  [Active, 1991-present]
+#    3540496234  Japan  Heavy Metal  [Split-up, N/A]
+# WINTERSUN (10 vidéos) :
+#    22813  Finland  Symphonic Melodic Death Metal  [Active, 1992-2000 (as Jari Mäenpää), 2003-present]
+# ARCH ENEMY (10 vidéos) :
+#    10  Sweden  Melodic Death Metal  [Active, 1995-present]
+#    3540335196  United States  Heavy Metal  [Changed name, 1994-1998, 1998-? (as ShadowLord)]
+#    16260  United States  Death/Thrash Metal  [Split-up, 1984-1986]
+# THY ART IS MURDER (10 vidéos) :
+#    3540316559  Australia  Deathcore  [Active, 2006-present]
+# Departe (10 vidéos) :
+#    3540416599  Australia  Post-Black/Death Metal  [Unknown, 2011-2012 (as Ørannis), 2012-?]
+# Incognito (10 vidéos) :
+#    3540465452  Romania  Heavy Metal  [Active, 1991-present]
+#    3540514920  Croatia  Groove Metal  [Active, 2004-present]
+# LOST SOCIETY (10 vidéos) :
+#    48751  Canada  Thrash Metal  [Split-up, 1989-?]
+#    3540341228  Finland  Thrash Metal (early); Groove/Nu-Metal/Metalcore (later)  [Active, 2010-present]
+# DEVIL INSIDE (10 vidéos) :
+#    83087  Spain  Thrash/Death Metal  [Split-up, 2005-2012]
+#    3540296165  France  Heavy/Thrash Metal  [Split-up, 2003-2010]
+# 3 INCHES OF BLOOD (10 vidéos) :
+#    8571  Canada  Power/Heavy Metal  [Active, 1999-2015, 2023-present]
+# Gregorian (9 vidéos) :
+#    3540297075  United States  Death Metal/Grindcore  [Unknown, N/A]
+# DEF/LIGHT (9 vidéos) :
+#    3540272191  Ukraine  Melodic Black/Death Metal  [Active, 1995-2001 (as RB), 2001-present]
+# BLOODLETTING PRINCE (9 vidéos) :
+#    3540510832  Italy  Symphonic Deathcore  [Active, 2021-present]
+# Blut Aus Nord (9 vidéos) :
+#    2371  France  Atmospheric Black Metal, Avant-garde/Black/Industrial Metal/Dark Ambient  [Active, 1993-1994 (as Vlad), 1994-present]
+# ALLOCER (9 vidéos) :
+#    3540527178  Australia  Melodic Death Metal/Deathcore  [Active, N/A]
+#    3540501995  Canada  Black Metal  [Active, 2020-present]
+#    3540412482  United States  Black/Thrash Metal  [Changed name, 2016-2018, 2018-2019 (as Purgatorial Blue Flame)]
+# Vendetta FM (9 vidéos) :
+#    3540566566  Spain  Thrash/Groove Metal, Nu-Metal  [Active, 2007-present]
+# CEREMONY (9 vidéos) :
+#    3540280222  Australia  Raw Black Metal  [Active, 2009-present]
+#    36948  Denmark  Death Metal  [Split-up, 1990-?]
+#    3540369964  Greece  Black Metal  [Changed name, 1992-1993, 1993-1998 (as Darkest Oath), 2006-present (as Darkest Oath)]
+#    4389  Netherlands  Death Metal  [Active, 1989-1995, 2015-present]
+#    89466  Switzerland  Death Metal  [Changed name, 1992-1993, 1993-1999 (as Cranium), 1999-2004 (as The Cranium)]
+#    38171  United States  Black Metal  [Split-up, 1991-1994]
+#    4847  United States  Death/Thrash Metal  [Changed name, 1990-1993, 1993-? (as Internecine)]
 
-## Vidéos confirmées par chanson : 32723
+## Vidéos confirmées par chanson : 32724
 
 ## Groupes introuvables sur Metal Archives (13014) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
@@ -2013,7 +2026,9 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # Adna (19 vidéos)
 # Kill The Kong (19 vidéos)
 
-## Vidéos ignorées automatiquement (102879) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (102903) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         WAYLANDER - Mallachtaí #paganmetal #extrememetal #youtubeshorts #shorts   [ROCKSHOTS Records]  MS6hlHjocTI
+# album complet Untrodden - The Light of the Years (Full Album)   [Black Metal Promotion]  dRPnWwG-s4E
 # short         🤘   [The Circle Pit]  mUk7yb-ozb0
 # short         9MM LOBOTOMY "YOUR BLOOD, MY VALENTINE" OUT NOW!   [SLAM WORLDWIDE]  PMCifiAUxUQ
 # short         May this pain never find its way. 'May this pain never leave' - Boundaries   [SUMERIAN]  fyA_ceVWzxk
@@ -2259,6 +2274,7 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # short         "Out Of Place" - Keep Close #rock #hardrock #metal #metalcore #alternative #alt #emo #livemusic   [The Artery Foundation]  5BmkSTafRnE
 # short         ON THE GUILLOTINE 🗣 #metal #metalcore #metalfans #heavymetalsongs #moshpit #breakdowns #headbang   [Surefire]  lGJSwFWKqn8
 # short         Is Bad Future the next big Nu-metal band? #shorts   [Lawnchair Youth]  R_ZaWO5wfeo
+# short         Do you even crab bro? New music video out now   [A Kiss Before Burial]  rmm4aTGoJ10
 # short         💀COLLIDE💀 #metal #metalfans #femalevocals #heavymetalsongs   [Sailor Hunter Official]  rmGsccPHF2o
 # short         Guitarist, songwriter and sonic architect. Matias! 🤘 #Stratovarius #Powermetal #Metal   [Stratovarius Official]  fblYacNUE_U
 # short         Some collaborations just hit differently! 🤘 And this one is the best example! #Apocalyptica #Cello   [Apocalyptica]  zoPkviwmh0U
@@ -2311,6 +2327,3 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # short         The Plot In You - FEEL NOTHING on Spotify   [THEPLOTINYOU]  TXjTT962Oqo
 # short         December 14, 2026   [Skid Row]  NcPOu0zSgro
 # short         Holier Than Thou. Mohegan Sun Arena. Connecticut. November 19, 2026.   [Metallica]  s5gVkl0eryA
-# short         AMMUT "OBELISK" OUT NOW!   [SLAM WORLDWIDE]  Aer-4Kg4SHk
-# short         Montreal (Laval). April 6. Place Bell. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  2ipb49usBK4
-# short         Brutal Deathcore   [The Circle Pit]  ICoO792fqpI
