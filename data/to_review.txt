@@ -603,7 +603,7 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # Chamber "Tremble" Guitar Playthrough   [Pure Noise Records]
 igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 
-## À confirmer (25290 vidéos, 12003 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25292 vidéos, 12005 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -1622,9 +1622,9 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    38171  United States  Black Metal  [Split-up, 1991-1994]
 #    4847  United States  Death/Thrash Metal  [Changed name, 1990-1993, 1993-? (as Internecine)]
 
-## Vidéos confirmées par chanson : 32724
+## Vidéos confirmées par chanson : 32726
 
-## Groupes introuvables sur Metal Archives (13014) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13015) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
