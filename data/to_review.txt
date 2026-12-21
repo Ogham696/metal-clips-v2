@@ -1,7 +1,9 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (2995)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (2996)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+# Op:l Bastards: The Children of the Night (Official Video)   [The Svart Records Channel]
+7q14iIHvWv0 |  | Op:l Bastards: The Children of the Night |
 # Covanje- Something Wicked  (Lyric Video)   [WormHoleDeathLabel]
 mNtw2I56huk |  | Covanje- Something Wicked |
 # REDRUM   [【公式】MAD'S iNK【マッズインク】]
@@ -600,23 +602,12 @@ vzopKmkUBN8 |  | MARC HUDSON -「THE SIREN」 |
 CC54mNxryvY |  | Despotz Record Label Tour Stockholm |
 # XV YEARS OF BREAKDOWNS PART TWO   [Slaughtered]
 MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
-# Chamber "Tremble" Guitar Playthrough   [Pure Noise Records]
-igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 
-## À confirmer (25292 vidéos, 12005 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25127 vidéos, 11999 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
 #    49884  Malta  Death Metal/Crossover  [Split-up, 1999-2025]
-# Polaris (51 vidéos) :
-#    3540348379  Brazil  Speed Metal  [Active, 2009-present]
-#    3540289848  Germany  Thrash Metal  [Split-up, 2004-2016]
-#    3540408916  Slovakia  Heavy/Thrash Metal  [Active, 1994-1999, 2010-present]
-#    124465  Switzerland  Heavy Metal  [Split-up, 2001-?]
-#    32778  United Kingdom  Thrash Metal  [Split-up, 2004-?]
-#    125028  United States  Thrash/Power Metal  [Split-up, 1989-?]
-#    67058  United States  Progressive/Power Metal  [Split-up, 2003-?]
-#    67062  France  Heavy Metal  [Active, 1996-1997 (as Blaster), 1997-2000 (as Polaris), 2001-2011 (as Polaris), 2012-present]
 # Secrets (50 vidéos) :
 #    3540538803  Sweden  Black Metal  [Active, N/A]
 # Transit (50 vidéos) :
@@ -645,8 +636,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    382  Norway  Black Metal/Ambient  [Split-up, 1991-2005]
 # Inglorious (40 vidéos) :
 #    120580  Poland  Black Metal  [Active, 2002-present]
-# Judas Priest (39 vidéos) :
-#    97  United Kingdom  Heavy Metal  [Active, 1969-1970 (as Freight), 1970-present]
 # Sharks (39 vidéos) :
 #    42062  Italy  Heavy Metal  [Split-up, 1982-1984]
 #    3540430901  Madagascar  Thrash Metal  [Unknown, 2006-?]
@@ -669,8 +658,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    3540525107  Argentina  Heavy Metal  [Active, 2022-present]
 # Woe, Is Me (35 vidéos) :
 #    3540375442  Belarus  Funeral Doom Metal  [Active, 2007-present]
-# LEAVES' EYES (34 vidéos) :
-#    26706  Germany  Symphonic Metal  [Active, 2003-present]
 # RESOLVE (33 vidéos) :
 #    3540381241  Netherlands  Progressive Metal/Rock  [Split-up, 2010-2018]
 # Sentinels (32 vidéos) :
@@ -1131,19 +1118,11 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    3540401595  Australia  Technical/Melodic Deathcore  [Active, 2012-present]
 # AVATARIUM (13 vidéos) :
 #    3540369803  Sweden  Doom Metal/Rock  [Active, 2013-present]
-# BROTHERS OF METAL (13 vidéos) :
-#    3540425155  Sweden  Heavy/Power Metal  [Active, 2012-present]
-# DYNAZTY (13 vidéos) :
-#    3540329863  Sweden  Heavy/Power Metal, Hard Rock  [Active, 2007-present]
-# Bleeding Through (13 vidéos) :
-#    3106  United States  Metalcore  [Active, 1998-1999 (as Breakneck), 1999-2014, 2016, 2017-present]
 # BOREALIS (13 vidéos) :
 #    119861  Austria  Melodic Death Metal  [Split-up, N/A]
 #    3540416530  Belarus  Progressive Metal  [Active, 2005-present]
 #    80754  Canada  Melodic Power Metal  [Active, 2005-present]
 #    3540292074  United States  Death/Thrash Metal  [Split-up, 2004-2009 (as Frozen Embers), 2009-2017]
-# Amon Amarth (13 vidéos) :
-#    150  Sweden  Melodic Death Metal  [Active, 1988-1992 (as Scum), 1992-present]
 # Eastwood (13 vidéos) :
 #    3540367648  Russia  Post-Metal  [Active, 2009-present]
 # Chapel (13 vidéos) :
@@ -1398,6 +1377,15 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    39  Finland  Symphonic Power Metal (early); Symphonic Metal (later)  [Active, 1996-present]
 # Beneath the Massacre (11 vidéos) :
 #    35773  Canada  Technical Death Metal/Deathcore  [Active, 2004-present]
+# Polaris (11 vidéos) :
+#    3540348379  Brazil  Speed Metal  [Active, 2009-present]
+#    3540289848  Germany  Thrash Metal  [Split-up, 2004-2016]
+#    3540408916  Slovakia  Heavy/Thrash Metal  [Active, 1994-1999, 2010-present]
+#    124465  Switzerland  Heavy Metal  [Split-up, 2001-?]
+#    32778  United Kingdom  Thrash Metal  [Split-up, 2004-?]
+#    125028  United States  Thrash/Power Metal  [Split-up, 1989-?]
+#    67058  United States  Progressive/Power Metal  [Split-up, 2003-?]
+#    67062  France  Heavy Metal  [Active, 1996-1997 (as Blaster), 1997-2000 (as Polaris), 2001-2011 (as Polaris), 2012-present]
 # Eighteen Visions (11 vidéos) :
 #    3540474787  United States  Metalcore  [Changed name, 1995-1996, 1996-2007 (as Eighteen Visions), 2017-present (as Eighteen Visions)]
 # Acceptance (11 vidéos) :
@@ -1621,10 +1609,41 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 #    89466  Switzerland  Death Metal  [Changed name, 1992-1993, 1993-1999 (as Cranium), 1999-2004 (as The Cranium)]
 #    38171  United States  Black Metal  [Split-up, 1991-1994]
 #    4847  United States  Death/Thrash Metal  [Changed name, 1990-1993, 1993-? (as Internecine)]
+# ART OF ATTRITION (9 vidéos) :
+#    3540511654  Canada  Technical Deathcore  [Active, 2019-present]
+# MAVERICK (9 vidéos) :
+#    3540402849  Brazil  Groove/Thrash Metal/Metalcore  [Active, 2011-present]
+#    21635  Japan  Heavy Metal  [Active, 1988-1992 (as Warhell), 1992-present]
+#    3540399318  Korea, South  Power/Heavy Metal  [Active, 2015-present]
+#    114544  United Kingdom  Heavy Metal/Hard Rock  [Split-up, 1990-?]
+#    38537  Italy  Heavy Metal  [Unknown, 2001-?]
+# Grieved (9 vidéos) :
+#    3540367619  United States  Black Metal  [Split-up, 2010-2013]
+# INFESTATION (9 vidéos) :
+#    3540555766  Colombia  Thrash Metal  [Active, 2006-present]
+#    3540529443  Germany  Thrash Metal  [Active, 2021-present]
+#    3540477132  India  Death Metal  [Active, 2016-present]
+#    3540388575  Lithuania  Slam/Brutal Death Metal/Goregrind  [Active, 2014-present]
+#    89948  Mexico  Death Metal  [Active, 1989-1992 (as Descurtizer), 1992-?, 2011-?, 2014-2015, 2014-present]
+#    3540421784  Poland  Thrash/Death Metal  [Active, 2013-? (as Metal of Honor), ?-present]
+#    38243  Sweden  Death Metal  [Split-up, 1990]
+#    8784  United Kingdom  Death Metal  [Unknown, 1996-?]
+#    29146  United States  Death Metal  [Split-up, N/A]
+#    30434  United States  Death Metal  [Split-up, N/A]
+#    3540260818  United States  Death/Thrash Metal  [Split-up, ?-1992]
+#    3540492621  United States  Death Metal/Grindcore  [Split-up, N/A]
+#    56448  United States  Death Metal  [Split-up, 1990-?]
+#    3540332577  Mexico  Death Metal  [Split-up, 1989-?]
+# TESTAMENT (9 vidéos) :
+#    3540520394  Czechia  Heavy/Groove Metal/RAC  [Split-up, 2002]
+#    3540491119  United Kingdom  Heavy Metal  [Split-up, 1982-1987]
+#    70  United States  Thrash Metal  [Active, 1983-1987 (as Legacy), 1987-present]
+# INSECT INSIDE (9 vidéos) :
+#    3540457209  Russia  Slam/Brutal Death Metal/Deathcore  [Active, 2017-present]
 
 ## Vidéos confirmées par chanson : 32726
 
-## Groupes introuvables sur Metal Archives (13015) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13011) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -1640,7 +1659,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # The Story So Far (79 vidéos)
 # PUNISHABLE ACT (78 vidéos)
 # The Word Alive (76 vidéos)
-# Stray From The Path (75 vidéos)
 # Holding Absence (74 vidéos)
 # Currents (74 vidéos)
 # Boston Manor (74 vidéos)
@@ -1654,11 +1672,9 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # Eidola (66 vidéos)
 # FOR THE FALLEN DREAMS (66 vidéos)
 # Like Moths To Flames (64 vidéos)
-# We Came As Romans (63 vidéos)
 # As It Is (63 vidéos)
 # The Color Morale (63 vidéos)
 # Motion City Soundtrack (62 vidéos)
-# Ice Nine Kills (62 vidéos)
 # The Ghost Inside (62 vidéos)
 # Seaway (62 vidéos)
 # Starbenders (61 vidéos)
@@ -1682,7 +1698,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # The World is a Beautiful Place & I am No Longer Afraid to Die (54 vidéos)
 # SeeYouSpaceCowboy (53 vidéos)
 # Real Friends (53 vidéos)
-# ANY GIVEN DAY (52 vidéos)
 # Cloud Nothings (51 vidéos)
 # Fire From The Gods (51 vidéos)
 # Circa Survive (51 vidéos)
@@ -1778,7 +1793,6 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # For All Those Sleeping (34 vidéos)
 # Less Than Jake (33 vidéos)
 # PORT NOIR (33 vidéos)
-# The Last Ten Seconds of Life (33 vidéos)
 # GOTTHARD (33 vidéos)
 # PURE REASON REVOLUTION (33 vidéos)
 # ENGST (33 vidéos)
@@ -2025,8 +2039,14 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # MONKEY3 (19 vidéos)
 # Adna (19 vidéos)
 # Kill The Kong (19 vidéos)
+# Hyro The Hero (19 vidéos)
+# ÅRABROT (19 vidéos)
+# Born Without Bones (19 vidéos)
+# Thrice (19 vidéos)
+# SINK THE SHIP (19 vidéos)
 
-## Vidéos ignorées automatiquement (102953) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (103584) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# album complet Monestrel - La grande Nuit des terres closes (Full Album)   [Atmospheric Black Metal Albums]  dntiJZQ8oWY
 # short         Слушайте «Limbus» от Vihilija! второй сингл с альбома Liber Heretica I: Limbus. Ссылк...   [Vihilija]  B636V74aSn8
 # short         Vihilija - «Limbus». другi сінгл з будучага альбома Liber Heretica I: Limbus. Песня ў...   [Vihilija]  GUQDjIyAUvE
 # short         Death - Spirit Crusher intro   [Philippe Drouin Obvurt]  qRpYwFoXhAc
@@ -2326,4 +2346,3 @@ igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
 # short         Is Bad Future the next big Nu-metal band? #shorts   [Lawnchair Youth]  R_ZaWO5wfeo
 # short         Do you even crab bro? New music video out now   [A Kiss Before Burial]  rmm4aTGoJ10
 # short         💀COLLIDE💀 #metal #metalfans #femalevocals #heavymetalsongs   [Sailor Hunter Official]  rmGsccPHF2o
-# short         Guitarist, songwriter and sonic architect. Matias! 🤘 #Stratovarius #Powermetal #Metal   [Stratovarius Official]  fblYacNUE_U
