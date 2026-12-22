@@ -603,7 +603,7 @@ CC54mNxryvY |  | Despotz Record Label Tour Stockholm |
 # XV YEARS OF BREAKDOWNS PART TWO   [Slaughtered]
 MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 
-## À confirmer (25127 vidéos, 11999 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25132 vidéos, 12002 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -1641,9 +1641,9 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # INSECT INSIDE (9 vidéos) :
 #    3540457209  Russia  Slam/Brutal Death Metal/Deathcore  [Active, 2017-present]
 
-## Vidéos confirmées par chanson : 32726
+## Vidéos confirmées par chanson : 32728
 
-## Groupes introuvables sur Metal Archives (13011) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13017) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -2045,7 +2045,9 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # Thrice (19 vidéos)
 # SINK THE SHIP (19 vidéos)
 
-## Vidéos ignorées automatiquement (103683) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (103766) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         Certain Demise's 'Vicarious Sacrifice' Out 1/22/27   [Clawhammer PR]  fZMcJGZnRV0
+# album complet Incidere - Return The Light (Full Album)   [Black Metal Catalog]  0KAwPJv1-sI
 # short         I don’t wanna heal I want to feel my faith disintegrate 🥀   [CrownTheEmpire]  PlJ6zLw9EIU
 # short         Król Nieumarły już dostępny na kasecie!   [Via Nocturna]  S_oWekupERg
 # short         When The Lions Die 🦁💀   [SUICIDAL ANGELS]  -whwWlLLszI
@@ -2344,5 +2346,3 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # short         If only Charlie were here   [Zeke Sky]  pDntXefPCsw
 # short         Never thought I'd get from this to shooting a metal video   [RedMotion]  4vAKrajNJgI
 # short         EU/UK - FEB - 2027 FROZEN SOUL - DH - DENAIL OF LIFE - DETHRONED - TICKETS ON SALE NOW!   [darkesthourdudes]  J1_rr6wOgD0
-# short         Chris Harms x Ryan Shuck   [Napalm Records]  pHvw0LrDSO4
-# short         ‘A Christmas Has Come’ to Winter Wonderland in London! (Day 17/25)   [Majestica]  fMx27tEqIH8
