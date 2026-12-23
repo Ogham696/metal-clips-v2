@@ -14,7 +14,7 @@
     bandIndex: new Map(),   // NOM -> ligne groupe
     clipsAllByBand: new Map(), // clé -> toutes les lignes, autres versions comprises
     clipsByBand: new Map(), // NOM -> [lignes clip]
-    search: "", filters: {}, onlyFav: false,
+    search: "", filters: {}, onlyFav: false, onlyMA: false,
     sort: { col: null, desc: false }, page: 1,
   };
 
@@ -219,11 +219,13 @@
       state.showAlts = !state.showAlts; $("#show-alts").checked = state.showAlts; state.page = 1; render();
     });
     $("#only-fav").addEventListener("change", (e) => { state.onlyFav = e.target.checked; state.page = 1; render(); });
+    $("#only-ma").checked = false;
+    $("#only-ma").addEventListener("change", (e) => { state.onlyMA = e.target.checked; state.page = 1; render(); });
     $("#plist-all").addEventListener("click", () => {
       const max = CONFIG.playlistBatch || 50;
       if (window.PLAYER) window.PLAYER.addMany(filtered(), max);
     });
-    $("#reset").addEventListener("click", () => { state.search = ""; state.filters = {}; state.onlyFav = false; state.sort = defaultSort(state.tab); $("#search").value = ""; $("#only-fav").checked = false; state.showAlts = false; $("#show-alts").checked = false; state.dateFrom = state.dateTo = ""; state.bandKey = ""; buildFilters(); state.page = 1; render(); });
+    $("#reset").addEventListener("click", () => { state.search = ""; state.filters = {}; state.onlyFav = false; state.onlyMA = false; $("#only-ma").checked = false; state.sort = defaultSort(state.tab); $("#search").value = ""; $("#only-fav").checked = false; state.showAlts = false; $("#show-alts").checked = false; state.dateFrom = state.dateTo = ""; state.bandKey = ""; buildFilters(); state.page = 1; render(); });
     bindDateBar();
     $("#modal-close").addEventListener("click", closeModal);
     $("#modal").addEventListener("click", (e) => { if (e.target.id === "modal") closeModal(); });
@@ -237,6 +239,7 @@
 
   const lab = (h) => { const L = CONFIG.labels || {}, k = Object.keys(L).find((x) => norm(x) === norm(h)); return k ? L[k] : h; };
   const TABS = ["home", "clips", "bands", "map", "games"];
+  const maUrl = (id) => `https://www.metal-archives.com/bands/_/${id}`;
   const isTable = (tab) => tab === "clips" || tab === "bands";
 
   // ouvre l'onglet Groupes avec des filtres préremplis, ex. { "Country of origin": "France" }
@@ -304,7 +307,8 @@
       if (window.VIEWS && window.VIEWS[tab]) window.VIEWS[tab].show();
       return;
     }
-    state.tab = tab; state.search = ""; state.filters = {}; state.onlyFav = false; state.page = 1;
+    state.tab = tab; state.search = ""; state.filters = {}; state.onlyFav = false; state.onlyMA = false; state.page = 1;
+    $("#only-ma").checked = false; $("#only-ma-label").style.display = tab === "bands" ? "" : "none";
     state.dateFrom = state.dateTo = ""; state.bandKey = "";
     state.sort = defaultSort(tab);
     $("#search").value = ""; $("#only-fav").checked = false;
@@ -389,6 +393,7 @@
     const d1 = isoToMs(state.dateFrom), d2 = isoToMs(state.dateTo);
     let out = rows.filter((r) => {
       if (state.tab === "clips" && state.onlyFav && favH && !isFav(r)) return false;
+      if (state.tab === "bands" && state.onlyMA && !/^\d+$/.test(r.__k)) return false;      // groupes qui ont une fiche Metal Archives
       if (state.tab === "clips" && state.bandKey && r.__k !== state.bandKey) return false;
       if (dateH && (d1 !== null || d2 !== null)) {
         const t = sortNum(clean(r[dateH]));
@@ -603,7 +608,7 @@
         ${themes ? `<div class="bthemes">${esc(themes)}</div>` : ""}
         <div class="bl3">${chip("cdate", formed, "📅 Formé en ")}${status ? `<span class="cc ${sc}" ${years ? `title="Années d'activité : ${esc(years)}"` : ""}>${esc(status)}</span>` : ""}</div>
       </div>
-      <div class="bside">${nv ? `<button class="btn-alt bvids" data-vids="${esc(r.__k)}">▶ ${nv} vidéo${nv > 1 ? "s" : ""}</button>${nalt ? `<span class="muted bnalt" title="Les autres versions d'une même chanson sont comptées">dont ${nalt} autre${nalt > 1 ? "s" : ""} version${nalt > 1 ? "s" : ""}</span>` : ""}` : `<span class="muted">Aucune vidéo</span>`}${socialHtml(r, false)}</div>
+      <div class="bside">${nv ? `<button class="btn-alt bvids" data-vids="${esc(r.__k)}">▶ ${nv} vidéo${nv > 1 ? "s" : ""}</button>${nalt ? `<span class="muted bnalt" title="Les autres versions d'une même chanson sont comptées">dont ${nalt} autre${nalt > 1 ? "s" : ""} version${nalt > 1 ? "s" : ""}</span>` : ""}` : `<span class="muted">Aucune vidéo</span>`}${socialHtml(r, false)}${/^\d+$/.test(r.__k) ? `<a class="ma-pill" href="${maUrl(r.__k)}" target="_blank" rel="noopener" title="Powered by Metal Archives : voir la fiche de ${esc(name)}">Metal Archives ↗</a>` : ""}</div>
     </article>`;
   }
   function renderBandCards() {
@@ -714,8 +719,10 @@
       info += dl(bh, b, [...CONFIG.bands.nameCols, "BAND"].concat(CONFIG.bands.maIdCol ? [CONFIG.bands.maIdCol] : [], CONFIG.bands.logoCol ? [CONFIG.bands.logoCol] : [], (CONFIG.bands.social || []).map((x) => x[0])));
       info += socialHtml(b, true);
       const idH = col(bh, CONFIG.bands.maIdCol), id = idH && clean(b[idH]);
-      if (id && /^\d+$/.test(id)) info += `<p><a href="https://www.metal-archives.com/bands/_/${id}" target="_blank" rel="noopener">Metal Archives ↗</a></p>`;
-      if (b.__ma) info += `<p class="muted small">Infos issues de Metal Archives${typeof b.__ma === "string" ? " (relevé du " + esc(b.__ma) + ")" : ""}.</p>`;
+      if (id && /^\d+$/.test(id)) {
+        info += `<p class="ma-box"><a class="ma-btn" href="${maUrl(id)}" target="_blank" rel="noopener" title="Ouvrir la fiche de ${esc(name)} sur Metal Archives">🤘 Voir la fiche sur Metal Archives ↗</a></p>`;
+        info += `<p class="muted small">Powered by Metal Archives${typeof b.__ma === "string" ? " · infos relevées le " + esc(b.__ma) : ""}.</p>`;
+      }
     } else info += "<p>Groupe absent de la table des groupes.</p>";
     let html = `<h2>${esc(name)}</h2><div class="band-top"><div class="band-info">${info}</div>${logoHtml}</div>`;
     const nAll = (state.clipsAllByBand.get(k) || []).length, nAlt = nAll - clips.length;
