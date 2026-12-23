@@ -150,6 +150,8 @@ def records():
             by_channel[bc["id"]] = {"band_channel": True, "band_name": bc.get("name", ""), "band_id": str(bid).split("+")[0]}   # « 4220+2 » = 2e chaîne du groupe 4220
     out = []
     for vid, v in videos.items():
+        if v.get("gone"):
+            continue                              # vidéo supprimée / privée côté YouTube (constaté par update_views) : plus affichée
         ch = by_channel.get(v.get("channel_id")) or by_channel.get(v.get("via")) or {}      # via : publiée par une autre chaîne (VEVO…) mais listée par la chaîne suivie
         a = ident.analyze(v.get("title", ""), v.get("channel", ""), bool(ch.get("band_channel")), ch.get("band_name", ""))
         rec = {"id": vid, "title": v.get("title", ""), "channel": v.get("channel", ""), "published": v.get("published", ""),
