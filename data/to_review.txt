@@ -603,7 +603,7 @@ CC54mNxryvY |  | Despotz Record Label Tour Stockholm |
 # XV YEARS OF BREAKDOWNS PART TWO   [Slaughtered]
 MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 
-## À confirmer (25132 vidéos, 12002 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25135 vidéos, 12005 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -2045,7 +2045,7 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # Thrice (19 vidéos)
 # SINK THE SHIP (19 vidéos)
 
-## Vidéos ignorées automatiquement (103787) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (103799) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         Heavy christmas everyone 🎄 #etterna #metal #wallofdeath #christmas #moshpit #Shorts   [Etterna]  ASxhoIF1qRc
 # short         Leverage – Fifteen Years | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  DcsYYjbz8Bw
 # short         22 December 2026   [Nuclear Blast Records]  -X8857jIPUI
