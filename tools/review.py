@@ -279,7 +279,7 @@ def state():
            "todo": [card(k, rs, True) for k, rs in sorted(todo.items(), key=lambda kv: -len(kv[1]))[:150]],
            "nogroup": [{"key": k, "name": rs[0]["band"], "n": len(rs), "todo": k in todo, "nc": len((names.get(k) or {}).get("cands", []))}
                        for k, rs in sorted({**nogroup, **{k: v for k, v in todo.items() if k not in nogroup}}.items(), key=lambda kv: (-len(kv[1]), kv[0]))],   # liste légère : les vidéos d'un groupe sont chargées à l'ouverture (group_videos)
-           "decided": [], "extra": extra_rows(recs), "channels": band_channels_state(), "merges": merge_state(recs), "vevo": vevo_state()}
+           "decided": [], "extra": extra_rows(recs), "channels": band_channels_state(), "failed": failed_channels_state(), "merges": merge_state(recs), "vevo": vevo_state()}
     for k, rs in sorted(manual.items(), key=lambda kv: kv[1][0]["band"].lower()):
         c = card(k, rs, False)
         c.update({"id": rs[0]["ma_id"], "via_text": k in bc})
@@ -317,6 +317,56 @@ def band_channels_state():
                         "note": st.get("note", ""), "source": st.get("source", ""), "status": st["status"]})
     out.sort(key=lambda x: (x["status"] != "review", x["name"].lower()))
     return out
+
+
+def failed_channels_state():
+    """Chaînes de groupes qui n'ont pas pu être relevées : adresse introuvable, liste des vidéos en 404 (souvent une chaîne
+    générée par YouTube, type « - Topic »), et celles que tu as marquées « vide » (plus relevées)."""
+    manual = {}
+    for line in C.read_lines(merge_band.MANUAL_CHANNELS):
+        p = [x.strip() for x in line.split("|")]
+        if len(p) >= 2 and p[0] and p[1]:
+            manual.setdefault(p[0].split("+")[0], []).append(p[1])
+    out = []
+    for bid, st in (C.load_json(C.BAND_CHANNELS_FILE) or {}).items():
+        err = " ".join(str(st.get("error") or "").split())
+        if st.get("empty"):
+            kind = "vide"
+        elif st.get("status") == "error":
+            kind = "introuvable"
+        elif st.get("status") == "ok" and "404" in err:
+            kind = "404"
+        else:
+            continue
+        out.append({"id": bid, "name": st.get("name", bid), "url": st.get("url", ""), "title": st.get("title", ""), "kind": kind,
+                    "error": err[:160], "since": st.get("empty") or st.get("checked") or st.get("last_run") or "", "videos": st.get("videos", 0),
+                    "source": st.get("source", ""), "pending": manual.get(bid.split("+")[0], []) if "+" not in bid else []})
+    order = {"introuvable": 0, "404": 1, "vide": 2}
+    out.sort(key=lambda x: (order[x["kind"]], x["name"].lower()))
+    return out
+
+
+def chan_fail(d):
+    """Décision sur une chaîne en échec : « empty » (ne plus la relever, ses vidéos déjà en base restent), « refuse » (adresse introuvable :
+    ne plus réessayer), « retry » (réessayer au prochain passage)."""
+    bid, how = clean(d.get("id")), clean(d.get("decision"))
+    data = C.load_json(C.BAND_CHANNELS_FILE)
+    st = data.get(bid)
+    if st is None:
+        raise ValueError("chaîne inconnue")
+    if how == "empty":
+        st["empty"] = C.today()
+    elif how == "refuse":
+        st["status"], st["decided"] = "refused", C.today()
+    elif how == "retry":
+        st.pop("empty", None)
+        st.pop("error", None)
+        if st.get("status") == "error":
+            st["checked"] = ""                          # échéance dépassée : réexaminée au prochain passage
+    else:
+        raise ValueError("décision inconnue")
+    C.save_json(C.BAND_CHANNELS_FILE, data)
+    return how
 
 
 VEVO_FILE = C.DATA / "vevo_review.json"            # chaînes VEVO que tu as décidé de garder (reste sur ton PC)
@@ -488,7 +538,7 @@ def rebuild(_):
 
 
 ROUTES = {"/api/video": save_video, "/api/band": save_band, "/api/link": link_videos, "/api/unlink": unlink_videos, "/api/inspect": inspect, "/api/group_videos": group_videos, "/api/extra": save_extra, "/api/extra_delete": delete_extra,
-          "/api/search": ma_search, "/api/bchan": decide_channel, "/api/merge": do_merge, "/api/merge_decide": merge_decide, "/api/vevo_set": vevo_set, "/api/chan_set": chan_set, "/api/vevo_keep": vevo_keep, "/api/rebuild": rebuild}
+          "/api/search": ma_search, "/api/bchan": decide_channel, "/api/chan_fail": chan_fail, "/api/merge": do_merge, "/api/merge_decide": merge_decide, "/api/vevo_set": vevo_set, "/api/chan_set": chan_set, "/api/vevo_keep": vevo_keep, "/api/rebuild": rebuild}
 
 
 SITE_FILES = {"/site/countries.js": C.DATA.parent / "countries.js", "/site/cities.json": C.DATA / "cities.json"}

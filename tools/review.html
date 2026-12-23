@@ -34,7 +34,7 @@ button.g{background:transparent;color:var(--fg);border:1px solid var(--line);bor
 const $=(s,e=document)=>e.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let S=null,tab="todo",editing=null,found={};
-const TABS=[["todo","À confirmer"],["nogroup","Sans groupe"],["titles","Titres illisibles"],["decided","Choix manuels"],["inspect","Chercher un groupe"],["extra","Fiches hors Metal Archives"],["channels","Chaînes à vérifier"],["merges","Fiches manuelles à fusionner"],["vevo","Chaînes VEVO"],["ignored","Vidéos ignorées"]];
+const TABS=[["todo","À confirmer"],["nogroup","Sans groupe"],["titles","Titres illisibles"],["decided","Choix manuels"],["inspect","Chercher un groupe"],["extra","Fiches hors Metal Archives"],["channels","Chaînes à vérifier"],["failed","Chaînes en échec"],["merges","Fiches manuelles à fusionner"],["vevo","Chaînes VEVO"],["ignored","Vidéos ignorées"]];
 function toast(t,bad){const e=$("#toast");e.textContent=t;e.style.display="block";e.style.borderColor=bad?"var(--bad)":"var(--ok)";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",bad?5000:1800)}
 async function post(url,data){const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json","X-MC":"1"},body:JSON.stringify(data)});const j=await r.json();if(!j.ok){toast(j.error||"Erreur",true);throw new Error(j.error)}return j.result}
 async function load(){S=await (await fetch("/api/state")).json();render()}
@@ -51,6 +51,7 @@ function render(){
   else if(tab=="inspect")m.innerHTML=inspectView();
   else if(tab=="titles")m.innerHTML=S.titles.length?S.titles.map(titleCard).join(""):"<p>Tous les titres sont lisibles 🎉</p>";
   else if(tab=="channels")m.innerHTML=channelsView();
+  else if(tab=="failed")m.innerHTML=failedView();
   else if(tab=="merges")m.innerHTML=mergesView();
   else if(tab=="vevo")m.innerHTML=vevoView();
   else if(tab=="ignored")m.innerHTML=`<p class="mut">Ignorées automatiquement (trailer, interview, Short…). « Garder » remet la vidéo en jeu.</p>`+S.ignored.map(ignCard).join("");
@@ -101,6 +102,26 @@ function channelsView(){
   return `<p class="mut">Chaînes YouTube proposées par Metal Archives dont l'adresse ou le nom ne contient pas le nom du groupe (chaîne d'un label, d'un fan, d'un homonyme…). Elles ne sont suivies qu'après ton accord ; une chaîne refusée n'est plus jamais reproposée (sauf si son adresse change). Les chaînes saisies dans une fiche manuelle ne sont pas contrôlées.</p>`+
    (todo.length?todo.map(card).join(""):"<p>Rien à vérifier 🎉</p>")+(no.length?`<h3 class="mut">Refusées (${no.length})</h3>`+no.map(card).join(""):"");
 }
+let fl={kind:"",q:""};
+const FK={introuvable:["Adresse introuvable","bad"],"404":["Liste des vidéos introuvable (404)","bad"],vide:["Marquée vide","ok"]};
+function failedView(){
+  const all=S.failed||[],cnt=k=>all.filter(c=>c.kind==k).length;
+  const chip=(k,l)=>`<span class="tag chip ${fl.kind==k?"on":""}" onclick="fl.kind=fl.kind=='${k}'?'':'${k}';render()">${l} (${k?cnt(k):all.length})</span>`;
+  return `<p class="mut">Chaînes de groupes qui n'ont pas pu être relevées. <b>Adresse introuvable</b> : l'adresse donnée par Metal Archives ne mène à aucune chaîne (réessayée tous les 14 jours). <b>404</b> : la chaîne existe mais YouTube ne fournit pas sa liste de vidéos — souvent une chaîne générée par YouTube (« … - Topic ») ou sans vidéo publique ; elle est réessayée chaque jour et consomme du quota pour rien. Pour chacune : saisis la bonne chaîne, marque-la « vide » (elle n'est plus relevée, ses vidéos déjà en base restent) ou refuse-la. <i>Ne l'utilise pas pendant un lancement de band_channels.</i></p>
+   <div class="row" style="align-items:center;margin-bottom:10px"><input placeholder="Filtrer…" value="${esc(fl.q)}" style="width:220px" oninput="fl.q=this.value;failedList()">${chip("","Toutes")}${chip("introuvable","Adresse introuvable")}${chip("404","404")}${chip("vide","Marquées vides")}</div><div id="fllist">${failedCards()}</div>`}
+function failedList(){const e=document.getElementById("fllist");if(e)e.innerHTML=failedCards()}
+function failedCards(){
+  const q=fl.q.trim().toLowerCase(),list=(S.failed||[]).filter(c=>(!fl.kind||c.kind==fl.kind)&&(!q||(c.name+" "+c.url+" "+c.title).toLowerCase().includes(q))),shown=list.slice(0,150);
+  const card=c=>{const [lab,cls]=FK[c.kind],id=esc(c.id),multi=c.id.includes("+");
+    return `<div class="card"><div class="row"><div style="flex:1 1 300px"><b>${esc(c.name)}</b> ${maLink(c.id.split("+")[0])} <span class="tag ${cls}">${lab}</span>${multi?' <span class="tag">2e chaîne</span>':""}<br>
+      <a href="${esc(c.url)}" target="_blank">${esc(c.title||c.url)} ↗</a> <span class="mut">${esc(c.url)}</span>
+      ${c.error?`<br><span class="mut">${esc(c.error)}</span>`:""}<br><span class="mut">${c.videos} vidéo(s) en base${c.since?" · depuis le "+esc(String(c.since).slice(0,10)):""}</span></div>
+      <div>${c.kind=="404"?`<button class="g" onclick="failAct('${id}','empty')">Marquer vide</button>`:""}${c.kind=="introuvable"?`<button class="g" onclick="failAct('${id}','refuse')">Ne plus réessayer</button>`:""}${c.kind=="vide"?`<button class="g" onclick="failAct('${id}','retry')">Remettre en suivi</button>`:`<button class="g" onclick="failAct('${id}','retry')">Réessayer</button>`}</div></div>
+      ${c.pending&&c.pending.length?`<div class="mut" style="margin-top:6px"><span class="tag ok">chaîne(s) enregistrée(s), prises en compte au prochain passage</span> ${c.pending.map(u=>`<a href="${esc(u)}" target="_blank">${esc(u)}</a>`).join(" · ")}</div>`:""}
+      ${multi?"":`<div class="row" style="margin-top:8px"><textarea id="cs_${id}" rows="2" placeholder="Bonne(s) chaîne(s) YouTube de ce groupe : une adresse par ligne (https://www.youtube.com/@nom ou /channel/UC…)" style="flex:1 1 320px;background:#0d0b0a;color:var(--fg);border:1px solid var(--line);border-radius:5px;padding:6px 8px;font:inherit"></textarea>
+      <button class="b" onclick="chanSet('${id}')">Enregistrer ces chaînes</button></div>`}</div>`};
+  return (shown.length?shown.map(card).join(""):"<p>Aucune chaîne en échec 🎉</p>")+(list.length>shown.length?`<p class="mut">${list.length-shown.length} autres : affine le filtre.</p>`:"")}
+async function failAct(id,decision){await post("/api/chan_fail",{id,decision});toast(decision=="empty"?"Marquée vide : plus relevée":decision=="refuse"?"Ne sera plus réessayée":"Sera réessayée au prochain passage");load()}
 function vevoView(){
   const card=(c,i)=>`<div class="card"><div class="row"><div style="flex:1 1 280px"><b>${esc(c.name)}</b> ${maLink(c.id)}<br>
       <a href="${esc(c.url)}" target="_blank">${esc(c.title||c.url)} ↗</a> <span class="mut">${esc(c.url)}</span><br>
@@ -129,8 +150,8 @@ function mergesView(){
 async function doMerge(i,ma){const m=S.merges[i],x=m.x_id;if(!confirm("Fusionner la fiche manuelle « "+m.name+" » ("+x+", "+m.videos+" vidéo(s) liée(s)) avec le groupe Metal Archives n° "+ma+" ?\nUne sauvegarde est faite avant."))return;
   const r=await post("/api/merge",{x_id:x,ma_id:ma});toast("Fusion faite ("+r.liens+" lien(s)). Lance « Mettre à jour to_review.txt » puis update_all.");load()}
 async function mergeNo(i){if(!confirm("Ne plus proposer la fusion de cette fiche ?"))return;await post("/api/merge_decide",{x_id:S.merges[i].x_id,decision:"refused"});toast("Ok, plus proposé");load()}
-async function chanSet(id){const urls=$("#cs_"+id).value.trim();if(!urls){toast("Colle d'abord une adresse de chaîne",true);return}
-  const r=await post("/api/chan_set",{id,urls,keep:$("#ck_"+id).checked});toast(r.n+" chaîne(s) enregistrée(s). Lance band_channels.py (ou update_all) pour les relever.");load()}
+async function chanSet(id){const urls=document.getElementById("cs_"+id).value.trim();if(!urls){toast("Colle d'abord une adresse de chaîne",true);return}
+  const ck=document.getElementById("ck_"+id),r=await post("/api/chan_set",{id,urls,keep:!!(ck&&ck.checked)});toast(r.n+" chaîne(s) enregistrée(s). Lance band_channels.py (ou update_all) pour les relever.");load()}
 async function decideChan(id,how){await post("/api/bchan",{id,decision:how});toast(how=="ok"?"Chaîne suivie : ses vidéos arriveront au prochain update_all":how=="refused"?"Chaîne refusée":"Remise à vérifier");load()}
 const mk=(kind,i)=>kind+i;
 function checkedIds(id){return [...document.querySelectorAll(".ck"+id+":checked")].map(e=>e.value)}

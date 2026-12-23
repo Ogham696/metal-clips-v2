@@ -181,6 +181,8 @@ def decide(bid, cand, api, state):
             st.pop(k, None)
     st.update({"id": info["id"], "title": info.get("title", ""), "uploads": info.get("uploads", ""), "checked": C.today()})
     st.pop("note", None)
+    st.pop("empty", None)                                       # adresse (re)examinée : on repart de zéro
+    st.pop("error", None)
     twin = next((b for b, o in state.items() if b != bid and o.get("id") == info["id"] and o.get("status") == "ok"), None)
     if cand["source"] == "manual":
         st["status"] = "ok"                                     # ton choix : pas de contrôle
@@ -232,6 +234,7 @@ def update(bid, st, api, videos, full=False, sweep=True):
     if api:
         st["full_done"] = True           # sans clé d'API, seul le flux RSS a été lu : l'historique reste à faire
     st["last_run"] = C.today()
+    st.pop("error", None)                # dernier relevé réussi : l'erreur d'un jour précédent ne compte plus
     return new
 
 
@@ -245,7 +248,7 @@ def repair_via(args):
     api = F.Api(key)
     state = C.load_json(C.BAND_CHANNELS_FILE)
     videos = C.load_json(C.VIDEOS_FILE)
-    todo = [b for b, st in state.items() if st.get("status") == "ok" and st.get("id") and not st.get("via_done")]
+    todo = [b for b, st in state.items() if st.get("status") == "ok" and st.get("id") and not st.get("via_done") and not st.get("empty")]
     if args.only:
         q = args.only.lower()
         todo = [b for b in todo if q == b.lower() or q in (state[b].get("name") or "").lower()]
@@ -327,7 +330,7 @@ def main():
         elif st.get("status") == "off":
             st["status"] = "ok"                                  # l'adresse est revenue : on reprend le suivi
             todo_fetch.append(bid)
-        elif st.get("status") == "ok" and st.get("last_run") != C.today():
+        elif st.get("status") == "ok" and st.get("last_run") != C.today() and not st.get("empty"):   # « vide » (décidé dans la revue) : plus relevée
             todo_fetch.append(bid)
     for bid in list(state):                                      # fiche retirée / adresse supprimée : on arrête de suivre
         if bid not in cands and not args.only and state[bid].get("status") == "ok" and state[bid].get("source"):
