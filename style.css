@@ -473,3 +473,6 @@ body.has-player .totop{right:calc(var(--plw,clamp(400px,44vw,860px)) + 22px)}
 .ms-panel{position:absolute;z-index:30;top:calc(100% + 4px);left:0;min-width:240px;max-width:90vw;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
 .ms-panel.hidden{display:none}.ms-q{width:100%}.ms-bar{text-align:right;margin:4px 0}.ms-list{max-height:320px;overflow:auto}
 .ms-opt{display:flex;gap:6px;align-items:center;padding:4px 6px;border-radius:4px;cursor:pointer;font-size:14px}.ms-opt:hover{background:rgba(255,255,255,.07)}
+
+.site-foot{max-width:1000px;margin:30px auto 90px;padding:14px 20px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.5}
+.site-foot p{margin:0 0 6px}.site-foot a{color:var(--accent2)}
