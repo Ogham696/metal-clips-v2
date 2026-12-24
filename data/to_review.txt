@@ -603,7 +603,7 @@ CC54mNxryvY |  | Despotz Record Label Tour Stockholm |
 # XV YEARS OF BREAKDOWNS PART TWO   [Slaughtered]
 MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 
-## À confirmer (25135 vidéos, 12005 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25133 vidéos, 12004 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -1643,7 +1643,7 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 
 ## Vidéos confirmées par chanson : 32728
 
-## Groupes introuvables sur Metal Archives (13017) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13016) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -2045,7 +2045,55 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # Thrice (19 vidéos)
 # SINK THE SHIP (19 vidéos)
 
-## Vidéos ignorées automatiquement (103795) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (103839) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         Do you like Atmospheric Black Metal with melodic stuff and clean vocals? #atmosphericblackmetal   [Withered Land & Olga Kann]  iYSjB3WiYrU
+# short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  W9qCNp0l8nM
+# short         🪳🎄 Well, deck my halls and cut my tree into pieces… look who’s back 😭 #christmascarols #paparoach   [Papa Roach]  KmBP5iWDh-I
+# short         The Plot In You - FEEL NOTHING on Apple Music   [THEPLOTINYOU]  77chpM46xP8
+# short         Metal Riffs vs Me   [The Circle Pit]  YP9w9wb4fCU
+# short         𝐒𝐓𝐑𝐄𝐍𝐆𝐓𝐇 𝐓𝐎 𝐒𝐓𝐑𝐄𝐍𝐆𝐓𝐇 out now #melodicdeathmetal  #deathmetal  #metalmusic  #metalcore  #LeachSweden   [LEACH]  sVCB9hhaPxY
+# short         RAMPAGEREISS "RAMPAGE" OUT NOW!   [SLAM WORLDWIDE]  SjCEs0fG0FM
+# short         2026 is infected and rotten. #blackmetal #metal #shorts #fyp #livemetal   [Aegror]  WfiqQUT_YqM
+# short         We Wish You a Merry Christmas – HEAVY METAL Version 🎅🤘 #Shorts   [Pier Gonella Jam]  JF38Sz7TM3w
+# album complet BLUTGOTT - DEBAUCHERY - Death of the Bloodking (Full Album Full Video 2026)   [BLUTGOTT (Debauchery, Blood God, Balgeroth)]  n8azFsGkqts
+# short         “Fucked with an Anchor” live at Reload Festival 🖕🏻🇩🇪   [Alestorm]  WSxkTX4ilUk
+# short         Nu-metal kids unite   [Pentastone]  AbJSmgPKDRY
+# album complet TORII - 'Despaire' (Full Album Stream)   [Clawhammer PR]  MTUk09OcHNs
+# short         Stonecast. Kneel or Die, Cazu Playthrough   [Stonecast Official]  ls-bloOXe4k
+# album complet Silence Oath - Wailing Echoes in the Mist Eternal (Full Album)   [Black Metal Catalog]  uhm0rcZ2-DQ
+# short         James LoMenzo performs “Let There Be Shred” GRAMMY® Nominated for Best Metal Performance.   [Megadeth]  131GbG4iXy0
+# short         dj, turn it up #metalcore #alternativemetal #metalplaylist   [Sanctify Her]  bxpvtc07M8U
+# short         Athens went off for this one 🖤 Novelty live   [Novelty]  WK6WC9O3XgM
+# short         Galaa brings the sound of horses into the studio with the Morin Khuur! 🐎   [The HU]  6HvV2fCip-Y
+# short         Living the dream, right?   [Grailknights Official]  1ksWmR8VQ8A
+# short         TORCHIA - Hellmouth #melodicdeathmetal #extrememetal #youtubeshorts #shorts   [ROCKSHOTS Records]  pfJypBxgc7k
+# short         Track by Track: Hollywood Blvd 💙 Pre-order Diamante’s new album, ‘SUPERNOVA’ - out Jan. 8th! ⭐️   [SUMERIAN]  7spvarqL4q0
+# short         Зацаніце новы пост-блэк сінгл «Limbus» ад Vihilija! другi рэліз з альбома Liber Heret...   [Vihilija]  hrbNsouHCNs
+# short         Leverage – Dreamworld | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  s4XWeVeYKwA
+# short         Castle Tours Japan - missing the last train!   [Castle]  w9teI6E-nkU
+# short         Rainbow Machine   [Fuming Mouth]  jLGdVx3Rky8
+# short         SOMETIMES THE HEAVIEST THING IS THE MESSAGE | SOLITARY – Catharsis #Shorts   [Solitary Thrash Metal]  4JgJOvxqF2s
+# short         HEDONIC LUST "A PAINTED WORLD" OUT NOW!   [SLAM WORLDWIDE]  uDL8cCzFiHM
+# short         22 December 2026   [Nuclear Blast Records]  7BebY4QPTCI
+# album complet UNFLESH - Self-Titled (FULL ALBUM STREAM) Extreme Metal / Blackened Technical Death Metal   [The Circle Pit]  GDDIevQu5HI
+# coulisses     BLIND GUARDIAN - Merry Xmas Everybody! 🎄 Behind the Scenes   [Blind Guardian]  -hoboXeketg
+# short         All of our albums were made in this studio! We are sharing a closer look over on Patreon!   [The HU]  gaj1YfdyL5o
+# short         When the mountains disappear, who marches on? | ISVIDD #Shorts   [Isvidd]  PLxhgdAfOs8
+# short         This legend is living his best metal life. What are you waiting for? BLAST “BERSERKER”! 😉   [Sabaton]  YZZ8oFGi_o8
+# short         We are Vihilija from Minsk. "Limbus" is waiting for you via the link in bio! second s...   [Vihilija]  zjF7kYsqKD8
+# short         Our Bass Legend 🎸  Alex (A.D.K.) recording for the first time his inhale Screams 666   [DEATH IS CALLING]  _cSRAG9xrBw
+# short         DEATH IS CALLING - ' TEAPARTY OF DEATH' - MUSIC VIDEO SHORT   [DEATH IS CALLING]  cY2x0ZLDlQY
+# short         TAPPING INTO 2027 // MERRY X-MAS / HAPPY NEW YEAR 🔥🖤🦇   [DEATH IS CALLING]  qhyXmZOiv5s
+# album complet Agmen - Eternal (2000) [Full Album]   [Black Death Metal Plague]  JT_BTjScTgc
+# short         Bleed at Summer Breeze 2024   [Meshuggah]  TeOgtNq7G9E
+# short         ’The Joy of Christmas’ - Time to embrace the Christmas spirit! 🎄 (Day 23/25)   [Majestica]  wS9Dq9iRKoM
+# short         DELAIN – FORSAKEN FLAME | Johanna Kurkela on Violin 🎻   [Delain Official]  RcIMIjJETl4
+# short         MAN WITH A MISSION | THE CIRCUS | OUT NOW   [Century Media Records]  EVc-Epq2OsM
+# short         Black metal with Folk/Pagan stuff and atmospheric guitars #atmosphericblackmetal #blackmetal   [Withered Land & Olga Kann]  r-HkvkwvLV0
+# short         死ナバ諸共＿②　#satsurikurobot #殺戮ロボット　#thrashmetal   [SATSURIKU ROBOT official Channel 　　　殺戮ロボット公式チャンネル]  Bhx18Y9UBBk
+# short         Si te ha salido esto, no es casualidad | Astral Experience – Versus   [Astral Experience]  y546W8KFty4
+# short         死ナバ諸共　 #metal　#satsurikurobot #殺戮ロボット   [SATSURIKU ROBOT official Channel 　　　殺戮ロボット公式チャンネル]  YmINQ3DMbwk
+# short         🔥 FIRE 🔥 - Behemoth Live from Hellfest Open Air   [Behemoth]  iunndVdmtwU
 # short         Heavy christmas everyone 🎄 #etterna #metal #wallofdeath #christmas #moshpit #Shorts   [Etterna]  ASxhoIF1qRc
 # short         Leverage – Fifteen Years | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  DcsYYjbz8Bw
 # short         22 December 2026   [Nuclear Blast Records]  -X8857jIPUI
@@ -2072,7 +2120,6 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # short         I don’t wanna heal I want to feel my faith disintegrate 🥀   [CrownTheEmpire]  PlJ6zLw9EIU
 # short         Król Nieumarły już dostępny na kasecie!   [Via Nocturna]  S_oWekupERg
 # short         When The Lions Die 🦁💀   [SUICIDAL ANGELS]  -whwWlLLszI
-# short         oh there two of them 🐈‍⬛ #blackcatenergy #altgirl   [Sanctify Her]  euOOU2BGbzA
 # short         Metal brings us together 🤘   [Better Noise Music]  7_8pWpaJoCE
 # short         Dymna Lotva - Cruelty   [Dymna Lotva]  cw4Ft_K_NJE
 # short         This is how Remorse ends 🖤 Novelty   [Novelty]  MayX8cP1uK0
@@ -2117,6 +2164,7 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # short         'The Crimson Seal' is out on all streaming platforms! #melodicmetalcore #wrecklessshadow #metal   [Wreckless Shadow Official]  BGrKDdTrWaA
 # short         Новый сингл «Limbus» от Vihilija уже в сети! второй трек к выходу альбома Liber Heret...   [Vihilija]  IWdcMcSnibk
 # short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  gowypYsCD1U
+# coulisses     Gallows Humor (Behind the Scenes)   [HardHanded]  g3XWr684_ko
 # short         This twisted game… #metal #metalcore #hardrock #rock #livemetal   [detainedband]  rSIinV4-KlI
 # short         SORRY FOR THE MESS "CONDEMNED" OUT NOW!   [SLAM WORLDWIDE]  xztJfz9S4is
 # short         back to Thrash 88'   [Ritual Servant]  EWHsVAJu9AE
@@ -2298,51 +2346,3 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # short         “[Mason Reeves’s] choices and her interpretation of Josephine was amazing."   [SUMERIAN]  lRDLY480LdU
 # short         Acid Bath’s Sammy Duet on Revocation   [Revocation]  J_1HWRvGIFI
 # short         Leverage – Gravity | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  97FMQqe6dhs
-# short         Nils Fjellström masterful drum performance on the “Gishbargal” album for 2027 ⚔️   [Epikoros]  L44iksHMJmI
-# short         Brother Against Brother - "Golgotha" (YT Shorts)   [Frontiers Music srl]  lWvAsCkY62M
-# album complet Diamante walks us through the meaning of ‘Cool Down’ 💙 Full album, ‘SUPERNOVA’, is yours Jan. 8th💫   [SUMERIAN]  G1C_veNdHqQ
-# short         Faster than light, higher than the sky! ⚜️ #Stratovarius #Powermetal #Visions #Metal   [Stratovarius Official]  oiNEzbBS9Dc
-# short         Closer by NIN cover   [LIVING DEAD GIRL OFFICIAL]  oqvCChD9e2Y
-# short         Start ’em young, raise ’em metal! Who agrees? 🤘 📸 Ben Alexis   [Sabaton]  AN_H-ihYvz0
-# short         Vihilija - Limbus. другi сінгл з новага альбома. Атмасферны пост-блэк з Мінска. Слуха...   [Vihilija]  wapcQgWlWqo
-# short         The Erinyes - "Close Your Eyes" (YT Shorts)   [Frontiers Music srl]  vffBQfMtOwQ
-# short         How Heavy Can Christmas Riffs Get? (Day 18/25)   [Majestica]  GNdhpShV038
-# short         We know Christmas isn't for everyone, so here's @DraggedUnder's  home performance of This Holiday!   [Mascot Records]  6rCgN89ch-Q
-# album complet Bloedmaan - Castle Inside the Eclipse (2023) [Full Album]   [Black Death Metal Plague]  RvDqsApmdXU
-# album complet Knellrite - Veiled By Twilight Emanations (Full Album Premiere)   [Black Metal Promotion]  z3NcEV1FORg
-# short         MUTILEPSY "MACHETE MAKEOVER" OUT NOW!   [SLAM WORLDWIDE]  Apt0QbubD8c
-# short         LET'S BURN IT DOWN #metal #metalcore #metalmusic #heavymetal #metalhead #breakdown #deathcore   [Surefire]  E0DlL6P5asA
-# short         I won’t them win this twisted game… # #metal #alternativemetal #hardrock #modernrock #metalcore   [detainedband]  mwYQfALJpmU
-# short         Rise of the Shadows - Mechanical Infarction 🟢 // OUT NOW!   [Art Gates Records]  mnLQOGPBK7Y
-# podcast       REAPER's Label Podcast - Folge 034 - Der große JAHRESRÜCKBLICK 2026 mit Flori & Greg   [Reaper Entertainment]  kCtHiZ0nMrY
-# short         This chorus was made to be screamed 🖤 Remorse   [Novelty]  0MAYP7az-Bg
-# short         @danielfreyberg making the 'In The Dead Of Night' solo sing 🎸  #playthrough #crownshift   [Crownshift Official]  59RIM_A2QWk
-# short         The Fragility of Heavy Music | De l’Abîme Naît l’Aube   [De l'Abîme Naît l'Aube]  21XTpxBD4So
-# short         Vihilija з Мінска: «Limbus» - другi сінгл з будучага альбома Liber Heretica I: Limbus...   [Vihilija]  3LMD2mR7S_w
-# short         Epic Atmospheric Black Metal fans here? #atmosphericblackmetal #blackmetal #metalband #winter   [Withered Land & Olga Kann]  BW6BxK_5f80
-# short         Thy Despair - Зайка (Ajattara tribute) #gothicmetal #metal #symphonicmetal #darkmetal   [Thy Despair]  OhB0lv9Y3mk
-# short         Two stones. Only one answers. | ISVIDD #Shorts   [Isvidd]  qREJbYPtQOM
-# short         SUFFER TO SUPPER   [Eternal Returns]  LIXcOgxpV5k
-# short         THE MILWAUKEE PROTOCOL "LOOKSMAXXXING" OUT NOW!   [SLAM WORLDWIDE]  rGgJ4iyaMYA
-# short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  bwLOTPl8kc0
-# short         Fur Elise - Ludwig Van Beethoven full song soon   [Philippe Drouin Obvurt]  8myoKo3piXY
-# short         this song may or may not have a real spell in it to unlock your final form   [Sanctify Her]  co8HVR5Lyuw
-# short         This twisted game… #metal #guitar #metalcore #music #hardrock   [detainedband]  Et-FLxYHANU
-# short         for fans deftones and sleep token #shoegaze #deftones   [PlasticSkin]  pEVxRvnYwZA
-# short         Death - Spirit Crusher opening riffs with vocals. It comes ftom the dephts of a place unknown to the   [Obvurt]  i2Qd74W0lE0
-# short         I Remember You‼️   [Skid Row]  nnta6I2KUa0
-# short         metal memes 🤘   [The Circle Pit]  E-GIIP8kETA
-# short         Chaney Crabb’s live singing performance of HELL IS A PART OF ME is out now #metalcore  #metalhead   [ENTHEOS Official ]  CnSK6JF2iPA
-# short         Pittsburgh. April 10. Stage AE. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  yzCW3J36Cko
-# short         "I Can't Explain" from Scorpions 1988 album Savage Amusement 🔥🦂   [Scorpions]  Lan1Mxup8Ag
-# short         The GRAMMY® nominated “Let There Be Shred” with our exceptional drummer Dirk 🥁   [Megadeth]  aQqvWUxzTUo
-# short         The story behind the song KARMA’S A BITCH, from STORM FORCE.   [BraveWords Records]  nDF3Twg_VlE
-# short         20 years later, is The Crusade finally getting the appreciation it deserves?   [Trivium]  oBHpvrFWOKs
-# short         I think I thought I saw you try   [O.N.I]  64_I7u6WyG8
-# short         IS THAT METAL ENOUGH FOR YOU? 🔥 | SOLITARY – I Will Not Tolerate #Shorts   [Solitary Thrash Metal]  eebnBET_Vy8
-# short         JUST 3 SHOWS LEFT! 👌❤️‍🔥 #listenablerecords #metal #heavymetalsongs #livemetal #livemusic #new   [RATTLESNAKESbandofficial]  uITMesBlnWQ
-# short         METATRONE - Fuori Dal Tempio #powermetal #christianmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  j-1_SiIjnCk
-# short         𝐒𝐓𝐑𝐄𝐍𝐆𝐓𝐇 𝐓𝐎 𝐒𝐓𝐑𝐄𝐍𝐆𝐓𝐇 out now #melodicdeathmetal  #deathmetal  #metalmusic  #metalcore  #LeachSweden   [LEACH]  gKLAXxPUUzA
-# short         If you carry more than you say 🥀 Remorse   [Novelty]  qtx7rHfJECo
-# short         Swathe - The Tender Lie of Spring out now!   [The Circle Pit]  qc7zdzrNKsk
-# short         Unfortunately this is the state of Scottish music #partycannon #slam #deathmetal #scotland #fyp   [PARTY CANNON - OFFICIAL]  7hpaF90l2AQ
