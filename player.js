@@ -191,7 +191,7 @@
           <div class="pl-tt"><h2>${esc(c.title)}</h2>
             <div class="pl-band">${c.k ? `<button class="link-btn" data-band="${esc(c.k)}">${esc(c.band)}</button>` : esc(c.band)}</div></div>
           <div class="pl-links">${c.k ? `<button class="ghost sm" data-band="${esc(c.k)}">Fiche du groupe</button><button class="ghost sm" data-clips="${esc(c.k)}">Toutes ses vidéos</button>` : ""}
-            <a class="ghost sm" href="${esc(c.url)}" target="_blank" rel="noopener">YouTube ↗</a></div></div>
+            <a class="ghost sm" href="${esc(c.url)}" target="_blank" rel="noopener">YouTube ↗</a>${c.k ? a.maBtn(c.k, c.band, "inline sm") : ""}</div></div>
         <div class="pl-info">${info}</div>`;
     },
     renderQueue() {

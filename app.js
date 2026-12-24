@@ -240,6 +240,8 @@
   const lab = (h) => { const L = CONFIG.labels || {}, k = Object.keys(L).find((x) => norm(x) === norm(h)); return k ? L[k] : h; };
   const TABS = ["home", "clips", "bands", "map", "games"];
   const maUrl = (id) => `https://www.metal-archives.com/bands/_/${id}`;
+  // bouton « Powered by Metal Archives » (même style partout : carte, fiche, lecteur, pied de page) ; rien si le groupe n'a pas de fiche
+  const maBtn = (id, name, cls = "") => /^\d+$/.test(String(id || "")) ? `<a class="bma ${cls}" href="${maUrl(id)}" target="_blank" rel="noopener" title="Voir la fiche de ${esc(name)} sur Metal Archives"><span class="bma-orn">✠</span><span class="bma-by">Powered by</span><span class="bma-name">Metal Archives</span><span class="bma-go">↗</span></a>` : "";
   const isTable = (tab) => tab === "clips" || tab === "bands";
 
   // ouvre l'onglet Groupes avec des filtres préremplis, ex. { "Country of origin": "France" }
@@ -609,7 +611,7 @@
         <div class="bl3">${chip("cdate", formed, "📅 Formé en ")}${status ? `<span class="cc ${sc}" ${years ? `title="Années d'activité : ${esc(years)}"` : ""}>${esc(status)}</span>` : ""}</div>
       </div>
       <div class="bside">${nv ? `<button class="btn-alt bvids" data-vids="${esc(r.__k)}">▶ ${nv} vidéo${nv > 1 ? "s" : ""}</button>${nalt ? `<span class="muted bnalt" title="Les autres versions d'une même chanson sont comptées">dont ${nalt} autre${nalt > 1 ? "s" : ""} version${nalt > 1 ? "s" : ""}</span>` : ""}` : `<span class="muted">Aucune vidéo</span>`}${socialHtml(r, false)}</div>
-      ${/^\d+$/.test(r.__k) ? `<a class="bma" href="${maUrl(r.__k)}" target="_blank" rel="noopener" title="Voir la fiche de ${esc(name)} sur Metal Archives"><span class="bma-orn">✠</span><span class="bma-by">Powered by</span><span class="bma-name">Metal Archives</span><span class="bma-go">↗</span></a>` : ""}
+      ${maBtn(r.__k, name)}
     </article>`;
   }
   function renderBandCards() {
@@ -702,7 +704,8 @@
     const band = clean(row[col(h, c.bandCol)]);
     openModal(`<h2>${esc(band)} — ${esc(clean(row[col(h, c.titleCol)]))}</h2>${player}` +
       dl(h, row, [c.urlCol, "Colonne 1", "ACTION", "Column 1", "ID METAL ARCHIVES", "VIEWS", "VIEWS DATE", "ALT OF", "VERSIONS"]) +
-      (row.__k ? `<button class="ghost" id="to-band">Voir la fiche du groupe</button>` : ""));
+      (row.__k ? `<button class="ghost" id="to-band">Voir la fiche du groupe</button>` : "") +
+      (row.__k ? " " + maBtn(row.__k, band, "inline sm") : ""));
     const tb = $("#to-band"); if (tb) tb.onclick = () => openBand(row.__k);
   }
 
@@ -721,7 +724,7 @@
       info += socialHtml(b, true);
       const idH = col(bh, CONFIG.bands.maIdCol), id = idH && clean(b[idH]);
       if (id && /^\d+$/.test(id)) {
-        info += `<p class="ma-box"><a class="ma-btn" href="${maUrl(id)}" target="_blank" rel="noopener" title="Ouvrir la fiche de ${esc(name)} sur Metal Archives">🤘 Voir la fiche sur Metal Archives ↗</a></p>`;
+        info += `<p class="ma-box">${maBtn(id, name, "inline")}</p>`;
         info += `<p class="muted small">Powered by Metal Archives${typeof b.__ma === "string" ? " · infos relevées le " + esc(b.__ma) : ""}.</p>`;
       }
     } else info += "<p>Groupe absent de la table des groupes.</p>";
@@ -737,7 +740,7 @@
   }
 
   // petit "API" partagé avec views.js (accueil, carte, jeux)
-  window.APP = { fmtViews, agoFr, rowViews, viewsChip, dl, state, clean, esc, col, norm, sortNum, hasUrl, searchLink, bandName, ytId, openClip, openBand, gotoBands, gotoClips, switchTab };
+  window.APP = { maBtn, fmtViews, agoFr, rowViews, viewsChip, dl, state, clean, esc, col, norm, sortNum, hasUrl, searchLink, bandName, ytId, openClip, openBand, gotoBands, gotoClips, switchTab };
 
   init();
 })();
