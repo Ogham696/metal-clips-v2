@@ -37,6 +37,8 @@ import time
 import urllib.request
 from pathlib import Path
 
+import mc_common as C
+
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_JS = ROOT / "config.js"
 CACHE_FILE = ROOT / "data" / "ma_cache.json"
@@ -204,6 +206,7 @@ def fetch_links(band_id):
     if not _HTTP:
         return None
     for wait in RATE_LIMIT_WAITS + (None,):
+        C.ma_throttle()                                   # robots.txt : 3 secondes au minimum entre deux demandes
         r = _HTTP["session"].get(LINKS_URL.format(id=band_id), headers={**_HTTP["headers"], "X-Requested-With": "XMLHttpRequest"}, timeout=30)
         if r.status_code != 429 or wait is None:
             break
@@ -252,6 +255,7 @@ def install_browser_http(cookie=""):
         url = urljoin(pages._METALLUM_URL, resource)
         # 429 = trop de requêtes : on patiente de plus en plus longtemps avant d'abandonner
         for wait in RATE_LIMIT_WAITS + (None,):
+            C.ma_throttle()                               # robots.txt : 3 secondes au minimum entre deux demandes
             r = session.get(url, headers=headers, timeout=30)
             if r.status_code != 429 or wait is None:
                 break
@@ -330,7 +334,7 @@ def main():
     ap.add_argument("--new-clip-days", type=int, default=30,
                     help="relit la fiche d'un groupe dès qu'un clip plus récent que sa dernière lecture arrive, si celle-ci a plus de N jours (0 = désactivé)")
     ap.add_argument("--retry-days", type=int, default=30, help="réessaie les groupes introuvables après N jours")
-    ap.add_argument("--delay", type=float, default=2.5, help="pause supplémentaire (secondes) entre deux groupes")
+    ap.add_argument("--delay", type=float, default=0.0, help="pause SUPPLÉMENTAIRE (secondes) entre deux groupes ; 3 s minimum sont déjà imposées entre deux demandes (robots.txt de Metal Archives)")
     ap.add_argument("--cookie", default="", help="en secours : cookies copiés de ton navigateur (ex. \"cf_clearance=...\")")
     ap.add_argument("--dry-run", action="store_true", help="n'interroge rien, affiche seulement la liste")
     args = ap.parse_args()

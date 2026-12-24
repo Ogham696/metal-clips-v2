@@ -3,9 +3,22 @@ import datetime as dt
 import json
 import os
 import re
+import time
 from pathlib import Path
 
 import mc_identify as ident
+
+# Metal Archives (robots.txt) : « Crawl-delay: 3 » -> jamais deux demandes à moins de 3 secondes d'intervalle, tous scripts confondus
+MA_MIN_DELAY = 3.0
+_MA_LAST = [0.0]
+
+
+def ma_throttle():
+    """À appeler juste avant CHAQUE demande envoyée à metal-archives.com."""
+    wait = MA_MIN_DELAY - (time.monotonic() - _MA_LAST[0])
+    if wait > 0:
+        time.sleep(wait)
+    _MA_LAST[0] = time.monotonic()
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -150,8 +163,8 @@ def records():
             by_channel[bc["id"]] = {"band_channel": True, "band_name": bc.get("name", ""), "band_id": str(bid).split("+")[0]}   # « 4220+2 » = 2e chaîne du groupe 4220
     out = []
     for vid, v in videos.items():
-        if v.get("gone"):
-            continue                              # vidéo supprimée / privée côté YouTube (constaté par update_views) : plus affichée
+        if v.get("gone") or v.get("old_short"):
+            continue                              # supprimée / privée côté YouTube, ou vieux Short réduit à son identifiant (update_views) : plus affichée
         ch = by_channel.get(v.get("channel_id")) or by_channel.get(v.get("via")) or {}      # via : publiée par une autre chaîne (VEVO…) mais listée par la chaîne suivie
         a = ident.analyze(v.get("title", ""), v.get("channel", ""), bool(ch.get("band_channel")), ch.get("band_name", ""))
         rec = {"id": vid, "title": v.get("title", ""), "channel": v.get("channel", ""), "published": v.get("published", ""),

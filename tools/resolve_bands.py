@@ -65,6 +65,7 @@ def make_getter():
         for wait in RATE_WAITS + (None,):
             while True:
                 try:
+                    C.ma_throttle()                      # robots.txt : 3 secondes au minimum entre deux demandes
                     r = session.get(url, headers={"Accept-Language": "en-US,en;q=0.9", "X-Requested-With": "XMLHttpRequest"}, timeout=30)
                     break
                 except cr.exceptions.RequestException as e:       # délai dépassé, connexion coupée… : on réessaie, puis on signale un échec
@@ -205,7 +206,7 @@ def load_details(get, cands):
 def main():
     ap = argparse.ArgumentParser(description="Relie les vidéos à leur groupe Metal Archives (vérification par chanson).")
     ap.add_argument("--limit", type=int, default=300, help="nombre maximum de groupes par lot (0 = sans limite)")
-    ap.add_argument("--delay", type=float, default=1.5, help="pause entre deux demandes (secondes)")
+    ap.add_argument("--delay", type=float, default=0.0, help="pause SUPPLÉMENTAIRE entre deux demandes (secondes) ; 3 s minimum sont déjà imposées (robots.txt de Metal Archives)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 

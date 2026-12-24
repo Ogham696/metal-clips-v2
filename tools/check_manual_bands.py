@@ -28,7 +28,7 @@ WAITING = ("proposed", "multiple")          # propositions en attente de ta déc
 def main():
     ap = argparse.ArgumentParser(description="Cherche sur Metal Archives les groupes saisis à la main.")
     ap.add_argument("--limit", type=int, default=100, help="nombre maximum de fiches par lancement (0 = sans limite)")
-    ap.add_argument("--delay", type=float, default=2.0, help="pause entre deux demandes (secondes)")
+    ap.add_argument("--delay", type=float, default=0.0, help="pause SUPPLÉMENTAIRE (secondes) ; 3 s minimum sont déjà imposées entre deux demandes (robots.txt de Metal Archives)")
     ap.add_argument("--retry-days", type=int, default=RETRY_DAYS, help="revérifier une fiche au bout de ce nombre de jours")
     ap.add_argument("--force", action="store_true", help="vérifier aussi les fiches vues récemment")
     ap.add_argument("--only", help="une seule fiche (ID ou morceau du nom)")
