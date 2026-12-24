@@ -15,3 +15,13 @@
 #
 # Un groupe qui n'est PAS sur Metal Archives peut avoir sa propre fiche : donne-lui un ID commençant par X-
 # (ex. X-monbandlocal), puis décris-le dans input/extra_bands.csv.
+mNtw2I56huk | Covanje | Something Wicked |
+YfH6JG5HDSo | Justifications | Sandpaper |
+4q21NSFk7Gc | Covanje | Nameless One |
+7675mwJi6Ws | Onsetcold | The Gates of Hell Are In Heaven |
+6osGcJ86YpY | Lynfera | Essere Ancora |
+qn2HOSDqBTg | Spinefarm | The Screams That Come |
+Mt1F-BS_Xng | GRAVE DIGGER | The Number |
+Ih1eV02h6zo | Vulvodynia | Twin Tyrants |
+PUcNaRUzlX8 | Stråle | Out Of The Loop |
+9YcNYGpsQKU | Chez Kane | Bad Girl |

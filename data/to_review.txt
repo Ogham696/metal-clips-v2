@@ -1,61 +1,43 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (2996)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (2987)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Op:l Bastards: The Children of the Night (Official Video)   [The Svart Records Channel]
 7q14iIHvWv0 |  | Op:l Bastards: The Children of the Night |
-# Covanje- Something Wicked  (Lyric Video)   [WormHoleDeathLabel]
-mNtw2I56huk |  | Covanje- Something Wicked |
 # REDRUM   [【公式】MAD'S iNK【マッズインク】]
 ciAPmCFdPCo |  | REDRUM |
 # Brake Plays with Russell Crowe in Australia   [Better Noise Music]
 IBxYaG4Kjww |  | Brake Plays with Russell Crowe in Australia |
 # 10 Questions With The Crimson Armada    [Lawnchair Youth]
 cDGc5ENXavE |  | 10 Questions With The Crimson Armada |
-# Justifications- Sandpaper Official Music Video   [BlackMarketActivities]
-YfH6JG5HDSo |  | Justifications- Sandpaper |
 # Episode 9: Ronnie Romero: A Life at Full Volume   [Frontiers Music srl]
 fVuaRi-xEIk |  | Episode 9: Ronnie Romero: A Life at Full Volume |
 # 🧡 @carliehanson is back and better than ever 🪾 listen to “Root” on all platforms 🧡   [Fearless Records]
 cZdrhZTsZfw |  | @carliehanson is back and better than ever listen to “Root” on all platforms |
-# Covanje- Nameless One (Lyric Video)   [WormHoleDeathLabel]
-4q21NSFk7Gc |  | Covanje- Nameless One |
 # MACERATION live at Obscene Extreme Fest 2026   [Emanzipation Productions]
 TkH5R4DzM3U |  | MACERATION live at Obscene Extreme Fest 2026 |
-# Onsetcold -The Gates of Hell Are In Heaven   [WormHoleDeathLabel]
-7675mwJi6Ws |  | Onsetcold -The Gates of Hell Are In Heaven |
 # PHIL SOUSSAN “THE MORE YOU TAKE” the Second Single from Cosmo Fighter Part One, BraveWords Records   [BraveWords Records]
 XEE8F1Lohnk |  | PHIL SOUSSAN “THE MORE YOU TAKE” the Second Single from Cosmo Fighter Part One, BraveWords Records |
 # HAPPY 75TH BIRTHDAY TO K.K. DOWNING   [Napalm Records]
 38UJ7uZ0UF4 |  | HAPPY 75TH BIRTHDAY TO K.K. DOWNING |
 # Burn Eternal signs to Metal Blade Records   [Metal Blade Records]
 6BMRydiysz8 |  | Burn Eternal signs to Metal Blade Records |
-# Lynfera -Essere Ancora (Single Track)   [Atmospheric Black Metal Albums]
-6osGcJ86YpY |  | Lynfera -Essere Ancora |
-# GRAVE DIGGER -The Number (Official Lyric Video)   [Reaper Entertainment]
-Mt1F-BS_Xng |  | GRAVE DIGGER -The Number |
 # DAVID REECE & ROB ROBBINS “Restless Breed” Audio Track from REMEMBERING RHETT FORRESTER   [BraveWords Records]
 T1zIDc-66pQ |  | DAVID REECE & ROB ROBBINS “Restless Breed” Audio Track from REMEMBERING RHETT FORRESTER |
 # DAVID REECE & ROB ROBBINS “Assume The Position” Audio Track from REMEMBERING RHETT FORRESTER   [BraveWords Records]
 ECieoSx3WsA |  | DAVID REECE & ROB ROBBINS “Assume The Position” Audio Track from REMEMBERING RHETT FORRESTER |
 # Episode 7: Inside the Music: A Conversation with Harry Hess of Harem Scarem   [Frontiers Music srl]
 L6xTRzL_EbY |  | Episode 7: Inside the Music: A Conversation with Harry Hess of Harem Scarem |
-# The Screams That Come (Official Visualiser)   [Spinefarm]
-qn2HOSDqBTg |  | The Screams That Come |
 # Op:l Bastards: Everyday Love (Official Audio)   [The Svart Records Channel]
 QHqemXdetW4 |  | Op:l Bastards: Everyday Love |
 # BLIND ILLUSION Performing New Song Sunbreaker at LAGUNITAS BREWING BATTLE of the METAL BANDS   [BraveWords Records]
 8R4JeqP90mg |  | BLIND ILLUSION Performing New Song Sunbreaker at LAGUNITAS BREWING BATTLE of the METAL BANDS |
 # Ville Leinonen feat. Harju: Minä, minä teidät noudan (Official Video)   [The Svart Records Channel]
 OLdXC9fVOUg |  | Ville Leinonen |
-# Vulvodynia -Twin Tyrants (Official Video)   [Unique Leader Records]
-Ih1eV02h6zo |  | Vulvodynia -Twin Tyrants |
 # Wyrdstaef's Revenant Rig Rundown   [Apocalyptic Witchcraft]
 kU9VH3xH0ag |  | Wyrdstaef's Revenant Rig Rundown |
 # Frontiers Music Releases for August 2026!   [Frontiers Music srl]
 zQ7YkhkAPFs |  | Frontiers Music Releases for August 2026! |
-# Stråle -"Out Of The Loop" - Official Music Video   [Frontiers Music srl]
-PUcNaRUzlX8 |  | Stråle -"Out Of The Loop" |
 # Caroline Breitler feat. Mark Fox (Shakra) & Ivan Keller (Jelusick)- If Nobody Loves You (2026)   [El Puerto Records]
 bSVwoYVcxgU |  | Caroline Breitler & Ivan Keller (Jelusick)- If Nobody Loves You |
 # ROCKIN' WITH ROXX AREA 312 AFTERWINTER CD REVIEW   [Roxx Records]
@@ -64,8 +46,6 @@ Km6I_dk-C24 |  | ROCKIN' WITH ROXX AREA 312 AFTERWINTER CD REVIEW |
 PBTQDSgXpCg |  | BANGALORE CHOIR “DRIVER’S SEAT” Live Mörlenbach, Germany 2025 |
 # Episode 6: Greywind: When the World Finally Catches Up to Your Vision   [Frontiers Music srl]
 Gzge3A7RCek |  | Episode 6: Greywind: When the World Finally Catches Up to Your Vision |
-# Chez Kane -"Bad Girl" - Official Music Video   [Frontiers Music srl]
-9YcNYGpsQKU |  | Chez Kane -"Bad Girl" |
 # ➤ CONGEALED FLESH -☠(Full Demo 2026)☠   [ExtremeundergrounD SongS PremierE]
 4n_3z9IXlWM |  | CONGEALED FLESH -☠ ☠ |
 # Royal Sorrow "Survival Complex" One-Take Drum Playthrough   [InsideOutMusicTV]
@@ -102,6 +82,8 @@ bobBlaYrIxI |  | BIG RECORDS SHOWCASE RECAP |
 _q1XRIBYlEw |  | Episode 4: Keeping Hard Rock Alive with Hannes Kett from the band Shiraz Lane |
 # Split Chain -"Scatterbrain"   [Epitaph Records]
 EOexnzWDq5U |  | Split Chain -"Scatterbrain" |
+# Mortuário A D    Rites of Mayhem EP 2026   [Bonded By Thrash (Latin & Iberian Metal) ]
+D02pM8DeYck |  | Mortuário A D Rites of Mayhem EP 2026 |
 # Record Shopping with Lexi Reyngoudt (Spaced) at Grimey's in Nashville   [Pure Noise Records]
 w8ioU9Rtx28 |  | Record Shopping with Lexi Reyngoudt (Spaced) at Grimey's in Nashville |
 # "Grew up by the ocean"🌊   [Better Noise Music]
@@ -602,8 +584,26 @@ vzopKmkUBN8 |  | MARC HUDSON -「THE SIREN」 |
 CC54mNxryvY |  | Despotz Record Label Tour Stockholm |
 # XV YEARS OF BREAKDOWNS PART TWO   [Slaughtered]
 MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
+# Chamber "Tremble" Guitar Playthrough   [Pure Noise Records]
+igS-nRDcjzU |  | Chamber "Tremble" Guitar Playthrough |
+# Wretched signs to Metal Blade Records   [Metal Blade Records]
+Vx_7PffqEC4 |  | Wretched signs to Metal Blade Records |
+# KISSIN' BLACK 🥀 Veleno (Official Music Video 4k) 2023   [Metalapolis Records]
+ny63BC_FgPU |  | KISSIN' BLACK Veleno 2023 |
+# MARC HUDSON -「ASTRALIVE」(Official Video) | Napalm Records   [Napalm Records]
+gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
+# XV YEARS OF BREAKDOWNS   [Slaughtered]
+9kGiPYJKFBw |  | XV YEARS OF BREAKDOWNS |
+# WORMREIGN- IMPERIUM INFERNUM (Videoclip)   [Atmospheric Black Metal Albums]
+CRqFj17TMSs |  | WORMREIGN- IMPERIUM INFERNUM |
+# URNE 'The Burden' Out Now #Shorts   [Candlelight]
+ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
+# This is what touring with Dirty Heads looks like #tourlife   [Better Noise Music]
+I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
+# Bonecarver-  Carnage Funeral (Official Live Video)   [Unique Leader Records]
+60_fPjlIjK0 |  | Bonecarver- Carnage Funeral |
 
-## À confirmer (25121 vidéos, 12004 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25190 vidéos, 12043 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -660,7 +660,7 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 #    3540375442  Belarus  Funeral Doom Metal  [Active, 2007-present]
 # RESOLVE (33 vidéos) :
 #    3540381241  Netherlands  Progressive Metal/Rock  [Split-up, 2010-2018]
-# Sentinels (32 vidéos) :
+# Sentinels (33 vidéos) :
 #    3540440572  Chile  Heavy/Speed Metal  [Active, 2017-2019 (as Sentinel), 2019-present]
 # Vega (32 vidéos) :
 #    6041  Croatia  Heavy Metal  [Split-up, 1997-2008]
@@ -1655,9 +1655,9 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 #    3540427337  Argentina  Heavy/Groove Metal  [Active, 2008-present]
 #    3540458480  Spain  Heavy Metal  [Split-up, N/A]
 
-## Vidéos confirmées par chanson : 32729
+## Vidéos confirmées par chanson : 32784
 
-## Groupes introuvables sur Metal Archives (13015) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13014) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -1965,6 +1965,7 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # SHAM 69 (23 vidéos)
 # Lifesick (22 vidéos)
 # Shiraz Lane (22 vidéos)
+# Chez Kane (22 vidéos)
 # HYPNO5E (22 vidéos)
 # Boundaries (22 vidéos)
 # INFECTED RAIN (22 vidéos)
@@ -1986,7 +1987,6 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # THE PARIAH (22 vidéos)
 # Celebrating Jon Lord (22 vidéos)
 # MAVIS (21 vidéos)
-# Chez Kane (21 vidéos)
 # HALF ME (21 vidéos)
 # MATRIARCHS (21 vidéos)
 # Issa (21 vidéos)
@@ -2059,7 +2059,7 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # SINK THE SHIP (19 vidéos)
 # Siamese (19 vidéos)
 
-## Vidéos ignorées automatiquement (103875) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (104778) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         Do you like Atmospheric Black Metal with melodic stuff and clean vocals? #atmosphericblackmetal   [Withered Land & Olga Kann]  iYSjB3WiYrU
 # short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  W9qCNp0l8nM
 # short         Monster riffs are back 🔥 #metal #metalcore #metalmusic #heavymetal #hardrock #shorts   [CREATURE]  gSp8BqKtPp0
@@ -2083,10 +2083,12 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # short         Living the dream, right?   [Grailknights Official]  1ksWmR8VQ8A
 # short         TORCHIA - Hellmouth #melodicdeathmetal #extrememetal #youtubeshorts #shorts   [ROCKSHOTS Records]  pfJypBxgc7k
 # short         Track by Track: Hollywood Blvd 💙 Pre-order Diamante’s new album, ‘SUPERNOVA’ - out Jan. 8th! ⭐️   [SUMERIAN]  7spvarqL4q0
+# album complet In Nomine - In Nomine (Full Album 2026)   [Bonded By Thrash (Latin & Iberian Metal) ]  qudlAtp4JkY
 # short         Зацаніце новы пост-блэк сінгл «Limbus» ад Vihilija! другi рэліз з альбома Liber Heret...   [Vihilija]  hrbNsouHCNs
 # short         Leverage – Dreamworld | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  s4XWeVeYKwA
 # short         Castle Tours Japan - missing the last train!   [Castle]  w9teI6E-nkU
 # short         Rainbow Machine   [Fuming Mouth]  jLGdVx3Rky8
+# album complet Astaroth - Klandestino (Full Album 2026)   [Bonded By Thrash (Latin & Iberian Metal) ]  mLCXR1beNcU
 # short         SOMETIMES THE HEAVIEST THING IS THE MESSAGE | SOLITARY – Catharsis #Shorts   [Solitary Thrash Metal]  4JgJOvxqF2s
 # short         HEDONIC LUST "A PAINTED WORLD" OUT NOW!   [SLAM WORLDWIDE]  uDL8cCzFiHM
 # short         22 December 2026   [Nuclear Blast Records]  7BebY4QPTCI
@@ -2151,11 +2153,13 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # short         🤘   [The Circle Pit]  d3f1PaUoorw
 # short         This Is Why We Love Thrash! | Solitary – Settle Scores The Old Way #Shorts   [Solitary Thrash Metal]  v_pxHHzWKtA
 # short         Day 9: We Came As Romans covering Loathe’s “Two-Way Mirror” is out now. #10daysofsharptone   [SharpTone Records]  KphDWL3kYWo
+# album complet Astucia - Pasaje del terror (Full Album 2026)   [Bonded By Thrash (Latin & Iberian Metal) ]  meCwNwzKKkg
 # short         @ladronesmx new song and video Perdido (feat. Prayers) is out now! 🔥   [riserecords]  hwgEdw0I60Y
 # short         POTATO "SPUDFELLAS" OUT NOW!   [SLAM WORLDWIDE]  1g386HzdZVY
 # short         We Came As Romans - two way mirror (Loathe cover)   [We Came As Romans]  NaP4rwRXdGQ
 # short         What would you do if the Scorpions tour bus broke down while you were getting lunch? 😝   [Scorpions]  vnQpjOIXmQ8
 # short         Being in a band is so glamorous! 💁🏻‍♀️😂   [LIVING DEAD GIRL OFFICIAL]  8O_mOl4qBnQ
+# album complet Epilepsia - Agents Of Evil (Full Album 2026)   [Bonded By Thrash (Latin & Iberian Metal) ]  _kWLKzUUdXE
 # short         Drift into Black - A Guest Room Graveyard (GTA 6 style) #doommetal #heavymetal #gta6 #metalmusic   [Drift Into Black]  dkdBNCatsLk
 # short         Новий кліп вже онлайн!   [Thy Despair]  aHv_Fh21aGw
 # short         We know this one is on our Christmas playlist... 🎄🔮   [Avaland Official]  4GhHuLm1HZs
@@ -2329,6 +2333,7 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # short         It gets darker from here 🖤 Remorse   [Novelty]  5rQ02LiGlg8
 # short         Enter the Atmosphere of Ritual Blackgaze   [De l'Abîme Naît l'Aube]  -fmu38DGw68
 # short         Leverage – Superstition | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  zQKcoyFkm54
+# album complet Rotify - From Flesh To Ashes (Full Album 2026)   [Bonded By Thrash (Latin & Iberian Metal) ]  aI-YPykc6CM
 # short         🎸 GIBSON – OR 🎸 FENDER?🎸   [Crystal Ball]  mmuj9g3zDuU
 # short         "Limbus" by Vihilija is live on all platforms! The second single leading up to Liber ...   [Vihilija]  _PPVXvD2B4g
 # short         Do you like Atmospheric, Melodic, Epic Black Metal? #blackmetal #blackmetalband #winternature   [Withered Land & Olga Kann]  h1ujyCQWK3g
@@ -2355,8 +2360,3 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # short         Clamosum: Surujen Siiville   [Clamosum ]  uBRrS1iQElg
 # short         Enkush in the studio on the horse head fiddle!   [The HU]  nBL7PVk9_YA
 # short         Texas Deathcore for the Old School Deathcore Fans #deathcore #shorts   [Of The Fallen]  Gu4zqAXXFeo
-# short         The Hupocalypse continues! 🤘 #Apocalyptica #TheHu #CelloMetal #USA #Canada   [Apocalyptica]  E0X0NFZtTTI
-# short         BERIEDIR - Snakesinger #progressivemetal  #alternativemetal #youtubeshorts #shorts   [ROCKSHOTS Records]  tsUqbEo4K40
-# short         Bloody Ground 🩸   [SUICIDAL ANGELS]  Az74_eGGdio
-# album complet Heilung - Ambient (Official Album Stream)   [Season of Mist]  hNRg7ka36Hs
-# short         Vihilija - "Limbus" is out now! Lead single from our upcoming album Liber Heretica I:...   [Vihilija]  Dp0l-Y0INWw
