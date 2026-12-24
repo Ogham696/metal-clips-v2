@@ -596,17 +596,16 @@
   // ---------- Groupes : cartes ----------
   function bandCard(r, i) {
     const h = state.data.bands.headers, g = (n) => { const k = col(h, n); return k ? clean(r[k]) : ""; };
-    const name = bandName(r), logo = g(CONFIG.bands.logoCol), country = g("Country of origin"), loc = g("Location"), formed = g("Formed in");
-    const genres = g("Genre").split(/[\/,]+/).map((x) => x.trim()).filter(Boolean), themes = g("Themes"), status = g("Status"), years = g("Years active");
+    const name = bandName(r), logo = g(CONFIG.bands.logoCol), country = g("Country of origin"), formed = g("Formed in");
+    const genres = g("Genre").split(/[\/,]+/).map((x) => x.trim()).filter(Boolean), status = g("Status"), years = g("Years active");   // ville et thèmes : plus affichés sur la carte (restent dans la fiche, la recherche et les filtres)
     const nv = nbAll(r), nalt = nv - nbVids(r), sc = /active/i.test(status) && !/split|changed/i.test(status) ? "k-off" : /split/i.test(status) ? "k-live" : /on hold|unknown|changed/i.test(status) ? "k-lyr" : "k-oth";
     const chip = (cls, t, pre = "") => (t ? `<span class="cc ${cls}">${pre}${esc(t)}</span>` : "");
     return `<article class="bcard" data-i="${i}">
       <div class="blogo">${isHttp(logo) ? `<img src="${esc(logo)}" alt="" data-l="${esc(name.slice(0, 1).toUpperCase())}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.textContent=this.dataset.l">` : esc(name.slice(0, 1).toUpperCase())}</div>
       <div class="bmain">
         <h3><button class="link-btn" data-band="${esc(r.__k)}">${esc(name)}</button></h3>
-        <div class="bl1">${country ? `<span class="cc ccountry">${typeof flagImg === "function" ? flagImg(country) : ""}${esc(country)}</span>` : ""}${loc ? `<span class="bloc">📍 ${esc(loc)}</span>` : ""}</div>
+        <div class="bl1">${country ? `<span class="cc ccountry">${typeof flagImg === "function" ? flagImg(country) : ""}${esc(country)}</span>` : ""}</div>
         <div class="bl2">${genres.slice(0, 4).map((x) => chip("cstyle", x)).join("")}</div>
-        ${themes ? `<div class="bthemes">${esc(themes)}</div>` : ""}
         <div class="bl3">${chip("cdate", formed, "📅 Formé en ")}${status ? `<span class="cc ${sc}" ${years ? `title="Années d'activité : ${esc(years)}"` : ""}>${esc(status)}</span>` : ""}</div>
       </div>
       <div class="bside">${nv ? `<button class="btn-alt bvids" data-vids="${esc(r.__k)}">▶ ${nv} vidéo${nv > 1 ? "s" : ""}</button>${nalt ? `<span class="muted bnalt" title="Les autres versions d'une même chanson sont comptées">dont ${nalt} autre${nalt > 1 ? "s" : ""} version${nalt > 1 ? "s" : ""}</span>` : ""}` : `<span class="muted">Aucune vidéo</span>`}${socialHtml(r, false)}</div>
