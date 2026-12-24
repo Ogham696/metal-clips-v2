@@ -309,6 +309,7 @@
     }
     state.tab = tab; state.search = ""; state.filters = {}; state.onlyFav = false; state.onlyMA = false; state.page = 1;
     $("#only-ma").checked = false; $("#only-ma-label").style.display = tab === "bands" ? "" : "none";
+    if (tab === "bands") $("#ma-count").textContent = "· " + state.data.bands.rows.filter((r) => /^\d+$/.test(r.__k)).length.toLocaleString("fr-FR");
     state.dateFrom = state.dateTo = ""; state.bandKey = "";
     state.sort = defaultSort(tab);
     $("#search").value = ""; $("#only-fav").checked = false;
@@ -608,7 +609,8 @@
         ${themes ? `<div class="bthemes">${esc(themes)}</div>` : ""}
         <div class="bl3">${chip("cdate", formed, "📅 Formé en ")}${status ? `<span class="cc ${sc}" ${years ? `title="Années d'activité : ${esc(years)}"` : ""}>${esc(status)}</span>` : ""}</div>
       </div>
-      <div class="bside">${nv ? `<button class="btn-alt bvids" data-vids="${esc(r.__k)}">▶ ${nv} vidéo${nv > 1 ? "s" : ""}</button>${nalt ? `<span class="muted bnalt" title="Les autres versions d'une même chanson sont comptées">dont ${nalt} autre${nalt > 1 ? "s" : ""} version${nalt > 1 ? "s" : ""}</span>` : ""}` : `<span class="muted">Aucune vidéo</span>`}${socialHtml(r, false)}${/^\d+$/.test(r.__k) ? `<a class="ma-pill" href="${maUrl(r.__k)}" target="_blank" rel="noopener" title="Powered by Metal Archives : voir la fiche de ${esc(name)}">Metal Archives ↗</a>` : ""}</div>
+      <div class="bside">${nv ? `<button class="btn-alt bvids" data-vids="${esc(r.__k)}">▶ ${nv} vidéo${nv > 1 ? "s" : ""}</button>${nalt ? `<span class="muted bnalt" title="Les autres versions d'une même chanson sont comptées">dont ${nalt} autre${nalt > 1 ? "s" : ""} version${nalt > 1 ? "s" : ""}</span>` : ""}` : `<span class="muted">Aucune vidéo</span>`}${socialHtml(r, false)}</div>
+      ${/^\d+$/.test(r.__k) ? `<a class="bma" href="${maUrl(r.__k)}" target="_blank" rel="noopener" title="Voir la fiche de ${esc(name)} sur Metal Archives"><span class="bma-orn">✠</span><span class="bma-by">Powered by</span><span class="bma-name">Metal Archives</span><span class="bma-go">↗</span></a>` : ""}
     </article>`;
   }
   function renderBandCards() {

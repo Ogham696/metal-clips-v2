@@ -48,7 +48,7 @@
       <input id="search" type="search" placeholder="Rechercher…" autocomplete="off">
       <div id="filters"></div>
       <label class="check"><input type="checkbox" id="only-fav"> Favoris</label>
-      <label class="check" id="only-ma-label" style="display:none"><input type="checkbox" id="only-ma" autocomplete="off"> 🤘 Uniquement les groupes Powered by Metal Archives</label>
+      <label class="ma-toggle" id="only-ma-label" style="display:none" title="N'afficher que les groupes qui ont une fiche sur Metal Archives"><input type="checkbox" id="only-ma" autocomplete="off"><span class="ma-switch" aria-hidden="true"></span><span class="ma-txt"><small>🤘 Uniquement les groupes</small><b>Powered by Metal Archives</b></span><em id="ma-count"></em></label>
       <label class="check" id="alts-label"><input type="checkbox" id="show-alts" autocomplete="off"> Autres versions</label>
       <span id="sortbox" class="sortbox">Trier par <select id="sort-sel"></select> <button id="sort-dir" class="ghost"></button></span>
       <button id="reset" class="ghost">Réinitialiser</button>

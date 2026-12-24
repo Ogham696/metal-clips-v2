@@ -479,5 +479,22 @@ body.has-player .totop{right:calc(var(--plw,clamp(400px,44vw,860px)) + 22px)}
 .ma-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:8px;background:#2a1416;border:1px solid #8c2a2a;color:#f3d9d9!important;font-weight:600;text-decoration:none!important;transition:background .15s,transform .12s}
 .ma-btn:hover{background:#431b1e;transform:translateY(-1px)}
 .ma-box{margin:14px 0 4px}
-.ma-pill{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:11px;background:#2a1416;border:1px solid #8c2a2a;color:#f3d9d9;font-size:11px;font-weight:700;text-decoration:none;white-space:nowrap}
-.ma-pill:hover{background:#431b1e}
+/* Metal Archives : rouge cuir, filet doré, petites capitales (inspiré de leur en-tête, sans reprendre leur logo) */
+.bma{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:9px;margin-top:6px;padding:8px 12px;border-radius:9px;
+  background:linear-gradient(135deg,#561219 0%,#2d0a0e 60%,#3b0f14 100%);border:1px solid #7d2a31;box-shadow:inset 0 0 0 1px rgba(190,150,90,.28),0 1px 0 rgba(0,0,0,.4);
+  color:#f1dede;text-decoration:none;font-family:Georgia,"Times New Roman",serif;font-variant:small-caps;letter-spacing:.14em;transition:box-shadow .18s,transform .12s,border-color .18s}
+.bma:hover{border-color:#c0443f;box-shadow:inset 0 0 0 1px rgba(214,174,108,.55),0 0 14px rgba(192,52,52,.45);transform:translateY(-1px)}
+.bma-orn{color:#c9a15f;font-size:13px}.bma-by{font-size:12px;color:#c9a9a9}.bma-name{font-size:16px;font-weight:700;color:#fff}.bma-go{color:#c9a15f;font-size:14px}
+.ma-toggle{display:inline-flex;align-items:center;gap:10px;cursor:pointer;padding:6px 14px 6px 10px;border-radius:10px;user-select:none;
+  background:linear-gradient(135deg,#561219,#2d0a0e);border:1px solid #7d2a31;box-shadow:inset 0 0 0 1px rgba(190,150,90,.25);color:#f1dede;transition:box-shadow .18s,border-color .18s}
+.ma-toggle:hover{border-color:#c0443f}
+.ma-toggle input{position:absolute;opacity:0;pointer-events:none}
+.ma-switch{position:relative;flex:none;width:36px;height:20px;border-radius:10px;background:#160608;border:1px solid #6b2328}
+.ma-switch::after{content:"";position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#8a6a6a;transition:transform .18s,background .18s}
+.ma-txt{display:flex;flex-direction:column;line-height:1.15}.ma-txt small{font-size:11px;color:#c9a9a9}
+.ma-txt b{font-family:Georgia,"Times New Roman",serif;font-variant:small-caps;letter-spacing:.1em;font-size:15px;color:#fff}
+.ma-toggle em{font-style:normal;font-size:12px;color:#c9a15f}
+.ma-toggle:has(input:checked){border-color:#d4574f;box-shadow:inset 0 0 0 1px rgba(214,174,108,.6),0 0 16px rgba(210,60,55,.55)}
+.ma-toggle:has(input:checked) .ma-switch{background:#7a1c22;border-color:#d4574f}
+.ma-toggle:has(input:checked) .ma-switch::after{transform:translateX(16px);background:#e0b96f}
+.ma-toggle:has(input:focus-visible){outline:2px solid #e0b96f;outline-offset:2px}
