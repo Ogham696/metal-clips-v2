@@ -603,7 +603,7 @@ CC54mNxryvY |  | Despotz Record Label Tour Stockholm |
 # XV YEARS OF BREAKDOWNS PART TWO   [Slaughtered]
 MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 
-## À confirmer (25133 vidéos, 12004 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25121 vidéos, 12004 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -1130,8 +1130,6 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 #    3540279340  Canada  Speed Metal/Black 'n' Roll  [Active, 2007-present]
 #    3540473826  Mexico  Thrash Metal  [Unknown, 1994-1999, 1994-?]
 #    3540504955  United Kingdom  Thrash Metal  [Split-up, N/A]
-# DEVILDRIVER (13 vidéos) :
-#    96618  United States  Groove Metal/Metalcore  [Active, 2002-2003 (as Deathride), 2003-present]
 # Corpus (13 vidéos) :
 #    3540270194  Belgium  Progressive Metal  [Split-up, 2002-2005, 2007-2012]
 #    3540320044  Belgium  Black/Thrash Metal  [Changed name, 2009, 2009-2011 (as Hell Mentor)]
@@ -1640,10 +1638,26 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 #    70  United States  Thrash Metal  [Active, 1983-1987 (as Legacy), 1987-present]
 # INSECT INSIDE (9 vidéos) :
 #    3540457209  Russia  Slam/Brutal Death Metal/Deathcore  [Active, 2017-present]
+# SENTENCIA (9 vidéos) :
+#    114783  Argentina  Thrash Metal  [Split-up, 1986-2001]
+#    3540259266  Argentina  Thrash Metal  [Split-up, 1992-?]
+#    3540373119  Argentina  Heavy Metal  [Unknown, 2009-?]
+#    3540285796  Chile  Death Metal  [Split-up, 1989-?]
+#    3540374970  Chile  Thrash/Death Metal  [Active, 1992-1998, 2009-present]
+#    3540581969  Chile  Death/Thrash Metal  [Active, 2024-present]
+#    3540299890  Colombia  Thrash Metal  [Split-up, 1988-1993]
+#    3540387474  Mexico  Black Metal  [On hold, 2006-2008, 2012-2013, 2013-present]
+#    3540491858  Nicaragua  Groove/Thrash Metal/Metalcore  [Active, 2013-present]
+#    3540415185  Peru  Heavy Metal  [Active, 2014-present]
+#    43713  Peru  Heavy Metal  [On hold, 1987-1991, 2014-present]
+#    3540352992  Uruguay  Metalcore/Melodic Death Metal  [Active, 2004-present]
+#    30244  Venezuela  Death/Thrash Metal  [Active, 1988-1996, 2020-present]
+#    3540427337  Argentina  Heavy/Groove Metal  [Active, 2008-present]
+#    3540458480  Spain  Heavy Metal  [Split-up, N/A]
 
-## Vidéos confirmées par chanson : 32728
+## Vidéos confirmées par chanson : 32729
 
-## Groupes introuvables sur Metal Archives (13017) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13015) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -1870,7 +1884,6 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # BLACKTOOTHED (26 vidéos)
 # Oh, Sleeper (26 vidéos)
 # Justice For The Damned (26 vidéos)
-# WEDNESDAY 13 (26 vidéos)
 # LavaLove (26 vidéos)
 # Joyce Manor (26 vidéos)
 # PUPIL SLICER (26 vidéos)
@@ -2044,10 +2057,12 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # Born Without Bones (19 vidéos)
 # Thrice (19 vidéos)
 # SINK THE SHIP (19 vidéos)
+# Siamese (19 vidéos)
 
-## Vidéos ignorées automatiquement (103839) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (103875) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
 # short         Do you like Atmospheric Black Metal with melodic stuff and clean vocals? #atmosphericblackmetal   [Withered Land & Olga Kann]  iYSjB3WiYrU
 # short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  W9qCNp0l8nM
+# short         Monster riffs are back 🔥 #metal #metalcore #metalmusic #heavymetal #hardrock #shorts   [CREATURE]  gSp8BqKtPp0
 # short         🪳🎄 Well, deck my halls and cut my tree into pieces… look who’s back 😭 #christmascarols #paparoach   [Papa Roach]  KmBP5iWDh-I
 # short         The Plot In You - FEEL NOTHING on Apple Music   [THEPLOTINYOU]  77chpM46xP8
 # short         Metal Riffs vs Me   [The Circle Pit]  YP9w9wb4fCU
@@ -2161,6 +2176,7 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # short         “Legends (Deluxe)” drops on March 5 featuring new music. ⚔️ Pre-save or pre-order your copy today!   [Sabaton]  iqW9OKLqU9g
 # short         Слухайце новы трэк «Limbus» ад Vihilija! другi сінгл да альбома Liber Heretica I: Lim...   [Vihilija]  13r0O-ZxrMw
 # short         Any fans of Epic Black Metal with keys? #blackmetal #atmosphericblackmetal #symphonicblackmetal   [Withered Land & Olga Kann]  3SrBpK9kxiY
+# short         Tears of joy. Because metal is BACK 😭 #metal #shorts #metalcore #heavymetal #hardrock #alternative   [CREATURE]  9UJVSGwKA_o
 # short         'The Crimson Seal' is out on all streaming platforms! #melodicmetalcore #wrecklessshadow #metal   [Wreckless Shadow Official]  BGrKDdTrWaA
 # short         Новый сингл «Limbus» от Vihilija уже в сети! второй трек к выходу альбома Liber Heret...   [Vihilija]  IWdcMcSnibk
 # short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  gowypYsCD1U
@@ -2273,6 +2289,7 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # short         What would you carve to be remembered? | ISVIDD #Shorts   [Isvidd]  mTM4AhJrL4I
 # short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  _BSvMyCA7mo
 # short         We are Vihilija from Minsk. Our new single "Limbus" is live - the second release from...   [Vihilija]  ISLfML9qjpo
+# short         All in. 😤 Songs called “The Black Widow” by CREATURE #metal #heavymetal #metalcore #shorts   [CREATURE]  VoXWpamqTuk
 # short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  yIdHLfgyCZE
 # short         Our EPK describing us   [Eternal Returns]  wbY3kQlvxfY
 # short         Rondo Alla Turca theme A   [Philippe Drouin Obvurt]  k6ijUW3Pv5w
@@ -2343,6 +2360,3 @@ MrR-xhrBSZw |  | XV YEARS OF BREAKDOWNS PART TWO |
 # short         Bloody Ground 🩸   [SUICIDAL ANGELS]  Az74_eGGdio
 # album complet Heilung - Ambient (Official Album Stream)   [Season of Mist]  hNRg7ka36Hs
 # short         Vihilija - "Limbus" is out now! Lead single from our upcoming album Liber Heretica I:...   [Vihilija]  Dp0l-Y0INWw
-# short         “[Mason Reeves’s] choices and her interpretation of Josephine was amazing."   [SUMERIAN]  lRDLY480LdU
-# short         Acid Bath’s Sammy Duet on Revocation   [Revocation]  J_1HWRvGIFI
-# short         Leverage – Gravity | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  97FMQqe6dhs
