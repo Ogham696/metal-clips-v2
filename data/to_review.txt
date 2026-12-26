@@ -603,7 +603,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Bonecarver-  Carnage Funeral (Official Live Video)   [Unique Leader Records]
 60_fPjlIjK0 |  | Bonecarver- Carnage Funeral |
 
-## À confirmer (25190 vidéos, 12043 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25189 vidéos, 12043 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -1655,7 +1655,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 #    3540427337  Argentina  Heavy/Groove Metal  [Active, 2008-present]
 #    3540458480  Spain  Heavy Metal  [Split-up, N/A]
 
-## Vidéos confirmées par chanson : 32784
+## Vidéos confirmées par chanson : 32783
 
 ## Groupes introuvables sur Metal Archives (13014) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
@@ -1881,6 +1881,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Brigades (27 vidéos)
 # Northlane (27 vidéos)
 # Structures (27 vidéos)
+# REIGNING TV (26 vidéos)
 # BLACKTOOTHED (26 vidéos)
 # Oh, Sleeper (26 vidéos)
 # Justice For The Damned (26 vidéos)
@@ -1900,7 +1901,6 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Peggio Punx (26 vidéos)
 # Frank Turner (26 vidéos)
 # Alice Cooper (25 vidéos)
-# REIGNING TV (25 vidéos)
 # Story Of The Year (25 vidéos)
 # Haste The Day (25 vidéos)
 # H.E.A.T (25 vidéos)
@@ -2059,7 +2059,35 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # SINK THE SHIP (19 vidéos)
 # Siamese (19 vidéos)
 
-## Vidéos ignorées automatiquement (104817) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (104843) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         Do you feel the magic of enchanting nature and atmospheric metal? #atmosphericmetal #melodicmetal   [Withered Land & Olga Kann]  K1d7p8lQRow
+# short         Vihilija from Minsk: stream our new single "Limbus"! The second glimpse into our upco...   [Vihilija]  flAHjYq4y5Y
+# short         Vihilija - Limbus. другi сінгл з новага альбома. Атмасферны пост-блэк з Мінска. Слуха...   [Vihilija]  qmsBZ2jx5kI
+# short         New post-black metal release by Vihilija from Minsk! "Limbus" is the lead single from...   [Vihilija]  42EC8sTmeec
+# short         Suffer to Supper releasing soon   [Eternal Returns]  lU5xkc31FLk
+# short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  -3UYu-R5gp8
+# short         Death - To Forgive is To Suffer verse 1   [Obvurt]  rpLfg3pnfWc
+# short         FRACTURE LOINED "UNIT 731" OUT NOW!   [SLAM WORLDWIDE]  mqfFsF8YHHM
+# short         Tell us where you were the first time you heard Left Behind. #shorts   [THEPLOTINYOU]  iA20-JPWOWY
+# short         💀 #shoegaze #deftones   [PlasticSkin]  jRm4MQ9ZnBY
+# short         Do you like EPIC BLACK METAL with keys? #atmosphericblackmetal #symphonicblackmetal #epicblackmetal   [Withered Land & Olga Kann]  UAKZq_A1a0c
+# short         εσείς το πήρατε η όχι ακόμα; 😏Song: Darkest Days #greekmetal #metalcore #metalmusic #noveltyband   [Novelty]  7OLXKGHK8so
+# short         Vihilija here! "Limbus" is out now - the lead single from Liber Heretica I: Limbus. S...   [Vihilija]  nmTORmWKlDY
+# short         Leverage – Dreamworld | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  SqroPEEjdTo
+# short         Merry Christmas and happy holidays! we  love you. thanks for the support. #metal  #merrychristmas   [kamikaze Zombie]  h3T-9HW4dHE
+# short         SCAPHIST "GONER" (FT. ADAM TWO STABS) OUT NOW!   [SLAM WORLDWIDE]  otIXi3rYICE
+# short         Jackal's Backbone - Merry F*cking Christmas    [Jackal's Backbone (RIP) ]  DPH3Aw2badE
+# short         Happy Holidays to The HU Family across the globe!   [The HU]  zdwOPgdsDVg
+# short         Merry Christmas, Avalandians!   [Avaland Official]  mz359jKZV4k
+# album complet Sonneillon - Nunca a Luz Foi o Meu Caminho (2026) [Full Album]   [Black Death Metal Plague]  wymUuj55Ou0
+# short         A second sky for the dead | ISVIDD #Shorts   [Isvidd]  oDb8PfSsI0A
+# short         Which of these songs is your favourite? 🧐   [Sabaton]  tXC3m1uOhbM
+# short         Vihilija из Минска: слушайте «Limbus»! второй сингл с альбома Liber Heretica I: Limbu...   [Vihilija]  DWQK8Ydipss
+# short         A little message from us for the upcoming holidays! We wish you all the best 🖤 #withintemptation   [Within Temptation]  yNzUOsTgFEY
+# short         Merry Christmas from everyone at Mascot Records! 🎄🎅   [Mascot Records]  2pPb5Q9KuPM
+# short         ’A Christmas Has Come’ - What Day Is It Today? 🎄(Day 25/25)   [Majestica]  mMGud6jcr_c
+# short         Metal Riffing Mastery   [Victor Smolski]  tvB7_bcUI78
+# short         YOU'VE GOT TO HAVE IT HEAVY! | SOLITARY – Settle Scores The Old Way #Shorts   [Solitary Thrash Metal]  gWL4L5PtwoI
 # short         They told us we sound like Linkin Park. Do you agree? 👇   [Novelty]  5flIDESCLmc
 # annonce       LOVEBITES - Someone's Dream (Live) +Live At Budokan 2026 Announcement [From MADE IN HEAVEN]   [LOVEBITES]  d_0WYrhr_wY
 # album complet Walg - VI (Full Album Stream 2026)   [Walg]  _qfZoo3QPuw
@@ -2332,31 +2360,3 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # short         This song will hypnotize you, won't it? #atmosphericblackmetal #melodicmetal #metal #winterforest   [Withered Land & Olga Kann]  okkvbYCrpYI
 # short         What would you carve to be remembered? | ISVIDD #Shorts   [Isvidd]  mTM4AhJrL4I
 # short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  _BSvMyCA7mo
-# short         We are Vihilija from Minsk. Our new single "Limbus" is live - the second release from...   [Vihilija]  ISLfML9qjpo
-# short         All in. 😤 Songs called “The Black Widow” by CREATURE #metal #heavymetal #metalcore #shorts   [CREATURE]  VoXWpamqTuk
-# short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  yIdHLfgyCZE
-# short         Our EPK describing us   [Eternal Returns]  wbY3kQlvxfY
-# short         Rondo Alla Turca theme A   [Philippe Drouin Obvurt]  k6ijUW3Pv5w
-# short         🤘   [The Circle Pit]  _zATf72wjSQ
-# short         #newalbum pre-save / pre-order link in description   [ComaniacOfficial]  BWfaZwrNjVk
-# short         you’re missing a little ✨cvnt✨ in your playlist #altmusic #femmefatale #metalcore   [Sanctify Her]  CixEzB-31CI
-# short         Long drives call for loud music. Stream our Road Trippin’ playlist now.   [Better Noise Music]  ABhUVCffLrU
-# short         Tomorrow! Join us for our first ever Holiday Hangout with our Patreon peeps!   [ALLEGAEON]  P_J0009EEQk
-# short         Omaha. April 13. The Astro. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  -rKODusiWoY
-# short         Classic 70s Scorpions 🎸   [Scorpions]  HOMZe91F3ek
-# short         Death - To Forgive is to Suffer cont. melody theme   [Obvurt]  6Cmi7aapL-I
-# short         See HUN live on our 2027 tour!   [The HU]  mfpMWaq2J4Y
-# short         THIS IS WHAT AGGRESSION SOUNDS LIKE! #shorts   [Solitary Thrash Metal]  4RNlJIQl2Ec
-# short         Forward Momentum. #darktranquillity #deathmetal #melodicdeathmetal   [Dark Tranquillity]  9uLIKTIGBDc
-# short         Dynazty @ Ratiopharm Arena, Neu-Ulm, 18.12.2026   [DynaztyOfficial]  ch0JfqtEr8Q
-# short         CEREBRAL SPASM "INTERCRANIAL MOL*STER" OUT NOW!   [SLAM WORLDWIDE]  iZvr_R4A1HM
-# short         DUST - (Guitar & Bass Playthrough) #deathmetal #extrememetal #playthrough #youtubeshorts #shorts   [ROCKSHOTS Records]  wytYcMFW2iU
-# short         Прывітанне ад Vihilija! Наш новы сінгл «Limbus» - другi крок да альбома Liber Heretic...   [Vihilija]  sp1p4Na5EY0
-# short         Leverage – Moon of Madness | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  Z8iPZlVCaBk
-# short         Versus · Estribillo · Astral Experience   [Astral Experience]  rXkW-WaJZ2M
-# short         The torch is passed   [LeavesEyesOfficial]  sOXYuYWJ_7I
-# album complet Draco Ignis Luciferi - Verba Ignis Gladius Mortis (Full Album)   [Black Metal Promotion]  vRIc3X2ftxQ
-# short         Here’s a special holiday card from us to you! 10 Days of SharpTone: Day 6  #10daysofsharptone   [SharpTone Records]  hEGQQg1lrb0
-# short         “Ivory” by @Mothica  is out everywhere now. 🖤   [SharpTone Records]  Zf90aYmtUX0
-# album complet Granitader - Zwischen Natur und Mensch (Full Album)   [Atmospheric Black Metal Albums]  nKLR00I2pAI
-# short         New live video of us performing “Christmas Truce” at WOA 2026 available on our channel. Watch it! 😎   [Sabaton]  Aju2J-MMLQc
