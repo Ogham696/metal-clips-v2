@@ -1655,7 +1655,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 #    3540427337  Argentina  Heavy/Groove Metal  [Active, 2008-present]
 #    3540458480  Spain  Heavy Metal  [Split-up, N/A]
 
-## Vidéos confirmées par chanson : 32783
+## Vidéos confirmées par chanson : 32782
 
 ## Groupes introuvables sur Metal Archives (13014) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
@@ -2011,7 +2011,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Ten After Two (21 vidéos)
 # Burden of a Day (21 vidéos)
 # Harem Scarem (20 vidéos)
-# Watch Out Stampede (20 vidéos)
+# WATCH OUT STAMPEDE (20 vidéos)
 # Ben Quad (20 vidéos)
 # Super Sometimes (20 vidéos)
 # New Found Glory (20 vidéos)
@@ -2059,7 +2059,8 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # SINK THE SHIP (19 vidéos)
 # Siamese (19 vidéos)
 
-## Vidéos ignorées automatiquement (104843) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (104844) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         🤘REIGNING TV x SONATA ARCTICA Episode#25   [Reigning Phoenix Music]  9mVLraDe6JE
 # short         Do you feel the magic of enchanting nature and atmospheric metal? #atmosphericmetal #melodicmetal   [Withered Land & Olga Kann]  K1d7p8lQRow
 # short         Vihilija from Minsk: stream our new single "Limbus"! The second glimpse into our upco...   [Vihilija]  flAHjYq4y5Y
 # short         Vihilija - Limbus. другi сінгл з новага альбома. Атмасферны пост-блэк з Мінска. Слуха...   [Vihilija]  qmsBZ2jx5kI
@@ -2359,4 +2360,3 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # short         Vihilija - Limbus. второй сингл с нового альбома Liber Heretica I: Limbus. Послушайте...   [Vihilija]  F4_wmLKbF1A
 # short         This song will hypnotize you, won't it? #atmosphericblackmetal #melodicmetal #metal #winterforest   [Withered Land & Olga Kann]  okkvbYCrpYI
 # short         What would you carve to be remembered? | ISVIDD #Shorts   [Isvidd]  mTM4AhJrL4I
-# short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  _BSvMyCA7mo
