@@ -1,7 +1,9 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (2987)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (2988)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+# Travis Wills, Stian Kristoffersen CRIMSON GLORY Performing Oh Holy Night   [BraveWords Records]
+08_wckAFhuM |  | Travis Wills, Stian Kristoffersen CRIMSON GLORY Performing Oh Holy Night |
 # Op:l Bastards: The Children of the Night (Official Video)   [The Svart Records Channel]
 7q14iIHvWv0 |  | Op:l Bastards: The Children of the Night |
 # REDRUM   [【公式】MAD'S iNK【マッズインク】]
@@ -600,8 +602,6 @@ CRqFj17TMSs |  | WORMREIGN- IMPERIUM INFERNUM |
 ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # This is what touring with Dirty Heads looks like #tourlife   [Better Noise Music]
 I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
-# Bonecarver-  Carnage Funeral (Official Live Video)   [Unique Leader Records]
-60_fPjlIjK0 |  | Bonecarver- Carnage Funeral |
 
 ## À confirmer (25189 vidéos, 12043 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
@@ -2059,7 +2059,12 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # SINK THE SHIP (19 vidéos)
 # Siamese (19 vidéos)
 
-## Vidéos ignorées automatiquement (104844) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (104849) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         ARGENT STRAND "ÆTERNA" OUT NOW!   [SLAM WORLDWIDE]  sfQLX52ocis
+# short         everyone deserves a tech death doppelgänger   [The Circle Pit]  ohZn94bX_k0
+# short         Krampus over Claus this year. Spikes and all.   [Better Noise Music]  zA2duP7PNt4
+# short         Me when I wait for you at the bottom. 'Just Pretend' - Bad Omens   [SUMERIAN]  KNcgQMvkHMM
+# album complet Dying Fetus - Killing on Adrenaline (1998) [Full Album]   [Black Death Metal Plague]  kQLFLeghOio
 # short         🤘REIGNING TV x SONATA ARCTICA Episode#25   [Reigning Phoenix Music]  9mVLraDe6JE
 # short         Do you feel the magic of enchanting nature and atmospheric metal? #atmosphericmetal #melodicmetal   [Withered Land & Olga Kann]  K1d7p8lQRow
 # short         Vihilija from Minsk: stream our new single "Limbus"! The second glimpse into our upco...   [Vihilija]  flAHjYq4y5Y
@@ -2355,8 +2360,3 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # short         When will I break my fate? #metal #hardrock #metalcore #modernmetal #alternativemetal   [detainedband]  SgU0wlb2HpA
 # short         When metalcore meets an orchestra 🎻 Remorse   [Novelty]  3SDRjPT184Q
 # short         Leverage – Shooting Star | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  _4orzBD46Xk
-# album complet Will of Reason - In Aeternum (Full Album)   [Atmospheric Black Metal Albums]  pfDtJF3X1Sc
-# short         Contrepoint, played at Rockharz Festival! 🇩🇪🤘   [Aephanemer]  RV6ZJR4nr88
-# short         Vihilija - Limbus. второй сингл с нового альбома Liber Heretica I: Limbus. Послушайте...   [Vihilija]  F4_wmLKbF1A
-# short         This song will hypnotize you, won't it? #atmosphericblackmetal #melodicmetal #metal #winterforest   [Withered Land & Olga Kann]  okkvbYCrpYI
-# short         What would you carve to be remembered? | ISVIDD #Shorts   [Isvidd]  mTM4AhJrL4I
