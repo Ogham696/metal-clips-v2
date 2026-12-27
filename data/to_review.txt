@@ -603,7 +603,7 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # This is what touring with Dirty Heads looks like #tourlife   [Better Noise Music]
 I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 
-## À confirmer (25189 vidéos, 12043 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25188 vidéos, 12042 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -1655,7 +1655,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 #    3540427337  Argentina  Heavy/Groove Metal  [Active, 2008-present]
 #    3540458480  Spain  Heavy Metal  [Split-up, N/A]
 
-## Vidéos confirmées par chanson : 32782
+## Vidéos confirmées par chanson : 32781
 
 ## Groupes introuvables sur Metal Archives (13014) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
@@ -2059,13 +2059,35 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # SINK THE SHIP (19 vidéos)
 # Siamese (19 vidéos)
 
-## Vidéos ignorées automatiquement (104849) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (104870) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         #atmosphericblackmetal #postblackmetal #blackgaze #cosmicblackmetal #melodicblackmetal #blackmetal   [Falling Into The Ocean]  WImKTXnLz5w
+# short         Слухайце «Limbus» ад Vihilija! Гэта другi крок да альбома Liber Heretica I: Limbus. Т...   [Vihilija]  n4ycO6Wd7UM
+# short         Face-melting choruses are back 🫠 #metal #metalcore #metalmusic #heavymetal #hardrock #shorts   [CREATURE]  Dyu8_SFN-m8
+# short         Гурт Vihilija прадстаўляе другi сінгл з будучага альбома Liber Heretica I: Limbus - «...   [Vihilija]  glksI1eTWpg
+# short         Wake The Dead with Deus Otiosus in 2027 #deathmetal #metal   [Clawhammer PR]  _cs5ERh3r04
+# short         GLIZZY GOBBLER "THE QUEEFTOWN SKIBIDI JELQ SESSIONS" (FT. DEVOURMENT) OUT NOW!   [SLAM WORLDWIDE]  6XiMFSxc9Ss
+# short         Carved. Which line hits hardest? #shorts   [THEPLOTINYOU]  oZndpeQwtWA
+# short         Party Is Over feat. Temreva   [Hangover in Minsk]  5cP-Wwo8e-Q
+# annonce       Times Run Out - Coming Soon Short Promo   [Skybaus]  W4BJgb_lbXk
+# short         Привет! Мы группа Vihilija из Минска. «Limbus» - второй сингл с предстоящего альбома ...   [Vihilija]  Y8-Fp_62hto
+# short         💀 #bass #metal   [PlasticSkin]  EC9J9eD2gzI
+# short         Leverage – Superstition | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  JS27eq54Lu4
+# short         THRASH – IS 10 SECONDS LONG ENOUGH? | SOLITARY – Keep Your Enemies Closer #Shorts   [Solitary Thrash Metal]  DC0t_SzdcB4
+# short         MYRR - For a Ghost  #deathmetal  #musicvideo #newmusic #shorts #greekmetal   [MYRR]  40HkV8SJPtU
 # short         ARGENT STRAND "ÆTERNA" OUT NOW!   [SLAM WORLDWIDE]  sfQLX52ocis
 # short         everyone deserves a tech death doppelgänger   [The Circle Pit]  ohZn94bX_k0
 # short         Krampus over Claus this year. Spikes and all.   [Better Noise Music]  zA2duP7PNt4
+# short         What's a wedding without a bit of drama? 💍🩸   [Avaland Official]  PfMJNFD4ysU
 # short         Me when I wait for you at the bottom. 'Just Pretend' - Bad Omens   [SUMERIAN]  KNcgQMvkHMM
+# short         What do the woods whisper at dusk? | ISVIDD #Shorts   [Isvidd]  HEOj_OSn1PY
+# short         Новый сингл «Limbus» от Vihilija уже в сети! второй трек к выходу альбома Liber Heret...   [Vihilija]  RM_zZhxmqaQ
 # album complet Dying Fetus - Killing on Adrenaline (1998) [Full Album]   [Black Death Metal Plague]  kQLFLeghOio
+# short         26. joulukuuta 2026   [Vermilia]  zcRCmPcE0T0
+# short         Leverage – Dreamworld | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  1PWXWX3tTFc
+# short         MOVIES or SERIES? 📺   [Crystal Ball]  QxLodvxHrpI
 # short         🤘REIGNING TV x SONATA ARCTICA Episode#25   [Reigning Phoenix Music]  9mVLraDe6JE
+# short         Leverage – Gravity | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  7igxfhkNJcA
+# short         Can you sing along to “Berserker” without missing a word? 😉 Watch the lyric video on our channel!   [Sabaton]  uwIBQCoNMtw
 # short         Do you feel the magic of enchanting nature and atmospheric metal? #atmosphericmetal #melodicmetal   [Withered Land & Olga Kann]  K1d7p8lQRow
 # short         Vihilija from Minsk: stream our new single "Limbus"! The second glimpse into our upco...   [Vihilija]  flAHjYq4y5Y
 # short         Vihilija - Limbus. другi сінгл з новага альбома. Атмасферны пост-блэк з Мінска. Слуха...   [Vihilija]  qmsBZ2jx5kI
@@ -2338,25 +2360,3 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # album complet Untrodden - The Light of the Years (Full Album)   [Black Metal Promotion]  dRPnWwG-s4E
 # short         🤘   [The Circle Pit]  mUk7yb-ozb0
 # short         Tempest of Transcendence!   [THY ANTICHRIST]  zeKpOta8Auk
-# album complet OBSCURA // "A Sonication" - Full Album Performance #hellfest #france #obscura   [Obscura]  NW58yHwRWfs
-# short         9MM LOBOTOMY "YOUR BLOOD, MY VALENTINE" OUT NOW!   [SLAM WORLDWIDE]  PMCifiAUxUQ
-# short         'Never wasted any ime, never missed a beat' | Scorpions - Tease Me, Please Me live at W:O:A 2006   [Scorpions]  d_PLA1rOsBM
-# short         The new voice of Leaves’ Eyes 🔥   [LeavesEyesOfficial]  zFPsEKvlK34
-# short         metamorphosis   [Cassyette]  KQV-hlgRFNE
-# short         Rondo alla turca, part 2 full song soon   [Philippe Drouin Obvurt]  G0_gDWtlCDI
-# short         May this pain never find its way. 'May this pain never leave' - Boundaries   [SUMERIAN]  fyA_ceVWzxk
-# short         OMNIUM GATHERUM | FULL LIVE SET @ MOTOCULTUR 2026 | OUT NOW   [Century Media Records]  xSaTH0t7isY
-# short         It’s loud. It hits like a battle axe. It’s our new single “Berserker”! Go listen to it now. 😉   [Sabaton]  eYSlA85xLfQ
-# short         Слухайце «Limbus» ад Vihilija! Гэта другi крок да альбома Liber Heretica I: Limbus. Т...   [Vihilija]  aNiZQcwxS4U
-# short         From the Fire to the Frost 🔥❄️ | DELAIN – FORSAKEN FLAME   [Delain Official]  -2xrLijDz5A
-# short         You’re a villain boarding 70K Tons of Metal   [Avaland Official]  2CQKYvfcO48
-# album complet Empyreal Destroyer - Curse All Creation (2015) [Full Album]   [Black Death Metal Plague]  LtsRAvkImdI
-# short         Feel the Glory Of Christmas with Tommy Johansson! ❄️ (Day 20/25)   [Majestica]  EZr8vYN3tYU
-# short         What was the song that got stuck with you the most when you discovered us? #induction #powermetal   [INDUCTION]  Ast-7xLKpwo
-# album complet Katarsis - Nascent (Full Album Premiere)   [Black Metal Promotion]  4tjejUhkvbA
-# short         Leverage – All Seeing Eye | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  22HDcDr6Sf4
-# short         RUH 🗣 #metal #metalcore #metalfans #metalmusic #heavymetalsongs #deathcore #headbang #moshpit #music   [Surefire]  Cw2VWahTkaU
-# short         La farola ganó. El breakdown también | Astral Experience – Versus   [Astral Experience]  uPnZEYUr9Zw
-# short         When will I break my fate? #metal #hardrock #metalcore #modernmetal #alternativemetal   [detainedband]  SgU0wlb2HpA
-# short         When metalcore meets an orchestra 🎻 Remorse   [Novelty]  3SDRjPT184Q
-# short         Leverage – Shooting Star | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  _4orzBD46Xk
