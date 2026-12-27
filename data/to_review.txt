@@ -603,7 +603,7 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # This is what touring with Dirty Heads looks like #tourlife   [Better Noise Music]
 I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 
-## À confirmer (25188 vidéos, 12042 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25235 vidéos, 12076 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -1655,9 +1655,9 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 #    3540427337  Argentina  Heavy/Groove Metal  [Active, 2008-present]
 #    3540458480  Spain  Heavy Metal  [Split-up, N/A]
 
-## Vidéos confirmées par chanson : 32781
+## Vidéos confirmées par chanson : 32807
 
-## Groupes introuvables sur Metal Archives (13014) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13020) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -2059,7 +2059,9 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # SINK THE SHIP (19 vidéos)
 # Siamese (19 vidéos)
 
-## Vidéos ignorées automatiquement (104870) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (104935) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         A peek at what's upcoming in 2027... #DeathDoom #Thrash #Hardcore #ProgMetal #ProgressiveMetal   [M-Theory Audio]  nVFOvjuUag0
+# album complet Tåkevøth - Lieder fur den leeren Wald (Full Album)   [Atmospheric Black Metal Albums]  KCFsfnLKG8A
 # short         #atmosphericblackmetal #postblackmetal #blackgaze #cosmicblackmetal #melodicblackmetal #blackmetal   [Falling Into The Ocean]  WImKTXnLz5w
 # short         Слухайце «Limbus» ад Vihilija! Гэта другi крок да альбома Liber Heretica I: Limbus. Т...   [Vihilija]  n4ycO6Wd7UM
 # short         Face-melting choruses are back 🫠 #metal #metalcore #metalmusic #heavymetal #hardrock #shorts   [CREATURE]  Dyu8_SFN-m8
@@ -2358,5 +2360,3 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # short         Vihilija - Limbus! другi сінгл з будучага альбома Liber Heretica I: Limbus ужо ў сеці...   [Vihilija]  aS7vjccl5Nc
 # short         Leverage – Dreamworld | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  O_5UJPQSR0c
 # album complet Untrodden - The Light of the Years (Full Album)   [Black Metal Promotion]  dRPnWwG-s4E
-# short         🤘   [The Circle Pit]  mUk7yb-ozb0
-# short         Tempest of Transcendence!   [THY ANTICHRIST]  zeKpOta8Auk
