@@ -15,7 +15,7 @@ ont chacun leurs vidéos.
 
 À lancer sur ton PC (Metal Archives bloque les serveurs de GitHub).  Nécessite :  pip install curl_cffi
 
-    python tools/resolve_bands.py                # un lot de 300 groupes (les plus fournis en vidéos d'abord)
+    python tools/resolve_bands.py                # un lot de 300 groupes (les plus récents d'abord)
     python tools/resolve_bands.py --limit 50
 """
 import argparse
@@ -231,7 +231,9 @@ def main():
             continue                     # introuvable, déjà cherché cette semaine
         pending.setdefault(k, []).append(r)
         labels.setdefault(k, r["band"])
-    todo = sorted(pending, key=lambda k: -len(pending[k]))
+    # les groupes dont la vidéo la plus récente est la plus récente passent d'abord (à égalité : le plus de vidéos)
+    newest = {k: max((r["published"] or "") for r in pending[k]) for k in pending}
+    todo = sorted(pending, key=lambda k: (newest[k], len(pending[k])), reverse=True)
     n_vid = sum(len(v) for v in pending.values())
     print(f"{n_vid} vidéo(s) à vérifier, dans {len(todo)} groupe(s).")
     if args.limit and len(todo) > args.limit:
