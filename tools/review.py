@@ -8,7 +8,8 @@ Ouvre une page dans le navigateur pour :
   - lier à la main les vidéos des groupes introuvables sur Metal Archives ;
   - corriger le groupe / le titre / l'ID d'une vidéo, ou l'ignorer ;
   - remettre en jeu une vidéo ignorée ;
-  - créer ou modifier la fiche d'un groupe absent de Metal Archives (pays, ville, année, genre, thèmes, statut, logo…).
+  - créer ou modifier la fiche d'un groupe absent de Metal Archives (pays, ville, année, genre, thèmes, statut, logo…) ;
+  - gérer les profils des amis et leurs favoris (groupes, styles, pays) : data/profiles.json.
 
 Les liens vidéo → groupe sont écrits dans data/links.json ; les corrections de titres dans input/corrections.txt ; les fiches manuelles
 dans input/extra_bands.csv (fichiers que tu peux aussi éditer à la main).
@@ -238,6 +239,99 @@ def ma_search(d):
     return cands
 
 
+# ---------------------------------------------------------------- profils (data/profiles.json)
+PROFILES = C.DATA / "profiles.json"
+
+
+def _fold(x):
+    return re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", str(x or "")).encode("ascii", "ignore").decode().lower()).strip()
+
+
+def load_profiles():
+    d = C.load_json(PROFILES)
+    lst = d.get("profiles") if isinstance(d, dict) else None
+    return [p for p in (lst or []) if isinstance(p, dict) and p.get("id")]
+
+
+def write_profiles(lst):
+    lines = [json.dumps(p, ensure_ascii=False, separators=(",", ":")) for p in lst]
+    tmp = PROFILES.with_suffix(".tmp")
+    tmp.write_text('{"profiles":[\n' + ",\n".join(lines) + "\n]}\n", encoding="utf-8")
+    tmp.replace(PROFILES)
+
+
+def band_table():
+    """ID -> {id, name, country, genre} d'après data/bands.csv (les groupes du site)."""
+    out = {}
+    if C.BANDS_CSV.exists():
+        with open(C.BANDS_CSV, encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                i = (r.get("ID metal-archives") or "").strip()
+                if i:
+                    out[i] = {"id": i, "name": r.get("Band", ""), "country": r.get("Country of origin", ""), "genre": r.get("Genre", "")}
+    return out
+
+
+def profiles_state():
+    bt = band_table()
+    countries = sorted({b["country"] for b in bt.values() if b["country"]})
+    genres = {}
+    for b in bt.values():
+        for g in re.split(r"[/,]+", b["genre"]):
+            g = g.strip()
+            if g:
+                genres[g] = genres.get(g, 0) + 1
+    out = []
+    for p in load_profiles():
+        out.append({"id": p["id"], "pseudo": p.get("pseudo", ""), "bands": [str(b) for b in p.get("bands", [])],
+                    "styles": p.get("styles", []), "countries": p.get("countries", []),
+                    "bandNames": {str(b): (bt.get(str(b)) or {}).get("name", "ID " + str(b)) for b in p.get("bands", [])}})
+    return {"list": out, "countries": countries, "genres": [g for g, _ in sorted(genres.items(), key=lambda kv: -kv[1])[:150]]}
+
+
+def profile_find(d):
+    q = _fold(d.get("query"))
+    if len(q) < 2:
+        return []
+    hits = [b for b in band_table().values() if q in _fold(b["name"])]
+    hits.sort(key=lambda b: (_fold(b["name"]) != q, not _fold(b["name"]).startswith(q), len(b["name"])))
+    return hits[:15]
+
+
+def profile_save(d):
+    pseudo = clean(d.get("pseudo"))
+    if not pseudo:
+        raise ValueError("pseudo manquant")
+    lst = load_profiles()
+    pid = clean(d.get("id")) or slug(pseudo)
+    exists = next((p for p in lst if p["id"] == pid), None)
+    if d.get("new") and exists:
+        raise ValueError(f"l'identifiant « {pid} » existe déjà")
+    bands, seen = [], set()
+    for b in d.get("bands") or []:
+        b = clean(b)
+        if b and b not in seen:
+            seen.add(b); bands.append(b)
+    styles = []
+    for x in d.get("styles") or []:
+        g = clean(x.get("genre"))
+        if g:
+            styles.append({"genre": g, "keywords": [k for k in (clean(k) for k in x.get("keywords") or []) if k]})
+    countries = sorted({clean(c) for c in d.get("countries") or [] if clean(c)})
+    prof = {"id": pid, "pseudo": pseudo, "bands": bands, "styles": styles, "countries": countries}
+    if exists:
+        lst = [prof if p["id"] == pid else p for p in lst]
+    else:
+        lst.append(prof)
+    write_profiles(lst)
+    return {"id": pid}
+
+
+def profile_delete(d):
+    write_profiles([p for p in load_profiles() if p["id"] != clean(d.get("id"))])
+    return {}
+
+
 # ---------------------------------------------------------------- état affiché
 def state():
     recs = C.records()
@@ -279,7 +373,7 @@ def state():
            "todo": [card(k, rs, True) for k, rs in sorted(todo.items(), key=lambda kv: -len(kv[1]))[:150]],
            "nogroup": [{"key": k, "name": rs[0]["band"], "n": len(rs), "todo": k in todo, "nc": len((names.get(k) or {}).get("cands", []))}
                        for k, rs in sorted({**nogroup, **{k: v for k, v in todo.items() if k not in nogroup}}.items(), key=lambda kv: (-len(kv[1]), kv[0]))],   # liste légère : les vidéos d'un groupe sont chargées à l'ouverture (group_videos)
-           "decided": [], "extra": extra_rows(recs), "channels": band_channels_state(), "failed": failed_channels_state(), "merges": merge_state(recs), "vevo": vevo_state()}
+           "decided": [], "extra": extra_rows(recs), "channels": band_channels_state(), "failed": failed_channels_state(), "merges": merge_state(recs), "vevo": vevo_state(), "profiles": profiles_state()}
     for k, rs in sorted(manual.items(), key=lambda kv: kv[1][0]["band"].lower()):
         c = card(k, rs, False)
         c.update({"id": rs[0]["ma_id"], "via_text": k in bc})
@@ -538,7 +632,8 @@ def rebuild(_):
 
 
 ROUTES = {"/api/video": save_video, "/api/band": save_band, "/api/link": link_videos, "/api/unlink": unlink_videos, "/api/inspect": inspect, "/api/group_videos": group_videos, "/api/extra": save_extra, "/api/extra_delete": delete_extra,
-          "/api/search": ma_search, "/api/bchan": decide_channel, "/api/chan_fail": chan_fail, "/api/merge": do_merge, "/api/merge_decide": merge_decide, "/api/vevo_set": vevo_set, "/api/chan_set": chan_set, "/api/vevo_keep": vevo_keep, "/api/rebuild": rebuild}
+          "/api/search": ma_search, "/api/bchan": decide_channel, "/api/chan_fail": chan_fail, "/api/merge": do_merge, "/api/merge_decide": merge_decide, "/api/vevo_set": vevo_set, "/api/chan_set": chan_set, "/api/vevo_keep": vevo_keep, "/api/rebuild": rebuild,
+          "/api/profile_save": profile_save, "/api/profile_delete": profile_delete, "/api/profile_find": profile_find}
 
 
 SITE_FILES = {"/site/countries.js": C.DATA.parent / "countries.js", "/site/cities.json": C.DATA / "cities.json"}
