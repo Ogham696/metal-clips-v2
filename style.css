@@ -509,7 +509,7 @@ body.has-player .totop{right:calc(var(--plw,clamp(400px,44vw,860px)) + 22px)}
 .profile-box.hidden{display:none}
 .profile-box select{background:rgba(0,0,0,.28);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:5px 8px;font:inherit;max-width:160px}
 .profile-box select option{color:#000}
-#view-home.with-fav{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+#view-home.with-fav:not(.hidden){display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
 .home-main{min-width:0}
 .fav-col{position:sticky;top:76px;max-height:calc(100vh - 90px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0}
 .fav-col .rail-head{margin:0 0 8px}
@@ -520,4 +520,4 @@ body.has-player .totop{right:calc(var(--plw,clamp(400px,44vw,860px)) + 22px)}
 .fav-col .rbody .vsong{font-size:13px}
 .fav-col .toptabs .badge{background:rgba(255,255,255,.14)}
 .fav-hint{margin:0 0 2px;font-size:12px}
-@media(max-width:1100px){#view-home.with-fav{display:block}.fav-col{position:static;max-height:none;margin-top:24px}}
+@media(max-width:1100px){#view-home.with-fav:not(.hidden){display:block}.fav-col{position:static;max-height:none;margin-top:24px}}
