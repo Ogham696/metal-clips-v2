@@ -87,11 +87,12 @@ function pfAddCountry(i){const c=$("#pfc-"+i).value;if(c&&!S.profiles[i].countri
 async function pfSave(i){const p=S.profiles[i];await post("/api/profile_save",{id:p.id,pseudo:p.pseudo,bands:p.bands,styles:p.styles,countries:p.countries});toast("Profil enregistré");load()}
 async function pfDel(i){if(!confirm("Supprimer le profil « "+S.profiles[i].pseudo+" » ?"))return;await post("/api/profile_delete",{id:S.profiles[i].id});load()}
 async function pfNew(){const v=$("#pf-new").value.trim();if(!v)return;await post("/api/profile_save",{pseudo:v,new:true,bands:[],styles:[],countries:[]});toast("Profil créé");load()}
-let ng={open:null,vids:[],filter:"",res:""};
+let ng={open:null,vids:[],filter:"",res:"",onlyTodo:false};
 function ngView(){return `<p class="mut">Aucun groupe de ce nom sur Metal Archives (retenté chaque semaine). Clique sur un nom pour voir toutes ses vidéos en grand, puis lie-les à un groupe (autre orthographe) ou crée une fiche à la main. (${S.counts.nogroup} vidéos, ${S.nogroup.length} noms ; les noms marqués « à confirmer » ont des candidats Metal Archives non validés)</p>
-  <input id="ngf" placeholder="Filtrer les noms…" style="width:100%;margin-bottom:10px" value="${esc(ng.filter)}" oninput="ng.filter=this.value;ngList()"><div id="nglist"></div>`}
+  <input id="ngf" placeholder="Filtrer les noms…" style="width:100%;margin-bottom:10px" value="${esc(ng.filter)}" oninput="ng.filter=this.value;ngList()">
+  <label style="display:block;margin-bottom:10px"><input type="checkbox" ${ng.onlyTodo?"checked":""} onchange="ng.onlyTodo=this.checked;ngList()"> Seulement les noms avec une suggestion Metal Archives (« à confirmer ») <span class="mut">· ${S.nogroup.filter(b=>b.todo).length} nom(s)</span></label><div id="nglist"></div>`}
 function ngList(){
-  const f=ng.filter.trim().toLowerCase(),all=S.nogroup.map((b,i)=>[b,i]).filter(([b])=>!f||b.name.toLowerCase().includes(f)||b.key.includes(f)),shown=all.slice(0,300);
+  const f=ng.filter.trim().toLowerCase(),all=S.nogroup.map((b,i)=>[b,i]).filter(([b])=>(!ng.onlyTodo||b.todo)&&(!f||b.name.toLowerCase().includes(f)||b.key.includes(f))),shown=all.slice(0,300);
   if(ng.open&&!shown.some(([b])=>b.key==ng.open)){const j=all.find(([b])=>b.key==ng.open);if(j)shown.unshift(j)}
   $("#nglist").innerHTML=(shown.length?shown.map(([b,i])=>ng.open==b.key?ngOpenCard(b,i):`<div class="card"><div class="row ngh" onclick="ngToggle(${i})"><span><b>${esc(b.name)}</b> <span class="mut">(${b.n} vidéo${b.n>1?"s":""})</span>${b.todo?` <span class="tag">à confirmer · ${b.nc} candidat${b.nc>1?"s":""} MA</span>`:""}</span><span class="mut">▸</span></div></div>`).join(""):"<p>Aucun 🎉</p>")+(all.length>shown.length?`<p class="mut">${all.length-shown.length} autres noms : affine le filtre.</p>`:"")}
 function ngOpenCard(b,i){
