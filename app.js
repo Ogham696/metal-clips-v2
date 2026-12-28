@@ -201,11 +201,34 @@
       const sh = state.data.shorts, idH = col(sh.headers, CONFIG.shorts.maIdCol);
       for (const r of sh.rows) { const id = idH ? normId(r[idH]) : ""; r.__k = state.bandIndex.has(id) ? id : ""; }
     }
+    await loadProfiles();
     $("#count-clips").textContent = (state.data.clips.all || state.data.clips.rows).length; // total réel, doublons compris
     $("#count-bands").textContent = state.data.bands.rows.length;
     bindEvents();
     const fromHash = (location.hash || "").slice(1);
     switchTab(TABS.includes(fromHash) ? fromHash : "home");
+  }
+
+  // ---------- Profils (data/profiles.json, modifié depuis la revue : pas de connexion, juste un choix de profil) ----------
+  // Rien de secret dans ce fichier : pseudo, identifiant et favoris (groupes par ID, styles, pays). Le profil choisi est retenu dans ce navigateur.
+  async function loadProfiles() {
+    state.profiles = []; state.profile = null;
+    try {
+      const r = await fetch(CONFIG.profilesFile || "data/profiles.json", { cache: "no-cache" });
+      if (r.ok) state.profiles = ((await r.json()).profiles || []).filter((p) => p && p.id && p.pseudo);
+    } catch (e) { console.info("Pas de profils :", e.message || e); }
+    let saved = ""; try { saved = localStorage.getItem("mc_profile") || ""; } catch (e) { /* sans importance */ }
+    state.profile = state.profiles.find((p) => p.id === saved) || null;
+    const box = $("#profile-box"), sel = $("#profile-sel");
+    if (!box || !state.profiles.length) return;            // aucun profil : le menu n'apparaît pas
+    sel.innerHTML = `<option value="">Non connecté</option>` + state.profiles.map((p) => `<option value="${esc(p.id)}">${esc(p.pseudo)}</option>`).join("");
+    sel.value = state.profile ? state.profile.id : "";
+    box.classList.remove("hidden");
+    sel.addEventListener("change", () => {
+      state.profile = state.profiles.find((p) => p.id === sel.value) || null;
+      try { localStorage.setItem("mc_profile", sel.value); } catch (e) { /* sans importance */ }
+      if (state.tab === "home" && window.VIEWS && window.VIEWS.home) window.VIEWS.home.show();
+    });
   }
 
   // ---------- Événements ----------

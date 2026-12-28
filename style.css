@@ -503,3 +503,21 @@ body.has-player .totop{right:calc(var(--plw,clamp(400px,44vw,860px)) + 22px)}
 .bcard > .bma{position:absolute;top:0;right:14px;margin:0;grid-column:auto;padding:3px 10px 4px;border-radius:0 0 9px 9px;border-top:0;gap:6px}
 .bcard > .bma .bma-by,.bcard > .bma .bma-orn{display:none}
 .bcard > .bma .bma-name{font-size:12px}.bcard > .bma .bma-go{font-size:11px}
+
+/* profils : menu dans l'en-tête + colonne de favoris sur l'accueil */
+.profile-box{margin-left:auto;display:flex;align-items:center;gap:6px;color:#fff;font-size:14px}
+.profile-box.hidden{display:none}
+.profile-box select{background:rgba(0,0,0,.28);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:5px 8px;font:inherit;max-width:160px}
+.profile-box select option{color:#000}
+#view-home.with-fav{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+.home-main{min-width:0}
+.fav-col{position:sticky;top:76px;max-height:calc(100vh - 90px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0}
+.fav-col .rail-head{margin:0 0 8px}
+.fav-col .toplist{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.fav-col .toplist.hidden{display:none}
+.fav-col .rthumb{flex-basis:96px}
+.fav-col .rrow{padding:6px 8px;gap:10px}
+.fav-col .rbody .vsong{font-size:13px}
+.fav-col .toptabs .badge{background:rgba(255,255,255,.14)}
+.fav-hint{margin:0 0 2px;font-size:12px}
+@media(max-width:1100px){#view-home.with-fav{display:block}.fav-col{position:static;max-height:none;margin-top:24px}}

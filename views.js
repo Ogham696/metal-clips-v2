@@ -238,8 +238,60 @@
           <img loading="lazy" src="${ytThumb(x.id, "hqdefault")}" alt="" referrerpolicy="no-referrer"><span class="splay">▶</span>
           <span class="scap"><b>${esc(x.band || x.channel)}</b>${esc(x.title)}</span></button>`).join("");
 
+      // ----- colonne « Mes favoris » (seulement si un profil est choisi dans l'en-tête) -----
+      const prof = state.profile;
+      const FAVN = CONFIG.favCount || 10;
+      let favAside = "";
+      if (prof) {
+        const fw = (x) => new Set(String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean));
+        const gH = col(state.data.bands.headers, CONFIG.bands.genreCol), cH = H("COUNTRY"), sH = H("STYLE FROM SOURCES");
+        const favBands = new Set((prof.bands || []).map(String));
+        const favStyles = (prof.styles || []).map((x) => [...fw([x.genre, ...(x.keywords || [])].join(" "))]).filter((w) => w.length);
+        const favCountries = new Set((prof.countries || []).map((x) => String(x).trim().toLowerCase()));
+        const gcache = new Map();
+        const genreWords = (r) => {
+          const k = r.__k || "";
+          if (k && gcache.has(k)) return gcache.get(k);
+          const b = k ? state.bandIndex.get(k) : null;
+          const w = fw((b && gH && b[gH]) || (sH && r[sH]) || "");
+          if (k) gcache.set(k, w);
+          return w;
+        };
+        const lists = { b: [], s: [], c: [] };
+        for (const r of (dH ? state.data.clips.rows : [])) {
+          const t = sortNum(clean(r[dH]));
+          if (t === null || t <= 1e11) continue;
+          if (r.__k && favBands.has(r.__k)) lists.b.push({ r, t });
+          if (favStyles.length) { const gw = genreWords(r); if (favStyles.some((w) => w.every((x) => gw.has(x)))) lists.s.push({ r, t }); }
+          if (favCountries.size && cH && favCountries.has(clean(r[cH]).toLowerCase())) lists.c.push({ r, t });
+        }
+        for (const k of Object.keys(lists)) lists[k] = lists[k].sort((a, b) => b.t - a.t).slice(0, FAVN).map((x) => x.r);
+        refs.F = [...lists.b, ...lists.s, ...lists.c];
+        const off = { b: 0, s: lists.b.length, c: lists.b.length + lists.s.length };
+        const favRow = (r, ref) => {
+          const url = uH ? clean(r[uH]) : "", id = ytId(url), band = clean(r[bH]), dur = durH ? clean(r[durH]) : "";
+          return `<article class="rrow frow">
+            <button class="rthumb" ${hasUrl(r) ? `data-play="${ref}"` : ""} aria-label="Lire">${id ? thumbImg(id) : ""}<span class="vplay">▶</span>${dur ? `<span class="vdur">${esc(dur.replace(/^00:/, ""))}</span>` : ""}</button>
+            <div class="rbody"><h3 class="vsong">${esc(clean(r[tH]))}</h3>
+              ${r.__k ? `<button class="link-btn card-band" data-band="${esc(r.__k)}">${esc(band)}</button>` : `<span class="card-band">${esc(band)}</span>`}
+              <div class="vdate">${esc(clean(r[dH]))}</div></div>
+            ${hasUrl(r) ? `<div class="rviews"><button class="vq" data-qadd="${ref}" title="Ajouter à la playlist">＋</button></div>` : ""}</article>`;
+        };
+        const styleTxt = (prof.styles || []).map((x) => [x.genre, ...(x.keywords || [])].filter(Boolean).join(" + ")).join(" · ");
+        const def = [["b", "Groupes", (prof.bands || []).length ? "" : "Aucun groupe favori."],
+                     ["s", "Styles", favStyles.length ? "" : "Aucun style favori."],
+                     ["c", "Pays", favCountries.size ? "" : "Aucun pays favori."]];
+        const first = def.find(([k]) => lists[k].length) || def[0];
+        const hint = { b: "", s: styleTxt ? `<p class="muted fav-hint">${esc(styleTxt)}</p>` : "", c: favCountries.size ? `<p class="muted fav-hint">${esc((prof.countries || []).join(" · "))}</p>` : "" };
+        favAside = `<aside class="fav-col" aria-label="Favoris de ${esc(prof.pseudo)}">
+          <div class="rail-head"><h2 class="section-title">⭐ ${esc(prof.pseudo)}</h2></div>
+          <div class="toptabs" role="tablist">${def.map(([k, l]) => `<button data-favtab="${k}" class="${k === first[0] ? "on" : ""}" role="tab">${l} <span class="badge">${lists[k].length}</span></button>`).join("")}</div>
+          ${def.map(([k, l, none]) => `<div class="toplist fav-list${k === first[0] ? "" : " hidden"}" id="fav-${k}">${hint[k]}${lists[k].length ? lists[k].map((r, i) => favRow(r, "F" + (off[k] + i))).join("") : `<p class="muted">${none || "Aucune sortie pour l'instant."}</p>`}</div>`).join("")}
+        </aside>`;
+      }
       const el = $("#view-home");
-      el.innerHTML = `
+      el.classList.toggle("with-fav", !!favAside);
+      el.innerHTML = `<div class="home-main">
         <section class="hero">
           <div class="hero-glow"></div>
           ${heroThumbs ? `<div class="hero-visual" aria-hidden="true">${heroThumbs}</div>` : ""}
@@ -276,7 +328,7 @@
         <section class="gamebar">
           <div><h2 class="section-title" style="margin:0">Tu connais ton metal ?</h2><span class="muted">Devine le groupe sur son logo, son pays ou un extrait de vidéo.</span></div>
           <button class="btn-main" data-go="games">🎮 Lancer un jeu</button>
-        </section>`;
+        </section></div>${favAside}`;
 
       // groupes à découvrir (avec logo), tirés au hasard
       const withLogo = all.filter((b) => isHttp(b.logo) && b.k);
@@ -300,6 +352,12 @@
       el.onclick = (e) => {
         const qa = e.target.closest("[data-qadd]");
         const tt = e.target.closest("[data-toptab]");
+        const ft = e.target.closest("[data-favtab]");
+        if (ft) {
+          el.querySelectorAll("[data-favtab]").forEach((x) => x.classList.toggle("on", x === ft));
+          el.querySelectorAll(".fav-list").forEach((x) => x.classList.toggle("hidden", x.id !== "fav-" + ft.dataset.favtab));
+          return;
+        }
         if (tt) {
           el.querySelectorAll("[data-toptab]").forEach((x) => x.classList.toggle("on", x === tt));
           $("#top7").classList.toggle("hidden", tt.dataset.toptab !== "7");
