@@ -603,7 +603,7 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # This is what touring with Dirty Heads looks like #tourlife   [Better Noise Music]
 I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 
-## À confirmer (25255 vidéos, 12095 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25274 vidéos, 12112 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -1655,9 +1655,9 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 #    3540427337  Argentina  Heavy/Groove Metal  [Active, 2008-present]
 #    3540458480  Spain  Heavy Metal  [Split-up, N/A]
 
-## Vidéos confirmées par chanson : 32815
+## Vidéos confirmées par chanson : 32840
 
-## Groupes introuvables sur Metal Archives (13025) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13028) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -2059,7 +2059,9 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # SINK THE SHIP (19 vidéos)
 # Siamese (19 vidéos)
 
-## Vidéos ignorées automatiquement (104980) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (105012) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         17070a6f1e724b5eae2749649bbdf7ae   [Noble Demon]  CJMQAim13DU
+# album complet Mortal - One with the Abyss Above (Full Album)   [Atmospheric Black Metal Albums]  mwPgsmkSDP4
 # short         Disgusting riffs 🤮 #metal #metalcore #heavymetal #shorts #hardrock   [CREATURE]  UH7dUDKWl30
 # short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  1U9xJUfV0wc
 # short         Прывітанне ад Vihilija! Наш новы сінгл «Limbus» - другi крок да альбома Liber Heretic...   [Vihilija]  6bsDzCv5Xng
@@ -2358,5 +2360,3 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # short         Would you follow the huldra through the waterfall? | ISVIDD #Shorts   [Isvidd]  BuomfEKYHwU
 # short         Vihilija - Limbus! Новы сінгл і другi крок да альбома Liber Heretica I: Limbus ужо на...   [Vihilija]  bM99OQUi4HU
 # short         Petter Meets the Ghost of Christmas Present! 🎸 (Day 21/25)   [Majestica]  KMlTJrpNvm8
-# coulisses     Leng Tch'e - Hammered Into Collapse (Official Studio Report)   [Season of Mist]  mzIDI4MB3qU
-# album complet Kermania - Ahnenwerk (2006) [Full Album]   [Black Death Metal Plague]  G3vplPrscI0
