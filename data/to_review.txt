@@ -603,7 +603,7 @@ ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
 # This is what touring with Dirty Heads looks like #tourlife   [Better Noise Music]
 I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 
-## À confirmer (25235 vidéos, 12076 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25255 vidéos, 12095 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -1655,9 +1655,9 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 #    3540427337  Argentina  Heavy/Groove Metal  [Active, 2008-present]
 #    3540458480  Spain  Heavy Metal  [Split-up, N/A]
 
-## Vidéos confirmées par chanson : 32807
+## Vidéos confirmées par chanson : 32815
 
-## Groupes introuvables sur Metal Archives (13020) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13025) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -2059,9 +2059,49 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # SINK THE SHIP (19 vidéos)
 # Siamese (19 vidéos)
 
-## Vidéos ignorées automatiquement (104935) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (104980) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         Disgusting riffs 🤮 #metal #metalcore #heavymetal #shorts #hardrock   [CREATURE]  UH7dUDKWl30
+# short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  1U9xJUfV0wc
+# short         Прывітанне ад Vihilija! Наш новы сінгл «Limbus» - другi крок да альбома Liber Heretic...   [Vihilija]  6bsDzCv5Xng
+# short         'Cool Down' - DIAMANTE Live from CLUB SUPERNOVA at Hot Ticket💙💫   [SUMERIAN]  p7syXgVPSko
+# short         Castle Tours Japan - Bass Thunder   [Castle]  S2cF9YBeG-I
+# short         ZEREGEREG "HEREGZEREG" OUT NOW!   [SLAM WORLDWIDE]  _9JbNvUaBe0
+# album complet ZEREGEREG - HEREGZEREG [OFFICIAL ALBUM STREAM] (2026) SW EXCLUSIVE   [SLAM WORLDWIDE]  JnCWm0rgo4o
+# short         Put Closure on and turn it up. #shorts   [THEPLOTINYOU]  75h3c9OCcf0
+# short         Numetal meets Deutschrap #deutschemusik   [Pentastone]  jfIuJ6mRosc
+# short         anything for the shot #musicvideobts #alternativemetal #behindthescenes   [Sanctify Her]  _2LVgzquZns
+# short         Check it out! A horsehead fiddle solo in the studio brought to you by Enkush!   [The HU]  zJhqnpOZZrk
+# short         Versus desde la batería | Astral Experience (drum playthrough) #shorts   [Astral Experience]  VjULMeTGVyc
+# short         They stayed forever. Would you?   [Novelty]  e3aevDRg8Ow
+# short         EMPIRE OF DISEASE - Depravity Tour Part II 2027.   [Empire of Disease]  b7S8CnO3tzw
+# short         Where will you raise your voice with us in 2027? 🤘 Rock the metal!! 🔥   [Stratovarius Official]  YrOwXPugwTM
+# short         Been there, done that? Apocalyptica is ready for more cello-metal action in 2027! #CelloMetal   [Apocalyptica]  eKbEgwhaeac
+# short         A taste of Houston deathcore | Synthetic Enslavement   [Of The Fallen]  Yuq9-ZsQQ4o
+# short         Гурт Vihilija прадстаўляе другi сінгл з будучага альбома Liber Heretica I: Limbus - «...   [Vihilija]  7S3qabITpX0
+# short         Leverage – Shooting Star | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  fzeZQdUBmoU
+# short         THEIGNS & THRALLS – Anotherdrinkingsong (Acoustic Version) #folkmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  UQng4b83v3w
+# album complet Ründgard - Hünengräber (Full Album Premiere)   [Black Metal Promotion]  3lFklZkveek
+# short         For everyone who had hard time at Christmas Family Dinner: Just turn your energy and anger into some   [DUST↯BOLT ]  06LUiIwkmxE
+# short         WATCH US PLAY “GREAT WAR” AT WACKEN OPEN AIR 2026! 🔥👉 Available on our channel now.   [Sabaton]  QwszHMYS2EU
+# short         SCALPING "SCALPING" OUT NOW!   [SLAM WORLDWIDE]  hqB2oKdaEDM
+# short         Would you agree? 👀   [Grailknights Official]  j_yLYtlGteg
+# short         Предновогодние спойлеры от Софьи 🫶   [Tantal]  -VBw3lOe7CI
+# short         Return my coffin home live premiere   [Dymna Lotva]  kT_2LDpIyhE
+# short         The new year is coming faster than we could have imagined! Get your tickets to our 2027 tour!   [The HU]  tI8N9wDaxJw
+# short         Dymna Lotva in newest MUSICK magazine   [Dymna Lotva]  CQ3J-yAXd4E
+# album complet Lureplasm - Luridysic Heirloom (Full Album Stream)   [Clawhammer PR]  HuE6cPYKDQ8
+# short         Numidian Killing Machine's The Sermon of Agurzil 12/30/26 #blackmetal #speedmetal #metal   [Clawhammer PR]  VrbzF5dGmnU
+# short         Can you read the runes in the branches? | ISVIDD #Shorts   [Isvidd]  AYpZ8du-zjk
+# short         Привет! Мы группа Vihilija из Минска. «Limbus» - второй сингл с предстоящего альбома ...   [Vihilija]  dA_q-B03tRQ
+# short         MASSIVE CHORUS ANYONE? | SOLITARY – Filtering Hindsight #Shorts   [Solitary Thrash Metal]  tyo8zwhrw0g
+# album complet At the Gates - The Red in the Sky Is Ours (1992) [Full Album]   [Black Death Metal Plague]  lhfsZO5T9oU
 # short         A peek at what's upcoming in 2027... #DeathDoom #Thrash #Hardcore #ProgMetal #ProgressiveMetal   [M-Theory Audio]  nVFOvjuUag0
+# short         What kind of music do you associate with a winter forest? #melodicmetal #melodicblackmetal #metal   [Withered Land & Olga Kann]  WtIhBxgGsFY
+# short         Leverage – Moon of Madness | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  t2Bfw7XxyHI
 # album complet Tåkevøth - Lieder fur den leeren Wald (Full Album)   [Atmospheric Black Metal Albums]  KCFsfnLKG8A
+# coulisses     POLARIS - GOOD THINGS 2026 | Behind The Scenes   [PolarisAus]  4t0Y5-j63pA
+# short         Vihilija - Limbus! другi сінгл з будучага альбома Liber Heretica I: Limbus ужо ў сеці...   [Vihilija]  Xa9CTbHJ1_Y
+# short         photo shoot day   [Eternal Returns]  84D6Swd96ZY
 # short         #atmosphericblackmetal #postblackmetal #blackgaze #cosmicblackmetal #melodicblackmetal #blackmetal   [Falling Into The Ocean]  WImKTXnLz5w
 # short         Слухайце «Limbus» ад Vihilija! Гэта другi крок да альбома Liber Heretica I: Limbus. Т...   [Vihilija]  n4ycO6Wd7UM
 # short         Face-melting choruses are back 🫠 #metal #metalcore #metalmusic #heavymetal #hardrock #shorts   [CREATURE]  Dyu8_SFN-m8
@@ -2171,7 +2211,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # album complet BLUTGOTT - DEBAUCHERY - Death of the Bloodking (Full Album Full Video 2026)   [BLUTGOTT (Debauchery, Blood God, Balgeroth)]  n8azFsGkqts
 # short         “Fucked with an Anchor” live at Reload Festival 🖕🏻🇩🇪   [Alestorm]  WSxkTX4ilUk
 # short         Nu-metal kids unite   [Pentastone]  AbJSmgPKDRY
-# album complet TORII - 'Despaire' (Full Album Stream)   [Clawhammer PR]  MTUk09OcHNs
+# album complet TORII - Despaire (Full Album Stream)   [Clawhammer PR]  MTUk09OcHNs
 # album complet Silence Oath - Wailing Echoes in the Mist Eternal (Full Album)   [Black Metal Catalog]  uhm0rcZ2-DQ
 # short         James LoMenzo performs “Let There Be Shred” GRAMMY® Nominated for Best Metal Performance.   [Megadeth]  131GbG4iXy0
 # short         dj, turn it up #metalcore #alternativemetal #metalplaylist   [Sanctify Her]  bxpvtc07M8U
@@ -2320,43 +2360,3 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # short         Petter Meets the Ghost of Christmas Present! 🎸 (Day 21/25)   [Majestica]  KMlTJrpNvm8
 # coulisses     Leng Tch'e - Hammered Into Collapse (Official Studio Report)   [Season of Mist]  mzIDI4MB3qU
 # album complet Kermania - Ahnenwerk (2006) [Full Album]   [Black Death Metal Plague]  G3vplPrscI0
-# short         Nu-Metal is back #metalfans   [Pentastone]  9lATYmDhp5A
-# short         Confess - "Reach Out" (YT Shorts)   [Frontiers Music srl]  1wxjvB9EUg4
-# short         SYLVANIA – Vivo en tu memoria | One Take con su nuevo vocalista #shorts   [Art Gates Records]  aR09Hp0Lw-o
-# short         A Rising Chapter - My Kingdom // #breakdown #metal #deathcore #extrememetal #music #metalcore   [A Rising Chapter]  fZltHiwkMhc
-# short         Tester Gier - Atak świń (Official Music Video)   [Tester Gier]  J_tJmQMNzrU
-# short         🎉 HAPPY YULE 🤘🎉 EIN FRÖHLICHES JULFEST 🤘#metalband #norsemythology #yule #happyyule   [Hel's Throne]  qHUNEU-eaWQ
-# short         Pre-production sessions for the new album have officially kicked off.   [Atlas Pain]  7WXo72JT8OQ
-# interview     ULTHA im Interview: Gitarrist und Sänger Ralph über das neue Album "A Light So Dim" [Re-Upload]   [ULTHA]  w2xOg1sF0WE
-# short         #happynewyear #powermetal #symphonicmetal #heavymetal #justreborn #metal #heavymetalsongs #rock   [Just Reborn]  tfzKvEmgGKc
-# short         Leverage – Wind of Morrigan | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  2JMOZ-HULgE
-# short         Magical 🫶 #etterna #kosice #bandmeme #liveshow #metalcommunity #Shorts   [Etterna]  IXxQb0hdyY8
-# album complet Monestrel - La grande Nuit des terres closes (Full Album)   [Atmospheric Black Metal Albums]  dntiJZQ8oWY
-# short         Vihilija - Limbus! второй сингл с предстоящего альбома Liber Heretica I: Limbus. Заце...   [Vihilija]  fURTqe4fMIY
-# short         Any fans of Melancholic Metal & dark folk vibes? #darkfolk #melancholicmusic #atmosphericblackmetal   [Withered Land & Olga Kann]  hGhWXnJIVQY
-# short         Слушайте «Limbus» от Vihilija! второй сингл с альбома Liber Heretica I: Limbus. Ссылк...   [Vihilija]  B636V74aSn8
-# short         Vihilija - «Limbus». другi сінгл з будучага альбома Liber Heretica I: Limbus. Песня ў...   [Vihilija]  GUQDjIyAUvE
-# short         Death - Spirit Crusher intro   [Philippe Drouin Obvurt]  qRpYwFoXhAc
-# short         Salver the Fray   [Eternal Returns]  hdCKLtCMEAQ
-# short         Death To Forgive is To Suffer intro melody, verse one is coming out   [Obvurt]  yU63-3zc2pg
-# short         Мы Vihilija из Минска. Наш новый сингл «Limbus» - второй релиз к альбому Liber Hereti...   [Vihilija]  Gll8_q4_og8
-# short         "Crestfallen" Streaming on Spotify and all music platforms #metal   [Sparrows Metal]  tphPP5YO-ZU
-# short         Rondo alla turca part 3, full song soon   [Philippe Drouin Obvurt]  pCNDHmuiYa0
-# album complet TO VIOLENTLY VOMIT "DISGORGE - SHE LAY GUTTED" (1999 FULL ALBUM LIVE) OUT NOW!   [SLAM WORLDWIDE]  _NJ231-cSI4
-# short         Chicago. April 15. Salt Shed. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  97kEO5udY28
-# short         Hangover in Minsk headbang   [Hangover in Minsk]  22rkvNSNU5U
-# short         The Full Detained Band Lore #metal #metalcore #hardrock #rock #metalfans   [detainedband]  a8p4--qF96I
-# short         bass recorder solo   [Dymna Lotva]  qmGUG6SQOts
-# short         ☢️ NEVER FORGET THE ROOTS ☢️ #cytotoxin #technicaldeathmetal #necrophagist #festival #metal   [CYTOTOXIN.OFFICIAL]  WDUpGzxW7wE
-# short         Out Now: first single „I Am The Why“ off the upcoming fifth studio album. LINK IN Bio #thrashmetal   [ComaniacOfficial]  yh9RSXgAv4c
-# short         Algorithm knows you like this atmosphere (and Atmospheric Black Metal) #wintervibes #acousticguitar   [Withered Land & Olga Kann]  rLo3A9RS48w
-# short         Tickets for our 2027 Tour across the US, Canada, Australia, New Zealand, and Asia are on sale now!   [The HU]  uAczzjSR2w8
-# short         slipknot and staind had a lovely child💀   [PlasticSkin]  dLm_LTG87Bs
-# short         WHEN THE LAW FAILS THE MOST VULNERABLE | SOLITARY – Catharsis (Official Video) #Shorts   [Solitary Thrash Metal]  u2yMl6noz90
-# short         Blessed Fourth Sunday of Advent!   [Powerwolf Official]  kCDT5LUCMJ8
-# short         MY MONKEY MIND, the new single by the band DUT BOLT, is out now. CRANK IT UP. MEET YOUR MONKEY 🦍   [DUST↯BOLT ]  ttPtMAV1y5w
-# short         Only ONE WEEK before our last show of the year! 🤘   [SUICIDAL ANGELS]  Rbe_XIAGw9o
-# short         WAYLANDER - Mallachtaí #paganmetal #extrememetal #youtubeshorts #shorts   [ROCKSHOTS Records]  MS6hlHjocTI
-# short         Vihilija - Limbus! другi сінгл з будучага альбома Liber Heretica I: Limbus ужо ў сеці...   [Vihilija]  aS7vjccl5Nc
-# short         Leverage – Dreamworld | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  O_5UJPQSR0c
-# album complet Untrodden - The Light of the Years (Full Album)   [Black Metal Promotion]  dRPnWwG-s4E
