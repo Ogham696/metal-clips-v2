@@ -135,6 +135,8 @@ def main():
         bc = run("band_channels.py")
         codes.append(bc)
         quota_out = bc == 3
+        if bc == 4:
+            print("\n(Chaînes de groupes : YouTube freine le flux RSS, relevé interrompu. On continue avec la suite ; le reste reprendra au prochain lancement.)")
     if "--no-views" in argv:
         print("\n(Vues YouTube non relevées : option --no-views.)")
     elif quota_out:

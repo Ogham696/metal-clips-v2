@@ -38,6 +38,8 @@ from progress import Progress
 
 CHANNEL_URL = re.compile(r"^https?://(?:www\.|m\.|[a-z]{2}\.)?youtube\.com/(@[^/?#\s]+|channel/UC[\w-]{22}|c/[^/?#\s]+|user/[^/?#\s]+)(?:[/?#].*)?$", re.I)
 SUFFIXES = ("official", "band", "music", "metal", "tv", "yt", "channel", "tube", "topic", "vevo", "officiel", "oficial")
+EXIT_BLOCKED = 4            # YouTube refuse le flux RSS (503) malgré les pauses : on arrête, le reste reprendra au prochain lancement
+MAX_PAUSES = 3              # pauses de 60 s sans aucun succès entre-temps avant d'abandonner
 MONTHLY_DAYS = 30           # un passage API de rattrapage par mois et par chaîne
 RETRY_ERROR_DAYS = 14       # chaîne introuvable : on réessaie après ce délai
 SAVE_EVERY = 25
@@ -195,6 +197,10 @@ def decide(bid, cand, api, state):
     return True
 
 
+class YtBlocked(Exception):
+    pass
+
+
 def poll_rss(st, api, videos, fallback=True):
     """Chaîne suivie, jour ordinaire : flux RSS (gratuit) ; l'API ne lit que les vidéos nouvelles.
     Si le RSS reste en panne (503 de YouTube) : repli sur l'API (1 unité = les 50 dernières vidéos de la chaîne)."""
@@ -220,14 +226,14 @@ def poll_rss(st, api, videos, fallback=True):
     return new
 
 
-def update(bid, st, api, videos, full=False, sweep=True):
+def update(bid, st, api, videos, full=False, sweep=True, fallback=None):
     """Nouvelles vidéos d'une chaîne suivie -> liste de fiches. sweep=False : pas de contrôle mensuel par l'API (quota du lancement épuisé)."""
     first = not st.get("full_done")
     if api and (first or full or (sweep and days_since(st.get("api_checked")) >= MONTHLY_DAYS)):
         new, _ = F.fetch_new(st, st.get("url", ""), api, videos, full=first or full)
         st["api_checked"] = C.today()
     else:
-        new = poll_rss(st, api, videos, fallback=sweep)
+        new = poll_rss(st, api, videos, fallback=sweep if fallback is None else fallback)
     for r in new:                                    # vidéo publiée par une autre chaîne (ex. KornVEVO) mais listée par la chaîne du groupe
         if st.get("id") and r.get("channel_id") and r["channel_id"] != st["id"]:
             r["via"] = st["id"]
@@ -305,6 +311,8 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="liste ce qui serait fait, sans appeler YouTube ni rien écrire")
     ap.add_argument("--limit", type=int, default=400, help="nouvelles chaînes (examen + historique complet) traitées au plus par lancement ; les relevés RSS quotidiens ne sont pas limités (0 = sans limite)")
     ap.add_argument("--lent", type=float, default=8.0, help="signale les chaînes qui ont pris plus de N secondes (0 = jamais)")
+    ap.add_argument("--rss-delay", type=float, default=0.3, help="pause (secondes) entre deux flux RSS, pour ne pas se faire freiner par YouTube (0 = aucune)")
+    ap.add_argument("--max-fallback", type=int, default=400, help="si le flux RSS d'une chaîne est refusé (503), nombre maximum de chaînes relevées à la place par l'API (1 à 2 unités chacune) par lancement")
     ap.add_argument("--max-units", type=int, default=600, help="quota YouTube utilisé au plus par lancement (1 appel = 1 unité)")
     ap.add_argument("--only", help="ne traite que le groupe (ID Metal Archives ou morceau du nom) correspondant")
     ap.add_argument("--repair-via", action="store_true", help="réparation (une fois) : relie aux chaînes de groupes les vidéos publiées par une autre chaîne (VEVO…) ; coûte environ 1 unité par 50 vidéos")
@@ -375,7 +383,7 @@ def main():
     light = sorted((b for b in todo_fetch if state[b].get("full_done")), key=lambda b: state[b].get("last_run", ""))
     queue = (heavy[: args.limit] if args.limit else heavy) + light
     prog = Progress("Chaînes de groupes", len(queue))
-    added, problems, since_save, stopped, busy = 0, 0, 0, "", 0
+    added, problems, since_save, stopped, busy, pauses, fb_used = 0, 0, 0, "", 0, 0, 0
 
     def save():
         for bid, d in C.load_json(C.BAND_CHANNELS_FILE).items():          # décision prise dans la revue pendant le lancement : elle gagne
@@ -416,8 +424,13 @@ def main():
                         prog.finish_item(c["name"])
                         continue
                 st = state[bid]
-                new = update(bid, st, api, videos, sweep=not over)
-                busy = 0
+                via_before = st.get("via_api")
+                new = update(bid, st, api, videos, sweep=not over, fallback=fb_used < args.max_fallback)
+                if st.get("via_api") == C.today() and via_before != C.today():
+                    fb_used += 1                              # RSS refusé : relevée par l'API à la place
+                busy = pauses = 0
+                if mode == "RSS" and args.rss_delay:
+                    time.sleep(args.rss_delay)
                 if args.lent and time.time() - t0 > args.lent:
                     prog.log(f"[{c['name']}] lent : {time.time() - t0:.0f} s ({mode})")
                 for r in new:
@@ -437,12 +450,21 @@ def main():
                         prog.log("   YouTube refuse plusieurs requêtes d'affilée (503) : pause de 60 s")
                         time.sleep(60)
                         busy = 0
+                        pauses += 1
+                        if pauses >= MAX_PAUSES:
+                            raise YtBlocked()
                 state[bid]["last_run"], state[bid]["error"] = C.today(), why          # pas de nouvel essai avant demain
                 prog.finish_item(c["name"])
             since_save += 1
             if since_save >= SAVE_EVERY:
                 save()
                 since_save = 0
+    except YtBlocked:
+        save()
+        prog.close()
+        print(f"YouTube refuse toujours le flux RSS après {MAX_PAUSES} pauses : relevé interrompu (ce qui est fait est gardé). "
+              "Les chaînes restantes reprendront au prochain lancement.", file=sys.stderr)
+        return EXIT_BLOCKED
     except SystemExit as e:                                      # quota épuisé : on garde ce qui est fait
         save()
         prog.close()
