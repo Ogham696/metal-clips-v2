@@ -603,7 +603,7 @@ CRqFj17TMSs |  | WORMREIGN- IMPERIUM INFERNUM |
 # Meet HourHouse!   [UNFD]
 xUS6MhpL7TM |  | Meet HourHouse! |
 
-## À confirmer (25403 vidéos, 12307 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25405 vidéos, 12308 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -1658,7 +1658,7 @@ xUS6MhpL7TM |  | Meet HourHouse! |
 
 ## Vidéos confirmées par chanson : 33093
 
-## Groupes introuvables sur Metal Archives (13060) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13062) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Northlane (188 vidéos)
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
@@ -2060,7 +2060,10 @@ xUS6MhpL7TM |  | Meet HourHouse! |
 # GHOST IRIS (19 vidéos)
 # The Gloom In The Corner (19 vidéos)
 
-## Vidéos ignorées automatiquement (107915) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (107918) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# album complet Dimmu Borgir - Stormblåst (1996) [Full Album]   [Black Death Metal Plague]  8RiI-ZDttvs
+# short         GROOVE METAL IN NEW ENGLAND 2027 #DeathRattle #Pantera #GrooveMetal #Metalcore #NewBedford   [M-Theory Audio]  Ff5YfMY5ZcM
+# album complet Kriegstrahl - Pestfront Dominion (Full Album)   [Atmospheric Black Metal Albums]  CqS_ZlLC_yk
 # short         manifesting the sickest riffs ✨️   [The Circle Pit]  MGYB-kBPegA
 # short         WITNESS COURTESY "THE BELL BELOW" OUT NOW!   [SLAM WORLDWIDE]  lLfe42bhzwc
 # short         OBSCURA | „In Solitude" - Drum Playthrough by Clement Denys   [Obscura]  l1Jy2vIQrOc
@@ -2358,6 +2361,3 @@ xUS6MhpL7TM |  | Meet HourHouse! |
 # short         Nevermore Nomination Metalhammer Fan Awards   [NEVERMORE Official ]  GQW5uyJH3Ug
 # short         Kambrium @ KuBa Halle Wolfenbüttel   [KAMBRIUM]  MYO6VuY6AyE
 # short         How do you live with yourself at night? #shorts #crave #tabloidfire #veda #judgeandjury   [Judge & Jury]  aD3hRKjjAuQ
-# short         ON THE GUILLOTINE #metal #metalcore #metalfans #metalmusic #rock #deathcore #headbamger #heavymetal   [Surefire]  60zIQ6eR7pM
-# album complet Partyzan - Straight to a New Era (Full Album)   [Atmospheric Black Metal Albums]  j1eZl2tz4WY
-# short         Leverage – Superstition | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  qVoVVypNE4A
