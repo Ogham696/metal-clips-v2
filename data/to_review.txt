@@ -603,7 +603,7 @@ CRqFj17TMSs |  | WORMREIGN- IMPERIUM INFERNUM |
 # Meet HourHouse!   [UNFD]
 xUS6MhpL7TM |  | Meet HourHouse! |
 
-## À confirmer (25405 vidéos, 12308 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25408 vidéos, 12310 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -1658,7 +1658,7 @@ xUS6MhpL7TM |  | Meet HourHouse! |
 
 ## Vidéos confirmées par chanson : 33093
 
-## Groupes introuvables sur Metal Archives (13062) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13067) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Northlane (188 vidéos)
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
@@ -2060,7 +2060,15 @@ xUS6MhpL7TM |  | Meet HourHouse! |
 # GHOST IRIS (19 vidéos)
 # The Gloom In The Corner (19 vidéos)
 
-## Vidéos ignorées automatiquement (107918) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (108013) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         THE NARRATOR - Coolest thing a band did this year (SHORTS)   [Nuclear Blast Records]  WZ8baEU-Wp4
+# album complet Quod Ignotus - Human Destruction (Full Album)   [Black Metal Catalog]  49N7_LuXjws
+# short         VICTORIA K - Incubus #gothicmetal #femalefrontedmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  mWup-XBk-Ds
+# short         Introducing Demonseed SouthSide #metal  #thrashmetal   [Clawhammer PR]  KG8-pm-tE8w
+# short         SUPERNOVA is yours next week! Pre-order now at sumerianrecords.com 💫💙   [SUMERIAN]  7Ky73PIi33k
+# short         Most underrated Metal Album 🤘   [The Circle Pit]  AW29D-otpuQ
+# album complet Sebittu - Zeroth Chaos (Full Album)   [Black Metal Promotion]  kOaISQ1vArM
+# short         TORQUE ROD RHINOPLASTY "SIX FEET BRIDGE" OUT NOW!   [SLAM WORLDWIDE]  mLm_MaZT-jQ
 # album complet Dimmu Borgir - Stormblåst (1996) [Full Album]   [Black Death Metal Plague]  8RiI-ZDttvs
 # short         GROOVE METAL IN NEW ENGLAND 2027 #DeathRattle #Pantera #GrooveMetal #Metalcore #NewBedford   [M-Theory Audio]  Ff5YfMY5ZcM
 # album complet Kriegstrahl - Pestfront Dominion (Full Album)   [Atmospheric Black Metal Albums]  CqS_ZlLC_yk
@@ -2353,11 +2361,3 @@ xUS6MhpL7TM |  | Meet HourHouse! |
 # short         What could frighten the ravens away? | ISVIDD #Shorts   [Isvidd]  i5pW6JlkocU
 # short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  _H2SJOTMuxM
 # short         MYRR - For a Ghost #metal #deathmetal #metalmusic #musicvideo #newmusic   [MYRR]  6OhJzKrfYi0
-# short         For real though…   [I Prevail]  ApShPpH7vDo
-# album complet Wolves in the Throne Room - Diadem of 12 Stars (2006) [Full Album]   [Black Death Metal Plague]  aEfbAXBuB_A
-# short         ’A Christmas Has Come’ - Merry Christmas to all! 🎄Day (22/25)   [Majestica]  -AAVwmhc9Ss
-# short         A moment with Mikael 🤘🎸   [Hypocrisy]  8myEMYiK8tc
-# short         M-Theory Audio 2026 Rewind ⏮ #HeavyMetal #Hardcore #DeathMetal #ProgressiveMetal #BlackMetal   [M-Theory Audio]  y7EVE0RjZOY
-# short         Nevermore Nomination Metalhammer Fan Awards   [NEVERMORE Official ]  GQW5uyJH3Ug
-# short         Kambrium @ KuBa Halle Wolfenbüttel   [KAMBRIUM]  MYO6VuY6AyE
-# short         How do you live with yourself at night? #shorts #crave #tabloidfire #veda #judgeandjury   [Judge & Jury]  aD3hRKjjAuQ
