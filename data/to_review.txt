@@ -1,7 +1,7 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (2988)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (3007)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
 # Travis Wills, Stian Kristoffersen CRIMSON GLORY Performing Oh Holy Night   [BraveWords Records]
 08_wckAFhuM |  | Travis Wills, Stian Kristoffersen CRIMSON GLORY Performing Oh Holy Night |
 # Op:l Bastards: The Children of the Night (Official Video)   [The Svart Records Channel]
@@ -138,6 +138,8 @@ Kh-WHvmQA60 |  | "Escape from the Asylum |
 7058uXjMVM0 |  | Inside Howard Benson’s Favorite Records #behindthemix #shorts #hardrock |
 # Unidentified song ''Ravage'' (Pro-wrestling CHIKARA) March, 2005   [Slaughtered]
 qza8Q-Qug44 |  | Unidentified song ''Ravage'' (Pro-wrestling CHIKARA) March, 2005 |
+# RUNE   Depth Perception   [UNFD]
+dMcHQ2pR21c |  | RUNE Depth Perception |
 # FIREBORN- Point Of No Return (2025) // official Clip // El-Puerto-Records   [El Puerto Records]
 kdIXINnSuKE |  | FIREBORN- Point Of No Return // |
 # The Epitaph Story, a short film about our early days as a label, is up now 🤘   [Epitaph Records]
@@ -598,12 +600,10 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 9kGiPYJKFBw |  | XV YEARS OF BREAKDOWNS |
 # WORMREIGN- IMPERIUM INFERNUM (Videoclip)   [Atmospheric Black Metal Albums]
 CRqFj17TMSs |  | WORMREIGN- IMPERIUM INFERNUM |
-# URNE 'The Burden' Out Now #Shorts   [Candlelight]
-ljRAVQ8Gncc |  | URNE 'The Burden' Out Now #Shorts |
-# This is what touring with Dirty Heads looks like #tourlife   [Better Noise Music]
-I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
+# Meet HourHouse!   [UNFD]
+xUS6MhpL7TM |  | Meet HourHouse! |
 
-## À confirmer (25274 vidéos, 12112 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25403 vidéos, 12307 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -699,10 +699,6 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 #    3540376876  Netherlands  Black/Doom Metal  [Changed name, 2012-2015, 2015-2019 (as Apotelesma), 2020-present (as Apotelesma)]
 # Engel (26 vidéos) :
 #    43656  Spain  Heavy Metal  [Split-up, 2002-2005]
-# GUS G. (25 vidéos) :
-#    73525  Greece  Heavy Metal/Hard Rock/Shred  [Active, 2001, 2013-present]
-# Forevermore (25 vidéos) :
-#    3540399112  Belgium  Power/Heavy Metal  [Active, 2009-present]
 # Oceana (25 vidéos) :
 #    43288  Italy  Gothic/Doom/Death Metal  [On hold, 1994-present]
 # Spite (24 vidéos) :
@@ -750,8 +746,6 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 #    387  Italy  Melodic Power/Folk Metal  [Active, 1997-present]
 # After The Burial (23 vidéos) :
 #    101594  United States  Progressive Metalcore/Deathcore/Djent  [Active, 2004-present]
-# Cannibal Corpse (23 vidéos) :
-#    186  United States  Death Metal  [Active, 1988-present]
 # BRAINSTORM (23 vidéos) :
 #    9670  Brazil  Progressive Power/Thrash Metal  [Changed name, 1993-2001, 2001-present (as Overmind)]
 #    7021  Bulgaria  Death Metal  [Split-up, 1994-2000, 2000-2001 (as Brainstorm Project)]
@@ -1587,12 +1581,8 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 #    8571  Canada  Power/Heavy Metal  [Active, 1999-2015, 2023-present]
 # Gregorian (9 vidéos) :
 #    3540297075  United States  Death Metal/Grindcore  [Unknown, N/A]
-# DEF/LIGHT (9 vidéos) :
-#    3540272191  Ukraine  Melodic Black/Death Metal  [Active, 1995-2001 (as RB), 2001-present]
 # BLOODLETTING PRINCE (9 vidéos) :
 #    3540510832  Italy  Symphonic Deathcore  [Active, 2021-present]
-# Blut Aus Nord (9 vidéos) :
-#    2371  France  Atmospheric Black Metal, Avant-garde/Black/Industrial Metal/Dark Ambient  [Active, 1993-1994 (as Vlad), 1994-present]
 # ALLOCER (9 vidéos) :
 #    3540527178  Australia  Melodic Death Metal/Deathcore  [Active, N/A]
 #    3540501995  Canada  Black Metal  [Active, 2020-present]
@@ -1654,10 +1644,22 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 #    30244  Venezuela  Death/Thrash Metal  [Active, 1988-1996, 2020-present]
 #    3540427337  Argentina  Heavy/Groove Metal  [Active, 2008-present]
 #    3540458480  Spain  Heavy Metal  [Split-up, N/A]
+# INCANTATION (9 vidéos) :
+#    885  United States  Death Metal  [Active, 1989-present]
+#    3540435949  Philippines  Brutal Death Metal  [Active, 2016-present]
+# WINTER'S GATE (9 vidéos) :
+#    120498  Sweden  Heavy Metal  [Split-up, ?-1998 (as War Toast), 1998-2005]
+# Glenn Hughes (9 vidéos) :
+#    4915  United Kingdom  Doom/Heavy Metal  [Active, 1996-2006, 2021-present]
+# AURI (9 vidéos) :
+#    3540427108  United Kingdom  Black Metal  [Active, N/A]
+# Within Destruction (9 vidéos) :
+#    3540351327  Slovenia  Deathcore (early); Nu-Metal/Metalcore (later)  [Active, 2010-present]
 
-## Vidéos confirmées par chanson : 32840
+## Vidéos confirmées par chanson : 33093
 
-## Groupes introuvables sur Metal Archives (13028) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13060) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+# Northlane (188 vidéos)
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
 # State Champs (113 vidéos)
@@ -1665,18 +1667,19 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Periphery (107 vidéos)
 # Four Year Strong (104 vidéos)
 # Wolves At The Gate (100 vidéos)
-# Mayday Parade (100 vidéos)
-# Palaye Royale (94 vidéos)
+# ERRA (93 vidéos)
+# In Hearts Wake (89 vidéos)
+# Silverstein (85 vidéos)
 # Oceans Ate Alaska (81 vidéos)
 # Carlisle Jones (80 vidéos)
 # Can't Swim (79 vidéos)
 # The Story So Far (79 vidéos)
 # PUNISHABLE ACT (78 vidéos)
+# Thornhill (77 vidéos)
 # The Word Alive (76 vidéos)
 # Holding Absence (74 vidéos)
 # Currents (74 vidéos)
 # Boston Manor (74 vidéos)
-# Palisades (71 vidéos)
 # Spanish Love Songs (69 vidéos)
 # Knuckle Puck (67 vidéos)
 # Senses Fail (67 vidéos)
@@ -1685,18 +1688,17 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Bearings (66 vidéos)
 # Eidola (66 vidéos)
 # FOR THE FALLEN DREAMS (66 vidéos)
-# Like Moths To Flames (64 vidéos)
+# Void Of Vision (65 vidéos)
+# Like Moths To Flames (63 vidéos)
 # As It Is (63 vidéos)
 # The Color Morale (63 vidéos)
+# Silent Planet (62 vidéos)
 # Motion City Soundtrack (62 vidéos)
-# The Ghost Inside (62 vidéos)
 # Seaway (62 vidéos)
 # Starbenders (61 vidéos)
 # Touché Amoré (61 vidéos)
 # Cory Marks (61 vidéos)
-# Escape The Fate (61 vidéos)
 # The Early November (61 vidéos)
-# Silent Planet (59 vidéos)
 # Crippled Black Phoenix (59 vidéos)
 # Youth Fountain (59 vidéos)
 # 156/Silence (57 vidéos)
@@ -1704,18 +1706,18 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Sixx:A.M. (57 vidéos)
 # A Loss For Words (57 vidéos)
 # DON BROCO (56 vidéos)
-# Chelsea Grin (56 vidéos)
-# The Summer Set (55 vidéos)
+# The Summer Set (56 vidéos)
 # Dirty Heads (54 vidéos)
 # The Funeral Portrait (54 vidéos)
-# STATUS QUO (54 vidéos)
 # The World is a Beautiful Place & I am No Longer Afraid to Die (54 vidéos)
+# Hands Like Houses (54 vidéos)
 # SeeYouSpaceCowboy (53 vidéos)
 # Real Friends (53 vidéos)
 # Cloud Nothings (51 vidéos)
 # Fire From The Gods (51 vidéos)
 # Circa Survive (51 vidéos)
 # Man Overboard (51 vidéos)
+# Ocean Grove (50 vidéos)
 # Hawthorne Heights (50 vidéos)
 # POLAR (49 vidéos)
 # Emarosa (49 vidéos)
@@ -1725,17 +1727,14 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Just Friends (48 vidéos)
 # Night Riots (48 vidéos)
 # Slimeball Mk (47 vidéos)
-# Hands Like Houses (47 vidéos)
 # Handguns (47 vidéos)
 # gimmick. (46 vidéos)
 # Galactic Empire (46 vidéos)
-# SUICIDE SILENCE (46 vidéos)
 # The Seafloor Cinema (45 vidéos)
 # Dave Hause (45 vidéos)
 # Eths (45 vidéos)
 # Foreigner (44 vidéos)
 # Varials (44 vidéos)
-# ANNISOKAY (44 vidéos)
 # The Bouncing Souls (44 vidéos)
 # JUAKIA (44 vidéos)
 # Roadrunner United (44 vidéos)
@@ -1747,18 +1746,22 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # In Fear And Faith (44 vidéos)
 # Slaughter To Prevail (43 vidéos)
 # Alpha Wolf (43 vidéos)
+# Hollow Front (43 vidéos)
 # Like Pacific (43 vidéos)
 # DIAMANTE (42 vidéos)
 # Falling In Reverse (42 vidéos)
 # Between The Buried And Me (42 vidéos)
+# DEEZ NUTS (42 vidéos)
 # Through Fire (42 vidéos)
 # Elder Brother (42 vidéos)
 # In This Moment (41 vidéos)
 # THE NOISE Presents (41 vidéos)
 # Movements (41 vidéos)
+# Yours Truly (41 vidéos)
 # NERORGASMO (41 vidéos)
 # Earth Groans (41 vidéos)
 # Eat Your Heart Out (41 vidéos)
+# BANKS ARCADE (40 vidéos)
 # Seahaven (40 vidéos)
 # Converge (40 vidéos)
 # ANCHORS & HEARTS (40 vidéos)
@@ -1774,12 +1777,14 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Emmure (38 vidéos)
 # Get Scared (38 vidéos)
 # THE DILLINGER ESCAPE PLAN (38 vidéos)
+# Buried In Verona (38 vidéos)
 # AGNOSTIC FRONT (37 vidéos)
 # Drug Church (37 vidéos)
 # CAPSTAN (37 vidéos)
 # The Ongoing Concept (37 vidéos)
 # WE BUTTER THE BREAD WITH BUTTER (37 vidéos)
 # Tiger Army (37 vidéos)
+# Storm The Sky (37 vidéos)
 # Breathe Carolina (37 vidéos)
 # Gates (37 vidéos)
 # The American Scene (37 vidéos)
@@ -1793,14 +1798,13 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Exist Immortal (35 vidéos)
 # Bound in Fear (35 vidéos)
 # Black Veil Brides (35 vidéos)
-# ERRA (35 vidéos)
-# Silverstein (35 vidéos)
 # American Me (35 vidéos)
 # Crown Magnetar (34 vidéos)
 # Alkaline Trio (34 vidéos)
 # Action Adventure (34 vidéos)
 # LANDMVRKS (34 vidéos)
 # THE OKLAHOMA KID (34 vidéos)
+# Dream On Dreamer (34 vidéos)
 # Thousand Below (34 vidéos)
 # Disperse (34 vidéos)
 # The Casualties (34 vidéos)
@@ -1811,12 +1815,15 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # PURE REASON REVOLUTION (33 vidéos)
 # ENGST (33 vidéos)
 # Pattern-Seeking Animals (33 vidéos)
+# Architects (33 vidéos)
+# The Amity Affliction (33 vidéos)
 # Volumes (33 vidéos)
 # Forever Came Calling (33 vidéos)
 # Gnarwolves (33 vidéos)
 # Des Rocs (32 vidéos)
 # Bloom (32 vidéos)
 # The Chisel (32 vidéos)
+# The Brave (32 vidéos)
 # Sevendust (32 vidéos)
 # Speak Low (32 vidéos)
 # From First To Last (32 vidéos)
@@ -1829,10 +1836,10 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # FUTURE PALACE (31 vidéos)
 # WORST (31 vidéos)
 # Magnolia Park (31 vidéos)
-# Architects (31 vidéos)
 # Lonely Robot (31 vidéos)
 # Cold Collective (31 vidéos)
 # Set It Off (31 vidéos)
+# Hacktivist (31 vidéos)
 # Meg & Dia (31 vidéos)
 # Parkway Drive (31 vidéos)
 # PVRIS (31 vidéos)
@@ -1843,6 +1850,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Nytt Land (30 vidéos)
 # Koyo (30 vidéos)
 # AVRALIZE (30 vidéos)
+# Invent Animate (30 vidéos)
 # Nad Sylvan (30 vidéos)
 # House of Lords (30 vidéos)
 # Until I Wake (30 vidéos)
@@ -1879,7 +1887,6 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Le Butcherettes (27 vidéos)
 # Derek Ted (27 vidéos)
 # Brigades (27 vidéos)
-# Northlane (27 vidéos)
 # Structures (27 vidéos)
 # REIGNING TV (26 vidéos)
 # BLACKTOOTHED (26 vidéos)
@@ -1895,8 +1902,8 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Justin Courtney Pierre (26 vidéos)
 # Red City Radio (26 vidéos)
 # The Frights (26 vidéos)
+# Dead Letter Circus (26 vidéos)
 # Lisa Stansfield (26 vidéos)
-# In Hearts Wake (26 vidéos)
 # Tribute to Dead Can Dance (26 vidéos)
 # Peggio Punx (26 vidéos)
 # Frank Turner (26 vidéos)
@@ -1911,6 +1918,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # NYLIST (25 vidéos)
 # Broadside (25 vidéos)
 # Locket (25 vidéos)
+# Stray From The Path (25 vidéos)
 # Jeff Scott Soto (25 vidéos)
 # The Wise Man's Fear (25 vidéos)
 # Bad Religion (25 vidéos)
@@ -1930,6 +1938,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # AVIANA (24 vidéos)
 # Perfect Plan (24 vidéos)
 # PAGANIZER (Sweden) (24 vidéos)
+# HourHouse (24 vidéos)
 # LiL Lotus (24 vidéos)
 # Black Orchid Empire (24 vidéos)
 # Royal Thunder (24 vidéos)
@@ -1956,6 +1965,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # FOUR STROKE BARON (23 vidéos)
 # Kill The Lights (23 vidéos)
 # TIM BOWNESS (23 vidéos)
+# Antagonist A.D. (23 vidéos)
 # Lizzy Farrall (23 vidéos)
 # Sharptooth (23 vidéos)
 # Misser (23 vidéos)
@@ -1968,6 +1978,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Chez Kane (22 vidéos)
 # HYPNO5E (22 vidéos)
 # Boundaries (22 vidéos)
+# Moodring (22 vidéos)
 # INFECTED RAIN (22 vidéos)
 # Shoreline (22 vidéos)
 # Joel Hoekstra's 13 (22 vidéos)
@@ -1986,6 +1997,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # NEW DEADLINE (22 vidéos)
 # THE PARIAH (22 vidéos)
 # Celebrating Jon Lord (22 vidéos)
+# Hand Of Mercy (22 vidéos)
 # MAVIS (21 vidéos)
 # HALF ME (21 vidéos)
 # MATRIARCHS (21 vidéos)
@@ -1995,7 +2007,6 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # Impure Wilhelmina (21 vidéos)
 # Slow Crush (21 vidéos)
 # SPACE OF VARIATIONS (21 vidéos)
-# DEEZ NUTS (21 vidéos)
 # OUR HOLLOW, OUR HOME (21 vidéos)
 # Microwave (21 vidéos)
 # Sylvaine (21 vidéos)
@@ -2048,21 +2059,48 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # PSYCHOPUNCH (19 vidéos)
 # GHOST IRIS (19 vidéos)
 # The Gloom In The Corner (19 vidéos)
-# OU (19 vidéos)
-# MONKEY3 (19 vidéos)
-# Adna (19 vidéos)
-# Kill The Kong (19 vidéos)
-# Hyro The Hero (19 vidéos)
-# ÅRABROT (19 vidéos)
-# Born Without Bones (19 vidéos)
-# Thrice (19 vidéos)
-# SINK THE SHIP (19 vidéos)
-# Siamese (19 vidéos)
 
-## Vidéos ignorées automatiquement (105012) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (107915) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         manifesting the sickest riffs ✨️   [The Circle Pit]  MGYB-kBPegA
+# short         WITNESS COURTESY "THE BELL BELOW" OUT NOW!   [SLAM WORLDWIDE]  lLfe42bhzwc
+# short         OBSCURA | „In Solitude" - Drum Playthrough by Clement Denys   [Obscura]  l1Jy2vIQrOc
+# short         Withered Land - Miortvaha Son - Pagan Black Metal you atr looking for #paganmetal #paganblackmetal   [Withered Land & Olga Kann]  vK0etlkcmP8
+# short         Left Behind is on Apple Music. Save it. #shorts   [THEPLOTINYOU]  zH1edivhjlc
+# short         "Pictured Life" from Kaléidospop 1977  🦂📸   [Scorpions]  85L9llt7JeU
+# short         Kanonenfieber - Z-Vor!   [Kanonenfieber]  7tdv2ozDOMg
+# trailer       Combate 3.del trailer del DLC oficial del SF6: Street Fighter Sylvania Edition. Garay VS Pinar   [Sylvania Oficial]  98-BLSKuqG0
+# trailer       Combate 1 del trailer del DLC oficial del SF6: Street Fighter Sylvania Edition. Héctor VS Álvaro   [Sylvania Oficial]  VUuvzPW3A74
+# trailer       Combate 2 del trailer del DLC oficial del SF6: Street Fighter Sylvania Edition. Alberto VS Andrés.   [Sylvania Oficial]  znbw4fdwdSU
+# short         Aubrey fills in behind the kit. #wrecklessshadow #melodicmetalcore #metaldrummer #metal   [Wreckless Shadow Official]  7E-J1KeCnXs
+# short         Who’s ready for a new one? PRAY 1/15.   [O.N.I]  7cesGRRSr5g
+# album complet Temair - The Patience Of Decay (Full Album)   [Black Metal Catalog]  3xbrxWOMnjo
+# short         💀 #bass #metal   [PlasticSkin]  MyaMcbAUkeQ
+# teaser        Mora Prokaza - MONOLITH (TEASER)   [Mora Prokaza]  gUtCa4rlsZc
+# short         Your neighbors will be thrilled to hear our cruel carols continue. 😂   [Ice Nine Kills]  -lPCIMD9mUw
+# short         First time in Thessaloniki, felt like home 🖤 Novelty live   [Novelty]  ffWlPSouSnw
+# short         The Boat of Despair without Aaron   [Dymna Lotva]  tG3ZgBR6ZXg
+# short         DUST - (Guitar & Bass Playthrough) #deathmetal #extrememetal #playthrough #youtubeshorts #shorts   [ROCKSHOTS Records]  zHcGN45s_58
+# short         Temka laying down tracks in the studio!   [The HU]  m0gcBZlrmxY
+# short         Слухайце «Limbus» ад Vihilija! Гэта другi крок да альбома Liber Heretica I: Limbus. Т...   [Vihilija]  61f68jsk9HY
+# short         Leverage – Wind of Morrigan | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  9XXiHjQFc60
+# short         December 28, 2026   [MELECHESH]  AVA1_El2IkU
+# short         GREYSIGHT - "ASTRAY" #deathcore #metalcore #metalcorevibes   [Seek & Strike]  K99EfI4lJzo
+# short         Follow us for more tips and tricks on how to edit your posts 🔥   [Grailknights Official]  6nbx1l_6_zM
+# short         REQUIEM PHDM "GLUTTONY" OUT NOW!   [SLAM WORLDWIDE]  v-jPGXJy338
+# short         Vihilija - Limbus. второй сингл с нового альбома Liber Heretica I: Limbus. Послушайте...   [Vihilija]  oSIPrJOqj8M
+# album complet Entombed - Left Hand Path (1990) [Full Album]   [Black Death Metal Plague]  hbFzCEcnug0
+# short         2026 resolutions ✅   [Wind Rose]  OHuzmnmL6Tc
+# short         Schreigarm #blackmetal #melodicblackmetal #atmosphericblackmetal   [Schreigarm]  pInMu43G9QM
+# short         «Зайка» отримав нову обкладинку!  #timelapseart #symphonicmetal   [Thy Despair]  UFIhlWMnSbQ
+# short         Askeesi - The Cult of a Sacred Tree   [ASKEESI Official]  GiEeBzCpHeM
+# short         What does fog sound like? | ISVIDD #Shorts   [Isvidd]  vP8L5NYRNDk
+# short         Kanonenfieber - Menschenmühle   [Kanonenfieber]  58d7A14JVAM
 # short         17070a6f1e724b5eae2749649bbdf7ae   [Noble Demon]  CJMQAim13DU
+# short         Leverage – Dreamworld | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  6ZPGcvgppUg
 # album complet Mortal - One with the Abyss Above (Full Album)   [Atmospheric Black Metal Albums]  mwPgsmkSDP4
+# short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  P6i4LP2NRow
 # short         Disgusting riffs 🤮 #metal #metalcore #heavymetal #shorts #hardrock   [CREATURE]  UH7dUDKWl30
+# short         #metal #napoli #deathmetal   [Jumpscare Band Official Page]  H_HBHBHlWIk
 # short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  1U9xJUfV0wc
 # short         Прывітанне ад Vihilija! Наш новы сінгл «Limbus» - другi крок да альбома Liber Heretic...   [Vihilija]  6bsDzCv5Xng
 # short         'Cool Down' - DIAMANTE Live from CLUB SUPERNOVA at Hot Ticket💙💫   [SUMERIAN]  p7syXgVPSko
@@ -2104,6 +2142,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # coulisses     POLARIS - GOOD THINGS 2026 | Behind The Scenes   [PolarisAus]  4t0Y5-j63pA
 # short         Vihilija - Limbus! другi сінгл з будучага альбома Liber Heretica I: Limbus ужо ў сеці...   [Vihilija]  Xa9CTbHJ1_Y
 # short         photo shoot day   [Eternal Returns]  84D6Swd96ZY
+# short         #metal #deathmetal #napoli   [Jumpscare Band Official Page]  3Fm_ExzxDrE
 # short         #atmosphericblackmetal #postblackmetal #blackgaze #cosmicblackmetal #melodicblackmetal #blackmetal   [Falling Into The Ocean]  WImKTXnLz5w
 # short         Слухайце «Limbus» ад Vihilija! Гэта другi крок да альбома Liber Heretica I: Limbus. Т...   [Vihilija]  n4ycO6Wd7UM
 # short         Face-melting choruses are back 🫠 #metal #metalcore #metalmusic #heavymetal #hardrock #shorts   [CREATURE]  Dyu8_SFN-m8
@@ -2134,6 +2173,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # short         Can you sing along to “Berserker” without missing a word? 😉 Watch the lyric video on our channel!   [Sabaton]  uwIBQCoNMtw
 # short         Do you feel the magic of enchanting nature and atmospheric metal? #atmosphericmetal #melodicmetal   [Withered Land & Olga Kann]  K1d7p8lQRow
 # short         Vihilija from Minsk: stream our new single "Limbus"! The second glimpse into our upco...   [Vihilija]  flAHjYq4y5Y
+# teaser        DEF/LIGHT - Sthenno Counts the Skulls of Gods (feat. Svitlana Animi as Sthenno the Gorgon) [Teaser]   [DEF⁄LIGHT]  ikeXKTfpyFQ
 # short         Vihilija - Limbus. другi сінгл з новага альбома. Атмасферны пост-блэк з Мінска. Слуха...   [Vihilija]  qmsBZ2jx5kI
 # short         New post-black metal release by Vihilija from Minsk! "Limbus" is the lead single from...   [Vihilija]  42EC8sTmeec
 # short         Suffer to Supper releasing soon   [Eternal Returns]  lU5xkc31FLk
@@ -2162,6 +2202,8 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # short         YOU'VE GOT TO HAVE IT HEAVY! | SOLITARY – Settle Scores The Old Way #Shorts   [Solitary Thrash Metal]  gWL4L5PtwoI
 # short         They told us we sound like Linkin Park. Do you agree? 👇   [Novelty]  5flIDESCLmc
 # annonce       LOVEBITES - Someone's Dream (Live) +Live At Budokan 2026 Announcement [From MADE IN HEAVEN]   [LOVEBITES]  d_0WYrhr_wY
+# short         #metal #deathmetal   [Jumpscare Band Official Page]  inxL_aVamrw
+# short         Merry Christmas from Francis Rossi   [OfficialStatusQuo]  oM5DogqeZDk
 # album complet Walg - VI (Full Album Stream 2026)   [Walg]  _qfZoo3QPuw
 # short         Rage Bait Alert   [Eternal Returns]  -W6dFX-KMbM
 # short         Do you like touching Black Metal? #atmosphericblackmetal #folkmetal #metalband #blackmetalband   [Withered Land & Olga Kann]  PpC4yKMcry4
@@ -2200,6 +2242,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # short         Εσύ ποιος από τους δύο είσαι; 👇   [Novelty]  SOlxvLKLQ0g
 # documentaire  BLIND GUARDIAN - Merry Xmas Everbody | Behind-the-scenes Documentary   [Blind Guardian]  -vggj4rUQ9k
 # short         Leverage – Shooting Star | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  SGyF-7k9DrY
+# short         Buon Natale #metal #deathmetal #napoli   [Jumpscare Band Official Page]  auUcfwsgITQ
 # short         Do you like Atmospheric Black Metal with melodic stuff and clean vocals? #atmosphericblackmetal   [Withered Land & Olga Kann]  iYSjB3WiYrU
 # short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  W9qCNp0l8nM
 # short         Monster riffs are back 🔥 #metal #metalcore #metalmusic #heavymetal #hardrock #shorts   [CREATURE]  gSp8BqKtPp0
@@ -2287,6 +2330,7 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # short         “I Want Out” | Of The Fallen – Synthetic Enslavement #deathcore    #shorts   [Of The Fallen]  Fr4MUsFwUy4
 # short         PARADISE LOST - A track that Greg thinks people will still be playing in ten years time (SHORTS)   [Nuclear Blast Records]  dX_O8t6GqSw
 # short         Turns out our competitive streak extends to virtual reality, too! 😂 Ever tried this? 🎥 Ben Alexis   [Sabaton]  MD6FAuuGKIU
+# short         Francis Rossi 2027 UK Tour   [OfficialStatusQuo]  xV2L0cj8zWk
 # short         Новы крок Vihilija да альбома Liber Heretica I: Limbus. Слухайце другi сінгл «Limbus»...   [Vihilija]  Ow4QSjpJWyA
 # short         Till soberness do us part tour is announced   [Hangover in Minsk]  2obZDmvipt4
 # short         Leverage – Moon of Madness | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  1g_EdcUdpfM
@@ -2317,46 +2361,3 @@ I_ajerfPwDs |  | This is what touring with Dirty Heads looks like #tourlife |
 # short         ON THE GUILLOTINE #metal #metalcore #metalfans #metalmusic #rock #deathcore #headbamger #heavymetal   [Surefire]  60zIQ6eR7pM
 # album complet Partyzan - Straight to a New Era (Full Album)   [Atmospheric Black Metal Albums]  j1eZl2tz4WY
 # short         Leverage – Superstition | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  qVoVVypNE4A
-# short         “Legends (Deluxe)” drops on March 5 featuring new music. ⚔️ Pre-save or pre-order your copy today!   [Sabaton]  iqW9OKLqU9g
-# short         Слухайце новы трэк «Limbus» ад Vihilija! другi сінгл да альбома Liber Heretica I: Lim...   [Vihilija]  13r0O-ZxrMw
-# short         Any fans of Epic Black Metal with keys? #blackmetal #atmosphericblackmetal #symphonicblackmetal   [Withered Land & Olga Kann]  3SrBpK9kxiY
-# short         Tears of joy. Because metal is BACK 😭 #metal #shorts #metalcore #heavymetal #hardrock #alternative   [CREATURE]  9UJVSGwKA_o
-# short         'The Crimson Seal' is out on all streaming platforms! #melodicmetalcore #wrecklessshadow #metal   [Wreckless Shadow Official]  BGrKDdTrWaA
-# short         Новый сингл «Limbus» от Vihilija уже в сети! второй трек к выходу альбома Liber Heret...   [Vihilija]  IWdcMcSnibk
-# short         "A Quiet Death in the Dark" streaming on Spotify and all music platforms #metal   [Sparrows Metal]  gowypYsCD1U
-# coulisses     Gallows Humor (Behind the Scenes)   [HardHanded]  g3XWr684_ko
-# short         This twisted game… #metal #metalcore #hardrock #rock #livemetal   [detainedband]  rSIinV4-KlI
-# short         SORRY FOR THE MESS "CONDEMNED" OUT NOW!   [SLAM WORLDWIDE]  xztJfz9S4is
-# short         back to Thrash 88'   [Ritual Servant]  EWHsVAJu9AE
-# short         Detroit. April 16. Masonic Temple Theatre. With @tdwpband and @156silence. #shorts   [THEPLOTINYOU]  -WEzk3qRm3E
-# short         2027 GRAMMYs® Best Metal Performance Nominee: 'End of You' - Poppy, Amy Lee, & Courtney LaPlante🖤   [SUMERIAN]  nybVHOARB7A
-# short         #metal #drums   [Sparrows Metal]  5tHxZiSnwxo
-# short         Galaa on the Morin Khuur!   [The HU]  Cfh-PlsI0lI
-# short         New Skagos Album 'Stricken' Out Now #blackmetal #atmosphericblackmetal   [Clawhammer PR]  VkiK4XmJmL4
-# short         Christmas Caroling: Deathcore Edition   [Of The Fallen]  GR9jZRT-N-g
-# short         METATRONE - Fuori Dal Tempio #powermetal #christianmetal #youtubeshorts #shorts   [ROCKSHOTS Records]  rUEnxUpvO40
-# short         The revolution of Santa's helpers begins. They cannot be held against their will at the North Pole-   [GWAR]  kpbFXgkdHIc
-# short         💀 # #bass #metal   [PlasticSkin]  qH3p_Euvrw4
-# short         Mastic Scum - D-Termination video out now!   [The Circle Pit]  oX_ryb9yATc
-# short         THIS IS HOW YOU MAKE THRASH ANTHEMIC! | SOLITARY – Settle Scores The Old Way #Shorts   [Solitary Thrash Metal]  XtOsCW1TY58
-# short         A little Black ocean moment 5RAND - #metal   [5RAND Metal Band]  vYWb9Sjl3EY
-# short         Rate this breakdown 1–10 💀 Remorse   [Novelty]  DKVvYjxCrDw
-# short         Dymna Lotva - Zory   [Dymna Lotva]  KpP9KSY1Tm8
-# short         December 21, 2026   [starsetonline]  mcxLo20hxpk
-# short         The real way to do a LIVE SESSION  #metal  #deathmetal #metalmusic   [INDICIBLE]  zvUIrA5WT1I
-# short         What is this song about?   [RedMotion]  f0Rbvacr5dc
-# short         KING SANTA 🙌 🔥   [KING SATAN OFFICIAL]  IPHWs9nrVdc
-# short         Recap of the European tour with Eluveitie and Wolfheart!🤘🏻🎥Radka Klein   [PAIN]  XHp9uqybX7A
-# short         Мы Vihilija з Мінска. «Limbus» - другi сінгл з нашага новага альбома. Спасылка ў проф...   [Vihilija]  N0LdcLvsalc
-# album complet Häxäwärk - Release Khaos (Full Album Premiere)   [Black Metal Promotion]  5PpDRbFlguc
-# short         Bringing the flames 🔥   [Behemoth]  QdrX9S3jyb8
-# short         @Blacktoothed - 'DEAD ENDS MEET' OUT NOW! 🖤   [Arising Empire]  mGOQfysx8Ps
-# short         ENCASED IN FLESH "GLASS TEETH" OUT NOW!   [SLAM WORLDWIDE]  GlYbW028CtA
-# short         Salma Hayek Pinault talks with Beth de Araújo about shooting a movie with 3-year-old Bailee Madison.   [SUMERIAN]  BzraCQlAuE0
-# short         The Duet Zoe & Elina (Out 2027)   [LeavesEyesOfficial]  KN9gbaVqoxs
-# short         Brian Slagel on Revocation   [Revocation]  sJlgoY1Fqjs
-# short         Hangover in Minsk - Drunk&beautiful   [Hangover in Minsk]  b83fVuxHWAg
-# short         Have you mastered the lyrics to “Christmas Truce” yet, metalheads? Give us a 🤘 if you have!   [Sabaton]  njp-fPKV6XM
-# short         Would you follow the huldra through the waterfall? | ISVIDD #Shorts   [Isvidd]  BuomfEKYHwU
-# short         Vihilija - Limbus! Новы сінгл і другi крок да альбома Liber Heretica I: Limbus ужо на...   [Vihilija]  bM99OQUi4HU
-# short         Petter Meets the Ghost of Christmas Present! 🎸 (Day 21/25)   [Majestica]  KMlTJrpNvm8
