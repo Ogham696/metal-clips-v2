@@ -1656,7 +1656,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # AURI (9 vidéos) :
 #    3540427108  United Kingdom  Black Metal  [Active, N/A]
 
-## Vidéos confirmées par chanson : 33095
+## Vidéos confirmées par chanson : 33096
 
 ## Groupes introuvables sur Metal Archives (13065) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Northlane (188 vidéos)
@@ -2060,7 +2060,8 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # GHOST IRIS (19 vidéos)
 # The Gloom In The Corner (19 vidéos)
 
-## Vidéos ignorées automatiquement (108175) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (108176) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# album complet Cwield - The Spectral Veil (Full Album)   [Atmospheric Black Metal Albums]  ej_N-stn6cA
 # short         Aeon Will Fall Solo   [Eternal Returns]  gvj_piV1rkY
 # short         HOLLOW GOD "0010110" OUT NOW!   [SLAM WORLDWIDE]  jmZGUmsWrsk
 # direct        Twitch Q&A with LOTL - Dec 30th 2026   [Lord Of The Lost]  EG68R8TOVho
@@ -2362,4 +2363,3 @@ This is MY M   [DUST↯BOLT ]  7Pd8vmAzrG0
 # short         James LoMenzo performs “Let There Be Shred” GRAMMY® Nominated for Best Metal Performance.   [Megadeth]  131GbG4iXy0
 # short         dj, turn it up #metalcore #alternativemetal #metalplaylist   [Sanctify Her]  bxpvtc07M8U
 # short         Athens went off for this one 🖤 Novelty live   [Novelty]  WK6WC9O3XgM
-# short         Galaa brings the sound of horses into the studio with the Morin Khuur! 🐎   [The HU]  6HvV2fCip-Y
