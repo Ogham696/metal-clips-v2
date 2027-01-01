@@ -1,7 +1,9 @@
 # À vérifier. Recopie les lignes utiles dans input/corrections.txt en les complétant, puis relance update_all.
 # (les lignes commençant par # sont des informations)
 
-## Titres que je n'ai pas su lire (3009)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+## Titres que je n'ai pas su lire (3010)  ->  VIDEO | Groupe | Titre | ID Metal Archives (facultatif)
+# Ashes Into the Woodlands (Live Studio Performance)   [Black Metal Promotion]
+qSl90oQv4Dc |  | Ashes Into the Woodlands |
 # Naturmacht Compilation 2026   [NATURMACHT]
 2mn2uAeXCb0 |  | Naturmacht Compilation 2026 |
 # 🤍   [Never Obey Again]
@@ -600,10 +602,8 @@ Vx_7PffqEC4 |  | Wretched signs to Metal Blade Records |
 ny63BC_FgPU |  | KISSIN' BLACK Veleno 2023 |
 # MARC HUDSON -「ASTRALIVE」(Official Video) | Napalm Records   [Napalm Records]
 gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
-# XV YEARS OF BREAKDOWNS   [Slaughtered]
-9kGiPYJKFBw |  | XV YEARS OF BREAKDOWNS |
 
-## À confirmer (25414 vidéos, 12314 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25418 vidéos, 12315 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -1658,7 +1658,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 
 ## Vidéos confirmées par chanson : 33096
 
-## Groupes introuvables sur Metal Archives (13065) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (13070) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Northlane (188 vidéos)
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
@@ -1674,7 +1674,6 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # Carlisle Jones (80 vidéos)
 # Can't Swim (79 vidéos)
 # The Story So Far (79 vidéos)
-# PUNISHABLE ACT (78 vidéos)
 # Thornhill (77 vidéos)
 # The Word Alive (76 vidéos)
 # Holding Absence (74 vidéos)
@@ -1689,6 +1688,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # Eidola (66 vidéos)
 # FOR THE FALLEN DREAMS (66 vidéos)
 # Void Of Vision (65 vidéos)
+# PUNISHABLE ACT (65 vidéos)
 # Like Moths To Flames (63 vidéos)
 # As It Is (63 vidéos)
 # The Color Morale (63 vidéos)
@@ -1725,6 +1725,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # Eva Under Fire (48 vidéos)
 # OF VIRTUE (48 vidéos)
 # Just Friends (48 vidéos)
+# Slowly Slowly (48 vidéos)
 # Night Riots (48 vidéos)
 # Slimeball Mk (47 vidéos)
 # Handguns (47 vidéos)
@@ -2058,10 +2059,73 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # THROATCUT. (19 vidéos)
 # PSYCHOPUNCH (19 vidéos)
 # GHOST IRIS (19 vidéos)
-# The Gloom In The Corner (19 vidéos)
 
-## Vidéos ignorées automatiquement (108176) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (108242) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         All Seeing Eye live • Leverage | Helsinki 15.1. & Turku 16.1.2027   [LeverageOFFICIAL]  qGdcrmLrhMM
+# short         OVERTHROWER "SUFFER IN PAIN" OUT NOW!   [SLAM WORLDWIDE]  rNZy7mQzGvU
+# short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  x5uxCAFkAL4
+# album complet Celtic Frost - To Mega Therion (1985) [Full Album]   [Black Death Metal Plague]  1mFnbRF-lpo
+# short         SEEDS OF TYRANNY — ГОНЧЕ ПСЫ / HOUNDS | THE HUNT IS ON! 🐕 #shorts  #metal #blackmetal   [Seeds of Tyranny]  NTX6M_s8Htg
+# short         2027 The Year of the Goat is approaching, and the descent is only starting to reveal itself...   [ANZV]  ouGq6HbS7-4
+# short         What chord would you play for this shade of blue? | ISVIDD #Shorts   [Isvidd]  jkSXnmmJhKg
+# short         Happy New Years from us!! So much to look forward to next year! #withintemptation #happynewyears   [Within Temptation]  tgdZ2r6UhuU
+# album complet The Cold Blood of Satan - Pure Forest (Full Album)   [Atmospheric Black Metal Albums]  PO5ckggF36w
+# short         Kanonenfieber - Der Maulwurf   [Kanonenfieber]  CgUWQiqpYoc
+# short         Зацените «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretica I: ...   [Vihilija]  9CJ7gJ2Y-Yw
+# short         TEMPLE OF ELLORA "MOURNING RAIN" OUT NOW!   [SLAM WORLDWIDE]  OFe6b-9Q1xQ
+# short         #metal #napoli #deathmetal   [Jumpscare Band Official Page]  CpdRBpW_buc
+# short         When someone asks, why don't you have a drummer   [Eternal Returns]  Q04iNIE2Ypo
+# short         Mascot Records would like to wish everyone a very happy and LOUD 2027! 🥳🎉🍾🎊🤘   [Mascot Records]  aGKbzn49Cg8
+# short         Happy New Year! 🥳   [The HU]  Qjb99GopIRo
+# short         last post of 2026 🤝   [ESCUELA GRIND]  fpFYyipiSl0
+# short         I feel myself caving in… #metal #metalcore #hardrock #rock   [detainedband]  ndKFv0sKRts
+# short         DORO with Band Happy New Year   [DOROSCHANNEL]  v7cKn7qRUoo
+# short         Happy New Year! Crude Mutants!    [kamikaze Zombie]  p5rNDssEC08
+# short         Tell us where you were the first time you heard Forgotten. #shorts   [THEPLOTINYOU]  DBPO_h2Phe4
+# short         WINTER DROP // ENDS JANUARY 8. Meet & Greets for our upcoming US tour with As I Lay Dying are LIVE.   [IMMORTAL DISFIGUREMENT]  FBVKpDV2AZU
+# short         Happy 2027   [HorsemanOfficial]  -NtDLgF89BA
+# short         3 bands one riff💀   [PlasticSkin]  zSNgBWagqiQ
+# short         Heavy New Year 2027   [LeavesEyesOfficial]  Ow8iHblCAxI
+# short         Heavy New Year 2027   [AtrocityOfficial]  6wEjOlW3MuE
+# short         The crowd was electric ⚡️🦂   [Scorpions]  nW_qU6F7zjc
+# short         WHAT MAKES YOU TURN THE VOLUME UP? | Solitary – Keep Your Enemies Closer #Shorts   [Solitary Thrash Metal]  1KHw5ovumzA
+# short         Dreamer's Autogenesis Out Now  #metal #progressivemetal #progressivedeathmetal   [Clawhammer PR]  0Awuk8479Tg
+# short         how heavy do you like your metal?   [The Circle Pit]  f0OPAFFKuv0
+# short         The Poisoned Ascendancy Tour (Live in Manchester January 2025) Full performance available now!🤘   [Trivium]  vnycoRoC0sM
+# short         2026 was HUGE! Let’s make 2027 even bigger! 🔥   [BLOODHUNTER]  IYSj_5Eu4nE
+# short         2026 sounded pretty damn good. Thanks to everyone who rocked with us 🤘   [Better Noise Music]  bjz3kHBzCw4
+# short         We are Vihilija from Minsk. "Limbus" is waiting for you via the link in bio! second s...   [Vihilija]  _LhP2UFYQ0M
+# short         2026 sounded like this | Of The Fallen.    #deathcore   [Of The Fallen]  LFn8leeSUoI
+# short         Leverage – Shooting Star | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  pfF6c5GmmZI
+# short         Thank you for listening in 2026!   [Gus G]  TaYgRJJlTQ8
+# short         Thank you for an amazing year!🖤 Check out the full recap video on our channel!   [SUMERIAN]  syEm5az47gI
+# short         EAST OV EDEN "BAIRN" OUT NOW!   [SLAM WORLDWIDE]  YIh1pBTrLRs
+# short         Happy New Year! 🎄 See you in 2027! 🤘🏻   [PAIN]  oeRTKlVhiac
+# short         Kanonenfieber - Dicke Bertha   [Kanonenfieber]  5hn3HfzWK2c
+# short         #thenightflightorchestra   [The Night Flight Orchestra]  zE-QOg2l1nY
+# short         YOU ARE THE FOOL WHO GETS FOOLED EVERY YEAR. YOUR OVERLORDS SHALL DOMINATE 2027.   [GWAR]  hC5UyslzE5E
+# short         Happy New Year! Thanks for your support this year for Withered Land 🎶 #blackmetal #metalband #metal   [Withered Land & Olga Kann]  OCh5Rj070fE
+# short         Vihilija - "Limbus" is out now! Lead single from our upcoming album Liber Heretica I:...   [Vihilija]  EpcOm1_qWcE
+# short         HAPPY NEW YEAR! EU / UK TOUR STARTS IN JUST 27 DAYS! SEE YOU THERE IN 2027!   [darkesthourdudes]  Y9B950oitT4
+# album complet Sepultura - Beneath the Remainss (1989) [Full Album]   [Black Death Metal Plague]  6zKI4LK_ihE
+# short         Happy birthday to Marc Lopes of Let Us Prey #LetUsPrey #DarkMetal #TechThrash #PowerThrash   [M-Theory Audio]  5NFIVHuTE64
+# short         Happy NY everyone! See you in 2027 👑   [Crownshift Official]  FuQPRWoBj1Y
+# album complet BLUTGOTT - Balgeroth - Die Schlacht um Knochenheim Teil 1 (Full Album, Full Video 2026)   [BLUTGOTT (Debauchery, Blood God, Balgeroth)]  KTYcgaJiyas
+# short         I went seven years without touching an instrument | ISVIDD #Shorts   [Isvidd]  5g_8NU91neI
+# short         Kanonenfieber - Panzerhenker   [Kanonenfieber]  9_dpFwjygJI
+# short         Thank you for being an inseparable part of our year 💜 #Shorts   [Etterna]  kr67uuMFqJM
 # album complet Cwield - The Spectral Veil (Full Album)   [Atmospheric Black Metal Albums]  ej_N-stn6cA
+# short         🏆 BEST-SELLING OUTFIT OF 2026! 🏆Got any of these items? If not, visit store.sabaton.net 😉   [Sabaton]  I3o5hEEZkJ0
+# short         HAPPY NEW YEAR! DISGRACE YOURSELF!   [King Parrot]  Ff-EEuHMnBM
+# short         Leverage – Dreamworld | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  zw63X9igjIg
+# short         Let me show you my Atmospheric Black Metal. Do you like it? #atmosphericblackmetal #blackmetal   [Withered Land & Olga Kann]  CA7QI2LfXK4
+# short         To 2027! Are you ready to party tonight? 🥂🔮   [Avaland Official]  ua3lnqh5Ti0
+# short         What was your favorite part of the year? 💜 #Shorts   [Etterna]  3GzThGwi3Q0
+# short         What was your favourite concert of the year? 👇 #Shorts   [Etterna]  lO51UkM2Zmg
+# short         If you fell, someone picked you up 💜 That's the whole reason we love this scene. #Shorts   [Etterna]  M7bzyYYIdVc
+# short         Who were you singing next to? Tag them 💜 #Shorts   [Etterna]  64Y6h8j3jQw
+# short         Vihilija - Limbus. другi сінгл з новага альбома. Атмасферны пост-блэк з Мінска. Слуха...   [Vihilija]  zmHw0Z681Tc
+# coulisses     «Making of» del videoclip Overload   [DIABOLIKA ]  -wdsjPK50YI
 # short         Aeon Will Fall Solo   [Eternal Returns]  gvj_piV1rkY
 # short         HOLLOW GOD "0010110" OUT NOW!   [SLAM WORLDWIDE]  jmZGUmsWrsk
 # direct        Twitch Q&A with LOTL - Dec 30th 2026   [Lord Of The Lost]  EG68R8TOVho
@@ -2087,6 +2151,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # short         Witch dance at Prophecy fest   [Dymna Lotva]  Pl-4p6LvaNw
 # short         Numidian Killing Machine's The Sermon of Agurzil Out Now  #metal #blackmetal  #thrashmetal   [Clawhammer PR]  UMaQxWMPLlw
 # short         Tu rêves de Soleil   [Hell Gate]  IdpvCZj_6O8
+# short         MYRR - For a Ghost - One Take Vocal Performance (Chorus) #metalvocals #vocalist #deathmetal #vocals   [MYRR]  0zJ3C7bs47I
 # short         Preparation for January tour with @PolishMetalAlliance  #rehearsal #heavymetal   [AQUILLA]  JOlDslsUhXM
 # short         Thank you, power metal fans, for another year of music, energy and unforgettable memories. 🤘   [Stratovarius Official]  M8wAdHqV0vA
 # short         What’s your favorite song off the new Bitter Breath EP ‘The Ache of Absorbing’ ?🔥   [SUMERIAN]  vo1H43viGts
@@ -2131,6 +2196,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # short         BRACE HIT 10K! Thank you all so much!   [HAVIC]  CMFqSKXuEGI
 # short         Introducing Demonseed SouthSide #metal  #thrashmetal   [Clawhammer PR]  KG8-pm-tE8w
 # short         SUPERNOVA is yours next week! Pre-order now at sumerianrecords.com 💫💙   [SUMERIAN]  7Ky73PIi33k
+# short         💀 #bass #metal   [PlasticSkin]  _WqksOlYHmI
 # short         Most underrated Metal Album 🤘   [The Circle Pit]  AW29D-otpuQ
 # short         Lucky us to have Teemu shredding on this GRAMMY® Nominated track 🎸   [Megadeth]  TtGyA7rNHS4
 # short         Kanonenfieber - Der Maulwurf   [Kanonenfieber]  aMvQc3EIc8Q
@@ -2297,69 +2363,3 @@ This is MY M   [DUST↯BOLT ]  7Pd8vmAzrG0
 # short         A second sky for the dead | ISVIDD #Shorts   [Isvidd]  oDb8PfSsI0A
 # short         Which of these songs is your favourite? 🧐   [Sabaton]  tXC3m1uOhbM
 # short         Vihilija из Минска: слушайте «Limbus»! второй сингл с альбома Liber Heretica I: Limbu...   [Vihilija]  DWQK8Ydipss
-# short         A little message from us for the upcoming holidays! We wish you all the best 🖤 #withintemptation   [Within Temptation]  yNzUOsTgFEY
-# short         Merry Christmas from everyone at Mascot Records! 🎄🎅   [Mascot Records]  2pPb5Q9KuPM
-# short         ’A Christmas Has Come’ - What Day Is It Today? 🎄(Day 25/25)   [Majestica]  mMGud6jcr_c
-# short         Metal Riffing Mastery   [Victor Smolski]  tvB7_bcUI78
-# short         YOU'VE GOT TO HAVE IT HEAVY! | SOLITARY – Settle Scores The Old Way #Shorts   [Solitary Thrash Metal]  gWL4L5PtwoI
-# short         They told us we sound like Linkin Park. Do you agree? 👇   [Novelty]  5flIDESCLmc
-# annonce       LOVEBITES - Someone's Dream (Live) +Live At Budokan 2026 Announcement [From MADE IN HEAVEN]   [LOVEBITES]  d_0WYrhr_wY
-# short         #metal #deathmetal   [Jumpscare Band Official Page]  inxL_aVamrw
-# short         Merry Christmas from Francis Rossi   [OfficialStatusQuo]  oM5DogqeZDk
-# album complet Walg - VI (Full Album Stream 2026)   [Walg]  _qfZoo3QPuw
-# short         Rage Bait Alert   [Eternal Returns]  -W6dFX-KMbM
-# short         Do you like touching Black Metal? #atmosphericblackmetal #folkmetal #metalband #blackmetalband   [Withered Land & Olga Kann]  PpC4yKMcry4
-# short         New single "Limbus" by Vihilija! The second track leading up to our upcoming album Li...   [Vihilija]  OwJhgDYLmRk
-# short         SEEDS OF TYRANNY — HOUNDS | PRE-SAVE NOW! 🐕   [Seeds of Tyranny]  5WvykN5vHeY
-# short         #atmosphericblackmetal #postblackmetal #melodicblackmetal #blackgaze #blackmetal   [Falling Into The Ocean]  Sg4ICSmYbFA
-# short         DORO Band Merry Christmas   [DOROSCHANNEL]  BPgw7EfToKA
-# short         Merry Christmas 🎄🎸 Carol of the Bells on double-neck guitar.   [Philippe Drouin Obvurt]  kGZboM-4qfw
-# short         Reminder that a Christmas version of Diggy Diggy Hole exists   [Wind Rose]  -heu9XWJSDM
-# short         Our new EP "May the Sky Be the Limit" is out now! #metal #blackmetal #short   [A Somber Funeral ]  BDjAdHCeQ9M
-# short         CONTAGION "MOUTHFUL OF BLOOD" OUT NOW!   [SLAM WORLDWIDE]  Gr41WdaqbII
-# short         Forgotten from our self-titled album. Out now. #shorts   [THEPLOTINYOU]  OOWjtoTiwLk
-# short         Texas Deathcore — Of The Fallen | Counterfeit//Skin. #deathcore #shorts #heavymetal   [Of The Fallen]  o7h-CC4m410
-# short         PESTILENCE: New Album Coming Spring 2027   [Agonia Records]  QMLljn0vrN0
-# direct        The only holiday tradition that matters. Gather around @badreligionband for the Yule Log livestream.   [Epitaph Records]  1OAmsVuGUQY
-# short         💀 #shoegaze #grunge #deftones #sleeptoken   [PlasticSkin]  8nnc3_K14hU
-# short         "Limbus" by Vihilija is live on all platforms! The second single leading up to Liber ...   [Vihilija]  dssBuUKHTlk
-# short         Happy holidays from Eternal Drak #blackmetal  #eternaldrak   [Eternal Drak]  Ov-6OyDwlp8
-# short         Leverage – All Seeing Eye | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  xKhjsGQZRcQ
-# short         STILL THRASHING SINCE 1994! | Solitary – Requiem (Live) #Shorts   [Solitary Thrash Metal]  2lr0HAIY_fQ
-# album complet ANGR - The Darkness of Primordial Nonexistence (Full Album)   [Atmospheric Black Metal Albums]  rIGBStuIQj0
-# short         TRUCKSTOP DICKPILL "COUNT SMEGULA" (FT. SQUELCHING) OUT NOW!   [SLAM WORLDWIDE]  yNFoJdd_U2g
-# short         Rest in peace - Tribute to Deen   [Frontiers Music srl]  gJLQeFwBpE4
-# short         Merry Christmas and Happy Holidays Metalheads 🎅🏻🎄🤘   [Hypocrisy]  q68LLcfDxGs
-# short         Last minute holiday gift: 20% off the first month of The HU Patreon access with code HULIDAY26   [The HU]  w7J3jEsudrw
-# short         Confess - "Reach Out" (YT Shorts)   [Frontiers Music srl]  n3Dw0_tmxw0
-# short         Spending time home for the holidays is a great reminder that nothing ‘Hits Like Home’🖤   [SUMERIAN]  dy0KhVrDoVI
-# short         What does the first snow sound like? | ISVIDD #Shorts   [Isvidd]  4juAenRCSn0
-# short         Vihilija from Minsk: stream our new single "Limbus"! The second glimpse into our upco...   [Vihilija]  8BHgicxchG0
-# short         Thy Despair - Зайка   [Thy Despair]  GkwutDJDWvM
-# short         Merry Christmas! Enjoy the holidays! 🎄🎅 (Day 24/25)   [Majestica]  ixuOTP9zUaY
-# album complet Stormkeep - The Nocturnes of Iswylm (2026) [Full Album]   [Black Death Metal Plague]  j0ZkaF78pMk
-# short         Merry Christmas folks! 🎄🎅🏼   [PAIN]  HbVt2YRt-lI
-# short         "Meine Königin"   [Lord Of The Lost]  EJiQ2bayW3g
-# short         A little message from us to you… Merry Christmas and Happy New Year, metalheads. 🤘   [Sabaton]  MgAsnp30ZVg
-# short         Εσύ ποιος από τους δύο είσαι; 👇   [Novelty]  SOlxvLKLQ0g
-# documentaire  BLIND GUARDIAN - Merry Xmas Everbody | Behind-the-scenes Documentary   [Blind Guardian]  -vggj4rUQ9k
-# short         Leverage – Shooting Star | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  SGyF-7k9DrY
-# short         Buon Natale #metal #deathmetal #napoli   [Jumpscare Band Official Page]  auUcfwsgITQ
-# short         Do you like Atmospheric Black Metal with melodic stuff and clean vocals? #atmosphericblackmetal   [Withered Land & Olga Kann]  iYSjB3WiYrU
-# short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  W9qCNp0l8nM
-# short         Monster riffs are back 🔥 #metal #metalcore #metalmusic #heavymetal #hardrock #shorts   [CREATURE]  gSp8BqKtPp0
-# short         🪳🎄 Well, deck my halls and cut my tree into pieces… look who’s back 😭 #christmascarols #paparoach   [Papa Roach]  KmBP5iWDh-I
-# short         The Plot In You - FEEL NOTHING on Apple Music   [THEPLOTINYOU]  77chpM46xP8
-# short         Metal Riffs vs Me   [The Circle Pit]  YP9w9wb4fCU
-# short         𝐒𝐓𝐑𝐄𝐍𝐆𝐓𝐇 𝐓𝐎 𝐒𝐓𝐑𝐄𝐍𝐆𝐓𝐇 out now #melodicdeathmetal  #deathmetal  #metalmusic  #metalcore  #LeachSweden   [LEACH]  sVCB9hhaPxY
-# short         RAMPAGEREISS "RAMPAGE" OUT NOW!   [SLAM WORLDWIDE]  SjCEs0fG0FM
-# short         2026 is infected and rotten. #blackmetal #metal #shorts #fyp #livemetal   [Aegror]  WfiqQUT_YqM
-# short         We Wish You a Merry Christmas – HEAVY METAL Version 🎅🤘 #Shorts   [Pier Gonella Jam]  JF38Sz7TM3w
-# album complet BLUTGOTT - DEBAUCHERY - Death of the Bloodking (Full Album Full Video 2026)   [BLUTGOTT (Debauchery, Blood God, Balgeroth)]  n8azFsGkqts
-# short         “Fucked with an Anchor” live at Reload Festival 🖕🏻🇩🇪   [Alestorm]  WSxkTX4ilUk
-# short         Nu-metal kids unite   [Pentastone]  AbJSmgPKDRY
-# album complet TORII - Despaire (Full Album Stream)   [Clawhammer PR]  MTUk09OcHNs
-# album complet Silence Oath - Wailing Echoes in the Mist Eternal (Full Album)   [Black Metal Catalog]  uhm0rcZ2-DQ
-# short         James LoMenzo performs “Let There Be Shred” GRAMMY® Nominated for Best Metal Performance.   [Megadeth]  131GbG4iXy0
-# short         dj, turn it up #metalcore #alternativemetal #metalplaylist   [Sanctify Her]  bxpvtc07M8U
-# short         Athens went off for this one 🖤 Novelty live   [Novelty]  WK6WC9O3XgM
