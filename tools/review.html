@@ -34,7 +34,7 @@ button.g{background:transparent;color:var(--fg);border:1px solid var(--line);bor
 const $=(s,e=document)=>e.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let S=null,tab="todo",editing=null,found={};
-const TABS=[["todo","À confirmer"],["nogroup","Sans groupe"],["titles","Titres illisibles"],["decided","Choix manuels"],["inspect","Chercher un groupe"],["extra","Fiches hors Metal Archives"],["channels","Chaînes à vérifier"],["failed","Chaînes en échec"],["merges","Fiches manuelles à fusionner"],["vevo","Chaînes VEVO"],["ignored","Vidéos ignorées"],["profiles","Profils"]];
+const TABS=[["todo","À confirmer"],["nogroup","Sans groupe"],["titles","Titres illisibles"],["decided","Choix manuels"],["inspect","Chercher un groupe"],["extra","Fiches hors Metal Archives"],["channels","Chaînes à vérifier"],["failed","Chaînes en échec"],["merges","Fiches manuelles à fusionner"],["vevo","Chaînes VEVO"],["ignored","Vidéos ignorées"],["profiles","Profils"],["metalstorm","Metalstorm"]];
 function toast(t,bad){const e=$("#toast");e.textContent=t;e.style.display="block";e.style.borderColor=bad?"var(--bad)":"var(--ok)";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",bad?5000:1800)}
 async function post(url,data){const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json","X-MC":"1"},body:JSON.stringify(data)});const j=await r.json();if(!j.ok){toast(j.error||"Erreur",true);throw new Error(j.error)}return j.result}
 async function load(){S=await (await fetch("/api/state")).json();const pr=S.profiles;S.profiles=pr.list;S.pf_countries=pr.countries;S.pf_genres=pr.genres;render()}
@@ -55,6 +55,7 @@ function render(){
   else if(tab=="merges")m.innerHTML=mergesView();
   else if(tab=="vevo")m.innerHTML=vevoView();
   else if(tab=="profiles")m.innerHTML=profilesView();
+  else if(tab=="metalstorm")m.innerHTML=msView();
   else if(tab=="ignored")m.innerHTML=`<p class="mut">Ignorées automatiquement (trailer, interview, Short…). « Garder » remet la vidéo en jeu.</p>`+S.ignored.map(ignCard).join("");
   else m.innerHTML=extraView();
 }
@@ -87,6 +88,44 @@ function pfAddCountry(i){const c=$("#pfc-"+i).value;if(c&&!S.profiles[i].countri
 async function pfSave(i){const p=S.profiles[i];await post("/api/profile_save",{id:p.id,pseudo:p.pseudo,bands:p.bands,styles:p.styles,countries:p.countries});toast("Profil enregistré");load()}
 async function pfDel(i){if(!confirm("Supprimer le profil « "+S.profiles[i].pseudo+" » ?"))return;await post("/api/profile_delete",{id:S.profiles[i].id});load()}
 async function pfNew(){const v=$("#pf-new").value.trim();if(!v)return;await post("/api/profile_save",{pseudo:v,new:true,bands:[],styles:[],countries:[]});toast("Profil créé");load()}
+// ---------- Metalstorm : clips listés là-bas (copier-coller) -> déjà chez nous ? sinon : fiche du groupe + sa chaîne YouTube ----------
+let ms={text:"",rows:null,busy:false};
+const MS_LABEL={present:["✅ déjà dans la base","ok"],filtre:["⚠ présent mais non affiché","warn"],absent:["❌ clip absent (groupe connu)","bad"],inconnu:["❌ groupe inconnu","bad"]};
+function msView(){
+  return `<p class="mut">Colle ici les lignes copiées sur metalstorm.net (page « Featured videos »), ou des lignes « Groupe - Titre | lien YouTube ». Rien n'est envoyé à Metalstorm : on compare seulement avec notre base. Pour un clip absent : colle le lien YouTube du clip, puis ajoute sa chaîne au groupe (ou crée d'abord la fiche du groupe).</p>
+  <textarea id="ms-text" rows="8" style="width:100%" placeholder="1&#9;[Sybreed](…) - [A Future Undone](…)&#9;[2027](…)">${esc(ms.text)}</textarea>
+  <div class="row" style="margin:8px 0"><button class="b" onclick="msRun()">Vérifier dans la base</button> <span class="mut">${ms.busy?"analyse en cours… (lecture de la base, quelques secondes)":""}</span></div>
+  <div id="ms-res">${msRows()}</div>`;
+}
+function msRows(){
+  if(!ms.rows)return "";
+  if(!ms.rows.length)return "<p>Aucune ligne reconnue.</p>";
+  const c={};ms.rows.forEach(r=>c[r.state]=(c[r.state]||0)+1);
+  return `<p><b>${ms.rows.length}</b> clips : ${Object.entries(MS_LABEL).map(([k,[l]])=>c[k]?`${c[k]} ${l}`:"").filter(Boolean).join(" · ")}</p>`+
+    ms.rows.map((r,i)=>msRow(r,i)).join("");
+}
+function msRow(r,i){
+  const [lab]=MS_LABEL[r.state];
+  let body="";
+  if(r.done)body=`<p>✔ ${esc(r.done)}</p>`;
+  else if(r.state=="present")body=`<p class="mut">→ <a href="https://www.youtube.com/watch?v=${esc(r.found.id)}" target="_blank">${esc(r.found.title)}</a></p>`;
+  else if(r.state=="filtre")body=`<p class="mut">Trouvé mais non affiché (${esc(r.found.why)}) : <a href="https://www.youtube.com/watch?v=${esc(r.found.id)}" target="_blank">${esc(r.found.title)}</a></p>`;
+  else{
+    if(r.clips.length)body+=`<p class="mut">Clips déjà là pour ce groupe : ${r.clips.map(x=>esc(x.song)).join(" · ")}</p>`;
+    body+=`<div class="row"><input id="ms-yt-${i}" style="flex:1" placeholder="Lien YouTube du clip (ouvre la page Metalstorm du clip pour le copier)" value="${esc(r.yt||"")}"><button class="g" onclick="msYt(${i})">Analyser le lien</button></div>`;
+    if(r.ytinfo){const y=r.ytinfo;
+      body+=`<div class="cand"><span><b>${esc(y.channel||"chaîne")}</b> ${y.title?`<span class="mut">· ${esc(y.title)} · ${esc(y.published||"")}</span>`:""}<br><span class="mut">${esc(y.channel_url)}</span>${y.known?`<br>ℹ️ ${esc(y.known)}`:""}</span></div>`;
+      body+=r.cands.map(c=>`<div class="cand"><span><b>${esc(c.name)}</b> <span class="mut">${esc(c.country)} · ${esc(c.genre)} · ${esc(c.id)}${c.channels.length?" · chaîne(s) actuelle(s) : "+c.channels.length:" · aucune chaîne"}</span></span><button class="b" onclick="msAttach(${i},'${esc(c.id)}')">Ajouter cette chaîne à ce groupe</button></div>`).join("")+
+        `<div class="row"><button class="g" onclick="msNew(${i})">Créer la fiche du groupe « ${esc(r.band)} » (hors Metal Archives) avec cette chaîne</button></div>`;
+    }else if(!r.cands.length)body+=`<p class="mut">Ce nom n'est pas dans la base : après avoir analysé le lien, tu pourras créer la fiche du groupe.</p>`;
+  }
+  return `<div class="card"><div class="row"><span><b>${esc(r.band)}</b> – ${esc(r.song)} <span class="mut">${esc(r.year||"")}</span></span><span class="tag">${lab}</span></div>${body}</div>`;
+}
+async function msRun(){ms.text=$("#ms-text").value;ms.busy=true;render();try{ms.rows=await post("/api/ms_analyse",{text:ms.text})}catch(e){toast(String(e.message||e))}ms.busy=false;render();$("#ms-text").value=ms.text}
+async function msYt(i){const r=ms.rows[i];r.yt=$("#ms-yt-"+i).value;try{r.ytinfo=await post("/api/ms_yt",{url:r.yt})}catch(e){toast(String(e.message||e));return}render();$("#ms-text").value=ms.text}
+async function msAttach(i,id){const r=ms.rows[i];try{await post("/api/ms_attach",{id,url:r.ytinfo.channel_url,name:r.cands.find(c=>c.id==id).name})}catch(e){toast(String(e.message||e));return}
+  r.done="Chaîne ajoutée à « "+r.cands.find(c=>c.id==id).name+" » : ses clips arriveront au prochain update_all.";toast("Chaîne ajoutée");render();$("#ms-text").value=ms.text}
+function msNew(i){const r=ms.rows[i];window.msPend={url:r.ytinfo.channel_url,name:r.band,row:i};ms.text=$("#ms-text").value;newExtra(r.band)}
 let ng={open:null,vids:[],filter:"",res:"",onlyTodo:false};
 function ngView(){return `<p class="mut">Aucun groupe de ce nom sur Metal Archives (retenté chaque semaine). Clique sur un nom pour voir toutes ses vidéos en grand, puis lie-les à un groupe (autre orthographe) ou crée une fiche à la main. (${S.counts.nogroup} vidéos, ${S.nogroup.length} noms ; les noms marqués « à confirmer » ont des candidats Metal Archives non validés)</p>
   <input id="ngf" placeholder="Filtrer les noms…" style="width:100%;margin-bottom:10px" value="${esc(ng.filter)}" oninput="ng.filter=this.value;ngList()">
@@ -242,7 +281,7 @@ function extraView(){
   if(!citiesAsked&&!window.CITY_INDEX){citiesAsked=true;fetch("/site/cities.json").then(x=>x.json()).then(j=>{window.CITY_INDEX=j;if(tab=="extra")render()}).catch(()=>{})}
   let h=`<p class="mut">Groupes absents de Metal Archives : ils ont leur fiche, leur place sur la carte et leurs jeux, comme les autres. Un identifiant « X-… » est créé automatiquement.${editing&&editing.link_ids?` Les vidéos cochées (${editing.link_ids.length}${editing.link_rest?" + les autres du même nom":""}) seront liées à cette fiche.`:""}</p><button class="b" onclick="newExtra('')">+ Nouveau groupe</button>`;
   if(editing)h+=`<div class="card" style="margin-top:12px"><h3 style="margin-top:0">${editing["ID metal-archives"]?"Modifier "+esc(editing["ID metal-archives"]):"Nouvelle fiche"}</h3><div class="form">`+EX.map((c,j)=>`<label>${EXL[c]}<input id="e${j}" value="${esc(editing[c]||"")}"></label>`).join("")+`</div>
-   <div class="row" style="margin-top:10px"><button class="b" onclick="saveExtra()">Enregistrer</button><button class="g" onclick="editing=null;render()">Annuler</button></div></div>`;
+   <div class="row" style="margin-top:10px"><button class="b" onclick="saveExtra()">Enregistrer</button><button class="g" onclick="window.msPend=null;editing=null;render()">Annuler</button></div></div>`;
   const rows=S.extra.map((r,i)=>[r,i]);
   h+=`<div class="row" style="margin:14px 0 8px;align-items:center"><input id="xq" placeholder="Filtrer (nom, pays, ville, genre…)" value="${esc(xs.q)}" style="width:280px" oninput="xs.q=this.value;xTable()">`+
      Object.entries(XMISS).map(([k,[lab,f]])=>`<span class="tag chip ${xs.miss==k?"on":""}" onclick="xs.miss=xs.miss=='${k}'?'':'${k}';render()">${lab} (${rows.filter(([r])=>f(r)).length})</span>`).join("")+`<span class="mut" id="xcount"></span></div><div class="xt" id="xt"></div>`;
@@ -262,7 +301,7 @@ function xTable(){const el=$("#xt");if(!el)return;
     rows.map(([r,i])=>`<tr>${XC.map(([c])=>cell(r,c)).join("")}<td><button class="g" onclick="editing=S.extra[${i}];render();scrollTo(0,0)">Modifier</button> <button class="g" onclick="delExtra(${i})">Supprimer</button></td></tr>`).join("")+`</tbody></table>`;
   $("#xcount").textContent=`${rows.length} / ${S.extra.length} fiches`}
 function xSort(c){xs.dir=xs.col==c?-xs.dir:1;xs.col=c;xTable()}
-async function saveExtra(){const d={"ID metal-archives":editing["ID metal-archives"],link_key:editing.link_key,link_ids:editing.link_ids,link_skip:editing.link_skip,link_rest:editing.link_rest};EX.forEach((c,j)=>d[c]=$("#e"+j).value);const id=await post("/api/extra",d);toast("Fiche enregistrée ("+id+")");editing=null;load()}
+async function saveExtra(){const d={"ID metal-archives":editing["ID metal-archives"],link_key:editing.link_key,link_ids:editing.link_ids,link_skip:editing.link_skip,link_rest:editing.link_rest};EX.forEach((c,j)=>d[c]=$("#e"+j).value);const id=await post("/api/extra",d);toast("Fiche enregistrée ("+id+")");editing=null;if(window.msPend){const mp=window.msPend;window.msPend=null;try{await post("/api/ms_attach",{id,url:mp.url,name:mp.name});if(ms.rows&&ms.rows[mp.row])ms.rows[mp.row].done="Fiche « "+mp.name+" » créée avec sa chaîne (clips au prochain update_all).";toast("Fiche créée et chaîne ajoutée");tab="metalstorm"}catch(e){toast(String(e.message||e))}}load()}
 async function delExtra(i){if(!confirm("Supprimer cette fiche ?"))return;await post("/api/extra_delete",{id:S.extra[i]["ID metal-archives"]});load()}
 async function doRebuild(){await post("/api/rebuild",{});toast("data/to_review.txt et clips.csv mis à jour");load()}
 load();

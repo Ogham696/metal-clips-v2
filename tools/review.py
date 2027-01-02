@@ -332,6 +332,122 @@ def profile_delete(d):
     return {}
 
 
+# ---------------------------------------------------------------- Metalstorm (clips listés sur metalstorm.net, collés à la main)
+MS_MD = re.compile(r"^\s*\d+\s+\[(?P<band>[^\]]+)\]\([^)]*\)\s+-\s+\[(?P<song>.+?)\]\([^)]*video_id=(?P<vid>\d+)[^)]*\)(?P<rest>.*)$")
+MS_PLAIN = re.compile(r"^\s*(?:\d+[\t .)]+)?(?P<band>[^\t|]+?)\s+-\s+(?P<song>[^\t|]+?)\s*(?:\t.*)?$")
+YT_URL = re.compile(r"https?://(?:www\.|m\.|music\.)?(?:youtube\.com|youtu\.be)/\S+")
+
+
+def yt_video_id(u):
+    m = re.search(r"(?:[?&]v=|youtu\.be/|/shorts/|/embed/|/live/)([\w-]{11})", u or "")
+    return m.group(1) if m else ""
+
+
+def parse_ms(text):
+    """Lignes collées depuis metalstorm.net (liens Markdown) ou « Groupe - Titre [| lien YouTube] » -> [{band, song, year, ms, yt}]."""
+    out, seen = [], set()
+    for line in (text or "").splitlines():
+        if not line.strip() or line[:1] in " \t" or line.lstrip().startswith("["):
+            continue                                    # lignes de style / réalisateur qui suivent une entrée
+        my = YT_URL.search(line)
+        yt = my.group(0) if my else ""
+        m = MS_MD.match(line)
+        if m:
+            year = re.search(r"\[(\d{4})\]", m["rest"])
+            row = {"band": m["band"].strip(), "song": m["song"].strip(), "year": year.group(1) if year else "", "ms": m["vid"], "yt": yt}
+        else:
+            m = None if "](" in line else MS_PLAIN.match(YT_URL.sub("", line).replace("|", "\t"))
+            if not m:
+                continue
+            row = {"band": m["band"].strip(), "song": m["song"].strip(), "year": "", "ms": "", "yt": yt}
+        key = (C.ident.key(row["band"]), C.ident.key(row["song"]))
+        if key[0] and key[1] and key not in seen:
+            seen.add(key)
+            out.append(row)
+    return out
+
+
+def ms_analyse(d):
+    rows = parse_ms(d.get("text"))
+    K = C.ident.key
+    bt = band_table()
+    by_name = {}
+    for b in bt.values():
+        by_name.setdefault(K(b["name"]), []).append(b)
+    recs = C.records()
+    chans = C.load_json(C.BAND_CHANNELS_FILE)
+    res = []
+    for r in rows:
+        bk, sk = K(r["band"]), K(r["song"])
+        cands = by_name.get(bk, [])
+        ids = {c["id"] for c in cands}
+        mine = [x for x in recs if x.get("ma_id") in ids or K(x["band"]) == bk]
+
+        def same(x):
+            t = K(x["song"])
+            return bool(sk) and (t == sk or (len(sk) > 3 and sk in t) or (len(t) > 3 and t in sk) or (len(sk) > 3 and sk in K(x["title"])))
+        hit = [x for x in mine if same(x)]
+        ok = [x for x in hit if x["status"] == "ok"]
+        if ok:
+            state, found = "present", {"id": ok[0]["id"], "title": ok[0]["title"]}
+        elif hit:
+            state, found = "filtre", {"id": hit[0]["id"], "title": hit[0]["title"], "why": hit[0]["status"]}
+        else:
+            state, found = ("absent" if mine or cands else "inconnu"), None
+        row = dict(r, state=state, found=found, cands=[],
+                   clips=[{"id": x["id"], "song": x["song"]} for x in mine if x["status"] == "ok"][:5])
+        for c in cands[:6]:
+            ch = [v.get("url") for k, v in chans.items() if (k == c["id"] or k.startswith(c["id"] + "+")) and v.get("url")]
+            row["cands"].append(dict(c, channels=ch))
+        res.append(row)
+    return res
+
+
+def ms_yt(d):
+    """Lien YouTube d'un clip -> sa chaîne (1 unité de quota) + qui la suit déjà."""
+    import urllib.request
+    import band_channels as B
+    u = clean(d.get("url"))
+    vid = yt_video_id(u)
+    if not vid:
+        cu = B.channel_url(u)
+        if not cu:
+            raise ValueError("lien non reconnu : colle l'adresse d'une vidéo YouTube (ou d'une chaîne)")
+        return {"channel_url": cu, "channel": "", "title": "", "known": ""}
+    key = C.api_key()
+    if not key:
+        raise ValueError("clé YouTube absente (tools/.youtube_key)")
+    with urllib.request.urlopen(f"https://www.googleapis.com/youtube/v3/videos?part=snippet&id={vid}&key={key}", timeout=20) as f:
+        items = json.loads(f.read().decode("utf-8")).get("items") or []
+    if not items:
+        raise ValueError("vidéo introuvable ou privée")
+    sn = items[0]["snippet"]
+    cid = sn.get("channelId", "")
+    known = ""
+    for c in C.load_json(C.CHANNELS_FILE).values():
+        if c.get("id") == cid:
+            known = "chaîne de label déjà suivie : " + (c.get("title") or cid)
+    for k, v in C.load_json(C.BAND_CHANNELS_FILE).items():
+        if v.get("id") == cid:
+            known = f"chaîne déjà suivie pour le groupe « {v.get('name', k)} » (ID {k}, statut {v.get('status', '?')})"
+    return {"channel_url": f"https://www.youtube.com/channel/{cid}", "channel": sn.get("channelTitle", ""), "title": sn.get("title", ""),
+            "published": (sn.get("publishedAt") or "")[:10], "known": known}
+
+
+def ms_attach(d):
+    """Ajoute une chaîne à un groupe en gardant ses chaînes actuelles (le même fichier que « Chaînes à vérifier »)."""
+    bid, url = clean(d.get("id")), clean(d.get("url"))
+    if not bid or not url:
+        raise ValueError("groupe ou chaîne manquant")
+    data = C.load_json(C.BAND_CHANNELS_FILE)
+    mine = sorted(((k, v) for k, v in data.items() if (k == bid or k.startswith(bid + "+")) and v.get("url")),
+                  key=lambda kv: int(kv[0].split("+")[1]) if "+" in kv[0] else 1)
+    urls = [v["url"] for _, v in mine]
+    if url not in urls:
+        urls.append(url)
+    return chan_set({"id": bid, "urls": urls, "name": d.get("name")})
+
+
 # ---------------------------------------------------------------- état affiché
 def state():
     recs = C.records()
@@ -542,7 +658,7 @@ def chan_set(d):
         raise ValueError("adresse non reconnue : " + ", ".join(bad[:3]) + " (attendu : https://www.youtube.com/@nom ou /channel/UC…)")
     if not urls:
         raise ValueError("colle au moins une adresse de chaîne")
-    name = (data.get(bid) or {}).get("name", bid)
+    name = (data.get(bid) or {}).get("name") or clean(d.get("name")) or bid
     f = merge_band.MANUAL_CHANNELS
     first = lambda l: l.split("|")[0].strip()
     lines = [l for l in (f.read_text(encoding="utf-8-sig").splitlines() if f.exists() else [])
@@ -633,7 +749,7 @@ def rebuild(_):
 
 ROUTES = {"/api/video": save_video, "/api/band": save_band, "/api/link": link_videos, "/api/unlink": unlink_videos, "/api/inspect": inspect, "/api/group_videos": group_videos, "/api/extra": save_extra, "/api/extra_delete": delete_extra,
           "/api/search": ma_search, "/api/bchan": decide_channel, "/api/chan_fail": chan_fail, "/api/merge": do_merge, "/api/merge_decide": merge_decide, "/api/vevo_set": vevo_set, "/api/chan_set": chan_set, "/api/vevo_keep": vevo_keep, "/api/rebuild": rebuild,
-          "/api/profile_save": profile_save, "/api/profile_delete": profile_delete, "/api/profile_find": profile_find}
+          "/api/ms_analyse": ms_analyse, "/api/ms_yt": ms_yt, "/api/ms_attach": ms_attach, "/api/profile_save": profile_save, "/api/profile_delete": profile_delete, "/api/profile_find": profile_find}
 
 
 SITE_FILES = {"/site/countries.js": C.DATA.parent / "countries.js", "/site/cities.json": C.DATA / "cities.json"}
