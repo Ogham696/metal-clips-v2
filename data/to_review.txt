@@ -603,7 +603,7 @@ ny63BC_FgPU |  | KISSIN' BLACK Veleno 2023 |
 # MARC HUDSON -「ASTRALIVE」(Official Video) | Napalm Records   [Napalm Records]
 gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 
-## À confirmer (25418 vidéos, 12315 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (25418 vidéos, 12316 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -628,10 +628,10 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    3540354927  Italy  Thrash Metal  [Changed name, 2000-2002, 2002-2005 (as Insane)]
 #    3540317944  Malaysia  Brutal Death Metal  [Changed name, 1998-1999, 2003-? (as In Torment)]
 #    123292  Mexico  Melodic Death Metal  [Active, N/A]
-# Marty Friedman (42 vidéos) :
-#    1682  United States  Progressive Rock/Metal, Shred  [Active, 1987-present]
 # Grayscale (42 vidéos) :
 #    5227  Finland  Gothic Metal  [Split-up, 2000-2004]
+# Marty Friedman (41 vidéos) :
+#    1682  United States  Progressive Rock/Metal, Shred  [Active, 1987-present]
 # Ildjarn (41 vidéos) :
 #    382  Norway  Black Metal/Ambient  [Split-up, 1991-2005]
 # Inglorious (40 vidéos) :
@@ -1656,7 +1656,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # AURI (9 vidéos) :
 #    3540427108  United Kingdom  Black Metal  [Active, N/A]
 
-## Vidéos confirmées par chanson : 33096
+## Vidéos confirmées par chanson : 33097
 
 ## Groupes introuvables sur Metal Archives (13070) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Northlane (188 vidéos)
@@ -2060,12 +2060,25 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # PSYCHOPUNCH (19 vidéos)
 # GHOST IRIS (19 vidéos)
 
-## Vidéos ignorées automatiquement (108242) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (108254) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# short         #metal #drums #drummers   [Sparrows Metal]  FyY24LB01uA
+# short         Explaining media houses what genre we play   [Eternal Returns]  M9d5l6VQhY0
+# short         Happy New Year!   [Pyrexia Official]  FEJOi6NkkPM
+# short         LEGATO Guitar Technique 🔥 Hammer-On & Pull-Off | Pier Gonella #Shorts   [Pier Gonella Jam]  yR5A8rLfXFE
+# short         having my octane debut on new year’s eve feels surreal #octanetestdrive   [Sanctify Her]  rb7YbEybljU
+# short         Left Behind from our self-titled album. Out now. #shorts   [THEPLOTINYOU]  1qpdEqOdHZg
+# short         2 basses no guitars #metal #bass   [PlasticSkin]  m0ZIO4Nah8M
+# short         New year, new Ando San. Brand new album, ‘I Wish You Would’ comes out March 19th🔥 Are you ready??   [SUMERIAN]  iG-tMIFF2NA
+# short         Melodic Black Metal in Pagan Realm. Schreigarm - Oath to the Gods #blackmetal #melodicblackmetal   [Schreigarm]  BQM3ioI4koY
+# short         WOULD YOU LEARN THIS RIFF? | Solitary – Trigger Point Atrocity - Live #Shorts   [Solitary Thrash Metal]  uRm_kyq9690
+# short         Deathcore fans entering 2027  #deathcore #shorts   [Of The Fallen]  yaDxBTiNYEI
+# short         It's Out Now,The Full Length Album "Under A Black Darkness".   [Eradicated Desecration]  bHMYXx7eGvI
+# short         Happy New Year! ☺️🎉   [Aephanemer]  MMqTXzgM6GE
 # short         All Seeing Eye live • Leverage | Helsinki 15.1. & Turku 16.1.2027   [LeverageOFFICIAL]  qGdcrmLrhMM
 # short         OVERTHROWER "SUFFER IN PAIN" OUT NOW!   [SLAM WORLDWIDE]  rNZy7mQzGvU
 # short         Слушайте трек «Limbus» от Vihilija! второй сингл с предстоящего альбома Liber Heretic...   [Vihilija]  x5uxCAFkAL4
 # album complet Celtic Frost - To Mega Therion (1985) [Full Album]   [Black Death Metal Plague]  1mFnbRF-lpo
-# short         SEEDS OF TYRANNY — ГОНЧЕ ПСЫ / HOUNDS | THE HUNT IS ON! 🐕 #shorts  #metal #blackmetal   [Seeds of Tyranny]  NTX6M_s8Htg
+# short         SEEDS OF TYRANNY — ГОНЧИЕ ПСЫ / HOUNDS | THE HUNT IS ON! 🐕 #shorts  #metal #blackmetal   [Seeds of Tyranny]  NTX6M_s8Htg
 # short         2027 The Year of the Goat is approaching, and the descent is only starting to reveal itself...   [ANZV]  ouGq6HbS7-4
 # short         What chord would you play for this shade of blue? | ISVIDD #Shorts   [Isvidd]  jkSXnmmJhKg
 # short         Happy New Years from us!! So much to look forward to next year! #withintemptation #happynewyears   [Within Temptation]  tgdZ2r6UhuU
@@ -2350,16 +2363,3 @@ This is MY M   [DUST↯BOLT ]  7Pd8vmAzrG0
 # short         FRACTURE LOINED "UNIT 731" OUT NOW!   [SLAM WORLDWIDE]  mqfFsF8YHHM
 # short         Tell us where you were the first time you heard Left Behind. #shorts   [THEPLOTINYOU]  iA20-JPWOWY
 # short         💀 #shoegaze #deftones   [PlasticSkin]  jRm4MQ9ZnBY
-# short         Do you like EPIC BLACK METAL with keys? #atmosphericblackmetal #symphonicblackmetal #epicblackmetal   [Withered Land & Olga Kann]  UAKZq_A1a0c
-# short         εσείς το πήρατε η όχι ακόμα; 😏Song: Darkest Days #greekmetal #metalcore #metalmusic #noveltyband   [Novelty]  7OLXKGHK8so
-# short         Vihilija here! "Limbus" is out now - the lead single from Liber Heretica I: Limbus. S...   [Vihilija]  nmTORmWKlDY
-# short         Leverage – Dreamworld | Live at Lutakko, Jyväskylä   [LeverageOFFICIAL]  SqroPEEjdTo
-# short         Merry Christmas and happy holidays! we  love you. thanks for the support. #metal  #merrychristmas   [kamikaze Zombie]  h3T-9HW4dHE
-# short         SCAPHIST "GONER" (FT. ADAM TWO STABS) OUT NOW!   [SLAM WORLDWIDE]  otIXi3rYICE
-# short         Jackal's Backbone - Merry F*cking Christmas    [Jackal's Backbone (RIP) ]  DPH3Aw2badE
-# short         Happy Holidays to The HU Family across the globe!   [The HU]  zdwOPgdsDVg
-# short         Merry Christmas, Avalandians!   [Avaland Official]  mz359jKZV4k
-# album complet Sonneillon - Nunca a Luz Foi o Meu Caminho (2026) [Full Album]   [Black Death Metal Plague]  wymUuj55Ou0
-# short         A second sky for the dead | ISVIDD #Shorts   [Isvidd]  oDb8PfSsI0A
-# short         Which of these songs is your favourite? 🧐   [Sabaton]  tXC3m1uOhbM
-# short         Vihilija из Минска: слушайте «Limbus»! второй сингл с альбома Liber Heretica I: Limbu...   [Vihilija]  DWQK8Ydipss
