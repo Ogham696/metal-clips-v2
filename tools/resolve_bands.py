@@ -41,6 +41,39 @@ RETRY_TODO_DAYS = 30       # « À confirmer » : on revérifie les morceaux au 
 AUTO = ("song", "channel", "manual")   # liens qui comptent comme confirmés
 
 
+# « MISCREATION (CA) » : le code entre parenthèses est le pays ; « Loudness 'HUNGER for MORE' » : le titre est collé au nom du groupe.
+COUNTRY_CODES = {
+    "US": "United States", "USA": "United States", "UK": "United Kingdom", "GB": "United Kingdom", "CA": "Canada", "DE": "Germany",
+    "FR": "France", "BE": "Belgium", "NL": "Netherlands", "SE": "Sweden", "NO": "Norway", "FI": "Finland", "DK": "Denmark",
+    "IS": "Iceland", "IT": "Italy", "ES": "Spain", "PT": "Portugal", "CH": "Switzerland", "AT": "Austria", "PL": "Poland",
+    "CZ": "Czech Republic", "SK": "Slovakia", "HU": "Hungary", "RO": "Romania", "BG": "Bulgaria", "GR": "Greece", "TR": "Turkey",
+    "RU": "Russia", "UA": "Ukraine", "BY": "Belarus", "LT": "Lithuania", "LV": "Latvia", "EE": "Estonia", "SI": "Slovenia",
+    "HR": "Croatia", "RS": "Serbia", "BA": "Bosnia and Herzegovina", "IE": "Ireland", "LU": "Luxembourg", "JP": "Japan",
+    "CN": "China", "KR": "South Korea", "TW": "Taiwan", "HK": "Hong Kong", "SG": "Singapore", "MY": "Malaysia", "ID": "Indonesia",
+    "PH": "Philippines", "TH": "Thailand", "VN": "Vietnam", "IN": "India", "IL": "Israel", "LB": "Lebanon", "AU": "Australia",
+    "NZ": "New Zealand", "MX": "Mexico", "BR": "Brazil", "AR": "Argentina", "CL": "Chile", "CO": "Colombia", "PE": "Peru",
+    "UY": "Uruguay", "VE": "Venezuela", "ZA": "South Africa", "EG": "Egypt", "PR": "Puerto Rico", "CU": "Cuba",
+}
+COUNTRY_NAMES = {v.lower(): v for v in COUNTRY_CODES.values()}
+QUOTED = re.compile(r"^(?P<band>.*?\S)\s+['\"‘“«](?P<song>.{2,})['\"’”»]\s*$")
+PAREN = re.compile(r"^(?P<band>.*?\S)\s*\((?P<what>[^()]{2,25})\)\s*$")
+
+
+def split_band(raw):
+    """-> (nom nettoyé, pays MA ou "", titre trouvé entre guillemets ou "")."""
+    name, country, song = (raw or "").strip(), "", ""
+    m = QUOTED.match(name)
+    if m:
+        name, song = m["band"].strip(), m["song"].strip()
+    m = PAREN.match(name)
+    if m:
+        w = m["what"].strip()
+        c = COUNTRY_CODES.get(w.upper()) if len(w) <= 3 else COUNTRY_NAMES.get(w.lower())
+        if c:
+            name, country = m["band"].strip(), c
+    return name, country, song
+
+
 def days_since(iso):
     try:
         return (dt.date.today() - dt.date.fromisoformat(iso)).days
@@ -215,11 +248,13 @@ def main():
     bcorr = C.parse_corrections()[1]
     pending = {}                        # clé du nom -> [vidéos à vérifier]
     labels = {}
+    hints = {}                          # id de vidéo -> (pays, titre entre guillemets) déduits du nom
     for r in C.records():
         if r["status"] != "ok" or r["ma_id"]:
             continue
-        k = I.key(r["band"])
-        if not k or k in bcorr:
+        clean_name, ctry, qsong = split_band(r["band"])
+        k = I.key(clean_name)
+        if not k or k in bcorr or I.key(r["band"]) in bcorr:
             continue
         lk = links.get(r["id"])
         if lk and lk.get("how") in AUTO:
@@ -229,8 +264,12 @@ def main():
         nm = names.get(k)
         if nm and not nm.get("cands") and days_since(nm.get("checked")) < RETRY_NONE_DAYS:
             continue                     # introuvable, déjà cherché cette semaine
+        if nm and ctry and nm.get("cands") and days_since(nm.get("checked")) < RETRY_NONE_DAYS \
+                and not any(I.key(c.get("country", "")) == I.key(ctry) for c in nm["cands"]):
+            continue                     # aucun groupe de ce nom dans ce pays, déjà cherché cette semaine
         pending.setdefault(k, []).append(r)
-        labels.setdefault(k, r["band"])
+        labels.setdefault(k, clean_name)
+        hints[r["id"]] = (ctry, qsong)
     # les groupes dont la vidéo la plus récente est la plus récente passent d'abord (à égalité : le plus de vidéos)
     newest = {k: max((r["published"] or "") for r in pending[k]) for k in pending}
     todo = sorted(pending, key=lambda k: (newest[k], len(pending[k])), reverse=True)
@@ -281,27 +320,42 @@ def main():
                     streak = 0
                     continue
                 by_id = {c["id"]: c for c in cands}
-                memo, res = {}, {"song": 0, "todo": 0}
+                memo, res, used = {}, {"song": 0, "todo": 0}, {}
                 for r in sorted(vids, key=lambda x: x["published"], reverse=True):
-                    sk = I.key(r["song"])
-                    if sk not in memo:
-                        memo[sk] = song_search(slow, name, r["song"]) & set(by_id)
-                    hits = memo[sk]
+                    ctry, qsong = hints.get(r["id"], ("", ""))
+                    rc = [c for c in cands if I.key(c.get("country", "")) == I.key(ctry)] if ctry else cands
+                    if not rc:                                  # « (CA) » : aucun groupe de ce nom au Canada
+                        counts["none"] += 1
+                        print(f"     {r['band']} : aucun groupe de ce nom en {ctry} sur Metal Archives")
+                        continue
+                    used.update({c["id"]: c for c in rc})
+                    rids = {c["id"] for c in rc}
+                    hits = set()
+                    for sg in [r["song"]] + ([qsong] if qsong and I.key(qsong) != I.key(r["song"]) else []):
+                        sk = I.key(sg)                          # le titre de la vidéo d'abord, puis celui entre guillemets
+                        if sk not in memo:
+                            memo[sk] = song_search(slow, name, sg) & set(by_id)
+                        h = memo[sk] & rids
+                        if len(h) == 1:
+                            hits = h
+                            break
+                        if h and not hits:
+                            hits = h
                     if len(hits) == 1:
                         links[r["id"]] = {"id": next(iter(hits)), "how": "song", "t": C.today()}
                         res["song"] += 1
                     else:
-                        ids = sorted(hits) if hits else [c["id"] for c in cands]
+                        ids = sorted(hits) if hits else [c["id"] for c in rc]
                         rec = {"id": "", "how": "todo", "cands": ids, "t": C.today(),
                                "note": "chanson trouvée chez plusieurs groupes de ce nom" if hits else
-                                       ("chanson non trouvée sur Metal Archives" if len(cands) == 1 else "homonymes, chanson non trouvée")}
+                                       ("chanson non trouvée sur Metal Archives" if len(rc) == 1 else "homonymes, chanson non trouvée")}
                         if not hits:
-                            if len(cands) == 1:
-                                rec["suggest"] = cands[0]["id"]
+                            if len(rc) == 1:
+                                rec["suggest"] = rc[0]["id"]
                             else:
-                                load_details(slow, cands)
+                                load_details(slow, rc)
                                 year = int(r["published"][:4]) if r["published"][:4].isdigit() else None
-                                pick = pick_by_years(cands, [year] if year else [])
+                                pick = pick_by_years(rc, [year] if year else [])
                                 if pick:
                                     rec["suggest"] = pick["id"]
                         links[r["id"]] = rec
@@ -311,7 +365,7 @@ def main():
                         save()
                         since_save = 0
                 if res["todo"]:
-                    load_details(slow, cands)          # les propositions de la revue montrent pays, statut, années
+                    load_details(slow, list(used.values()))          # les propositions de la revue montrent pays, statut, années
                 counts["song"] += res["song"]
                 counts["todo"] += res["todo"]
                 streak = 0
