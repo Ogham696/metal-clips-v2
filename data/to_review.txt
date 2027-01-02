@@ -603,7 +603,7 @@ ny63BC_FgPU |  | KISSIN' BLACK Veleno 2023 |
 # MARC HUDSON -「ASTRALIVE」(Official Video) | Napalm Records   [Napalm Records]
 gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 
-## À confirmer (25418 vidéos, 12316 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
+## À confirmer (26418 vidéos, 12500 groupes) : groupe trouvé sur Metal Archives mais chanson non retrouvée -> interface : python tools/review.py
 # Loathe (56 vidéos) :
 #    3540566611  Argentina  Sludge Metal/Deathcore  [Active, N/A]
 #    3540532424  Australia  Death Metal/Grindcore  [Active, N/A]
@@ -612,6 +612,8 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    3540538803  Sweden  Black Metal  [Active, N/A]
 # Transit (50 vidéos) :
 #    3540457459  Ukraine  Heavy Metal/Hard Rock  [Active, 1986-? (as Транзит), 2016-present]
+# Hellions (49 vidéos) :
+#    45753  Hungary  Melodic Death Metal  [Split-up, 2001-?]
 # Chamber (47 vidéos) :
 #    3540356320  Germany  Black Metal  [Unknown, 2009-?]
 #    3540514895  United States  Stoner/Sludge/Doom Metal  [Unknown, N/A]
@@ -647,6 +649,8 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    3540297148  Costa Rica  Melodic Death Metal/Metalcore  [Split-up, 2004-2013]
 # Gamma Ray (36 vidéos) :
 #    221  Germany  Power/Speed Metal  [Active, 1989-present]
+# LIMBS (36 vidéos) :
+#    3540341111  United States  Death Metal/Grindcore  [Active, 2012-present]
 # Attila (35 vidéos) :
 #    2474  Netherlands  Heavy/Power Metal  [Active, ?-1983 (as Wells Fargo), 1983-present]
 #    13732  United States  Heavy Metal  [Split-up, 1983-1986]
@@ -727,6 +731,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    3540471143  United Kingdom  NWOBHM/Heavy Metal/Hard Rock  [Changed name, 1981-1988, 1988-1993 (as St. Hellier)]
 #    7377  United States  Heavy/Power Metal  [Changed name, 1978-1985, 1985-1988 (as Tension), 2011-present (as Tension)]
 #    3540459513  Poland  Heavy Metal  [Active, 2018-2021 (as Deuce), 2021-present]
+# VEILBURNER (US) (23 vidéos) :
 # A-Z (23 vidéos) :
 #    1325  United Kingdom  NWOBHM/Heavy Metal  [Changed name, 1979-1982, 1982 (as Aurora)]
 # Gormoth (23 vidéos) :
@@ -745,7 +750,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # ELVENKING (23 vidéos) :
 #    387  Italy  Melodic Power/Folk Metal  [Active, 1997-present]
 # After The Burial (23 vidéos) :
-#    101594  United States  Progressive Metalcore/Deathcore/Djent  [Active, 2004-present]
+#    101594  United States  Progressive Metalcore/Deathcore/Djent  [?, ?]
 # BRAINSTORM (23 vidéos) :
 #    9670  Brazil  Progressive Power/Thrash Metal  [Changed name, 1993-2001, 2001-present (as Overmind)]
 #    7021  Bulgaria  Death Metal  [Split-up, 1994-2000, 2000-2001 (as Brainstorm Project)]
@@ -787,6 +792,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    10569  United States  Progressive Metal  [Unknown, ?-2000, 2001-?]
 #    34940  Sweden  Melodic Heavy Metal  [Split-up, 2002-2005]
 #    77788  Germany  Heavy/Power Metal  [Split-up, 1986-?]
+# PAGANIZER (Sweden) (21 vidéos) :
 # ZOMBI (21 vidéos) :
 #    3540530454  Belarus  Thrash Metal  [Unknown, 1986-?]
 # MAYHEM (21 vidéos) :
@@ -830,6 +836,13 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    78107  United States  Technical Death/Thrash Metal  [Active, 2000-2006 (as Cryptic Warning), 2006-present]
 #    3540272650  United Kingdom  Death Metal  [Changed name, 2006-2012, 2012-2013 (as Proskynesis)]
 #    104158  Sweden  Melodic/Atmospheric Death Metal  [Split-up, 1995-1998, 1998-? (as Revokation)]
+# Dream State (20 vidéos) :
+#    59807  Brazil  Power/Speed Metal  [Active, 2000-?, 2017-present]
+#    1788  United States  Progressive Metal  [Split-up, 1989-?]
+#    3540340489  United States  Heavy Metal  [Split-up, N/A]
+# Woes (20 vidéos) :
+#    127676  Japan  Thrash Metal/Crossover  [Split-up, ?-1987]
+#    3540371286  United Kingdom  Black Metal/Crust Punk  [Split-up, 2011-2014]
 # EDEN'S CURSE (20 vidéos) :
 #    102073  United Kingdom  Melodic Heavy/Power Metal/Hard Rock  [Active, 2006-2019, 2021-present]
 # PEELINGFLESH (19 vidéos) :
@@ -893,6 +906,15 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    3540436277  Argentina  Heavy/Thrash Metal  [Active, 1997-present]
 #    3540495654  Canada  Raw Black Metal  [Split-up, 2017-2018]
 #    62417  Lebanon  Black/Death/War Metal  [Split-up, 2004-2006]
+# Vatican (18 vidéos) :
+#    3540258128  Canada  Black 'n' Roll  [Split-up, 2008-2012]
+#    3540467347  Netherlands  Thrash Metal  [Changed name, 1985 (as BMC), 1985, 1985-1987 (as Sepulchral Death), 1987-present (as Usurper)]
+#    118888  United States  Raw Black Metal  [Active, N/A]
+#    3540374565  United States  Blackened Death Metal (early); Symphonic Black Metal (later)  [Active, 2012-present]
+#    38452  United States  Thrash Metal  [Split-up, 2004-?]
+#    49221  United States  Heavy Metal  [Active, 1985-1987, 1988-1992, 1992-1994 (as Marquis de Sade), 2011-present]
+#    3540570680  Germany  Black Metal  [Active, 2025-present]
+#    123675  New Zealand  Thrash/Groove Metal  [Unknown, 2003-?]
 # LORDI (18 vidéos) :
 #    2976  Finland  Heavy Metal/Hard Rock  [Active, 1992-present]
 # Deadlights (18 vidéos) :
@@ -915,6 +937,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    3540533302  Germany  Groove Metal  [Split-up, N/A]
 # COSMOPHOBE (17 vidéos) :
 #    3540475701  United States  Technical/Progressive Death Metal/Deathcore  [Active, 2020-present]
+# FERAL (Sweden) (17 vidéos) :
 # Cold Moon (17 vidéos) :
 #    32296  Italy  Black Metal  [On hold, 2003-present]
 #    3540318860  United Kingdom  Heavy Metal  [Split-up, N/A]
@@ -934,6 +957,10 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # THE AGONIST (17 vidéos) :
 #    102219  Canada  Melodic Death Metal/Metalcore  [Split-up, 2004-2007 (as The Tempest), 2007-2023]
 #    3540563113  Netherlands  Death/Groove/Thrash Metal  [Split-up, 2000-2005 (as No Remorse), 2005-?]
+# Cursed Earth (17 vidéos) :
+#    3540331220  Australia  Groove/Thrash/Nu-Metal  [Split-up, N/A]
+#    3403  Ireland  Technical Thrash Metal  [Split-up, 1988-1995, 2007]
+#    3540529478  United States  Thrash Metal  [Split-up, N/A]
 # Face to Face (17 vidéos) :
 #    3432  France  Heavy Metal  [Active, 1990-1996, 2012-present]
 # ZETRA (16 vidéos) :
@@ -1052,6 +1079,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    3540281294  Portugal  Melodic Death/Groove Metal  [Split-up, 2005-?]
 # Pincer+ (14 vidéos) :
 #    3540567505  United States  Thrash Metal  [Active, 2025-present]
+# IMPERIALIST (US) (14 vidéos) :
 # Volbeat (14 vidéos) :
 #    33323  Denmark  Heavy/Groove Metal/Rock  [Active, 2001-present]
 # Labyrinth (14 vidéos) :
@@ -1102,16 +1130,20 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    3540510605  United Kingdom  Heavy/Doom Metal  [Active, N/A]
 # SAVE US (13 vidéos) :
 #    3540263133  Spain  Melodic Heavy Metal  [Unknown, 2000-2008, 2009-?]
+# REPLICANT (US) (13 vidéos) :
 # MENTAL CRUELTY (13 vidéos) :
 #    3540418825  Germany  Brutal Deathcore (early); Symphonic Blackened Deathcore (later)  [Active, 2014-present]
 #    3540476717  United States  Heavy/Power/Speed Metal  [Active, ?-?, 2025-present]
 # THROWN (13 vidéos) :
 #    77171  Sweden  Black/Doom/Heavy Metal  [Split-up, N/A]
 #    3540471684  United States  Heavy/Doom/Speed Metal  [On hold, ?-2018]
+# DEPRAVITY (Australia) (13 vidéos) :
 # DIMINISH THE GODS (13 vidéos) :
 #    3540401595  Australia  Technical/Melodic Deathcore  [Active, 2012-present]
 # AVATARIUM (13 vidéos) :
 #    3540369803  Sweden  Doom Metal/Rock  [Active, 2013-present]
+# DISKORD (Norway) (13 vidéos) :
+# CRAWL (Sweden) (13 vidéos) :
 # BOREALIS (13 vidéos) :
 #    119861  Austria  Melodic Death Metal  [Split-up, N/A]
 #    3540416530  Belarus  Progressive Metal  [Active, 2005-present]
@@ -1150,6 +1182,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    3540273112  Germany  Southern/Groove Metal  [Active, 2008-present]
 # KISSIN' DYNAMITE (13 vidéos) :
 #    3540258296  Germany  Heavy Metal/Hard Rock  [Active, 2001-2007 (as Blues Kids), 2007-present]
+# DISCHORDIA (US) (12 vidéos) :
 # ENEMY INSIDE (12 vidéos) :
 #    78545  Austria  Melodic Thrash Metal  [Split-up, 1999-?]
 #    3540402720  Bosnia and Herzegovina  Thrash Metal  [Active, 2005-2008, 2014-present]
@@ -1177,6 +1210,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    3540555295  Germany  Symphonic Deathcore  [Active, N/A]
 # Drudkh (12 vidéos) :
 #    9344  Ukraine  Black Metal  [Active, 2002-present]
+# DEVENIAL VERDICT (Finland) (12 vidéos) :
 # LEPROUS (12 vidéos) :
 #    3540280891  Brazil  Thrash/Death Metal  [Unknown, 1987-1993, 2009-?]
 #    106322  Norway  Progressive Metal/Rock  [Active, 2001-present]
@@ -1202,10 +1236,12 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    41614  France  Thrash/Death Metal  [Split-up, 1999-?]
 # ORPHANED LAND (12 vidéos) :
 #    2309  Israel  Doom/Death/Middle Eastern Folk Metal (early); Middle Eastern Folk/Progressive Metal (later)  [Active, 1991-1992 (as Resurrection), 1992-1997, 2001-present]
+# SEPULCHRAL CURSE (Finland) (12 vidéos) :
 # POWERWOLF (12 vidéos) :
 #    34543  Germany  Power Metal  [Active, 2004-present]
 # HATEBREED (12 vidéos) :
 #    3540592722  United States  Hardcore/Metalcore  [Active, 1994-present]
+# LIVE BURIAL (UK) (12 vidéos) :
 # Cruelty (12 vidéos) :
 #    3540395788  Australia  Thrash Metal  [Split-up, 1989-1992]
 #    3540540608  Australia  Avant-garde Black/Death Metal  [Unknown, N/A]
@@ -1359,6 +1395,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 #    3540378712  Germany  Slam/Brutal Death Metal (early); Brutal Deathcore (later)  [Active, 2011-present]
 # Merci (11 vidéos) :
 #    3540589627  France  Epic Black Metal  [Active, 2026-present]
+# WOMBBATH (Sweden) (11 vidéos) :
 # ABYSMAL DAWN (11 vidéos) :
 #    27821  United States  Death Metal  [Active, 2003-present]
 # HORISONT (11 vidéos) :
@@ -1539,6 +1576,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # WARBRINGER (10 vidéos) :
 #    30481  Italy  Epic Heavy Metal  [Changed name, 2003-2011, 2011-present (as Bringer of War)]
 #    53989  United States  Thrash Metal  [Active, 2004 (as Onslaught), 2004-present]
+# HENRY KANE (Sweden) (10 vidéos) :
 # Dying Fetus (10 vidéos) :
 #    45  United States  Brutal Death Metal/Grindcore  [Active, 1991-present]
 # PYOGENESIS (10 vidéos) :
@@ -1571,94 +1609,10 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # Incognito (10 vidéos) :
 #    3540465452  Romania  Heavy Metal  [Active, 1991-present]
 #    3540514920  Croatia  Groove Metal  [Active, 2004-present]
-# LOST SOCIETY (10 vidéos) :
-#    48751  Canada  Thrash Metal  [Split-up, 1989-?]
-#    3540341228  Finland  Thrash Metal (early); Groove/Nu-Metal/Metalcore (later)  [Active, 2010-present]
-# DEVIL INSIDE (10 vidéos) :
-#    83087  Spain  Thrash/Death Metal  [Split-up, 2005-2012]
-#    3540296165  France  Heavy/Thrash Metal  [Split-up, 2003-2010]
-# 3 INCHES OF BLOOD (10 vidéos) :
-#    8571  Canada  Power/Heavy Metal  [Active, 1999-2015, 2023-present]
-# Sylvania (9 vidéos) :
-#    3540260315  Spain  Power Metal  [Active, 2006-present]
-# Gregorian (9 vidéos) :
-#    3540297075  United States  Death Metal/Grindcore  [Unknown, N/A]
-# BLOODLETTING PRINCE (9 vidéos) :
-#    3540510832  Italy  Symphonic Deathcore  [Active, 2021-present]
-# ALLOCER (9 vidéos) :
-#    3540527178  Australia  Melodic Death Metal/Deathcore  [Active, N/A]
-#    3540501995  Canada  Black Metal  [Active, 2020-present]
-#    3540412482  United States  Black/Thrash Metal  [Changed name, 2016-2018, 2018-2019 (as Purgatorial Blue Flame)]
-# Vendetta FM (9 vidéos) :
-#    3540566566  Spain  Thrash/Groove Metal, Nu-Metal  [Active, 2007-present]
-# CEREMONY (9 vidéos) :
-#    3540280222  Australia  Raw Black Metal  [Active, 2009-present]
-#    36948  Denmark  Death Metal  [Split-up, 1990-?]
-#    3540369964  Greece  Black Metal  [Changed name, 1992-1993, 1993-1998 (as Darkest Oath), 2006-present (as Darkest Oath)]
-#    4389  Netherlands  Death Metal  [Active, 1989-1995, 2015-present]
-#    89466  Switzerland  Death Metal  [Changed name, 1992-1993, 1993-1999 (as Cranium), 1999-2004 (as The Cranium)]
-#    38171  United States  Black Metal  [Split-up, 1991-1994]
-#    4847  United States  Death/Thrash Metal  [Changed name, 1990-1993, 1993-? (as Internecine)]
-# ART OF ATTRITION (9 vidéos) :
-#    3540511654  Canada  Technical Deathcore  [Active, 2019-present]
-# MAVERICK (9 vidéos) :
-#    3540402849  Brazil  Groove/Thrash Metal/Metalcore  [Active, 2011-present]
-#    21635  Japan  Heavy Metal  [Active, 1988-1992 (as Warhell), 1992-present]
-#    3540399318  Korea, South  Power/Heavy Metal  [Active, 2015-present]
-#    114544  United Kingdom  Heavy Metal/Hard Rock  [Split-up, 1990-?]
-#    38537  Italy  Heavy Metal  [Unknown, 2001-?]
-# Grieved (9 vidéos) :
-#    3540367619  United States  Black Metal  [Split-up, 2010-2013]
-# INFESTATION (9 vidéos) :
-#    3540555766  Colombia  Thrash Metal  [Active, 2006-present]
-#    3540529443  Germany  Thrash Metal  [Active, 2021-present]
-#    3540477132  India  Death Metal  [Active, 2016-present]
-#    3540388575  Lithuania  Slam/Brutal Death Metal/Goregrind  [Active, 2014-present]
-#    89948  Mexico  Death Metal  [Active, 1989-1992 (as Descurtizer), 1992-?, 2011-?, 2014-2015, 2014-present]
-#    3540421784  Poland  Thrash/Death Metal  [Active, 2013-? (as Metal of Honor), ?-present]
-#    38243  Sweden  Death Metal  [Split-up, 1990]
-#    8784  United Kingdom  Death Metal  [Unknown, 1996-?]
-#    29146  United States  Death Metal  [Split-up, N/A]
-#    30434  United States  Death Metal  [Split-up, N/A]
-#    3540260818  United States  Death/Thrash Metal  [Split-up, ?-1992]
-#    3540492621  United States  Death Metal/Grindcore  [Split-up, N/A]
-#    56448  United States  Death Metal  [Split-up, 1990-?]
-#    3540332577  Mexico  Death Metal  [Split-up, 1989-?]
-# TESTAMENT (9 vidéos) :
-#    3540520394  Czechia  Heavy/Groove Metal/RAC  [Split-up, 2002]
-#    3540491119  United Kingdom  Heavy Metal  [Split-up, 1982-1987]
-#    70  United States  Thrash Metal  [Active, 1983-1987 (as Legacy), 1987-present]
-# INSECT INSIDE (9 vidéos) :
-#    3540457209  Russia  Slam/Brutal Death Metal/Deathcore  [Active, 2017-present]
-# SENTENCIA (9 vidéos) :
-#    114783  Argentina  Thrash Metal  [Split-up, 1986-2001]
-#    3540259266  Argentina  Thrash Metal  [Split-up, 1992-?]
-#    3540373119  Argentina  Heavy Metal  [Unknown, 2009-?]
-#    3540285796  Chile  Death Metal  [Split-up, 1989-?]
-#    3540374970  Chile  Thrash/Death Metal  [Active, 1992-1998, 2009-present]
-#    3540581969  Chile  Death/Thrash Metal  [Active, 2024-present]
-#    3540299890  Colombia  Thrash Metal  [Split-up, 1988-1993]
-#    3540387474  Mexico  Black Metal  [On hold, 2006-2008, 2012-2013, 2013-present]
-#    3540491858  Nicaragua  Groove/Thrash Metal/Metalcore  [Active, 2013-present]
-#    3540415185  Peru  Heavy Metal  [Active, 2014-present]
-#    43713  Peru  Heavy Metal  [On hold, 1987-1991, 2014-present]
-#    3540352992  Uruguay  Metalcore/Melodic Death Metal  [Active, 2004-present]
-#    30244  Venezuela  Death/Thrash Metal  [Active, 1988-1996, 2020-present]
-#    3540427337  Argentina  Heavy/Groove Metal  [Active, 2008-present]
-#    3540458480  Spain  Heavy Metal  [Split-up, N/A]
-# INCANTATION (9 vidéos) :
-#    885  United States  Death Metal  [Active, 1989-present]
-#    3540435949  Philippines  Brutal Death Metal  [Active, 2016-present]
-# WINTER'S GATE (9 vidéos) :
-#    120498  Sweden  Heavy Metal  [Split-up, ?-1998 (as War Toast), 1998-2005]
-# Glenn Hughes (9 vidéos) :
-#    4915  United Kingdom  Doom/Heavy Metal  [Active, 1996-2006, 2021-present]
-# AURI (9 vidéos) :
-#    3540427108  United Kingdom  Black Metal  [Active, N/A]
 
-## Vidéos confirmées par chanson : 33097
+## Vidéos confirmées par chanson : 33421
 
-## Groupes introuvables sur Metal Archives (13070) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
+## Groupes introuvables sur Metal Archives (12724) : absents, ou orthographe différente ? (réessayé chaque semaine) -> fiche à la main dans l'interface
 # Northlane (188 vidéos)
 # OF MICE & MEN (140 vidéos)
 # Hot Water Music (140 vidéos)
@@ -1933,12 +1887,10 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # DEFOCUS (24 vidéos)
 # Finger Eleven (24 vidéos)
 # Comeback Kid (24 vidéos)
-# VEILBURNER (US) (24 vidéos)
 # Poppy (24 vidéos)
 # Windwaker (24 vidéos)
 # AVIANA (24 vidéos)
 # Perfect Plan (24 vidéos)
-# PAGANIZER (Sweden) (24 vidéos)
 # HourHouse (24 vidéos)
 # LiL Lotus (24 vidéos)
 # Black Orchid Empire (24 vidéos)
@@ -2017,6 +1969,7 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # OF COLOURS (21 vidéos)
 # STAHLMANN (21 vidéos)
 # Black Peaks (21 vidéos)
+# Frank Iero And The Future Violents (21 vidéos)
 # My Enemies & I (21 vidéos)
 # TEXTURES (21 vidéos)
 # Dayshell (21 vidéos)
@@ -2031,7 +1984,6 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # Adult Mom (20 vidéos)
 # Skarlett Riot (20 vidéos)
 # Diamond Construct (20 vidéos)
-# FERAL (Sweden) (20 vidéos)
 # AMARANTHE (20 vidéos)
 # Sad Park (20 vidéos)
 # thoughtcrimes (20 vidéos)
@@ -2059,8 +2011,14 @@ gWdwm2V6Lkw |  | MARC HUDSON -「ASTRALIVE」 |
 # THROATCUT. (19 vidéos)
 # PSYCHOPUNCH (19 vidéos)
 # GHOST IRIS (19 vidéos)
+# The Gloom In The Corner (19 vidéos)
+# OU (19 vidéos)
 
-## Vidéos ignorées automatiquement (108254) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+## Vidéos ignorées automatiquement (108317) : trailers, interviews, Shorts…  ->  pour en garder une : VIDEO | Groupe | Titre
+# album complet Obituary - Slowly We Rot (1989) [Full Album]   [Black Death Metal Plague]  c4HarCxXJ6A
+# short         Get in the Extinction A.D. pit... #ExtinctionAD #Hardcore #Chesapeake #Philadelphia #EastHampton   [M-Theory Audio]  d5FhEVM0hwE
+# album complet Fetid Secretion - All Death Is Bloody (Full Album 2026)   [Bonded By Thrash (Latin & Iberian Metal) ]  iE7BCp6-TcM
+# album complet ANGR - Dark Pulsation of the End of Time ( Full Album)   [Atmospheric Black Metal Albums]  JoZr3iNSMYA
 # short         #metal #drums #drummers   [Sparrows Metal]  FyY24LB01uA
 # short         Explaining media houses what genre we play   [Eternal Returns]  M9d5l6VQhY0
 # short         Happy New Year!   [Pyrexia Official]  FEJOi6NkkPM
@@ -2359,7 +2317,3 @@ This is MY M   [DUST↯BOLT ]  7Pd8vmAzrG0
 # short         New post-black metal release by Vihilija from Minsk! "Limbus" is the lead single from...   [Vihilija]  42EC8sTmeec
 # short         Suffer to Supper releasing soon   [Eternal Returns]  lU5xkc31FLk
 # short         Vihilija presents "Limbus" - the lead single from our upcoming album Liber Heretica I...   [Vihilija]  -3UYu-R5gp8
-# short         Death - To Forgive is To Suffer verse 1   [Obvurt]  rpLfg3pnfWc
-# short         FRACTURE LOINED "UNIT 731" OUT NOW!   [SLAM WORLDWIDE]  mqfFsF8YHHM
-# short         Tell us where you were the first time you heard Left Behind. #shorts   [THEPLOTINYOU]  iA20-JPWOWY
-# short         💀 #shoegaze #deftones   [PlasticSkin]  jRm4MQ9ZnBY
