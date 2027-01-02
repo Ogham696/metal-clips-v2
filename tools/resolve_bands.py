@@ -324,10 +324,9 @@ def main():
                 for r in sorted(vids, key=lambda x: x["published"], reverse=True):
                     ctry, qsong = hints.get(r["id"], ("", ""))
                     rc = [c for c in cands if I.key(c.get("country", "")) == I.key(ctry)] if ctry else cands
-                    if not rc:                                  # « (CA) » : aucun groupe de ce nom au Canada
-                        counts["none"] += 1
-                        print(f"     {r['band']} : aucun groupe de ce nom en {ctry} sur Metal Archives")
-                        continue
+                    mismatch = bool(ctry) and not rc            # « (CA) » : aucun groupe de ce nom au Canada
+                    if mismatch:
+                        rc = cands                              # on cherche quand même la chanson ; le lien ne se fait que si elle le confirme
                     used.update({c["id"]: c for c in rc})
                     rids = {c["id"] for c in rc}
                     hits = set()
@@ -344,6 +343,11 @@ def main():
                     if len(hits) == 1:
                         links[r["id"]] = {"id": next(iter(hits)), "how": "song", "t": C.today()}
                         res["song"] += 1
+                    elif mismatch:                              # pays différent et chanson non confirmée : la vidéo reste sans groupe
+                        counts["none"] += 1
+                        ctries = ", ".join(sorted({c.get("country") or "?" for c in cands}))
+                        print(f"     {r['band']} : pas de groupe de ce nom en {ctry} (Metal Archives : {ctries}), chanson non confirmée -> reste sans groupe")
+                        continue
                     else:
                         ids = sorted(hits) if hits else [c["id"] for c in rc]
                         rec = {"id": "", "how": "todo", "cands": ids, "t": C.today(),
